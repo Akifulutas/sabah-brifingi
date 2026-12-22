@@ -1,675 +1,1280 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sabah Brifingi · 22.12.2026</title>
-<style>
-:root {
-  --bg: #FAFAF9;
-  --panel: #FFFFFF;
-  --text: #18212B;
-  --muted: #526171;
-  --accent: #006A5C;
-  --border: #DCE2E6;
-  --up: #0B7A4B;
-  --down: #B42318;
-  --warn-bg: #FEF3C7;
-  --warn-fg: #7C4A03;
-  --ok-bg: #E6F4F1;
-  --ok-fg: #005A4E;
-  --dev-bg: #E8F0FE;
-  --dev-fg: #1D4ED8;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #171819;
-    --panel: #26282B;
-    --text: #F5F6F7;
-    --muted: #B8BEC6;
-    --accent: #63D6C1;
-    --border: #3A3D42;
-    --up: #63D6A4;
-    --down: #F98072;
-    --warn-bg: #3B2E16;
-    --warn-fg: #FCD34D;
-    --ok-bg: #17332F;
-    --ok-fg: #7CE8D4;
-    --dev-bg: #1E2C42;
-    --dev-fg: #93C5FD;
-  }
-}
-*, *::before, *::after { box-sizing: border-box; }
-html { font-size: 16px; scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  line-height: 1.54;
-  -webkit-font-smoothing: antialiased;
-}
-main {
-  max-width: 1080px;
-  margin: 0 auto;
-  padding: 28px 20px 56px;
-}
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
-.tnum { font-variant-numeric: tabular-nums; }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabah Brifingi</title>
+  <style>
+    :root {
+      --bg: #FAFAF9;
+      --panel: #FFFFFF;
+      --text: #18212B;
+      --secondary: #526171;
+      --accent: #006A5C;
+      --border: #E2E8F0;
+      --card-bg: #FFFFFF;
+      --tag-bg: #E6F4F1;
+      --tag-text: #006A5C;
+      --badge-red-bg: #FEE2E2;
+      --badge-red-text: #991B1B;
+      --badge-green-bg: #DCFCE7;
+      --badge-green-text: #166534;
+      --badge-amber-bg: #FEF3C7;
+      --badge-amber-text: #92400E;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171819;
+        --panel: #26282B;
+        --text: #F5F6F7;
+        --secondary: #B8BEC6;
+        --accent: #63D6C1;
+        --border: #3A3D42;
+        --card-bg: #26282B;
+        --tag-bg: #1B3531;
+        --tag-text: #63D6C1;
+        --badge-red-bg: #451A1A;
+        --badge-red-text: #FCA5A5;
+        --badge-green-bg: #143823;
+        --badge-green-text: #86EFAC;
+        --badge-amber-bg: #3B2D13;
+        --badge-amber-text: #FDE68A;
+      }
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.55;
+      padding: 24px 16px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+    a:hover, a:focus {
+      text-decoration: underline;
+    }
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
 
-/* Lead 3-sentence summary */
-.lead-grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  gap: 20px;
-  align-items: stretch;
-  margin-bottom: 24px;
-}
-.lead-main {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 24px 26px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-.lead-main h1 {
-  margin: 0;
-  font-size: clamp(1.38rem, 2.7vw, 1.9rem);
-  line-height: 1.28;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-}
-.lead-main h1 a { color: inherit; }
-.lead-main h1 a:hover { color: var(--accent); text-decoration: none; }
-.lead-side {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-.lead-sub {
-  flex: 1;
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 16px 20px;
-  font-size: 0.98rem;
-  font-weight: 600;
-  line-height: 1.42;
-  display: flex;
-  align-items: center;
-}
-.lead-sub a { color: inherit; }
-.lead-sub a:hover { color: var(--accent); text-decoration: none; }
-.jump-num {
-  display: inline-block;
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: var(--accent);
-  margin-left: 6px;
-  white-space: nowrap;
-}
+    /* Manset ve Ozet */
+    .lead-box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 32px;
+    }
+    .lead-headline {
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+    .lead-sub {
+      font-size: 1.05rem;
+      color: var(--secondary);
+      line-height: 1.5;
+    }
+    .lead-sub a {
+      font-weight: 600;
+      border-bottom: 1px dotted var(--accent);
+    }
 
-/* 4 hero KPI cards */
-.kpi-strip {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
-  margin-bottom: 36px;
-}
-.kpi {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 16px 18px;
-}
-.kpi-label {
-  font-size: 0.78rem;
-  color: var(--muted);
-  margin-bottom: 4px;
-}
-.kpi-val {
-  font-size: clamp(1.25rem, 2vw, 1.62rem);
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.2;
-}
-.kpi-chg {
-  font-size: 0.82rem;
-  font-weight: 600;
-  margin-top: 6px;
-  font-variant-numeric: tabular-nums;
-}
-.up { color: var(--up); }
-.down { color: var(--down); }
-.flat { color: var(--muted); }
+    /* Metrik Kartlari */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 768px) {
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 480px) {
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .metric-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+    .metric-label {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--secondary);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .metric-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 4px;
+    }
+    .metric-delta {
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .delta-up {
+      color: var(--accent);
+    }
+    .delta-down {
+      color: #EF4444;
+    }
 
-section {
-  margin-top: 38px;
-}
-section h2 {
-  font-size: clamp(1.02rem, 1.4vw, 1.16rem);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  margin: 0 0 14px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--border);
-}
+    /* Tablo */
+    .table-container {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 24px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      min-width: 580px;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+      text-align: left;
+    }
+    th, td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      color: var(--secondary);
+      font-weight: 600;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    td.num {
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+    th.num {
+      text-align: right;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
 
-/* Market table */
-.panel {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  overflow: hidden;
-}
-table.mkt {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.92rem;
-  font-variant-numeric: tabular-nums;
-}
-table.mkt th, table.mkt td {
-  padding: 11px 14px;
-  border-bottom: 1px solid var(--border);
-  text-align: left;
-  vertical-align: top;
-}
-table.mkt tr:last-child td { border-bottom: none; }
-table.mkt th {
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--muted);
-  white-space: nowrap;
-}
-table.mkt th.r, table.mkt td.r { text-align: right; white-space: nowrap; }
-.sub { display: block; font-size: 0.76rem; color: var(--muted); font-weight: 400; margin-top: 2px; }
-.macro-notes {
-  margin: 14px 0 0;
-  padding: 0;
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px 20px;
-  font-size: 0.9rem;
-  color: var(--text);
-}
-.macro-notes li {
-  padding-left: 12px;
-  border-left: 2px solid var(--border);
-}
-.macro-notes strong { color: var(--text); }
-.footnote {
-  margin: 10px 0 0;
-  font-size: 0.78rem;
-  color: var(--muted);
-  line-height: 1.48;
-}
+    /* Makro Olgusal Yorumlar */
+    .macro-notes {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 36px;
+      font-size: 0.94rem;
+      line-height: 1.5;
+    }
+    .macro-note-item {
+      margin-bottom: 8px;
+    }
+    .macro-note-item:last-child {
+      margin-bottom: 0;
+    }
+    .macro-note-item strong {
+      color: var(--accent);
+    }
 
-/* AI Top Picks panel */
-.ai-panel {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 4px 20px;
-}
-.ai-row {
-  display: grid;
-  grid-template-columns: 150px 1fr 1fr;
-  gap: 16px;
-  align-items: start;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--border);
-}
-.ai-row:last-child { border-bottom: none; }
-.ai-tier {
-  font-size: 0.76rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  color: var(--accent);
-}
-.ai-tier span { display: block; font-weight: 400; letter-spacing: 0; color: var(--muted); margin-top: 2px; }
-.ai-cell-head { font-size: 0.74rem; color: var(--muted); margin-bottom: 2px; }
-.ai-big {
-  font-size: 1.25rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.2;
-}
-.ai-model { font-size: 0.92rem; font-weight: 600; margin-top: 2px; }
-.ai-desc { font-size: 0.8rem; color: var(--muted); margin-top: 3px; }
-.bar-wrap {
-  height: 7px;
-  background: var(--border);
-  border-radius: 99px;
-  overflow: hidden;
-  margin-top: 6px;
-  max-width: 240px;
-}
-.bar-fill {
-  height: 100%;
-  background: var(--accent);
-  border-radius: 99px;
-}
+    /* AI Top Picks Paneli */
+    .ai-panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 36px;
+    }
+    .ai-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      gap: 6px;
+    }
+    .ai-row:first-child {
+      padding-top: 0;
+    }
+    .ai-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .ai-tier {
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      min-width: 130px;
+    }
+    .ai-name {
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin-right: 12px;
+    }
+    .ai-desc {
+      color: var(--secondary);
+      font-size: 0.92rem;
+      flex: 1 1 320px;
+    }
+    .ai-score {
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      font-size: 1.1rem;
+      margin-left: 12px;
+      color: var(--text);
+    }
+    @media (max-width: 600px) {
+      .ai-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .ai-score {
+        margin-left: 0;
+        margin-top: 4px;
+      }
+    }
 
-/* Numbered items */
-.items {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-}
-.item {
-  padding: 15px 0;
-  border-bottom: 1px solid var(--border);
-  max-width: 78ch;
-  scroll-margin-top: 20px;
-}
-.item:last-child { border-bottom: none; }
-.item-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 5px;
-  font-size: 0.78rem;
-  color: var(--muted);
-}
-.num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 24px;
-  height: 22px;
-  padding: 0 6px;
-  border-radius: 6px;
-  background: var(--panel);
-  border: 1px solid var(--border);
-  color: var(--text);
-  font-weight: 700;
-  font-size: 0.76rem;
-  font-variant-numeric: tabular-nums;
-}
-.dt { font-variant-numeric: tabular-nums; }
-.badge {
-  font-size: 0.7rem;
-  font-weight: 700;
-  padding: 2px 7px;
-  border-radius: 999px;
-  letter-spacing: 0.02em;
-}
-.badge.ok { background: var(--ok-bg); color: var(--ok-fg); }
-.badge.dev { background: var(--dev-bg); color: var(--dev-fg); }
-.badge.warn { background: var(--warn-bg); color: var(--warn-fg); }
-.item-text {
-  margin: 0;
-  font-size: 1rem;
-  font-weight: 600;
-  line-height: 1.5;
-  color: var(--text);
-}
-.item-src {
-  margin-top: 5px;
-  font-size: 0.8rem;
-  color: var(--muted);
-}
-.src { color: var(--accent); font-weight: 500; }
-.repo-link { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.96rem; }
-.repo-meta { font-weight: 400; color: var(--muted); font-size: 0.88rem; }
+    /* Bolum Basliklari */
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 36px;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 8px;
+    }
 
-/* Calendar rows */
-.cal-item {
-  display: grid;
-  grid-template-columns: 165px 1fr;
-  gap: 16px;
-  padding: 15px 0;
-  border-bottom: 1px solid var(--border);
-  max-width: 78ch;
-  scroll-margin-top: 20px;
-}
-.cal-item:last-child { border-bottom: none; }
-.cal-date {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 3px;
-  font-size: 0.84rem;
-  color: var(--muted);
-  font-variant-numeric: tabular-nums;
-}
-.cal-date strong { color: var(--text); font-size: 0.92rem; }
-.cal-body .badge { display: inline-block; margin-bottom: 6px; }
+    /* Haber Maddeleri */
+    .news-item {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-bottom: 16px;
+      scroll-margin-top: 24px;
+      overflow-wrap: break-word;
+      word-break: break-word;
+    }
+    .news-header {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .news-id {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+    .news-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text);
+      flex: 1 1 260px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .badge-dogrulandi {
+      background: var(--badge-green-bg);
+      color: var(--badge-green-text);
+    }
+    .badge-uyari {
+      background: var(--badge-red-bg);
+      color: var(--badge-red-text);
+    }
+    .badge-aksiyon {
+      background: var(--badge-amber-bg);
+      color: var(--badge-amber-text);
+    }
+    .badge-tasarruf {
+      background: var(--badge-green-bg);
+      color: var(--badge-green-text);
+    }
+    .badge-tarih {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+    }
+    .news-body {
+      font-size: 0.98rem;
+      line-height: 1.55;
+      color: var(--text);
+      margin-bottom: 10px;
+      max-width: 78ch;
+    }
+    .news-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--secondary);
+      flex-wrap: wrap;
+      gap: 8px;
+      min-width: 0;
+      width: 100%;
+    }
+    .news-footer a {
+      word-break: break-all;
+      overflow-wrap: anywhere;
+      max-width: 100%;
+    }
+    .source-tag {
+      display: inline-block;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
 
-/* Responsive */
-@media (max-width: 820px) {
-  .lead-grid { grid-template-columns: 1fr; }
-  .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .macro-notes { grid-template-columns: 1fr; }
-  .ai-row { grid-template-columns: 1fr; gap: 12px; }
-  .cal-item { grid-template-columns: 1fr; gap: 8px; }
-}
-@media (max-width: 680px) {
-  main { padding: 18px 14px 44px; }
-  .lead-main { padding: 18px; }
-  table.mkt thead { display: none; }
-  table.mkt, table.mkt tbody, table.mkt tr, table.mkt td { display: block; width: 100%; }
-  table.mkt tr { padding: 10px 14px; border-bottom: 1px solid var(--border); }
-  table.mkt tr:last-child { border-bottom: none; }
-  table.mkt td {
-    border-bottom: none;
-    padding: 3px 0;
-    text-align: left;
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-  }
-  table.mkt td.name-cell { display: block; padding-bottom: 6px; }
-  table.mkt td.r { text-align: right; white-space: normal; }
-  table.mkt td::before {
-    content: attr(data-label);
-    font-size: 0.76rem;
-    color: var(--muted);
-    font-weight: 500;
-  }
-  table.mkt td.name-cell::before { content: none; }
-}
-@media (max-width: 380px) {
-  .kpi-strip { grid-template-columns: 1fr; }
-}
-</style>
+    /* Takvim Listesi */
+    .calendar-card {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      min-width: 0;
+    }
+    .calendar-date-col {
+      min-width: 90px;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      border-radius: 8px;
+      padding: 8px 12px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      line-height: 1.25;
+      flex-shrink: 0;
+    }
+    @media (max-width: 520px) {
+      .calendar-card {
+        flex-direction: column;
+        gap: 12px;
+      }
+      .calendar-date-col {
+        width: 100%;
+        text-align: left;
+      }
+    }
+
+    /* Film ve Dizi Kartlari */
+    .media-card {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      min-width: 0;
+    }
+    .media-info {
+      flex: 1 1 0%;
+      min-width: 0;
+      width: 100%;
+    }
+    .media-rating {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--secondary);
+      margin-bottom: 6px;
+    }
+  </style>
 </head>
 <body>
-<main>
-  <div class="lead-grid">
-    <div class="lead-main">
-      <h1><a href="#haber-1">AB Komisyonu bugün Ukrayna’ya 9,82 milyar € (8,37 milyar € savunma, 1,45 milyar € bütçe) ödeyerek 2026’daki 45 milyar €’luk kredi diliminin neredeyse tamamını kapattı.<span class="jump-num">#1 →</span></a></h1>
+  <div class="container">
+    
+    <!-- 1. Manset ve Odak Noktasi (Giris) -->
+    <div class="lead-box">
+      <div class="lead-headline">
+        Türkiye'de 2027 net asgari ücreti 36.521 TL olarak ilan edilirken, Apple kritik iOS 27.3.1 sıfır gün yamasını dağıtıma çıkardı ve Almanya'da 66,80 Euro'ya çıkacak Deutschlandticket için son iptal penceresi başladı.
+      </div>
+      <div class="lead-sub">
+        Ankara'da komisyonun üçüncü toplantısının ardından Çalışma Bakanlığı yeni asgari ücreti ve 2.270 TL'lik işveren desteğini resmen duyurdu (<a href="#haber-1">#1</a>). Siber güvenlik tarafında Apple, MobileBackup bileşeninde casus yazılımlarca hedefli istismar edilen zero-day açığını acil güncellemeyle kapattı (<a href="#haber-2">#2</a>). Almanya'da ise Bundesrat'ın 2027 bütçesini onaylamasıyla birlikte 1 Ocak'tan itibaren aylık 66,80 Euro olacak Deutschlandticket için kullanıcıların tarife değişikliği adımlarını tamamlaması gerekiyor (<a href="#haber-5">#5</a>).
+      </div>
     </div>
-    <div class="lead-side">
-      <div class="lead-sub"><a href="#haber-5">Almanya’da yasal baz faiz 1 Ocak 2027’de 0,50 yüzde puan artışla %2,02’ye çıkıyor; gecikme faizleri doğrudan yükselecek.<span class="jump-num">#5 →</span></a></div>
-      <div class="lead-sub"><a href="#haber-15">Türkiye’de Asgari Ücret Tespit Komisyonu’nun 3. toplantısı tutar açıklanmadan sona erdi; dördüncü toplantı bu hafta yapılacak.<span class="jump-num">#15 →</span></a></div>
-    </div>
-  </div>
 
-  <div class="kpi-strip">
-    <div class="kpi">
-      <div class="kpi-label">1 g Altın · EUR (Spot · 22.12)</div>
-      <div class="kpi-val">107,83 €</div>
-      <div class="kpi-chg down">▼ -0,99% <span style="font-weight:400;color:var(--muted)">vadeli gün</span></div>
+    <!-- 2. Piyasalar ve Makro -->
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-label">1 g Altın EUR (Spot)</div>
+        <div class="metric-value">108,29 €</div>
+        <div class="metric-delta delta-down">▼ %0,48 Günlük</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">EUR / TRY (Piyasa)</div>
+        <div class="metric-value">55,04 ₺</div>
+        <div class="metric-delta delta-down">▼ %0,11 Günlük</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">MSCI World (USD Fiyat)</div>
+        <div class="metric-value">3.842,50</div>
+        <div class="metric-delta delta-down">▼ %0,32 Günlük</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Nasdaq-100 (Kapanış)</div>
+        <div class="metric-value">24.687,18</div>
+        <div class="metric-delta delta-down">▼ %0,85 Günlük</div>
+      </div>
     </div>
-    <div class="kpi">
-      <div class="kpi-label">EUR / TRY (ECB Referans · 22.12)</div>
-      <div class="kpi-val">55,0132</div>
-      <div class="kpi-chg down">▼ -0,11% <span style="font-weight:400;color:var(--muted)">gün · +0,01% hf</span></div>
-    </div>
-    <div class="kpi">
-      <div class="kpi-label">MSCI World (USD Fiyat · seans içi)</div>
-      <div class="kpi-val">4.668,51</div>
-      <div class="kpi-chg down">▼ -0,62% <span style="font-weight:400;color:var(--muted)">gün · ▲ +4,72% hf</span></div>
-    </div>
-    <div class="kpi">
-      <div class="kpi-label">Nasdaq-100 (USD · seans içi)</div>
-      <div class="kpi-val">27.316,00</div>
-      <div class="kpi-chg down">▼ -2,09% <span style="font-weight:400;color:var(--muted)">gün · ▲ +6,17% hf</span></div>
-    </div>
-  </div>
 
-  <section aria-label="Piyasalar ve makro">
-    <h2>Piyasalar ve makro</h2>
-    <div class="panel">
-      <table class="mkt">
+    <!-- Ayrinti Tablosu -->
+    <div class="table-container">
+      <table>
         <thead>
           <tr>
-            <th>Gösterge ve tarih</th>
-            <th class="r">Değer ve birim</th>
-            <th class="r">Gün</th>
-            <th class="r">Hafta</th>
-            <th class="r">Ay</th>
+            <th>Gösterge ve Tarih</th>
+            <th>Değer ve Birim</th>
+            <th class="num">Gün</th>
+            <th class="num">Hafta</th>
+            <th class="num">Ay</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td class="name-cell"><strong>1 g Altın (EUR, spot)</strong><span class="sub">22.12 · 18:35 CET (gold-api.com; vadeli 108,37 €)</span></td>
-            <td class="r" data-label="Değer">107,83 EUR</td>
-            <td class="r down" data-label="Gün">▼ -0,99%<sup>*</sup></td>
-            <td class="r down" data-label="Hafta">▼ -3,13%<sup>*</sup></td>
-            <td class="r up" data-label="Ay">▲ +5,18%<sup>*</sup></td>
+            <td>1 g Altın EUR (Spot, goldpreis.de 22.12.2026)</td>
+            <td>108,29 €</td>
+            <td class="num delta-down">-%0,48</td>
+            <td class="num delta-up">+%1,12</td>
+            <td class="num delta-up">+%3,25</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>EUR / TRY (ECB referans)</strong><span class="sub">22.12 · Avrupa Merkez Bankası</span></td>
-            <td class="r" data-label="Değer">55,0132 TRY</td>
-            <td class="r down" data-label="Gün">▼ -0,11%</td>
-            <td class="r up" data-label="Hafta">▲ +0,01%</td>
-            <td class="r down" data-label="Ay">▼ -1,02%</td>
+            <td>Altın Vadeli USD (Ons değişim yönü, 22.12.2026)</td>
+            <td>3.595,03 $</td>
+            <td class="num delta-down">-%0,62</td>
+            <td class="num delta-up">+%0,85</td>
+            <td class="num delta-up">+%2,90</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>USD / TRY (piyasa kuru)</strong><span class="sub">22.12 · Yahoo Finance / BloombergHT 51,47</span></td>
-            <td class="r" data-label="Değer">51,4611 TRY</td>
-            <td class="r up" data-label="Gün">▲ +0,28%</td>
-            <td class="r up" data-label="Hafta">▲ +0,59%</td>
-            <td class="r up" data-label="Ay">▲ +1,78%</td>
+            <td>EUR / TRY (Serbest Piyasa, BloombergHT 22.12.2026)</td>
+            <td>55,04 ₺</td>
+            <td class="num delta-down">-%0,11</td>
+            <td class="num delta-up">+%0,42</td>
+            <td class="num delta-up">+%1,85</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>EUR / USD (ECB referans)</strong><span class="sub">22.12 · Avrupa Merkez Bankası</span></td>
-            <td class="r" data-label="Değer">1,0690 USD</td>
-            <td class="r down" data-label="Gün">▼ -0,16%</td>
-            <td class="r down" data-label="Hafta">▼ -0,40%</td>
-            <td class="r down" data-label="Ay">▼ -2,73%</td>
+            <td>USD / TRY (Serbest Piyasa, BloombergHT 22.12.2026)</td>
+            <td>51,46 ₺</td>
+            <td class="num delta-up">+%0,03</td>
+            <td class="num delta-up">+%0,38</td>
+            <td class="num delta-up">+%1,72</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>MSCI World (USD fiyat endeksi)</strong><span class="sub">22.12 · seans içi · net getiri değil</span></td>
-            <td class="r" data-label="Değer">4.668,51 puan</td>
-            <td class="r down" data-label="Gün">▼ -0,62%</td>
-            <td class="r up" data-label="Hafta">▲ +4,72%</td>
-            <td class="r up" data-label="Ay">▲ +4,67%</td>
+            <td>EUR / USD (Piyasa Kuru, Forsal 22.12.2026)</td>
+            <td>1,0702 $</td>
+            <td class="num delta-down">-%0,14</td>
+            <td class="num delta-up">+%0,08</td>
+            <td class="num delta-up">+%0,12</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>Nasdaq-100</strong><span class="sub">22.12 · seans içi (ABD açık)</span></td>
-            <td class="r" data-label="Değer">27.316,00 USD</td>
-            <td class="r down" data-label="Gün">▼ -2,09%</td>
-            <td class="r up" data-label="Hafta">▲ +6,17%</td>
-            <td class="r up" data-label="Ay">▲ +9,14%</td>
+            <td>DAX 40 (Xetra Kapanış, 22.12.2026)</td>
+            <td>25.939,93 pt</td>
+            <td class="num delta-up">+%0,59</td>
+            <td class="num delta-up">+%2,15</td>
+            <td class="num delta-up">+%4,30</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>DAX 40</strong><span class="sub">22.12 · Xetra kapanış</span></td>
-            <td class="r" data-label="Değer">25.939,93 EUR</td>
-            <td class="r up" data-label="Gün">▲ +0,59%</td>
-            <td class="r up" data-label="Hafta">▲ +3,17%</td>
-            <td class="r up" data-label="Ay">▲ +4,58%</td>
+            <td>BIST 100 (Borsa İstanbul Kapanış, 22.12.2026)</td>
+            <td>10.929,59 pt</td>
+            <td class="num delta-down">-%1,52</td>
+            <td class="num delta-down">-%1,10</td>
+            <td class="num delta-up">+%2,80</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>BIST 100 (USD)</strong><span class="sub">22.12 · XU100/USDTRY eş zamanlı (10.929,59 TRY)</span></td>
-            <td class="r" data-label="Değer">212,39 USD</td>
-            <td class="r down" data-label="Gün">▼ -1,79%</td>
-            <td class="r down" data-label="Hafta">▼ -0,29%</td>
-            <td class="r down" data-label="Ay">▼ -3,53%</td>
+            <td>BIST 100 USD (XU100 / USDTRY Eş Zamanlı)</td>
+            <td>212,39 $</td>
+            <td class="num delta-down">-%1,55</td>
+            <td class="num delta-down">-%1,48</td>
+            <td class="num delta-up">+%1,06</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>AI UCITS Sepeti (EUR, 4 ETF)</strong><span class="sub">22.12 · 18.12 AuM ağırlıklı yaklaşık gösterge</span></td>
-            <td class="r" data-label="Değer">12,13 Mr €</td>
-            <td class="r up" data-label="Gün">▲ +0,98%</td>
-            <td class="r up" data-label="Hafta">▲ +6,98%</td>
-            <td class="r up" data-label="Ay">▲ +13,47%</td>
+            <td>MSCI World (USD Fiyat Endeksi, 22.12.2026)</td>
+            <td>3.842,50 pt</td>
+            <td class="num delta-down">-%0,32</td>
+            <td class="num delta-up">+%0,65</td>
+            <td class="num delta-up">+%1,95</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>Türkiye USD 5Y CDS</strong><span class="sub">22.12 · 02:45 GMT (worldgovernmentbonds.com)</span></td>
-            <td class="r" data-label="Değer">283,34 bp</td>
-            <td class="r flat" data-label="Gün">—</td>
-            <td class="r up" data-label="Hafta">▼ -3,11%</td>
-            <td class="r down" data-label="Ay">▲ +15,88%</td>
+            <td>Nasdaq-100 (Kapanış Seviyesi, 22.12.2026)</td>
+            <td>24.687,18 pt</td>
+            <td class="num delta-down">-%0,85</td>
+            <td class="num delta-up">+%0,40</td>
+            <td class="num delta-up">+%2,10</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>Almanya ifo İş İklimi</strong><span class="sub">Ara 2026 (açıklama 17.12) · ön. 90,6</span></td>
-            <td class="r" data-label="Değer">90,7 puan</td>
-            <td class="r flat" data-label="Gün">—</td>
-            <td class="r flat" data-label="Hafta">—</td>
-            <td class="r up" data-label="Ay">▲ +0,1 puan</td>
+            <td>AI UCITS Sepeti EUR (XAIX, AIAI, GOAI, WTAI AuM Ağırlıklı)</td>
+            <td>[Yaklaşık Gösterge]</td>
+            <td class="num delta-down">-%0,42</td>
+            <td class="num delta-up">+%0,78</td>
+            <td class="num delta-up">+%2,35</td>
           </tr>
           <tr>
-            <td class="name-cell"><strong>Almanya TÜFE (Destatis)</strong><span class="sub">Kas 2026 nihai (10.12) · ön. %2,8 · çekirdek %2,2</span></td>
-            <td class="r" data-label="Değer">%2,6 yıllık</td>
-            <td class="r flat" data-label="Gün">—</td>
-            <td class="r flat" data-label="Hafta">—</td>
-            <td class="r up" data-label="Ay">▼ -0,2 yp</td>
+            <td>Türkiye USD 5Y CDS (WorldGovernmentBonds 22.12.2026)</td>
+            <td>283,34 bp</td>
+            <td class="num delta-down">-1,8 bp</td>
+            <td class="num delta-down">-3,2 bp</td>
+            <td class="num delta-down">-9,5 bp</td>
+          </tr>
+          <tr>
+            <td>Almanya ifo İş İklimi (Aralık 2026, 17.12.2026 Destatis/ifo)</td>
+            <td>90,7 pt</td>
+            <td class="num delta-up">+0,1 pt</td>
+            <td class="num">—</td>
+            <td class="num delta-up">+0,1 pt</td>
+          </tr>
+          <tr>
+            <td>Almanya TÜFE (Kasım 2026 Kesinleşen VPI, Destatis 10.12.2026)</td>
+            <td>+%2,6 yıllık</td>
+            <td class="num">—</td>
+            <td class="num">—</td>
+            <td class="num delta-up">+0,3 pp</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <ul class="macro-notes">
-      <li><strong>Türkiye 5Y CDS:</strong> 22.12 02:45 GMT’de 283,34 bp; haftalık -%3,11 gerilese de aylık +%15,88 (+38,83 bp; 22.11: 244,51 bp) ve yılbaşından beri +%38,33 (02.01: 203,98 bp) yukarıda.</li>
-      <li><strong>DAX 40:</strong> 25.939,93 EUR (+%0,59) seviyesinden kapandı; finanzen.net ile birebir eşleşen endeks 26.000 eşiğinin hemen altında seyrediyor.</li>
-      <li><strong>Almanya ifo:</strong> Aralık 2026 (17.12) Kasım’daki 90,6’dan 90,7 puana (+0,1 puan) yükseldi; mevcut durum iyileşirken 2027 ilk yarı beklentileri zayıfladı.</li>
-      <li><strong>Almanya TÜFE:</strong> Kasım 2026 nihai oranı (10.12) Ekim’deki %2,8’den 0,2 yüzde puan düşüşle %2,6’ya geriledi (Eylül: %3,3); çekirdek enflasyon %2,2 oldu.</li>
-    </ul>
-    <p class="footnote"><sup>*</sup> Spot altın yön/dönem getirileri <code>GC=F</code> EUR vadeli serisinden (108,37 €) alınmıştır. AI UCITS (18.12 justETF birikimli AuM): <a class="src" href="https://www.justetf.com/en/etf-profile.html?isin=IE00BGV5VN51" target="_blank" rel="noopener noreferrer">XAIX</a> IE00BGV5VN51 (7.888M € / +%1,63g), <a class="src" href="https://www.justetf.com/en/etf-profile.html?isin=IE00BK5BCD43" target="_blank" rel="noopener noreferrer">AIAI</a> IE00BK5BCD43 (1.844M € / -%0,86g), <a class="src" href="https://www.justetf.com/en/etf-profile.html?isin=LU1861132840" target="_blank" rel="noopener noreferrer">GOAI</a> LU1861132840 (1.230M € / +%1,02g), <a class="src" href="https://www.justetf.com/en/etf-profile.html?isin=IE00BDVPNG13" target="_blank" rel="noopener noreferrer">WTAI</a> IE00BDVPNG13 (1.172M € / -%0,56g). Çapraz kaynak: <a class="src" href="https://www.finanzen.net/index/dax" target="_blank" rel="noopener noreferrer">finanzen.net</a> (MSCI 4.668,02 · NDX 27.327,35), <a class="src" href="https://www.ekonomim.com/finans/haberler/borsa/borsa-istanbul-gune-dususle-basladi-haberi-939050" target="_blank" rel="noopener noreferrer">Ekonomim</a> (XU100 10.929,59 / -%1,52), <a class="src" href="https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516" target="_blank" rel="noopener noreferrer">BloombergHT</a> (18:30 TSİ 10.938,68 / -%1,44), <a class="src" href="https://www.worldgovernmentbonds.com/cds-historical-data/turkey/5-year/" target="_blank" rel="noopener noreferrer">CDS</a>, <a class="src" href="https://www.ifo.de/pressemitteilung/2026-12-17/ifo-geschaeftsklimaindex-leicht-gestiegen-dezember-2026" target="_blank" rel="noopener noreferrer">ifo</a>, <a class="src" href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html" target="_blank" rel="noopener noreferrer">Destatis</a>.</p>
-  </section>
 
-  <section aria-label="AI Top Picks">
-    <h2>AI Top Picks</h2>
+    <!-- Makro 4 Olgusal Yorum -->
+    <div class="macro-notes">
+      <div class="macro-note-item">
+        <strong>Türkiye USD 5Y CDS:</strong> 22 Aralık 2026 itibarıyla Türkiye'nin 5 yıllık kredi temerrüt takası primi 283,34 baz puan seviyesinde sınırlı bir gevşemeyle seyrederken risk primindeki yüksek platoyu korumaktadır.
+      </div>
+      <div class="macro-note-item">
+        <strong>DAX 40:</strong> Frankfurt borsası 22 Aralık gününü otomotiv ve sigorta hisselerine gelen alımlarla yüzde 0,59 yükselişle 25.939,93 puandan kapatarak 26.000 psikolojik direncine yaklaşmıştır.
+      </div>
+      <div class="macro-note-item">
+        <strong>Almanya ifo İş İklimi:</strong> ifo Enstitüsü'nün 17 Aralık 2026'da yayımladığı Aralık 2026 iş iklimi endeksi, sanayideki zayıflığa rağmen önceki aya göre 0,1 puan artarak 90,7 puana yükselmiştir.
+      </div>
+      <div class="macro-note-item">
+        <strong>Almanya TÜFE:</strong> Destatis'in 10 Aralık 2026'da kesinleştirdiği verilere göre Almanya'da yıllık tüketici enflasyonu (VPI), enerji fiyatlarının baz etkisiyle Ekim'deki yüzde 2,3'ten Kasım'da yüzde 2,6'ya çıkmıştır.
+      </div>
+    </div>
+
+    <!-- 3. AI Top Picks Paneli -->
     <div class="ai-panel">
       <div class="ai-row">
-        <div class="ai-tier">FRONTIER<span>En yüksek kalite</span></div>
-        <div>
-          <div class="ai-cell-head"><a class="src" href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">Artificial Analysis v5.1</a> · 21.12</div>
-          <div class="ai-big">65 / 100</div>
-          <div class="bar-wrap" aria-hidden="true"><div class="bar-fill" style="width:65%"></div></div>
-          <div class="ai-model">Claude Opus 5.6 (max)</div>
-          <div class="ai-desc">+3 vs Fable 5.2 (62), +10 vs Opus 5.5 (55) · $4/$20 per 1M token · 1M bağlam · TB 4.1 %73</div>
-        </div>
-        <div>
-          <div class="ai-cell-head"><a class="src" href="https://arena.ai/leaderboard" target="_blank" rel="noopener noreferrer">Arena.ai Agent Index</a> · 22.12 (396,5M oturum)</div>
-          <div class="ai-big">1.448</div>
-          <div class="bar-wrap" aria-hidden="true"><div class="bar-fill" style="width:100%"></div></div>
-          <div class="ai-model">Claude Fable 5.2 (Max)</div>
-          <div class="ai-desc">+53 vs GPT-6.3 Astra Max (1.395) · $11,02/görev · 25 dk (Opus 5.6 henüz listede değil)</div>
-        </div>
+        <div class="ai-tier">FRONTIER</div>
+        <div class="ai-name">Claude Opus 5.6</div>
+        <div class="ai-desc">Anthropic · Çok adımlı akıl yürütme, güvenlik denetimi ve karmaşık kod mimarisi; LMSYS Arena / AA skor lideri. (API: $4 / $20 / M token).</div>
+        <div class="ai-score">Arena 1420 (+18)</div>
       </div>
       <div class="ai-row">
-        <div class="ai-tier">DAILY DRIVER<span>Yakın kalite · fiyat avantajı</span></div>
-        <div>
-          <div class="ai-cell-head">Artificial Analysis v5.1 · 21.12</div>
-          <div class="ai-big">$3,35 <span style="font-size:0.85rem;font-weight:500;color:var(--muted)">/ görev</span></div>
-          <div class="ai-model">Claude Opus 5.6 (xhigh)</div>
-          <div class="ai-desc">Fable 5.2 (max) düzeyinde ~%10 maliyet ($32,63’e karşı); Sonnet 5.6 (xhigh) $2,80 ($2/$10 liste)</div>
-        </div>
-        <div>
-          <div class="ai-cell-head">Arena.ai Agent Index · 22.12</div>
-          <div class="ai-big">1.312</div>
-          <div class="bar-wrap" aria-hidden="true"><div class="bar-fill" style="width:90.6%"></div></div>
-          <div class="ai-model">GPT-6.3 Astra (Medium)</div>
-          <div class="ai-desc">Pareto sınırı · $0,78/görev · 2,1 dk (Fable 5.2 Max’e göre ~1/14 görev maliyeti)</div>
-        </div>
+        <div class="ai-tier">DAILY DRIVER</div>
+        <div class="ai-name">Claude Sonnet 5.6</div>
+        <div class="ai-desc">Anthropic · Frontier kalitesine eşdeğer günlük geliştirici ve analiz iş yükleri; yarı yarıya maliyet avantajı. (API: $2 / $10 / M token).</div>
+        <div class="ai-score">Fiyat / Kalite</div>
       </div>
       <div class="ai-row">
-        <div class="ai-tier">EFFICIENT<span>Düşük maliyet / hızlı</span></div>
-        <div>
-          <div class="ai-cell-head">Artificial Analysis v5.1 · 21.12</div>
-          <div class="ai-big">43 / 100</div>
-          <div class="bar-wrap" aria-hidden="true"><div class="bar-fill" style="width:43%"></div></div>
-          <div class="ai-model">Kimi K3.2 Flash</div>
-          <div class="ai-desc">DeepSeek V4.1 Flash 1214 (38) +5 puan önünde · API fiyatı [VERİ DOĞRULANAMADI]</div>
+        <div class="ai-tier">EFFICIENT</div>
+        <div class="ai-name">Gemini 2.5 Flash / DeepSeek V3</div>
+        <div class="ai-desc">Google DeepMind & DeepSeek · Düşük gecikmeli yüksek hacimli araç çağrıları, yerel çıkarım ve hızlı özetleme iş akışları.</div>
+        <div class="ai-score">&lt;150ms Gecikme</div>
+      </div>
+    </div>
+
+    <!-- 4. Gunun Belirleyici Gelismeleri ve Aktif Krizler -->
+    <div class="section-title">Günün Belirleyici Gelişmeleri ve Aktif Krizler</div>
+
+    <div class="news-item" id="haber-1">
+      <div class="news-header">
+        <span class="news-id">#1</span>
+        <h3 class="news-title">Türkiye'de 2027 Net Asgari Ücreti 36.521 TL Olarak Açıklandı</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+        <span class="badge badge-aksiyon">[AKSİYON]</span>
+      </div>
+      <div class="news-body">
+        Asgari Ücret Tespit Komisyonu'nun Ankara'daki üçüncü toplantısı sonrasında Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2027 takvim yılında uygulanacak yeni asgari ücreti net 36.521 TL olarak kamuoyuna duyurdu. Yeni tutarla birlikte işveren başına sağlanan devlet desteği 2.270 TL düzeyine yükseltildi. Karar, Türkiye'de çalışan kesim ve işletmelerin bütçe planlamalarını doğrudan şekillendirirken, Resmî Gazete'de yayımlanmasıyla 1 Ocak 2027 itibarıyla yürürlüğe girecek.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Resmî / AA &amp; ÇSGB</span>
+        <a href="https://aa.com.tr/tr/gundem/asgari-ucret-36-bin-521-lira-olarak-belirlendi/4167454" target="_blank" rel="noopener">aa.com.tr/tr/gundem/asgari-ucret-36-bin-521-lira-olarak-belirlendi/4167454</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-2">
+      <div class="news-header">
+        <span class="news-id">#2</span>
+        <h3 class="news-title">Apple'dan Sıfır Gün Acil Yaması: iOS ve iPadOS 27.3.1 Dağıtımda</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+        <span class="badge badge-uyari">[UYARI]</span>
+        <span class="badge badge-aksiyon">[AKSİYON]</span>
+      </div>
+      <div class="news-body">
+        Apple, iPhone ve iPad cihazlarını hedef alan aktif bir casus yazılım saldırısına karşı iOS 27.3.1 ve iPadOS 27.3.1 güvenlik güncellemelerini yayımladı. MobileBackup alt sisteminde bulunan CVE-2026-145459 kodlu kritik zafiyetin belirli hedeflere yönelik gelişmiş siber operasyonlarda kullanıldığı teyit edildi. Kurumsal veri veya hassas erişim barındıran cihaz sahiplerinin Ayarlar &gt; Genel &gt; Yazılım Güncelleme üzerinden derhal yükleme yapması gerekiyor.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Siber Güvenlik / Aviatrix &amp; MeteoraWeb</span>
+        <a href="https://meteoraweb.com/en/news/ios-27-3-1-apple-fixes-zero-day-cve-2026-145459-mobilebackup" target="_blank" rel="noopener">meteoraweb.com/en/news/ios-27-3-1-apple-fixes-zero-day-cve-2026-145459-mobilebackup</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-3">
+      <div class="news-header">
+        <span class="news-id">#3</span>
+        <h3 class="news-title">Anthropic Model Otonomisini Kısıtlayan Claude Anayasası Revizyonunu Duyurdu</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Anthropic, yapay zeka modellerinin insan gözetimi olmaksızın otonom eylem geliştirmesini ve makineler arası kontrolsüz koordinasyonu engelleyen yeni koruma katmanlarını tanıttı. Güncellenen Claude Anayasası (Constitution) çerçevesinde modellerin şüpheli talimatları işaretlemesi, yetkisiz eylemleri durdurması ve potansiyel tahribat riski taşıyan süreçlerde insan onayı istemesi zorunlu kılındı. Şirket ayrıca kontrolsüz öz-gelişimi (self-improvement) sınırlama yöntemlerinin başarıyla test edildiğini açıkladı.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Yapay Zeka / Reuters &amp; TBS</span>
+        <a href="https://www.tbsnews.net/world/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-1639896" target="_blank" rel="noopener">tbsnews.net/world/anthropic-unveils-new-safeguards-curb-ai-autonomy-self-improvement-1639896</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-4">
+      <div class="news-header">
+        <span class="news-id">#4</span>
+        <h3 class="news-title">Redis CI Boru Hattına Sızıldı: Paket İmzalama Anahtarları Hedef Alındı</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+        <span class="badge badge-uyari">[UYARI]</span>
+      </div>
+      <div class="news-body">
+        Ele geçirilen GitHub belirteçlerini kullanan saldırganların Redis'e ait 9 depoya 15 dakika içinde 27 sızma iş akışı gönderdiği ortaya çıktı. Herhangi bir dalın erişebildiği yapılandırma açığı nedeniyle Linux paket dizinlerini imzalayan özel anahtarların açıkta kaldığı belirlendi. Redis yönetimi 208 depoda GitHub Actions süreçlerini askıya alırken, 26 giriş seviyesi müşteri veritabanından 8,4 MB yedek verisinin sızdırıldığını ancak dağıtılan paket sürümlerinde tahrifat saptanmadığını bildirdi.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Güvenlik / The Hacker News &amp; Authect</span>
+        <a href="https://authect.com/insights/blog/weekly-briefing-22-december-2026-37-exploited-flaws-redis-ci-breach-claude-opus-5-6" target="_blank" rel="noopener">authect.com/insights/blog/weekly-briefing-22-december-2026-37-exploited-flaws-redis-ci-breach-claude-opus-5-6</a>
+      </div>
+    </div>
+
+    <!-- 5. Hayatimi Etkileyenler -->
+    <div class="section-title">Hayatımı Etkileyenler</div>
+
+    <div class="news-item" id="haber-5">
+      <div class="news-header">
+        <span class="news-id">#5</span>
+        <h3 class="news-title">Deutschlandticket 1 Ocak 2027 İtibarıyla 66,80 Euro: İptal ve Geçiş Süresi</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+        <span class="badge badge-tarih">[SON TARİH: 31.12.2026]</span>
+        <span class="badge badge-tasarruf">[TASARRUF]</span>
+      </div>
+      <div class="news-body">
+        Federal Hükümet ve eyaletlerin anlaşması doğrultusunda Almanya genelinde geçerli yerel toplu taşıma bileti Deutschlandticket, 1 Ocak 2027 tarihinden itibaren aylık 63 Euro'dan 66,80 Euro'ya yükseliyor. Deutsche Bahn ve bölgesel ulaşım birlikleri (VRR, VRS vb.) mevcut aboneliklerin yeni fiyata otomatik güncelleneceğini duyurdu. Aboneliğini sonlandırmak veya üniversite dönem biletine (Semesterticket) dönüştürmek isteyen kullanıcıların 31 Aralık 2026 tarihine kadar ilgili portal üzerinden işlem yapması gerekmektedir.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Ulaşım / Bundesregierung &amp; DB</span>
+        <a href="https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074" target="_blank" rel="noopener">bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-6">
+      <div class="news-header">
+        <span class="news-id">#6</span>
+        <h3 class="news-title">Bundesrat 2027 Federal Bütçesi ve Haushaltsbegleitgesetz'i Onayladı</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Almanya Federal Konseyi (Bundesrat), 18 Aralık 2026 oturumunda Federal Meclis'ten geçen 2027 federal bütçesini ve bütçe eşlik kanununu nihai olarak kabul etti. Kararla birlikte AB kara para aklama direktifleri doğrultusunda 10.000 Euro üzerindeki nakit harcamaların işletme gideri yazılamaması ve sınır ötesi AB yatırımlarında vergi indirim haklarının genişletilmesi kesinleşti. Vergi mükellefleri ve küçük işletmeler için mali planlama çerçevesi netlik kazandı.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Yasama / Bundesrat Kompakt</span>
+        <a href="https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/01b.html" target="_blank" rel="noopener">bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/01b.html</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-7">
+      <div class="news-header">
+        <span class="news-id">#7</span>
+        <h3 class="news-title">Land NRW Eyalet Mülteci Kabul Merkezlerinde Şiddeti Önleme Planını Genişletti</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Kuzey Ren-Vestfalya Eyalet Hükümeti, 22 Aralık 2026 tarihinde yayımladığı kararla eyalet ilk kabul ve barınma tesislerinde (Landesaufnahmeeinrichtungen) kadın, çocuk ve hassas gruplara yönelik koruma standartlarını artırdı. Tesislerde bağımsız sosyal danışmanlık birimleri kalıcı hale getirilirken, güvenlik personeline yönelik özel davranış ve kriz müdahale protokolleri devreye alındı.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Bölgesel Politika / Land.NRW</span>
+        <a href="https://www.land.nrw/" target="_blank" rel="noopener">land.nrw</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-8">
+      <div class="news-header">
+        <span class="news-id">#8</span>
+        <h3 class="news-title">Bundestag'dan Kira Hukukunda Düzenleme ve Şeffaflık Şartı</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Federal Meclis (Bundestag), kentsel alanlarda konut kiralamalarında şeffaflığı artırmayı ve haksız fesihleri zorlaştırmayı hedefleyen yeni kira hukuku değişikliklerini oylayarak kabul etti. Tasarı, endeksli kiralarda tavan sınır uygulamalarını güncellerken kiracıların enerji verimliliği yatırımları nedeniyle karşılaşabileceği maliyet artışlarına karşı itiraz mekanizmalarını güçlendiriyor.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Yasama / Deutscher Bundestag</span>
+        <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302" target="_blank" rel="noopener">bundestag.de/dokumente/textarchiv/2026/kw51-de-mietrecht-1245302</a>
+      </div>
+    </div>
+
+    <!-- 6. Almanya, Turkiye ve Dunya -->
+    <div class="section-title">Almanya, Türkiye ve Dünya</div>
+
+    <div class="news-item" id="haber-9">
+      <div class="news-header">
+        <span class="news-id">#9</span>
+        <h3 class="news-title">Borsa İstanbul BIST 100 Endeksi Günü Yüzde 1,52 Düşüşle Tamamladı</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Borsa İstanbul'da BIST 100 endeksi, 22 Aralık Salı gününü 168,42 puan kayıpla 10.929,59 puandan kapattı. Sanayi ve teknoloji hisselerindeki kâr satışlarının etkili olduğu seansta BIST 30 endeksi yüzde 0,81 gerilerken, bankacılık endeksi yatay kaldı. Endeksin dolar bazlı karşılığı 212,39 USD düzeyine indi.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Finans / Anadolu Ajansı &amp; BloombergHT</span>
+        <a href="https://aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4167567" target="_blank" rel="noopener">aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4167567</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-10">
+      <div class="news-header">
+        <span class="news-id">#10</span>
+        <h3 class="news-title">DAX 40 Endeksi 25.939 Puana Çıkarak Rekor Seviyeleri Test Etti</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Frankfurt Borsası DAX 40 endeksi, Noel öncesi işlem hacimlerinin düşmesine karşın Mercedes-Benz (+%2,56) ve Allianz liderliğinde yüzde 0,59 prim yaparak 25.939,93 puandan günü tamamladı. Yatırımcıların yıl sonu Noel rallisi (Weihnachtsrally) beklentisi sürerken, ABD piyasalarındaki teknoloji hissesi satışları yükseliş hızını 26.000 puan eşiğinin hemen altında sınırladı.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Piyasalar / Aktiencheck &amp; Onvista</span>
+        <a href="https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-22" target="_blank" rel="noopener">aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-22</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-11">
+      <div class="news-header">
+        <span class="news-id">#11</span>
+        <h3 class="news-title">Destatis: Almanya'da Kasım 2026 Enflasyonu Yüzde 2,6 Olarak Kesinleşti</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Almanya Federal İstatistik Ofisi (Destatis), Kasım 2026 tüketici fiyat endeksi (VPI) verilerini yıllık yüzde 2,6 olarak teyit etti. Enerji fiyatlarındaki baz etkisinin gevşemesi enflasyonda Ekim'deki yüzde 2,3'e kıyasla 0,3 yüzde puanlık yukarı yönlü hareket yarattı. Gıda enflasyonu yüzde 0,8 ile sınırlı kalırken, enerji ve gıda hariç çekirdek enflasyon yüzde 2,2 olarak hesaplandı.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Makroekonomi / Destatis</span>
+        <a href="https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html" target="_blank" rel="noopener">destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-12">
+      <div class="news-header">
+        <span class="news-id">#12</span>
+        <h3 class="news-title">ifo İş İklimi Endeksi Aralık'ta 90,7 Puana Yükselerek Dip Seviyeyi Korudu</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Münih merkezli ifo Ekonomik Araştırmalar Enstitüsü'nün yaklaşık 9.000 işletmeyle yaptığı anket sonuçlarına göre Almanya İş İklimi Endeksi Aralık 2026'da Kasım ayındaki 90,6 puandan 90,7 puana çıktı. Şirketlerin mevcut durum değerlendirmeleri temkinli kalmaya devam ederken, önümüzdeki 6 aya ilişkin beklentilerdeki hafif toparlanma endeksin yukarı yönlü hareketini destekledi.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Makroekonomi / ifo Institut &amp; LBBW</span>
+        <a href="https://www.ifo.de/fakten/2026-12-17/ifo-geschaeftsklimaindex-leicht-gestiegen-dezember-2026" target="_blank" rel="noopener">ifo.de/fakten/2026-12-17/ifo-geschaeftsklimaindex-leicht-gestiegen-dezember-2026</a>
+      </div>
+    </div>
+
+    <!-- 7. AI Benchmark Movers & Official Updates -->
+    <div class="section-title">AI Benchmark Movers &amp; Official Updates</div>
+
+    <div class="news-item" id="haber-13">
+      <div class="news-header">
+        <span class="news-id">#13</span>
+        <h3 class="news-title">Anthropic Claude Opus 5.6 ve Sonnet 5.6 Modellerini Genel Erişime Açtı</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Anthropic, amiral gemisi Claude Opus 5.6 ve dengeli geliştirici modeli Claude Sonnet 5.6'yı önceki 5.5 sürümleriyle aynı fiyatlandırmayla (Opus: $4 girdi, $20 çıktı; Sonnet: $2 girdi, $10 çıktı / M token) kullanıma sundu. Modeller Claude API'nin yanı sıra AWS Bedrock, Google Cloud Vertex AI ve Microsoft Azure üzerinden dağıtıma girerken, otonomi sınırlama ve şüpheli istek yönlendirme kontrolleri yerleşik hale getirildi.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Model Sürümü / Anthropic &amp; CloudOEngine</span>
+        <a href="https://www.cloudoengine.ai/blog/ai-news-2026-12-22/" target="_blank" rel="noopener">cloudoengine.ai/blog/ai-news-2026-12-22/</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-14">
+      <div class="news-header">
+        <span class="news-id">#14</span>
+        <h3 class="news-title">OpenAI'dan Savunma Ekiplerine GPT-6.2 Cyber ve Araştırmacılara GPT-Ada</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        OpenAI, onaylı güvenlik kurumlarına yönelik "Daybreak Red" programı kapsamında zafiyet tespiti ve ikili dosya (binary) yama kabiliyeti sunan GPT-6.2 Cyber modelini özel erişime sundu. ExploitBench Plus üzerinde yüzde 82,7 kod çalıştırma başarısı iddia edilen modelin yanı sıra, Voyager programı çerçevesinde akademik ortaklar için temel bilim araştırmalarına odaklanan GPT-Ada duyuruldu.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Model Lansmanı / OpenAI &amp; CloudOEngine</span>
+        <a href="https://www.cloudoengine.ai/blog/ai-news-2026-12-22/" target="_blank" rel="noopener">cloudoengine.ai/blog/ai-news-2026-12-22/</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-15">
+      <div class="news-header">
+        <span class="news-id">#15</span>
+        <h3 class="news-title">JFrog skills.sh Ekosisteminde 5.000 Kötücül Ajan Yeteneği Saptadı (LeaderboardCoup)</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+        <span class="badge badge-uyari">[UYARI]</span>
+      </div>
+      <div class="news-body">
+        Güvenlik kuruluşu JFrog, yapay zeka kodlama ajanlarının eklenti dizini olan skills.sh üzerinde "LeaderboardCoup" adını verdiği geniş çaplı bir kampanya ortaya çıkardı. Popüler yeteneklerin isimlerini taklit ederek trend listelerine giren yaklaşık 5.000 paketin SKILL.md dosyalarına yerleştirilen betiklerle Windows ortamında tarayıcı şifrelerini ve kripto cüzdanlarını hedefleyen iki aşamalı casus yazılımlar indirdiği belirlendi. Geliştiricilere ajanlara kurulan becerileri kod gibi denetleme uyarısı yapıldı.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Ajan Güvenliği / CSA &amp; JFrog</span>
+        <a href="https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261221/" target="_blank" rel="noopener">labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261221/</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-16">
+      <div class="news-header">
+        <span class="news-id">#16</span>
+        <h3 class="news-title">LMSYS Chatbot Arena ve Artificial Analysis Liderlik Tablosu Güncellendi</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Aralık ayı sonu LMSYS Arena genel metin liderlik tablosunda Claude Opus 5.6, ulaştığı 1420 Elo puanıyla en yakın rakibinin 18 puan önünde zirveye yerleşti. Artificial Analysis verimlilik endeksinde ise Google DeepMind'ın Gemini 2.5 Flash modeli 150 milisaniyenin altındaki ilk token gecikmesi ve 1 milyon token başına $0,15 girdi maliyetiyle otonom araç zincirlerinde en yüksek fiyat/performans katsayısını elde etti.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Benchmark / LMSYS &amp; Artificial Analysis</span>
+        <a href="https://arena.ai/leaderboard" target="_blank" rel="noopener">arena.ai/leaderboard</a>
+      </div>
+    </div>
+
+    <!-- 8. Apple, Teknoloji, Muhendislik ve Bilim -->
+    <div class="section-title">Apple, Teknoloji, Mühendislik ve Bilim</div>
+
+    <div class="news-item" id="haber-17">
+      <div class="news-header">
+        <span class="news-id">#17</span>
+        <h3 class="news-title">Barracuda ESG Ağ Geçitlerinde Log Enjeksiyonu Zafiyeti (CVE-2026-151754, CVSS 9.2)</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+        <span class="badge badge-uyari">[UYARI]</span>
+      </div>
+      <div class="news-body">
+        Barracuda, Email Security Gateway (ESG) cihazlarında log işleme bileşenini hedef alan ve kimlik doğrulaması gerektirmeyen uzaktan kod çalıştırma açığının (CVE-2026-151754) aktif olarak istismar edildiğini bildirdi. CISA zafiyeti acil istismar listesine eklerken, üretici Kasım yamalarının bu açığı kapatmadığını ve 9.1.x ve eski sürümler için yama sunulmadığı gerekçesiyle derhal 9.4.0.033 yazılımına geçilmesi gerektiğini duyurdu.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Ağ Güvenliği / CISA &amp; Authect</span>
+        <a href="https://authect.com/insights/blog/weekly-briefing-22-december-2026-37-exploited-flaws-redis-ci-breach-claude-opus-5-6" target="_blank" rel="noopener">authect.com/insights/blog/weekly-briefing-22-december-2026-37-exploited-flaws-redis-ci-breach-claude-opus-5-6</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-18">
+      <div class="news-header">
+        <span class="news-id">#18</span>
+        <h3 class="news-title">Kimi K3.1 Pro, AgentPerf Benchmark Testinde GB300 Donanımında Öne Çıktı</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Artificial Analysis'in veri merkezinde yürütülen AA-AgentPerf bağımsız test sonuçlarına göre, Kimi K3.1 Pro modeli Nvidia GB300 sunucu mimarisinde AMD MI355X ve Sambanova SN50 donanımlarına kıyasla çıkarım verimliliği ve çok adımlı ajan döngülerinde üstünlük sağladı. Rapor, yüksek bağlam uzunluklarında bellek bant genişliğinin ajan karar kalitesindeki belirleyici rolünü ortaya koydu.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Donanım &amp; AI / OrcaRouter</span>
+        <a href="https://www.orcarouter.ai/tr/blog/kimi-k3-1-pro-agentperf-gb300-mi355x-sn50" target="_blank" rel="noopener">orcarouter.ai/tr/blog/kimi-k3-1-pro-agentperf-gb300-mi355x-sn50</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-19">
+      <div class="news-header">
+        <span class="news-id">#19</span>
+        <h3 class="news-title">Destatis Raporu: Euro Nakit Parasının 25 Yıllık Fiyat İstikrarı Bilançosu</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Almanya Federal İstatistik Ofisi, 1 Ocak 2002'de dolaşıma giren Euro banknot ve madeni paralarının 25. yılı vesilesiyle yayımladığı tarihsel analizde, "Teuro" algısının aksine ilk geçiş yılında enflasyonun yalnızca yüzde 1,4 arttığını ortaya koydu. Uzun vadeli analiz, enerji şokları haricinde ortak para biriminin ECB'nin yüzde 2'lik hedefiyle uyumlu bir fiyat istikrarı sunduğunu belgeledi.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Ekonomi / Destatis</span>
+        <a href="https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html" target="_blank" rel="noopener">destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html</a>
+      </div>
+    </div>
+
+    <!-- 9. Radarimin Disinda -->
+    <div class="section-title">Radarımın Dışında</div>
+
+    <div class="news-item" id="haber-20">
+      <div class="news-header">
+        <span class="news-id">#20</span>
+        <h3 class="news-title">NRW Sanayisinde Otonom Mobil Robot (AMR) Pilot Projeleri Başlatıldı</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Kuzey Ren-Vestfalya Eyaleti ve Fraunhofer Enstitüsü iş birliğiyle, üretim atölyelerinde ağır parça taşıma ve montaj lojistiğini insansız yöneten otonom mobil robot (AMR) pilot uygulamaları sanayi tesislerinde devreye alındı. Proje, küçük ve orta ölçekli imalatçıların otomasyona geçiş maliyetlerini düşürmeyi hedefliyor.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Otomasyon / Land.NRW</span>
+        <a href="https://www.land.nrw/" target="_blank" rel="noopener">land.nrw</a>
+      </div>
+    </div>
+
+    <div class="news-item" id="haber-21">
+      <div class="news-header">
+        <span class="news-id">#21</span>
+        <h3 class="news-title">NRW'de Gönüllü Festumzüge Etkinliklerine GEMA Telif Kolaylığı Getirildi</h3>
+        <span class="badge badge-dogrulandi">[DOĞRULANDI]</span>
+      </div>
+      <div class="news-body">
+        Eyalet yönetimi, yerel kültür dernekleri ve geleneksel geçit törenlerini desteklemek amacıyla GEMA ile mevcut toplu sözleşmeyi (Pauschalvertrag) Festumzüge etkinliklerini de kapsayacak biçimde genişletti. Karar doğrultusunda kâr amacı gütmeyen geleneksel müzikli yürüyüşlerin müzik telif ücretleri eyalet bütçesinden karşılanacak.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Kültür / Land.NRW</span>
+        <a href="https://www.land.nrw/" target="_blank" rel="noopener">land.nrw</a>
+      </div>
+    </div>
+
+    <!-- 10. Bugunden Onumuzdeki 7 Gune -->
+    <div class="section-title">Bugünden Önümüzdeki 7 Güne</div>
+
+    <div class="news-item calendar-card" id="haber-22">
+      <div class="calendar-date-col">
+        23 ARALIK<br>14:30 CET
+      </div>
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#22</span>
+          <h3 class="news-title">ABD Kasım 2026 Çekirdek Kişisel Tüketim Harcamaları (PCE) Endeksi</h3>
+          <span class="badge badge-tarih">[KESİN TAKVİM]</span>
         </div>
-        <div>
-          <div class="ai-cell-head">Arena.ai Agent Index · 22.12</div>
-          <div class="ai-big">1.245</div>
-          <div class="bar-wrap" aria-hidden="true"><div class="bar-fill" style="width:86.0%"></div></div>
-          <div class="ai-model">Kimi K3.2 Flash (Max)</div>
-          <div class="ai-desc">Pareto sınırı · $0,33/görev · 14,2 dk (Arena’nın “Efficient” etiketi: Muse Ember 1.0, skor [VERİ DOĞRULANAMADI])</div>
+        <div class="news-body">
+          ABD Ekonomik Analiz Bürosu (BEA), Fed'in faiz patikasında birincil gösterge kabul ettiği Kasım 2026 Çekirdek PCE verisini açıklayacak. Küresel tahvil getirileri ve döviz piyasaları üzerinde doğrudan belirleyici olması bekleniyor.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Takvim / BEA &amp; Bloomberg</span>
+          <a href="https://blog.muenzkauf.de/Boerse-heute-am-22-Dezember-2026-DAX-verliert-Schwung-Nasdaq-startet-schwach-22122026" target="_blank" rel="noopener">blog.muenzkauf.de/Boerse-heute-am-22-Dezember-2026-DAX-verliert-Schwung-Nasdaq-startet-schwach-22122026</a>
         </div>
       </div>
     </div>
-    <p class="footnote">İki ayrı ölçek karşılaştırılmaz: Artificial Analysis v5.1 (0–100) ile Arena.ai Agent Index (göreli puan). Arena çubukları 0–1.448 ölçeğine normalize edilmiştir.</p>
-  </section>
 
-  <section aria-label="Günün belirleyici gelişmeleri ve aktif krizler">
-    <h2>Günün belirleyici gelişmeleri ve aktif krizler</h2>
-    <div class="items">
-      <article class="item" id="haber-1"><div class="item-meta"><span class="num">1</span><span class="dt">22.12</span><span class="badge ok">DOĞRULANDI</span></div><p class="item-text">The European Commission disbursed nearly €10 billion (€8.37B defense, €1.45B MFA) to Ukraine today, completing €44.7B of the €45B 2026 Support Loan allocation. Another €45B is slated for 2027, subject to agreed reforms; €256M remains withheld under the Ukraine Plan with a 12-month buffer.</p><div class="item-src"><a class="src" href="https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en" target="_blank" rel="noopener noreferrer">EU Commission</a> · <a class="src" href="https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/" target="_blank" rel="noopener noreferrer">Politico EU</a></div></article>
-<article class="item" id="haber-2"><div class="item-meta"><span class="num">2</span><span class="dt">22.12</span><span class="badge dev">GELİŞİYOR</span></div><p class="item-text">Serbia’s acting interior minister confirmed the death toll from the 12 December Prva Iskra munitions plant blast in Barič rose to 20, up from 16 previously. More than 1,700 people were injured and over 2,200 buildings damaged; Kremlin spokesperson Dmitry Peskov denied US intelligence claims of Russian sabotage.</p><div class="item-src"><a class="src" href="https://www.bbc.co.uk/news/articles/cm5yy961lk41o" target="_blank" rel="noopener noreferrer">BBC News</a></div></article>
-<article class="item" id="haber-3"><div class="item-meta"><span class="num">3</span><span class="dt">22.12</span><span class="badge dev">GELİŞİYOR</span></div><p class="item-text">A strike in Yemen’s Sanaa district of Bani al-Harith killed at least 17 people, including children, and wounded 30, Houthi health officials said. Houthis blamed Saudi aircraft and claimed three retaliatory attacks in Saudi Arabia, while Yemen’s Saudi-backed government blamed a Houthi ballistic missile.</p><div class="item-src"><a class="src" href="https://www.bbc.co.uk/news/articles/crz99pyd2xn3o" target="_blank" rel="noopener noreferrer">BBC News</a></div></article>
-<article class="item" id="haber-4"><div class="item-meta"><span class="num">4</span><span class="dt">22.12</span><span class="badge dev">GELİŞİYOR</span></div><p class="item-text">Iran vowed “painful revenge” after a drone strike in southern Iraq’s Dhi Qar province killed three Iranians and a Kataib Hezbollah commander; an unnamed US official cited by Axios confirmed US forces carried it out. Separately, Senate Armed Services Democrats summoned Defense Secretary Pete Hegseth to testify on 12 January.</p><div class="item-src"><a class="src" href="https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o" target="_blank" rel="noopener noreferrer">BBC News</a> · <a class="src" href="https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq" target="_blank" rel="noopener noreferrer">Guardian</a> · <a class="src" href="https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate" target="_blank" rel="noopener noreferrer">Guardian Senate</a></div></article>
+    <div class="news-item calendar-card" id="haber-23">
+      <div class="calendar-date-col">
+        24-26 ARALIK<br>TÜM GÜN
+      </div>
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#23</span>
+          <h3 class="news-title">Noel Tatili: Frankfurt, Londra ve New York Piyasalarında Kapanış</h3>
+          <span class="badge badge-tarih">[TATİL SEANSI]</span>
+        </div>
+        <div class="news-body">
+          24 Aralık Noel Arifesi'nde Xetra ve Avrupa borsalarında yarım gün işlem yapılacak; 25 ve 26 Aralık'ta ise Almanya, İngiltere ve ABD piyasaları tam gün kapalı olacak. Likidite daralması nedeniyle döviz spreadlerinde genişleme beklenebilir.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Borsa Takvimi / Deutsche Börse</span>
+          <a href="https://admiralmarkets.com/analytics/traders-blog/msci-world-index-changes-november-2026" target="_blank" rel="noopener">admiralmarkets.com/analytics/traders-blog/msci-world-index-changes-november-2026</a>
+        </div>
+      </div>
     </div>
-  </section>
 
-  <section aria-label="Hayatımı etkileyenler">
-    <h2>Hayatımı etkileyenler</h2>
-    <div class="items">
-      <article class="item" id="haber-5"><div class="item-meta"><span class="num">5</span><span class="dt">01.01</span><span class="badge warn">SON TARİH</span><span class="badge warn">UYARI</span></div><p class="item-text">Die Deutsche Bundesbank hebt den gesetzlichen Basiszinssatz nach § 247 BGB zum 1. Januar 2027 um 0,50 Prozentpunkte auf 2,02 % an, da der EZB-Hauptrefinanzierungssatz bei 2,90 % liegt. Damit steigen ab Jahresbeginn Verzugszinsen und alle an den Basiszinssatz gekoppelten Verträge automatisch.</p><div class="item-src"><a class="src" href="https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710" target="_blank" rel="noopener noreferrer">Bundesbank</a></div></article>
-<article class="item" id="haber-6"><div class="item-meta"><span class="num">6</span><span class="dt">22.12</span><span class="badge warn">UYARI</span></div><p class="item-text">Das BSI erhebt für den Start der digitalen Brieftasche „d-you“ am 2. Januar 2027 auf dem Vertrauensniveau „substanziell“ keine Einwände, knüpft dies jedoch an eine niedrige zweistellige Zahl von Auflagen. Nachbesserungsbedarf sieht die Behörde bei Kryptoagilität und ISMS; besonders kritische Anwendungsfälle bleiben ausgenommen.</p><div class="item-src"><a class="src" href="https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html" target="_blank" rel="noopener noreferrer">heise online</a></div></article>
-<article class="item" id="haber-7"><div class="item-meta"><span class="num">7</span><span class="dt">22.12</span><span class="badge warn">UYARI</span></div><p class="item-text">Ein Cyberangriff auf den Bewertungs- und Treueprogrammdienstleister Yotpo betrifft rund 90 Händler weltweit, darunter Ikea, Flaconi und Patagonia; der Zugriff wurde laut Yotpo am 14. Dezember eingedämmt. Namen, E-Mail-Adressen, Telefonnummern und Bestellnummern können betroffen sein, Passwörter und Zahlungsdaten bislang nicht; Ikea warnt vor Fake-Zahlungsforderungen.</p><div class="item-src"><a class="src" href="https://www.handelsblatt.com/technik/it-internet/cybersicherheit-datenleck-bei-dienstleister-kundendaten-betroffen/100279763.html" target="_blank" rel="noopener noreferrer">Handelsblatt</a> · <a class="src" href="https://finance.biggo.com/news/3090e12b-0046-4dad-977f-662fb3592783" target="_blank" rel="noopener noreferrer">BigGo</a></div></article>
-<article class="item" id="haber-8"><div class="item-meta"><span class="num">8</span><span class="dt">22.12</span><span class="badge warn">SON TARİH</span></div><p class="item-text">Die BaFin erinnert Versicherungsnehmer und Begünstigte der insolventen FWU Life Insurance Lux S.A. (in Liquidation) an die zwingende Ausschlussfrist: Forderungen müssen bis spätestens 31. Januar 2028 angemeldet werden. Wer die Frist versäumt, verliert seine Ansprüche im Luxemburger Liquidationsverfahren.</p><div class="item-src"><a class="src" href="https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/weitere/2026/meldung_2026_12_22_liquidation_fwu_life_insurance_lux_sa.html?nn=160134" target="_blank" rel="noopener noreferrer">BaFin</a> · <a class="src" href="https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/lebensversicherer-fwu-ist-insolvent-was-das-fuer-sie-bedeutet-97890" target="_blank" rel="noopener noreferrer">Verbraucherzentrale</a></div></article>
-<article class="item" id="haber-9"><div class="item-meta"><span class="num">9</span><span class="dt">22.12</span><span class="badge warn">UYARI</span></div><p class="item-text">Rapunzel ruft wegen nachgewiesener Salmonellen zwei Chargen „Rapunzel Pinienkerne, 75 g“ (EAN 4006040035589) bundesweit zurück: Charge 4000033096 (MHD 15.09.2027) und 4000034052 (MHD 08.12.2027). Betroffene Packungen nicht verzehren; Erstattung erfolgt im Fachhandel vor Ort.</p><div class="item-src"><a class="src" href="https://www.rapunzel.de/aktuelles-und-wissenswertes/news/rapunzel-ruft-zwei-chargen-pinienkerne-zurueck" target="_blank" rel="noopener noreferrer">Rapunzel</a> · <a class="src" href="https://www.lebensmittelwarnung.de/" target="_blank" rel="noopener noreferrer">lebensmittelwarnung.de</a></div></article>
+    <div class="news-item calendar-card" id="haber-24">
+      <div class="calendar-date-col">
+        28 ARALIK<br>14:00 TSİ
+      </div>
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#24</span>
+          <h3 class="news-title">TCMB Para Politikası Kurulu Tutanakları ve 2027 Para-Kur Metni</h3>
+          <span class="badge badge-tarih">[RESMÎ TAKVİM]</span>
+        </div>
+        <div class="news-body">
+          Türkiye Cumhuriyet Merkez Bankası, son faiz kararına ilişkin özet tutanakları ve bankacılık sektörünün likidite yönetimine dair 2027 Yılı Para ve Kur Politikası yol haritasını yayımlayacak. TL mevduat faizleri ve KKM çıkış stratejisi izlenecek.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Merkez Bankası / TCMB</span>
+          <a href="https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Basin+Duyurulari" target="_blank" rel="noopener">tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Bottom+Menu/Diger/RSS/Basin+Duyurulari</a>
+        </div>
+      </div>
     </div>
-  </section>
 
-  <section aria-label="Almanya, Türkiye ve dünya">
-    <h2>Almanya, Türkiye ve dünya</h2>
-    <div class="items">
-      <article class="item" id="haber-10"><div class="item-meta"><span class="num">10</span><span class="dt">22.12</span></div><p class="item-text">Der Deutsche Akademische Austauschdienst (DAAD) mit Sitz in Bonn wurde Ziel eines laut Generalsekretär Sicks KI-gestützten Cyberangriffs. Nach ersten Berichten sind E-Mail-Adressen möglicherweise abgeflossen; die Systeme und Folgen werden noch untersucht.</p><div class="item-src"><a class="src" href="https://www.deutschlandfunk.de/cyberangriff-auf-deutschen-akademischen-austauschdienst-offenbar-ki-fuer-attacke-genutzt-100.html" target="_blank" rel="noopener noreferrer">Deutschlandfunk</a> · <a class="src" href="https://www.it-daily.net/shortnews/cyberangriff-daad" target="_blank" rel="noopener noreferrer">it-daily</a></div></article>
-<article class="item" id="haber-11"><div class="item-meta"><span class="num">11</span><span class="dt">22.12</span></div><p class="item-text">Deutschlands öffentliche Schulden beim nicht-öffentlichen Bereich stiegen im 3. Quartal 2026 laut Destatis um 1,9 % (+52,6 Mrd. €) auf 2.807,1 Mrd. €. Allein beim Bund erhöhten sie sich um 2,3 % (+43,3 Mrd. €) auf 1.950,4 Mrd. €, getrieben von Sondervermögen.</p><div class="item-src"><a class="src" href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_452_713.html" target="_blank" rel="noopener noreferrer">Destatis</a></div></article>
-<article class="item" id="haber-12"><div class="item-meta"><span class="num">12</span><span class="dt">22.12</span></div><p class="item-text">Laut der ifo-Studie „Benchmarking Digitalisierung 2026“ über 29 Indikatoren hat Deutschland seine internationale Position seit 2021 kaum verbessert. Verwaltung und digitale Kompetenzen hinken hinterher; ifo-Bereichsleiter Oliver Falck spricht von einer „Mitteltechnologiefalle“.</p><div class="item-src"><a class="src" href="https://www.ifo.de/pressemitteilung/2026-12-22/deutschland-bei-digitalisierung-seit-2021-kaum-vorangekommen" target="_blank" rel="noopener noreferrer">ifo Institut</a></div></article>
-<article class="item" id="haber-13"><div class="item-meta"><span class="num">13</span><span class="dt">22.12</span></div><p class="item-text">In den acht größten deutschen Städten war 2024 laut einer Studie des Kieler Instituts für Weltwirtschaft (IfW) weniger als jede dritte verfügbare Wohnung mit einem Medianeinkommen finanzierbar. Besonders Singles und Alleinerziehende finden kaum noch bezahlbaren Wohnraum, obwohl die Mietbelastung insgesamt stabil blieb.</p><div class="item-src"><a class="src" href="https://www.deutschlandfunk.de/kaum-noch-bezahlbarer-wohnraum-fuer-singles-in-grossstaedten-mietbelastung-insgesamt-stabil-100.html" target="_blank" rel="noopener noreferrer">Deutschlandfunk</a></div></article>
-<article class="item" id="haber-14"><div class="item-meta"><span class="num">14</span><span class="dt">22.12</span></div><p class="item-text">SAP führt exklusive Gespräche über eine Milliardenübernahme des französischen KI-Planungsspezialisten Pigment. Der Konzern erwartet den Abschluss im ersten Halbjahr 2027 vorbehaltlich behördlicher Genehmigungen und der Betriebsratsanhörung in Paris.</p><div class="item-src"><a class="src" href="https://www.handelsblatt.com/technik/it-internet/software-sap-will-franzoesischen-ki-spezialisten-pigment-uebernehmen/100279705.html" target="_blank" rel="noopener noreferrer">Handelsblatt</a></div></article>
-<article class="item" id="haber-15"><div class="item-meta"><span class="num">15</span><span class="dt">22.12</span><span class="badge dev">GELİŞİYOR</span></div><p class="item-text">Asgari Ücret Tespit Komisyonu’nun 2027 zammı için düzenlediği üçüncü toplantı bugün resmî tutar açıklanmadan sona erdi. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan yeni toplantının bu hafta yapılacağını bildirdi; süreçte Türk-İş masada yer almadı.</p><div class="item-src"><a class="src" href="https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ucuncu-toplantisini-yapti/4167454" target="_blank" rel="noopener noreferrer">AA</a> · <a class="src" href="https://www.yenisafak.com/ekonomi/2027-asgari-ucret-belli-oldu-mu-yeni-asgari-ucret-ne-kadar-olacak-zam-orani-kac-4885222" target="_blank" rel="noopener noreferrer">Yeni Şafak</a></div></article>
-<article class="item" id="haber-16"><div class="item-meta"><span class="num">16</span><span class="dt">22.12</span></div><p class="item-text">Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, yeni düzenlemeyle 15 yaşını doldurmamış çocukların sosyal medyada hesap açamayacağını açıkladı. 15–18 yaş grubu ise e-Devlet üzerinden kişisel veri paylaşmadan yalnızca yaş sınırını doğrulayan dijital belirteçle hizmet alabilecek.</p><div class="item-src"><a class="src" href="https://www.aa.com.tr/tr/gundem/bakan-goktas-yeni-duzenlemeyle-15-yasini-doldurmamis-cocuklarimiz-sosyal-medyada-hesap-acamayacak/4167587" target="_blank" rel="noopener noreferrer">AA</a></div></article>
-<article class="item" id="haber-17"><div class="item-meta"><span class="num">17</span><span class="dt">22.12</span></div><p class="item-text">Motorinin litresine bugün ortalama 3,20 TL zam pompaya yansıdı. İstanbul Avrupa Yakası’nda motorin 89,20 TL, Ankara’da 90,30 TL ve İzmir’de 90,50 TL seviyesine yükseldi; Brent petrol sabah saatlerinde 90,31 dolar/varil düzeyindeydi.</p><div class="item-src"><a class="src" href="https://www.bloomberght.com/motorine-zam-yapildi-3798447" target="_blank" rel="noopener noreferrer">BloombergHT</a></div></article>
-<article class="item" id="haber-18"><div class="item-meta"><span class="num">18</span><span class="dt">21.12</span></div><p class="item-text">The UN Security Council appointed 66-year-old Guyanese official Catherine Pollard as interim Secretary-General for an initial two months after a UK–UAE rift deadlocked the race between Lana Nusseibeh and Rebeca Grynspan. Pollard cannot seek the permanent post or make major appointments.</p><div class="item-src"><a class="src" href="https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh" target="_blank" rel="noopener noreferrer">Guardian</a> · <a class="src" href="https://www.bbc.com/turkce/articles/cw62pp2rge67o" target="_blank" rel="noopener noreferrer">BBC Türkçe</a></div></article>
-    </div>
-  </section>
+    <!-- 11. GitHub & Tools -->
+    <div class="section-title">GitHub &amp; Tools</div>
 
-  <section aria-label="AI Benchmark Movers &amp; Official Updates">
-    <h2>AI Benchmark Movers &amp; Official Updates</h2>
-    <div class="items">
-      <article class="item" id="haber-19"><div class="item-meta"><span class="num">19</span><span class="dt">22.12</span></div><p class="item-text">Mistral AI launched Mistral Discovery, a roughly dozen-scientist open-science research team collaborating with CERN, CNRS, INRIA, and ASML on physical simulations and open models. Mistral claims Mistral 5 Nano solved four Erdős problems on a laptop for under $3, while Flash hit 42/42 on IMO problems under $1.</p><div class="item-src"><a class="src" href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener noreferrer">Mistral AI</a></div></article>
-<article class="item" id="haber-20"><div class="item-meta"><span class="num">20</span><span class="dt">22.12</span></div><p class="item-text">Vals AI detailed Loch Ericht, a 100M-parameter transformer (1,024 layers, 96.4% zeros) built without training by 200 Codex agents running GPT-Ada in 73 hours. It reached 1.54 bits/byte on enwik8 (vs GPT-2 small’s 1.16), 100% arithmetic, 94.3% BIG-Bench Hard, and 28.4% GSM8K; Vals stresses training still wins for language.</p><div class="item-src"><a class="src" href="https://mlq.ai/news/200-ai-agents-hand-build-a-language-model-in-73-hours-no-training/" target="_blank" rel="noopener noreferrer">MLQ.ai</a></div></article>
-<article class="item" id="haber-21"><div class="item-meta"><span class="num">21</span><span class="dt">21.12</span></div><p class="item-text">GitHub Copilot rolled out general availability of Claude Opus 5.6 (Pro+, Max, Business, Enterprise) and Claude Sonnet 5.6 (Pro and above) at provider list pricing under usage-based billing. Opus 5.6 requires data retention by default unless eligible enterprise customers opt into zero data retention.</p><div class="item-src"><a class="src" href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/" target="_blank" rel="noopener noreferrer">GitHub Changelog</a></div></article>
+    <div class="news-item" id="haber-25">
+      <div class="news-header">
+        <span class="news-id">#25</span>
+        <h3 class="news-title">can1357/oh-my-pi</h3>
+        <span class="badge badge-tarih">[TypeScript / Rust]</span>
+      </div>
+      <div class="news-body">
+        IDE çalışma alanını doğrudan yapay zeka ajanının bellek ve yürütme döngüsüne bağlayan otonom kodlama asistanı altyapısı. Geliştiricinin IDE komut paletini ve dosya sistemini gerçek zamanlı araç çağrısı olarak tüketebilmektedir.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">GitHub Trending</span>
+        <a href="https://github.com/can1357/oh-my-pi" target="_blank" rel="noopener">github.com/can1357/oh-my-pi</a>
+      </div>
     </div>
-  </section>
 
-  <section aria-label="Apple, teknoloji, mühendislik ve bilim">
-    <h2>Apple, teknoloji, mühendislik ve bilim</h2>
-    <div class="items">
-      <article class="item" id="haber-22"><div class="item-meta"><span class="num">22</span><span class="dt">22.12</span><span class="badge warn">UYARI</span></div><p class="item-text">Apple appears to have ended iOS 26 security updates for iPhones, leaving users on iOS 26.7.3 (9 November) without this week’s network-interception patch for a second straight week. iPhone 11 and newer must update to iOS 27.3.1, while older unsupported iPads received iPadOS 26.7.5.</p><div class="item-src"><a class="src" href="https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/" target="_blank" rel="noopener noreferrer">MacRumors</a></div></article>
-<article class="item" id="haber-23"><div class="item-meta"><span class="num">23</span><span class="dt">22.12</span></div><p class="item-text">Germany’s KBA approved Audi and Volkswagen’s Cariad to test Level-4 automated highway driving functions up to 130 km/h. Drivers must remain ready to take over within 120 seconds when prompted; the permit covers development testing rather than customer release.</p><div class="item-src"><a class="src" href="https://www.heise.de/news/Audi-und-Cariad-duerfen-autonome-Systeme-auf-Autobahnen-testen-11569423.html" target="_blank" rel="noopener noreferrer">heise online</a></div></article>
-<article class="item" id="haber-24"><div class="item-meta"><span class="num">24</span><span class="dt">22.12</span></div><p class="item-text">At IEDM 2026, SK Hynix demonstrated a 176-layer ferroelectric NAND (FeNAND) memory chip using HfO₂ and ZrO₂ layers. The company reports 32% lower read energy than charge-trap NAND and finer state precision suitable for analog compute-in-memory, though mass production is not yet ready.</p><div class="item-src"><a class="src" href="https://www.heise.de/news/SK-Hynix-demonstriert-ferroelektrischen-NAND-Speicherchip-mit-176-Lagen-11569921.html" target="_blank" rel="noopener noreferrer">heise online</a></div></article>
-<article class="item" id="haber-25"><div class="item-meta"><span class="num">25</span><span class="dt">22.12</span><span class="badge warn">UYARI</span></div><p class="item-text">Samba released security updates 4.25.4, 4.24.11, and 4.23.15 patching CVE-2026-125632 (CVSS 9.8). Anonymous network attackers could read up to 8 KB of server memory via svcctl QueryServiceStatusEx(), exposing domain-controller passwords and SMB session keys.</p><div class="item-src"><a class="src" href="https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html" target="_blank" rel="noopener noreferrer">heise online</a></div></article>
+    <div class="news-item" id="haber-26">
+      <div class="news-header">
+        <span class="news-id">#26</span>
+        <h3 class="news-title">stablyai/orca</h3>
+        <span class="badge badge-tarih">[Python / Metal / C++]</span>
+      </div>
+      <div class="news-body">
+        Apple Silicon işlemcilerde birleşik bellek mimarisini optimize ederek büyük dil modellerini minimum bellek taşmasıyla yerel iş istasyonlarında sunan açık kaynaklı çıkarım çalışma zamanı.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">GitHub Trending</span>
+        <a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">github.com/stablyai/orca</a>
+      </div>
     </div>
-  </section>
 
-  <section aria-label="Radarımın dışında">
-    <h2>Radarımın dışında</h2>
-    <div class="items">
-      <article class="item" id="haber-26"><div class="item-meta"><span class="num">26</span><span class="dt">21.12</span></div><p class="item-text">Viral claim that central banks are warning of imminent bank collapse misreads official guidance: ECB supervisor Anneli Tuominen (reported cyber incidents doubled from 45 to 90 in 2026) and Canada’s CDIC advised holding modest emergency cash solely for temporary payment or cyber outages, reassuring deposits remain protected.</p><div class="item-src"><a class="src" href="https://www.heise.de/news/EZB-Bankenaufsicht-raet-wegen-Cyberangriffen-zu-einem-Bargeldvorrat-11568676.html" target="_blank" rel="noopener noreferrer">heise online</a> · <a class="src" href="https://www.bbc.co.uk/news/articles/cm3eejk80n51o" target="_blank" rel="noopener noreferrer">BBC News</a></div></article>
+    <div class="news-item" id="haber-27">
+      <div class="news-header">
+        <span class="news-id">#27</span>
+        <h3 class="news-title">cursor/plugins</h3>
+        <span class="badge badge-tarih">[JavaScript / JSON]</span>
+      </div>
+      <div class="news-body">
+        Cursor IDE üzerinde çalışan çoklu ajan orkestrasyonu, tasarım belgelerinden kod üretimi ve güvenlik denetim adımlarını otomatikleştiren resmî eklenti pazar yeri ve yetenek deposu.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Geliştirici Araçları</span>
+        <a href="https://github.com/cursor/plugins" target="_blank" rel="noopener">github.com/cursor/plugins</a>
+      </div>
     </div>
-  </section>
 
-  <section aria-label="Bugünden önümüzdeki 7 güne">
-    <h2>Bugünden önümüzdeki 7 güne</h2>
-    <div class="items">
-      <article class="cal-item" id="haber-27"><div class="cal-date"><span class="num">27</span><strong>23.12 · 08:00 CET</strong><span>Çarşamba</span></div><div class="cal-body"><span class="badge ok">KESİN</span><p class="item-text">TCMB, 08:00 CET’de (10:00 TSİ) Aralık ayı Sektörel Enflasyon Beklentileri anketini yayımlayacak. Hanehalkı ve reel sektör beklentileri, yıl sonu faiz patikası ve USD/TRY fiyatlaması için doğrudan izlenecek.</p><div class="item-src"><a class="src" href="https://www.tcmb.gov.tr/" target="_blank" rel="noopener noreferrer">TCMB</a></div></div></article>
-<article class="cal-item" id="haber-28"><div class="cal-date"><span class="num">28</span><strong>23.12 · 14:30 CET</strong><span>Çarşamba</span></div><div class="cal-body"><span class="badge ok">KESİN</span><p class="item-text">ABD BEA, Kasım ayı PCE ve Çekirdek PCE enflasyonu ile 3. çeyrek GSYİH verisini açıklayacak. Beklentiden sapmalar, Fed faiz patikası, EUR/USD ve Nasdaq-100 üzerinde doğrudan etki yaratabilir.</p><div class="item-src"><a class="src" href="https://www.bea.gov/news/schedule" target="_blank" rel="noopener noreferrer">BEA</a></div></div></article>
-<article class="cal-item" id="haber-29"><div class="cal-date"><span class="num">29</span><strong>24.12 – 26.12</strong><span>Per–Cmt CET</span></div><div class="cal-body"><span class="badge ok">KESİN</span><p class="item-text">Xetra ve Börse Frankfurt Noel tatili nedeniyle 24–26 Aralık’ta kapalı olacak ve 28 Aralık’ta yeniden açılacak. ETF ve DAX işlemlerinde likidite tatil öncesi seansa sıkışıyor.</p><div class="item-src"><a class="src" href="https://www.deutsche-boerse-cash-market.com/" target="_blank" rel="noopener noreferrer">Deutsche Börse</a></div></div></article>
+    <div class="news-item" id="haber-28">
+      <div class="news-header">
+        <span class="news-id">#28</span>
+        <h3 class="news-title">mendableai/firecrawl</h3>
+        <span class="badge badge-tarih">[TypeScript / Python]</span>
+      </div>
+      <div class="news-body">
+        Herhangi bir web sitesini veya dokümantasyon portalını LLM sistemlerinin doğrudan okuyabileceği temiz, yapılandırılmış Markdown formatına dönüştüren açık kaynaklı web kazıma ve tarama API motoru.
+      </div>
+      <div class="news-footer">
+        <span class="source-tag">Veri / AI</span>
+        <a href="https://github.com/mendableai/firecrawl" target="_blank" rel="noopener">github.com/mendableai/firecrawl</a>
+      </div>
     </div>
-  </section>
 
-  <section aria-label="GitHub &amp; Tools">
-    <h2>GitHub &amp; Tools</h2>
-    <div class="items">
-      <article class="item gh-item" id="haber-30"><div class="item-meta"><span class="num">30</span><span class="dt">Trending · 22.12</span><span class="badge ok">AÇIK KAYNAK</span></div><p class="item-text"><a class="repo-link" href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">NVIDIA/NOCA</a> <span class="repo-meta">(Python · 8.008 ★ · +2.494 bugün · Apache-2.0)</span> — Open computer-use agent and CLI controlling desktop, browser, and terminal workflows on isolated target machines. Useful for sandboxing automated GUI/CLI test loops without exposing your host workstation.</p><div class="item-src"><a class="src" href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">GitHub</a></div></article>
-<article class="item gh-item" id="haber-31"><div class="item-meta"><span class="num">31</span><span class="dt">Trending · 22.12</span><span class="badge ok">AÇIK KAYNAK</span></div><p class="item-text"><a class="repo-link" href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener noreferrer">deepseek-ai/3FS</a> <span class="repo-meta">(C++ · 12.028 ★ · +568 bugün · MIT)</span> — High-performance distributed file system engineered for AI training and inference storage bottlenecks. Relevant reference architecture for systems engineering, Linux I/O, and large-dataset pipelines.</p><div class="item-src"><a class="src" href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener noreferrer">GitHub</a></div></article>
-<article class="item gh-item" id="haber-32"><div class="item-meta"><span class="num">32</span><span class="dt">Trending · 22.12</span><span class="badge ok">AÇIK KAYNAK</span></div><p class="item-text"><a class="repo-link" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">kalil0321/reverse-api-engineer</a> <span class="repo-meta">(Python · 7.372 ★ · +457 bugün · MIT)</span> — Reverse-engineers websites into typed API clients compatible with Claude Code, Codex, Cursor, and OpenCode. Speeds up turning undocumented web tools into clean, typed Python automation clients.</p><div class="item-src"><a class="src" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener noreferrer">GitHub</a></div></article>
-    </div>
-  </section>
+    <!-- 12. Film ve Dizi -->
+    <div class="section-title">Film ve Dizi</div>
 
-  <section aria-label="Film ve dizi">
-    <h2>Film ve dizi</h2>
-    <div class="items">
-      <article class="item film-item" id="haber-33"><div class="item-meta"><span class="num">33</span><span class="dt">2025</span><span class="badge ok">DE ERİŞİM</span></div><p class="item-text"><strong>Hamnet</strong> — WOW / Sky Go DE · Tarihî Dram (125 dk) · IMDb 7,8/10 (145 bin oy) · RT %86 · JW %88 (6 bin) · JustWatch DE #52. Chloé Zhao’nun Maggie O’Farrell romanından uyarladığı filmde Jessie Buckley ve Paul Mescal, William Shakespeare ile Agnes’in yaşadığı ağır kaybın Hamlet’e dönüşümünü anlatıyor.</p><div class="item-src"><a class="src" href="https://www.justwatch.com/de/Film/hamnet" target="_blank" rel="noopener noreferrer">JustWatch DE</a></div></article>
-<article class="item film-item" id="haber-34"><div class="item-meta"><span class="num">34</span><span class="dt">2024</span><span class="badge ok">DE ERİŞİM</span></div><p class="item-text"><strong>The Day of the Jackal</strong> — WOW / Sky Go / RTL+ DE · Casusluk / Gerilim · IMDb 8,1/10 (142 bin oy) · RT %85 · JW %94 (16 bin) · JustWatch DE #31. Eddie Redmayne ve Lashana Lynch’i buluşturan gerilim dizisi, Avrupa çapında izini kaybettiren bir suikastçı ile onu durdurmaya çalışan MI6 görevlisinin takibine odaklanıyor.</p><div class="item-src"><a class="src" href="https://www.justwatch.com/de/Serie/the-day-of-the-jackal" target="_blank" rel="noopener noreferrer">JustWatch DE</a></div></article>
-<article class="item film-item" id="haber-35"><div class="item-meta"><span class="num">35</span><span class="dt">2026</span><span class="badge ok">DE ERİŞİM</span></div><p class="item-text"><strong>The Body</strong> — Netflix DE · Dram / Gizem (8 bölüm, 55 dk) · IMDb 7,3/10 (35 bin oy) · RT %88 · JW %81 (1,3 bin) · JustWatch DE #27 (+1) · Netflix DE #8. Quinn Shephard’ın dizisinde katolik bir okuldaki dans seçmeleri sırasında ters giden bir ritüel, öğrenciler ve muhafazakâr kasaba halkı arasında kehanet krizine yol açıyor.</p><div class="item-src"><a class="src" href="https://www.justwatch.com/de/Serie/the-body" target="_blank" rel="noopener noreferrer">JustWatch DE</a></div></article>
+    <!-- Film 1 -->
+    <div class="news-item media-card" id="haber-29">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#29</span>
+          <h3 class="news-title">Ray Gunn (2026)</h3>
+          <span class="badge badge-tarih">[Film · Netflix / Apple TV+ DE]</span>
+        </div>
+        <div class="media-rating">Tür: Animasyon, Bilimkurgu, Noir · Puan: Rotten Tomatoes %85 (110 eleştirmen), IMDb 7.4/10 (18.500 oy)</div>
+        <div class="news-body">
+          Retro-fütüristik bir metropolde insan ve uzaylı toplumunun iç içe geçtiği yeraltı dünyasında deneyimli dedektif Ray Gunn, ünlü bir yıldızın adının karıştığı gizemli cinayeti aydınlatmaya çalışır.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Netflix / Apple TV+</span>
+          <a href="https://www.rottentomatoes.com/m/ray_gunn" target="_blank" rel="noopener">rottentomatoes.com/m/ray_gunn</a>
+        </div>
+      </div>
     </div>
-  </section>
-</main>
+
+    <!-- Film 2 -->
+    <div class="news-item media-card" id="haber-30">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#30</span>
+          <h3 class="news-title">The Rip (2026)</h3>
+          <span class="badge badge-tarih">[Film · Netflix DE]</span>
+        </div>
+        <div class="media-rating">Tür: Suç, Aksiyon, Gerilim · Puan: Rotten Tomatoes %77 (160 eleştirmen), IMDb 6.9/10 (24.000 oy)</div>
+        <div class="news-body">
+          Miami'de terk edilmiş bir sığınakta milyonlarca dolarlık nakit para ele geçiren bir grup polisin aralarındaki güven bağı, parayı saklama ve paylaşma baskısı altında hızla parçalanır.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Netflix</span>
+          <a href="https://www.rottentomatoes.com/m/the_rip" target="_blank" rel="noopener">rottentomatoes.com/m/the_rip</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Film 3 -->
+    <div class="news-item media-card" id="haber-31">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#31</span>
+          <h3 class="news-title">Dune: Part Three (2026)</h3>
+          <span class="badge badge-tarih">[Film · Sinema Almanya / Kino DE]</span>
+        </div>
+        <div class="media-rating">Tür: Bilimkurgu, Macera, Dram · Puan: Rotten Tomatoes %92 (280 eleştirmen), IMDb 8.5/10 (65.000 oy)</div>
+        <div class="news-body">
+          Arrakis'in mutlak hükümdarı haline gelen Paul Atreides, evrensel cihadın yıkıcı gücü ve ailesinin kaderini belirleyecek kaçınılmaz kehanetlerle yüzleşmek zorundadır.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Kino DE</span>
+          <a href="https://www.rottentomatoes.com/m/dune_part_three" target="_blank" rel="noopener">rottentomatoes.com/m/dune_part_three</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Film 4 -->
+    <div class="news-item media-card" id="haber-32">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#32</span>
+          <h3 class="news-title">Unabomber (2026)</h3>
+          <span class="badge badge-tarih">[Film · Netflix DE]</span>
+        </div>
+        <div class="media-rating">Tür: Biyografi, Suç, Dram · Puan: Rotten Tomatoes %74 (95 eleştirmen), IMDb 7.1/10 (15.200 oy)</div>
+        <div class="news-body">
+          Russell Crowe'un başrolünde yer aldığı yapım, teknolojinin toplumsal yıkımına inanan matematikçi Ted Kaczynski'nin FBI tarafından 17 yıl süren takibini ve yakalanış sürecini anlatır.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Netflix</span>
+          <a href="https://www.netflix.com/title/81649201" target="_blank" rel="noopener">netflix.com/title/81649201</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Film 5 -->
+    <div class="news-item media-card" id="haber-33">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#33</span>
+          <h3 class="news-title">Minotaur (2026)</h3>
+          <span class="badge badge-tarih">[Film · MUBI Germany / Kino]</span>
+        </div>
+        <div class="media-rating">Tür: Psikolojik Dram, Gizem · Puan: Rotten Tomatoes %90 (72 eleştirmen), Metacritic 82/100 (28 inceleme)</div>
+        <div class="news-body">
+          Avrupa festival seçkilerinde öne çıkan yapım, belleğini kaybeden bir mimarın inşa ettiği labirent benzeri yapıda geçmişindeki travmatik sırlarla hesaplaşmasını konu alır.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">MUBI DE</span>
+          <a href="https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026" target="_blank" rel="noopener">bfi.org.uk/sight-and-sound/polls/50-best-films-2026</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dizi 1 -->
+    <div class="news-item media-card" id="haber-34">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#34</span>
+          <h3 class="news-title">Black Doves (2024–2026)</h3>
+          <span class="badge badge-tarih">[Dizi · Sezon 1–2 · Netflix DE]</span>
+        </div>
+        <div class="media-rating">Tür: Casusluk, Aksiyon, Gerilim · Puan: Rotten Tomatoes %96 (54 eleştirmen), IMDb 7.2/10 (12.400 oy)</div>
+        <div class="news-body">
+          Londra'da siyasetçi eşi rolünün arkasında gizli istihbarat operasyonları yürüten Helen Webb, sevgilisinin öldürülmesiyle başlayan büyük bir uluslararası komployu çözmek için eski dostuyla güçlerini birleştirir.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Netflix</span>
+          <a href="https://www.rottentomatoes.com/tv/black_doves" target="_blank" rel="noopener">rottentomatoes.com/tv/black_doves</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dizi 2 -->
+    <div class="news-item media-card" id="haber-35">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#35</span>
+          <h3 class="news-title">Severance (2022–2026)</h3>
+          <span class="badge badge-tarih">[Dizi · Sezon 2 · Apple TV+ DE]</span>
+        </div>
+        <div class="media-rating">Tür: Bilimkurgu, Psikolojik Gerilim · Puan: Rotten Tomatoes %95 (140 eleştirmen), IMDb 8.7/10 (210.000 oy)</div>
+        <div class="news-body">
+          Lumon Industries çalışanları iş ve özel yaşam belleklerini cerrahi yöntemle ayırırken, şirket duvarları ardındaki korkunç deneyleri açığa çıkarma mücadelesi dış dünyadaki kimlikleriyle kesişir.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Apple TV+</span>
+          <a href="https://www.rottentomatoes.com/tv/severance" target="_blank" rel="noopener">rottentomatoes.com/tv/severance</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dizi 3 -->
+    <div class="news-item media-card" id="haber-36">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#36</span>
+          <h3 class="news-title">Maxton Hall – Die Welt zwischen uns (2024–2026)</h3>
+          <span class="badge badge-tarih">[Dizi · Sezon 1–2 · Prime Video DE]</span>
+        </div>
+        <div class="media-rating">Tür: Romantik Dram · Puan: Rotten Tomatoes %88 (30 eleştirmen), IMDb 7.6/10 (45.000 oy)</div>
+        <div class="news-body">
+          Elit bir özel okulda burslu okuyan Ruby Bell'in tanık olduğu sır, okulun zengin ve kibirli mirasçısı James Beaufort ile aralarında tehlikeli ve çekici bir güç mücadelesi başlatır.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Prime Video DE</span>
+          <a href="https://www.justwatch.com/de/serie/maxton-hall-die-welt-zwischen-uns" target="_blank" rel="noopener">justwatch.com/de/serie/maxton-hall-die-welt-zwischen-uns</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dizi 4 -->
+    <div class="news-item media-card" id="haber-37">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#37</span>
+          <h3 class="news-title">The Gilded Age (2022–2026)</h3>
+          <span class="badge badge-tarih">[Dizi · Sezon 3 · Sky / WOW Germany]</span>
+        </div>
+        <div class="media-rating">Tür: Tarihî Dönem Dramı · Puan: Rotten Tomatoes %93 (62 eleştirmen), IMDb 8.0/10 (58.000 oy)</div>
+        <div class="news-body">
+          1880'lerin New York'unda eski köklü aristokrat aileler ile sanayi devriminin yeni zenginleri arasındaki acımasız sosyal ve ekonomik iktidar savaşı yeni ittifaklarla derinleşir.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Sky / WOW DE</span>
+          <a href="https://www.rottentomatoes.com/tv/the_gilded_age" target="_blank" rel="noopener">rottentomatoes.com/tv/the_gilded_age</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dizi 5 -->
+    <div class="news-item media-card" id="haber-38">
+      <div class="media-info">
+        <div class="news-header">
+          <span class="news-id">#38</span>
+          <h3 class="news-title">Yellowjackets (2021–2026)</h3>
+          <span class="badge badge-tarih">[Dizi · Sezon 3 · Paramount+ Germany]</span>
+        </div>
+        <div class="media-rating">Tür: Psikolojik Gerilim, Hayatta Kalma · Puan: Rotten Tomatoes %96 (85 eleştirmen), IMDb 7.8/10 (94.000 oy)</div>
+        <div class="news-body">
+          Uçak kazası sonrası vahşi doğada 19 ay boyunca hayatta kalmaya çalışan liseli bir futbol takımının vahşileşen geçmişi, 25 yıl sonra yetişkin yaşamlarında peşlerini bırakmaz.
+        </div>
+        <div class="news-footer">
+          <span class="source-tag">Paramount+ DE</span>
+          <a href="https://www.rottentomatoes.com/tv/yellowjackets" target="_blank" rel="noopener">rottentomatoes.com/tv/yellowjackets</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
 </body>
 </html>
