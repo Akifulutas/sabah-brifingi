@@ -1,1 +1,945 @@
-<!doctype html><html lang="tr"><meta charset="utf-8"><title>Sabah Brifingi</title><body><p>İlk sayı hazırlanıyor...</p></body></html>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabah Brifingi · 22.12.2026</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #FAFAF9;
+  --panel: #FFFFFF;
+  --text: #18212B;
+  --muted: #526171;
+  --accent: #006A5C;
+  --accent-soft: rgba(0, 106, 92, 0.10);
+  --border: rgba(24, 33, 43, 0.12);
+  --border-strong: rgba(24, 33, 43, 0.20);
+  --up: #0E6B47;
+  --down: #B42318;
+  --warn-bg: rgba(180, 35, 24, 0.10);
+  --warn-fg: #9A1B13;
+  --act-bg: rgba(0, 106, 92, 0.12);
+  --act-fg: #005549;
+  --tag-bg: rgba(24, 33, 43, 0.06);
+  --bar-track: rgba(24, 33, 43, 0.10);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171819;
+    --panel: #26282B;
+    --text: #F5F6F7;
+    --muted: #B8BEC6;
+    --accent: #63D6C1;
+    --accent-soft: rgba(99, 214, 193, 0.12);
+    --border: rgba(245, 246, 247, 0.11);
+    --border-strong: rgba(245, 246, 247, 0.20);
+    --up: #63D6C1;
+    --down: #FF8A80;
+    --warn-bg: rgba(255, 138, 128, 0.16);
+    --warn-fg: #FFA8A0;
+    --act-bg: rgba(99, 214, 193, 0.15);
+    --act-fg: #8CE4D4;
+    --tag-bg: rgba(245, 246, 247, 0.08);
+    --bar-track: rgba(245, 246, 247, 0.12);
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(16px, 0.25vw + 15.5px, 17.5px);
+  line-height: 1.54;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: clamp(20px, 3vw, 40px) clamp(16px, 3vw, 32px) 64px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+.num { font-variant-numeric: tabular-nums; }
+
+/* Hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.lead-story {
+  margin: 0;
+  font-size: clamp(1.48rem, 2.3vw + 0.85rem, 2.3rem);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  max-width: 44ch;
+}
+.lead-story a:hover { color: var(--accent); }
+.sub-leads {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 28px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.sub-lead {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.48;
+  color: var(--muted);
+}
+.sub-lead a {
+  color: var(--text);
+  font-weight: 500;
+}
+.sub-lead a:hover { color: var(--accent); }
+.jump-ref {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* KPI Strip */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 4px;
+}
+.kpi-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.kpi-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.kpi-val {
+  font-size: clamp(1.25rem, 1.4vw + 0.8rem, 1.6rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.kpi-delta {
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.up { color: var(--up); }
+.down { color: var(--down); }
+
+/* Sections */
+section {
+  margin-top: clamp(34px, 4vw, 44px);
+}
+h2 {
+  margin: 0 0 16px;
+  font-size: clamp(0.84rem, 0.4vw + 0.78rem, 0.92rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Markets Table */
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+table.mkt {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.91rem;
+  font-variant-numeric: tabular-nums;
+}
+table.mkt th {
+  text-align: left;
+  padding: 11px 14px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+}
+table.mkt th.r, table.mkt td.r { text-align: right; }
+table.mkt td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: baseline;
+}
+table.mkt tbody tr:last-child td { border-bottom: none; }
+.mkt-name { font-weight: 600; color: var(--text); }
+.mkt-sub {
+  display: block;
+  font-size: 0.77rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.mkt-notes {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 24px;
+}
+.mkt-notes li {
+  font-size: 0.89rem;
+  line-height: 1.48;
+  color: var(--muted);
+}
+.mkt-notes strong { color: var(--text); font-weight: 600; }
+.footnote {
+  margin: 12px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.footnote a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* AI Top Picks Panel */
+.ai-panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.ai-row {
+  display: grid;
+  grid-template-columns: 140px 1fr 1fr;
+  gap: 14px 20px;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+.ai-row:last-child { border-bottom: none; }
+.ai-tier {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  padding-top: 3px;
+}
+.ai-tier span {
+  display: block;
+  margin-top: 4px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.ai-col-label {
+  font-size: 0.73rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.ai-model {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.ai-big {
+  font-size: 1.32rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  margin-right: 8px;
+}
+.ai-meta {
+  font-size: 0.83rem;
+  color: var(--muted);
+  margin-top: 4px;
+  line-height: 1.42;
+}
+.bar-wrap {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.bar-track {
+  flex: 1;
+  height: 7px;
+  border-radius: 99px;
+  background: var(--bar-track);
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: var(--accent);
+}
+.bar-val {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  min-width: 44px;
+  text-align: right;
+}
+
+/* Numbered News Items */
+.items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 76ch;
+}
+.item {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 24px;
+}
+.item:first-child { padding-top: 4px; }
+.item:last-child { border-bottom: none; }
+.item:target {
+  background: var(--accent-soft);
+  padding: 14px;
+  margin: 0 -14px;
+  border-radius: 12px;
+}
+.item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin-bottom: 6px;
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.item-num {
+  font-weight: 700;
+  color: var(--accent);
+  min-width: 24px;
+}
+.item-date { font-weight: 500; }
+.badge {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.71rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: var(--tag-bg);
+  color: var(--muted);
+}
+.badge-warn { background: var(--warn-bg); color: var(--warn-fg); }
+.badge-act { background: var(--act-bg); color: var(--act-fg); }
+.item-body {
+  margin: 0;
+  font-weight: 500;
+  color: var(--text);
+}
+.sources {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-left: 6px;
+  vertical-align: baseline;
+}
+.src-link {
+  display: inline-block;
+  padding: 1px 7px;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: border-color 0.15s, color 0.15s;
+}
+.src-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Calendar Rows */
+.cal-item {
+  display: grid;
+  grid-template-columns: 144px 1fr;
+  gap: 8px 18px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 24px;
+  align-items: baseline;
+}
+.cal-item:last-child { border-bottom: none; }
+.cal-item:target {
+  background: var(--accent-soft);
+  padding: 14px;
+  margin: 0 -14px;
+  border-radius: 12px;
+}
+.cal-when {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.cal-when span {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* GitHub & Tools */
+.repo-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+.repo-link {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.repo-link:hover { text-decoration: underline; }
+.repo-stat {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Film & TV */
+.film-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 10px;
+  margin-bottom: 5px;
+}
+.film-title {
+  font-weight: 700;
+  color: var(--text);
+}
+.film-meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Responsive */
+@media (max-width: 820px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sub-leads { grid-template-columns: 1fr; gap: 12px; }
+  .mkt-notes { grid-template-columns: 1fr; }
+  .ai-row { grid-template-columns: 1fr; gap: 12px; }
+}
+@media (max-width: 720px) {
+  table.mkt thead { display: none; }
+  table.mkt, table.mkt tbody, table.mkt tr, table.mkt td { display: block; width: 100%; }
+  table.mkt tr {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  table.mkt tbody tr:last-child { border-bottom: none; }
+  table.mkt td {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 3px 0;
+    border: none;
+    text-align: right;
+  }
+  table.mkt td:first-child {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+  }
+  table.mkt td::before {
+    content: attr(data-label);
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--muted);
+    text-align: left;
+  }
+  table.mkt td:first-child::before { display: none; }
+  .cal-item { grid-template-columns: 1fr; gap: 4px; }
+}
+@media (max-width: 360px) {
+  .kpi-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<main>
+
+  <div class="hero">
+    <h1 class="lead-story"><a href="#haber-1">Hürmüz Boğazı’nda gece boyu tanker patlamaları ve Kuveyt’teki ABD üssüne füze saldırısıyla Brent petrol 91 doları aştı.<span class="jump-ref">#1</span></a></h1>
+    <div class="sub-leads">
+      <p class="sub-lead"><a href="#haber-5">Apple, aktif hedefli saldırılarda istismar edilen MobileBackup açığını (CVE-2026-145459) iOS ve macOS 27.3.1 ile yamadı.</a><span class="jump-ref">#5</span></p>
+      <p class="sub-lead"><a href="#haber-15">Anthropic’in aynı fiyatla sunduğu Claude Opus 5.6, Artificial Analysis v5.1’de 65 puanla +3 puan farkla liderliğe yerleşti.</a><span class="jump-ref">#15</span></p>
+    </div>
+
+    <div class="kpi-grid" aria-label="Ana piyasa göstergeleri">
+      <div class="kpi-card">
+        <div class="kpi-label"><span>1 g Altın (EUR)</span><span>Spot 22.12</span></div>
+        <div class="kpi-val">108,04 €</div>
+        <div class="kpi-delta down">▼ -0,65% gün · ▲ +4,32% ay</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label"><span>EUR / TRY</span><span>Anlık 22.12</span></div>
+        <div class="kpi-val">55,0941 TL</div>
+        <div class="kpi-delta up">▲ +0,01% gün · ECB 55,0748</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label"><span>MSCI World</span><span>USD 22.12</span></div>
+        <div class="kpi-val">4.683,46</div>
+        <div class="kpi-delta down">▼ -0,30% gün · ▲ +5,05% hf</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label"><span>Nasdaq-100</span><span>Kapanış 21.12</span></div>
+        <div class="kpi-val">27.897,92</div>
+        <div class="kpi-delta up">▲ +0,26% gün · ▲ +11,46% ay</div>
+      </div>
+    </div>
+  </div>
+
+  <section aria-labelledby="sec-markets">
+    <h2 id="sec-markets">Piyasalar ve makro</h2>
+    <div class="panel">
+      <table class="mkt">
+        <thead>
+          <tr>
+            <th>Gösterge ve tarih</th>
+            <th class="r">Değer ve birim</th>
+            <th class="r">Gün</th>
+            <th class="r">Hafta</th>
+            <th class="r">Ay</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="mkt-name">1 g altın (EUR, spot 999)</span><span class="mkt-sub">22.12 18:13 CET · perakende 113,69 €+</span></td>
+            <td class="r" data-label="Değer">108,04 €/g</td>
+            <td class="r down" data-label="Gün">▼ -0,65%</td>
+            <td class="r down" data-label="Hafta">▼ -2,34%</td>
+            <td class="r up" data-label="Ay">▲ +4,32%</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">EUR/TRY</span><span class="mkt-sub">22.12 anlık · ECB ref. 21.12: 55,0748</span></td>
+            <td class="r" data-label="Değer">55,0941 TL</td>
+            <td class="r up" data-label="Gün">▲ +0,01%</td>
+            <td class="r" data-label="Hafta">—</td>
+            <td class="r" data-label="Ay">—</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">USD/TRY</span><span class="mkt-sub">22.12 anlık</span></td>
+            <td class="r" data-label="Değer">51,4679 TL</td>
+            <td class="r up" data-label="Gün">▲ +0,03%</td>
+            <td class="r" data-label="Hafta">—</td>
+            <td class="r" data-label="Ay">—</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">EUR/USD</span><span class="mkt-sub">22.12 anlık</span></td>
+            <td class="r" data-label="Değer">1,0701 USD</td>
+            <td class="r up" data-label="Gün">▲ +0,02%</td>
+            <td class="r" data-label="Hafta">—</td>
+            <td class="r" data-label="Ay">—</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">MSCI World (USD Fiyat)</span><span class="mkt-sub">22.12 15:38 CET · ay ref. 23.11</span></td>
+            <td class="r" data-label="Değer">4.683,46</td>
+            <td class="r down" data-label="Gün">▼ -0,30%</td>
+            <td class="r up" data-label="Hafta">▲ +5,05%</td>
+            <td class="r up" data-label="Ay">▲ +1,34%</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">Nasdaq-100 (USD Fiyat, NDX)</span><span class="mkt-sub">21.12 kapanış · ref. 14.12 / 20.11</span></td>
+            <td class="r" data-label="Değer">27.897,92</td>
+            <td class="r up" data-label="Gün">▲ +0,26%</td>
+            <td class="r up" data-label="Hafta">▲ +7,50%</td>
+            <td class="r up" data-label="Ay">▲ +11,46%</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">DAX 40 (EUR Perf., Xetra)</span><span class="mkt-sub">22.12 17:42 CET · ay ref. 23.11</span></td>
+            <td class="r" data-label="Değer">25.939,93</td>
+            <td class="r up" data-label="Gün">▲ +0,59%</td>
+            <td class="r up" data-label="Hafta">▲ +3,17%</td>
+            <td class="r up" data-label="Ay">▲ +2,38%</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">BIST 100 (USD, XU100/USDTRY)</span><span class="mkt-sub">22.12 (10.943,17 TL) · eş zamanlı kur</span></td>
+            <td class="r" data-label="Değer">212,62 USD</td>
+            <td class="r down" data-label="Gün">▼ -1,44%</td>
+            <td class="r up" data-label="Hafta">▲ +0,02%</td>
+            <td class="r down" data-label="Ay">▼ -3,12%</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">AI UCITS Sepeti (EUR, 4 ETF)</span><span class="mkt-sub">18.12 kesim · güncel AuM ağırlıklı yaklaşık gösterge</span></td>
+            <td class="r" data-label="Değer">12,13 Mr €</td>
+            <td class="r" data-label="Gün">[VERİ DOĞRULANAMADI]</td>
+            <td class="r" data-label="Hafta">[VERİ DOĞRULANAMADI]</td>
+            <td class="r up" data-label="Ay">▲ +11,94%</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">Türkiye USD 5Y CDS</span><span class="mkt-sub">21.12 kapanış · ref. 14.12 / 19.11</span></td>
+            <td class="r" data-label="Değer">283 bp</td>
+            <td class="r up" data-label="Gün">▼ -3 bp</td>
+            <td class="r up" data-label="Hafta">▼ -9 bp</td>
+            <td class="r down" data-label="Ay">▲ +35 bp</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">Almanya ifo İş İklimi</span><span class="mkt-sub">Ara 2026 (17.12) · ön. 90,6 · bekl. 90,5</span></td>
+            <td class="r" data-label="Değer">90,7 puan</td>
+            <td class="r" data-label="Gün">—</td>
+            <td class="r" data-label="Hafta">—</td>
+            <td class="r up" data-label="Ay">▲ +0,1 puan</td>
+          </tr>
+          <tr>
+            <td><span class="mkt-name">Almanya TÜFE (Destatis)</span><span class="mkt-sub">Kas 2026 nihai (10.12) · ön. %2,8 · ayl. -%0,5</span></td>
+            <td class="r" data-label="Değer">%2,6 yıllık</td>
+            <td class="r" data-label="Gün">—</td>
+            <td class="r" data-label="Hafta">—</td>
+            <td class="r up" data-label="Ay">▼ -0,2 yp</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="mkt-notes">
+      <li><strong>Türkiye 5Y CDS:</strong> 21.12’de 283 bp’ye gerileyerek günlük 3 bp, haftalık 9 bp daralsa da yılbaşından bu yana +79 bp ile emsal gelişen ülkelerden olumsuz ayrışıyor.</li>
+      <li><strong>DAX 40:</strong> Mercedes-Benz (+%2,56) ve Daimler Truck (+%2,33) öncülüğünde 25.939,93’ten kapandı; Infineon (-%2,25) ve SAP (-%1,41) yükselişi sınırladı.</li>
+      <li><strong>Almanya ifo:</strong> Aralık 2026 (17.12) 90,5 beklentisi ve Kasım’daki 90,6 puanın hafif üzerinde 90,7’ye çıksa da 2027 ilk yarı beklentilerindeki düşüş toparlanmayı zayıf tutuyor.</li>
+      <li><strong>Almanya TÜFE:</strong> Kasım 2026 nihai verisi (10.12) Ekim’deki %2,8’den 0,2 yüzde puan düşerek %2,6’ya indi; aylık fiyat değişimi -%0,5 oldu.</li>
+    </ul>
+    <p class="footnote">Kaynaklar: <a href="https://www.gold.de/kurse/goldpreis/gramm/" rel="noopener noreferrer">GOLD.DE</a>, <a href="https://de.investing.com/currencies/xau-eur-historical-data" rel="noopener noreferrer">Investing XAU/EUR</a>, <a href="https://www.bloomberght.com/doviz/euro" rel="noopener noreferrer">BloombergHT</a>, <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-try.en.html" rel="noopener noreferrer">ECB</a>, <a href="https://www.finanzen.net/index/msci-world" rel="noopener noreferrer">Finanzen.net MSCI</a>, <a href="https://de.investing.com/indices/nq-100-historical-data" rel="noopener noreferrer">Investing NDX</a>, <a href="https://www.finanzen.net/index/dax/historisch" rel="noopener noreferrer">Finanzen.net DAX</a>, <a href="https://tr.investing.com/indices/ise-100-historical-data" rel="noopener noreferrer">XU100</a>/<a href="https://www.investing.com/currencies/usd-try-historical-data" rel="noopener noreferrer">USDTRY</a>, <a href="https://www.ahlatciyatirim.com.tr/arastirma/gunluk-bultenler/36437/sabit-getirili-menkul-kiymetler-bulteni-22-aralik-2026" rel="noopener noreferrer">Ahlatcı</a>, <a href="https://www.ifo.de/pressemitteilung/2026-12-17/ifo-geschaeftsklimaindex-leicht-gestiegen-dezember-2026" rel="noopener noreferrer">ifo</a>, <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html" rel="noopener noreferrer">Destatis</a>. AI UCITS (18.12 <a href="https://www.justetf.com/en/etf-profile.html?isin=IE00BGV5VN51" rel="noopener noreferrer">justETF</a>, birikimli): XAIX IE00BGV5VN51 (7.888M €/+%7,85), AIAI IE00BK5BCD43 (1.844M €/+%20,50), GOAI LU1861132840 (1.230M €/+%17,91), WTAI IE00BDVPNG13 (1.172M €/+%19,72); XAIX/GOAI gün ve 7g verisi eksik, yeniden ağırlıklandırılmadı.</p>
+  </section>
+
+  <section aria-labelledby="sec-ai-picks">
+    <h2 id="sec-ai-picks">AI Top Picks</h2>
+    <div class="ai-panel">
+      <div class="ai-row">
+        <div class="ai-tier">FRONTIER<span>En yüksek kalite</span></div>
+        <div>
+          <div class="ai-col-label">Artificial Analysis v5.1 · 22.12</div>
+          <div class="ai-model"><span class="ai-big">65</span>Claude Opus 5.6 (Max)</div>
+          <div class="ai-meta">+3 puan fark (#2 Claude Fable 5.2 Max: 62; #3 GPT-6.3 Astra Max: 61) · $11,56/görev · 25,9 dk · 1M bağlam</div>
+          <div class="bar-wrap" aria-label="Intelligence Index 65 / 100">
+            <div class="bar-track"><div class="bar-fill" style="width:65%"></div></div>
+            <span class="bar-val">65 / 100</span>
+          </div>
+        </div>
+        <div>
+          <div class="ai-col-label">Arena.ai Text · 20.12 (9,54M oy)</div>
+          <div class="ai-model"><span class="ai-big">1.552</span>GPT-6.3 Astra (Max)</div>
+          <div class="ai-meta">+24 Elo fark (#2 Gemini 4 Carbon High: 1.528; #3 Argon High: 1.523) · $0,18 P50 · Claude 5.6 henüz eklenmedi</div>
+        </div>
+      </div>
+
+      <div class="ai-row">
+        <div class="ai-tier">DAILY DRIVER<span>Yakın kalite · fiyat</span></div>
+        <div>
+          <div class="ai-col-label">Artificial Analysis v5.1 · 22.12</div>
+          <div class="ai-model"><span class="ai-big">54</span>GPT-6.2 Sol (Max)</div>
+          <div class="ai-meta">$1,14/görev · 11,5 dk · Gemini Helium xhigh (55/$3,80) ve Carbon High (55/$8,80) karşısında %70–87 maliyet avantajı</div>
+          <div class="bar-wrap" aria-label="Intelligence Index 54 / 100">
+            <div class="bar-track"><div class="bar-fill" style="width:54%"></div></div>
+            <span class="bar-val">54 / 100</span>
+          </div>
+        </div>
+        <div>
+          <div class="ai-col-label">Arena.ai Text · 20.12</div>
+          <div class="ai-model"><span class="ai-big">1.498</span>Muse Spark 1.3 (Max)</div>
+          <div class="ai-meta">$0,02 P50/görev (Gemini Helium xHigh 1.497/$0,04) · Opus 4.7 High (1.501/$0,06) ve Astra Max ($0,18) karşısında güçlü denge</div>
+        </div>
+      </div>
+
+      <div class="ai-row">
+        <div class="ai-tier">EFFICIENT<span>Düşük maliyet · hız</span></div>
+        <div>
+          <div class="ai-col-label">Artificial Analysis v5.1 · 22.12</div>
+          <div class="ai-model"><span class="ai-big">37</span>Muse Ember 1.1 (Max)</div>
+          <div class="ai-meta">$0,0882/görev · 6,4 dk · 12,44 s TTFT (DeepSeek V4.1 Flash 38/$0,97’nin ~11× altında; en düşük TTFT: Phi-4 Multimodal 0,50 s)</div>
+          <div class="bar-wrap" aria-label="Intelligence Index 37 / 100">
+            <div class="bar-track"><div class="bar-fill" style="width:37%"></div></div>
+            <span class="bar-val">37 / 100</span>
+          </div>
+        </div>
+        <div>
+          <div class="ai-col-label">Arena.ai Text · 20.12</div>
+          <div class="ai-model"><span class="ai-big">1.497</span>Gemini 3.8 Flash (High)</div>
+          <div class="ai-meta">$0,01 P50/görev · liderin 55 Elo gerisinde 18× daha düşük P50 maliyetiyle hızlı yanıt ve kod yardımı</div>
+        </div>
+      </div>
+    </div>
+    <p class="footnote">Ayrı ölçekler (Elo ile v5.1 karşılaştırılmaz): <a href="https://artificialanalysis.ai/leaderboards/models" rel="noopener noreferrer">Artificial Analysis</a> · <a href="https://arena.ai/leaderboard/chat/text" rel="noopener noreferrer">Arena.ai Text</a> (433 model).</p>
+  </section>
+
+  <section aria-labelledby="sec-crises">
+    <h2 id="sec-crises">Günün belirleyici gelişmeleri ve aktif krizler</h2>
+    <ol class="items">
+      <li class="item" id="haber-1">
+        <div class="item-meta"><span class="item-num">1</span><span class="item-date">22.12</span><span class="badge badge-warn">GELİŞİYOR</span></div>
+        <p class="item-body">Overnight explosions struck oil tankers in the Strait of Hormuz alongside a missile strike on Kuwait’s Ali Al Salem Air Base, pushing Brent crude past $91/bbl. Vessel counts diverge—AA cited four tankers from Iran’s IRGC Navy, while Indian Express cited two hitting naval mines.<span class="sources"><a class="src-link" href="https://indianexpress.com/article/world/us-israel-iran-war-live-updates-tehran-attacks-us-patriot-system-kuwait-airbase-gulf-strike-trump-hormuz-shipping-indian-oil-prices-today-11015723/" rel="noopener noreferrer">Indian Express</a><a class="src-link" href="https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451" rel="noopener noreferrer">AA</a></span></p>
+      </li>
+      <li class="item" id="haber-2">
+        <div class="item-meta"><span class="item-num">2</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">China threatened countermeasures and the European Commission rejected extraterritorial rules after the U.S. House passed the Export Controls Modernization Act (MATCH Act) 331–0 on Dec 21. Awaiting President Trump’s signature with a 150-day alignment clock, ASML nonetheless maintained its 30% DUV capacity expansion for 2027.<span class="sources"><a class="src-link" href="https://www.globalbankingandfinance.com/asml-continue-expansion-plans-despite-us-match-act/" rel="noopener noreferrer">Reuters / GBAF</a><a class="src-link" href="https://aktiencheck.de/artikel/chip-exportgesetz-china-droht-bruessel-widerspricht-was-heisst-das-fuer-die-asml" rel="noopener noreferrer">AktienCheck</a></span></p>
+      </li>
+      <li class="item" id="haber-3">
+        <div class="item-meta"><span class="item-num">3</span><span class="item-date">22.12</span><span class="badge badge-warn">GELİŞİYOR</span></div>
+        <p class="item-body">President Zelenskyy announced Ukraine’s first combat strike using its domestic FP-7 ballistic missile against a Russian target, with Ukrainian media also reporting a Crimea–Kherson bridge hit. Moscow said it struck a bridge and cargo ships in Zaporizhzhia, while Kyiv reported no Russian holiday-truce preparations.<span class="sources"><a class="src-link" href="https://toronto.citynews.ca/2026/12/22/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/" rel="noopener noreferrer">AP / CityNews</a><a class="src-link" href="https://english.aawsat.com/world/5355492-russia-hits-bridge-ukraine%E2%80%99s-zaporizhzhia-cargo-ships-defense-ministry-says" rel="noopener noreferrer">Reuters / Asharq</a></span></p>
+      </li>
+      <li class="item" id="haber-4">
+        <div class="item-meta"><span class="item-num">4</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">New Israeli Prime Minister Gadi Eisenkot is meeting President Trump in Florida today for first talks focused on Iran, Gaza, and frayed bilateral ties. At home, his coalition faces violent protests and West Bank operations targeting both Palestinian militants and extremist settlers.<span class="sources"><a class="src-link" href="https://apnews.com/article/eisenkot-trump-gaza-florida-december-22-2026-f4588a3c3f08d6a562619f0c82bbe310" rel="noopener noreferrer">AP News</a><a class="src-link" href="https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/" rel="noopener noreferrer">Washington Post</a></span></p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="sec-life">
+    <h2 id="sec-life">Hayatımı etkileyenler</h2>
+    <ol class="items">
+      <li class="item" id="haber-5">
+        <div class="item-meta"><span class="item-num">5</span><span class="item-date">21.12</span><span class="badge badge-warn">UYARI</span><span class="badge badge-act">AKSİYON</span></div>
+        <p class="item-body">Apple released iOS, iPadOS, and macOS Golden Gate 27.3.1 patching a MobileBackup SQLite zero-day (CVE-2026-145459) reportedly exploited in targeted attacks prior to 27.3. Updates also fix a boringssl MITM flaw (CVE-2026-114015) and a WebKit Private Relay IP leak; install immediately on supported devices.<span class="sources"><a class="src-link" href="https://support.apple.com/en-us/150281" rel="noopener noreferrer">Apple iOS</a><a class="src-link" href="https://support.apple.com/en-us/150285" rel="noopener noreferrer">Apple macOS</a></span></p>
+      </li>
+      <li class="item" id="haber-6">
+        <div class="item-meta"><span class="item-num">6</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Das Bundesverfassungsgericht wies heute die Beschwerde von sieben NRW-Städten gegen das Angehörigen-Entlastungsgesetz ab (Az. 2 BvR 3/21). Die 100.000-Euro-Jahresbruttogrenze beim Elternunterhalt bleibt dauerhaft bestehen; Kinder unterhalb dieser Schwelle bleiben vor Sozialhilferegress geschützt, während Kommunen die Pflegekosten tragen.<span class="sources"><a class="src-link" href="https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-083.html" rel="noopener noreferrer">BVerfG</a><a class="src-link" href="https://www.staedtetag.de/presse/pressemeldungen/2026/angehoerigen-entlastungsgesetz" rel="noopener noreferrer">Städtetag</a></span></p>
+      </li>
+      <li class="item" id="haber-7">
+        <div class="item-meta"><span class="item-num">7</span><span class="item-date">22.12</span><span class="badge badge-act">FIRSAT</span></div>
+        <p class="item-body">Das Bundesverkehrsministerium (BMV) hat heute „Tesla Assisted Driving“ per nationaler Anerkennung der RDW-Ausnahme als erstes EU-Land freigegeben. Der Rollout startet sofort für HW4/AI4-Fahrzeuge im 99-€/Monat-Abo (SAE Level 2 mit Aufsichtspflicht und 10 % Tempo-Offset-Limit); der EU-Rechtsakt folgt Mitte Januar 2027.<span class="sources"><a class="src-link" href="https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/" rel="noopener noreferrer">Teslarati / BMV</a></span></p>
+      </li>
+      <li class="item" id="haber-8">
+        <div class="item-meta"><span class="item-num">8</span><span class="item-date">22.12</span><span class="badge badge-warn">SON TARİH</span><span class="badge badge-act">AKSİYON</span></div>
+        <p class="item-body">The Browser Company permanently shut down Arc Browser on macOS and Windows today, citing security upkeep costs while focusing on Dia. Existing users have 30 days before synced tabs, bookmarks, and passwords are deleted; verify exports immediately.<span class="sources"><a class="src-link" href="https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/" rel="noopener noreferrer">MacRumors</a><a class="src-link" href="https://resources.arc.net/hc/en-us/articles/20498293324823-Arc-for-macOS-2024-2026-Release-Notes" rel="noopener noreferrer">Arc</a></span></p>
+      </li>
+      <li class="item" id="haber-9">
+        <div class="item-meta"><span class="item-num">9</span><span class="item-date">23.12</span><span class="badge badge-act">AKSİYON</span></div>
+        <p class="item-body">Die am 17.12. beschlossene EZB-Zinsanhebung um 25 Basispunkte tritt morgen in Kraft: Einlagezins 2,75 %, Hauptrefinanzierung 2,90 %, Spitzenrefinanzierung 3,15 %. Tagesgeld- und Geldmarkt-ETFs dürften leicht zulegen, während Neu- und variabel verzinste Kredite teurer werden.<span class="sources"><a class="src-link" href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.de.html" rel="noopener noreferrer">EZB</a></span></p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="sec-regions">
+    <h2 id="sec-regions">Almanya, Türkiye ve dünya</h2>
+    <ol class="items">
+      <li class="item" id="haber-10">
+        <div class="item-meta"><span class="item-num">10</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Bundeskanzler Merz lehnte heute eine gemeinsame Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens ab, trotz Bundesratsbeschluss von zwölf Ländern am Freitag. SPD und Grüne kritisierten die Absage; Ministerpräsidentin Schwesig kündigte weitere Gespräche an.<span class="sources"><a class="src-link" href="https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html" rel="noopener noreferrer">ZDFheute</a><a class="src-link" href="https://www.deutschlandfunk.de/spd-kritisiert-merz-nein-zur-pruefung-von-afd-verbotsantrag-durch-bund-laender-gruppe-100.html" rel="noopener noreferrer">DLF</a></span></p>
+      </li>
+      <li class="item" id="haber-11">
+        <div class="item-meta"><span class="item-num">11</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">NRW-Verkehrsminister Oliver Krischer zeigte sich heute skeptisch gegenüber flächendeckenden Ticketschranken an NRW-Bahnhöfen, schloss jedoch einen begrenzten Modellversuch nicht aus. Hohe Umbaukosten, offene Bahnsteige und Barrierefreiheit gelten im Pendlerverkehr weiterhin als Haupthürden.<span class="sources"><a class="src-link" href="https://www.ksta.de/politik/nrw-politik/ticketschranken-an-nrw-bahnhoefen-krischer-skeptisch-1446204" rel="noopener noreferrer">KStA</a></span></p>
+      </li>
+      <li class="item" id="haber-12">
+        <div class="item-meta"><span class="item-num">12</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Nach der begründeten Stellungnahme der EU-Kommission (16.12.) gegen das deutsche Gebäudemodernisierungsgesetz wuchs heute der Druck auf Wirtschaftsministerin Reiche. Berlin hat zwei Monate zur Nachbesserung der EU-Gebäuderichtlinie, sonst droht eine EuGH-Klage; für Mieter ändert sich akut nichts.<span class="sources"><a class="src-link" href="https://www.t-online.de/finanzen/energie/id_101587086/aerger-fuer-neues-heizungsgesetz-in-bruessel-eu-leitet-nun-verfahren-ein.html" rel="noopener noreferrer">t-online</a><a class="src-link" href="https://www.nacionale.com/de/articles/drohen-deutschland-strafzahlungen-heizungsgesetz-eu-verfahren-was-passiert-jetzt" rel="noopener noreferrer">Nacionale</a></span></p>
+      </li>
+      <li class="item" id="haber-13">
+        <div class="item-meta"><span class="item-num">13</span><span class="item-date">22.12</span><span class="badge badge-warn">GELİŞİYOR</span></div>
+        <p class="item-body">2027 asgari ücretini belirleyecek Tespit Komisyonu’nun üçüncü toplantısı bugün TSİ 16.30’da Çalışma Bakanlığı’nda başladı. Kesim saatinde resmî tutar açıklanmadı; yasal takvim gereği nihai kararın en geç 31 Aralık’a kadar duyurulması gerekiyor.<span class="sources"><a class="src-link" href="https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-basladi-967504.html" rel="noopener noreferrer">TRT Haber</a><a class="src-link" href="https://bianet.org/haber/asgari-ucret-tespit-komisyonu-toplandi-326545" rel="noopener noreferrer">Bianet</a></span></p>
+      </li>
+      <li class="item" id="haber-14">
+        <div class="item-meta"><span class="item-num">14</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">İBB’ye yönelik kripto para soruşturmasının ikinci dalgasında 34 gözaltı kararı verilirken aynı gün İmamoğlu davasında savcılık mütalaası yayımlandı. Gelişmelerin ardından İBB’nin Nisan 2027 vadeli USD eurobondu günlük 0,63 puan değer kaybetti.<span class="sources"><a class="src-link" href="https://t24.com.tr/gundem/ibbye-kripto-para-sorusturmasinda-ikinci-dalga-operasyon-34-gozalti,1365446" rel="noopener noreferrer">T24</a><a class="src-link" href="https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasi-mutalaasinda-orgut-yoneticilerine-iliskin-degerlendirmeler-yer-aldi/4166727" rel="noopener noreferrer">AA</a><a class="src-link" href="https://www.ahlatciyatirim.com.tr/arastirma/gunluk-bultenler/36437/sabit-getirili-menkul-kiymetler-bulteni-22-aralik-2026" rel="noopener noreferrer">Ahlatcı</a></span></p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="sec-ai">
+    <h2 id="sec-ai">AI Benchmark Movers &amp; Official Updates</h2>
+    <ol class="items">
+      <li class="item" id="haber-15">
+        <div class="item-meta"><span class="item-num">15</span><span class="item-date">21.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged pricing, with Opus 5.6 (Max) taking #1 on Artificial Analysis v5.1 at 65 (+3 over Fable 5.2). API breaking changes affect disabled thinking on Sonnet 5.6, and Opus 5.6 requires 30-day retention unless ZDR-eligible.<span class="sources"><a class="src-link" href="https://platform.claude.com/docs/en/release-notes/overview" rel="noopener noreferrer">Anthropic</a><a class="src-link" href="https://artificialanalysis.ai/leaderboards/models" rel="noopener noreferrer">AA Index</a></span></p>
+      </li>
+      <li class="item" id="haber-16">
+        <div class="item-meta"><span class="item-num">16</span><span class="item-date">21.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Google released native Android and iOS apps for Google Antigravity, adding push approval alerts and code-diff review across paired workstations and cloud agents. Rollout currently excludes the EEA, UK, and Switzerland, leaving Germany without official store access.<span class="sources"><a class="src-link" href="https://antigravity.google/blog/antigravity-mobile/" rel="noopener noreferrer">Antigravity Blog</a></span></p>
+      </li>
+      <li class="item" id="haber-17">
+        <div class="item-meta"><span class="item-num">17</span><span class="item-date">21.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Google DeepMind detailed its hybrid execution-time security agent rolling out to Antigravity Auto mode and Gemini code execution. Deterministic checks plus selective AI review cut prompt-injection successes nearly 3× in Gray Swan tests while passing ~99% of actions silently.<span class="sources"><a class="src-link" href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" rel="noopener noreferrer">DeepMind</a></span></p>
+      </li>
+      <li class="item" id="haber-18">
+        <div class="item-meta"><span class="item-num">18</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Moonshot AI debuted Kimi K3.2 Flash for lower-cost high-volume workloads, saying it runs on domestic Chinese chips. It debuted at 43 on Artificial Analysis v5.1 with a 1M-token window, though API pricing remains unannounced.<span class="sources"><a class="src-link" href="https://english.aawsat.com/technology/5355546-china%E2%80%99s-moonshot-ai-says-new-model-can-run-domestic-chips" rel="noopener noreferrer">Bloomberg / Asharq</a><a class="src-link" href="https://artificialanalysis.ai/leaderboards/models" rel="noopener noreferrer">AA Index</a></span></p>
+      </li>
+      <li class="item" id="haber-19">
+        <div class="item-meta"><span class="item-num">19</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Anthropic (ANT) entered the Nasdaq-100 on Dec 21—closing down 4.24% at $148.50—as Bloomberg reported app-layer AI startups like Rogo (-167% gross margin) and Harvey (-50%) are cutting compute spend to offset frontier API bills.<span class="sources"><a class="src-link" href="https://qz.com/ai-startups-negative-gross-margins-openai-anthropic-costs-122226" rel="noopener noreferrer">Quartz / Bloomberg</a><a class="src-link" href="https://goremy.ai/blog/articles/anthropic-stock-falls-nasdaq-100-debut" rel="noopener noreferrer">Remy</a></span></p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="sec-tech">
+    <h2 id="sec-tech">Apple, teknoloji, mühendislik ve bilim</h2>
+    <ol class="items">
+      <li class="item" id="haber-20">
+        <div class="item-meta"><span class="item-num">20</span><span class="item-date">22.12</span><span class="badge badge-warn">GELİŞİYOR</span></div>
+        <p class="item-body">SpaceX caught its first V3 Super Heavy booster (Booster 23) on Starship Flight 16 while Ship 43 reached ~275 km orbit and deployed 24 Starlink V3 satellites. Controllers target the first orbital upper-stage tower catch around 20:45 CET tonight pending heat-shield checks.<span class="sources"><a class="src-link" href="https://insight.tmcnet.com/insight/starship-flight-16-marks-first-v3-super-heavy-booster-catch-989498" rel="noopener noreferrer">Space.com / TMC</a><a class="src-link" href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt" rel="noopener noreferrer">Live</a></span></p>
+      </li>
+      <li class="item" id="haber-21">
+        <div class="item-meta"><span class="item-num">21</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Cultured Code launched Things 3.26 public beta with MCP support on Mac, iPhone, and iPad for ChatGPT, Claude, and Things Cloud Grok. Local Mac MCP exposes full read/edit access, while Cloud MCP restricts edits to session items and drops older-app sync.<span class="sources"><a class="src-link" href="https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/" rel="noopener noreferrer">MacRumors</a></span></p>
+      </li>
+      <li class="item" id="haber-22">
+        <div class="item-meta"><span class="item-num">22</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">A new Linux beta adds early hardware bring-up for Apple’s MacBook Neo and M6-series Macs, extending native Linux viability onto Apple’s latest silicon alongside macOS 27. Hardware acceleration and peripheral support remain beta-grade.<span class="sources"><a class="src-link" href="https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/" rel="noopener noreferrer">MacRumors</a></span></p>
+      </li>
+      <li class="item" id="haber-23">
+        <div class="item-meta"><span class="item-num">23</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Meta launched Muse Network on Dec 21 to coordinate plans across personal AI agents on iPhone, Apple Watch, and CarPlay. Today an Indian nonprofit petitioned India’s CCI to block Meta from integrating Muse directly into WhatsApp.<span class="sources"><a class="src-link" href="https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/" rel="noopener noreferrer">9to5Mac</a><a class="src-link" href="https://emergent.sh/news/indian-nonprofit-asks-cci-block-muse-whatsapp" rel="noopener noreferrer">Emergent</a></span></p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="sec-radar">
+    <h2 id="sec-radar">Radarımın dışında</h2>
+    <ol class="items">
+      <li class="item" id="haber-24">
+        <div class="item-meta"><span class="item-num">24</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">EU imports of Russian LNG jumped 84% month-on-month in November—led by France (+47%) and Spain—as buyers front-loaded Yamal cargoes ahead of the Jan 1, 2027 EU ban with storage near 57.7%. Brussels confirmed shipments remain legal until midnight.<span class="sources"><a class="src-link" href="https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/" rel="noopener noreferrer">CREA</a><a class="src-link" href="https://www.intellinews.com/eu-says-buying-russian-lng-ahead-of-jan-1-long-term-ban-is-legal-as-imports-jump-84/" rel="noopener noreferrer">IntelliNews</a></span></p>
+      </li>
+      <li class="item" id="haber-25">
+        <div class="item-meta"><span class="item-num">25</span><span class="item-date">22.12</span><span class="badge">DOĞRULANDI</span></div>
+        <p class="item-body">Viral claim that “AI labs are buying regulated power utilities” overstates Bloomberg’s Dec 21 report: seven firms including OpenAI, Anthropic, and NVIDIA are hiring in-house energy traders and signing bilateral nuclear deals to hedge power costs, not acquiring utilities.<span class="sources"><a class="src-link" href="https://247wallst.com/investing/2026/12/22/nvidia-amazon-and-anthropic-are-all-hiring-their-own-energy-traders-now/" rel="noopener noreferrer">24/7 Wall St.</a><a class="src-link" href="https://www.stocktitan.net/articles/stock-market-today-live-december-21-2026" rel="noopener noreferrer">StockTitan</a></span></p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="sec-cal">
+    <h2 id="sec-cal">Bugünden önümüzdeki 7 güne</h2>
+    <ol class="items">
+      <li class="cal-item" id="haber-26">
+        <div class="cal-when">23.12 · 08:00<span>CET · Çarşamba</span></div>
+        <div>
+          <div class="item-meta"><span class="item-num">26</span><span class="badge">KESİN</span></div>
+          <p class="item-body">TCMB, saat 08:00 CET’de (10:00 TSİ) Aralık ayı Hanehalkı ve Reel Sektör Enflasyon Beklentileri anketini yayımlayacak; yıl sonu faiz patikası, TL mevduat ve BIST fiyatlamaları açısından yakından izleniyor.<span class="sources"><a class="src-link" href="https://www.ahlatciyatirim.com.tr/arastirma/gunluk-bultenler/36437/sabit-getirili-menkul-kiymetler-bulteni-22-aralik-2026" rel="noopener noreferrer">Ahlatcı</a></span></p>
+        </div>
+      </li>
+      <li class="cal-item" id="haber-27">
+        <div class="cal-when">23.12 · 14:30<span>CET · Çarşamba</span></div>
+        <div>
+          <div class="item-meta"><span class="item-num">27</span><span class="badge">KESİN</span></div>
+          <p class="item-body">ABD BEA Kasım PCE ve Çekirdek PCE enflasyonu ile 3. Çeyrek GSYİH verisini açıklayacak; yıl sonu Fed faiz beklentileri, EUR/USD ve Nasdaq-100 için haftanın ana makro katalizörü.<span class="sources"><a class="src-link" href="https://www.bea.gov/data/personal-consumption-expenditures-price-index" rel="noopener noreferrer">BEA</a><a class="src-link" href="https://www.tradingview.com/news/binance_news:775246163094b:0-november-pce-data-lands-wednesday-weighing-inflation-against-the-santa-claus-rally-window/" rel="noopener noreferrer">TradingView</a></span></p>
+        </div>
+      </li>
+      <li class="cal-item" id="haber-28">
+        <div class="cal-when">24.12 – 26.12<span>CET · Per–Cmt</span></div>
+        <div>
+          <div class="item-meta"><span class="item-num">28</span><span class="badge">KESİN</span></div>
+          <p class="item-body">Xetra ve Börse Frankfurt Noel tatili nedeniyle 24–26 Aralık’ta kapalı olacak ve 28 Aralık’ta yeniden açılacak; ABD piyasaları ise 24 Aralık’ta (14:30 CET işsizlik başvuruları sonrası) erken kapanış yapacak.<span class="sources"><a class="src-link" href="https://www.ultimamarkets.com/de/academy/ist-die-boerse-an-heiligabend-geoeffnet-2026/" rel="noopener noreferrer">Ultima</a><a class="src-link" href="https://tradingeconomics.com/united-states/calendar" rel="noopener noreferrer">Trading Economics</a></span></p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="sec-gh">
+    <h2 id="sec-gh">GitHub &amp; Tools</h2>
+    <ol class="items">
+      <li class="item" id="haber-29">
+        <div class="repo-head">
+          <span class="item-num">29</span>
+          <a class="repo-link" href="https://github.com/jonathanmuller/NoModem" rel="noopener noreferrer">jonathanmuller/NoModem</a>
+          <span class="repo-stat">C · 10.4k ★ · AGPL-3.0 · GitHub Search (17.12)</span>
+        </div>
+        <p class="item-body">Turns a $5 ESP32-S3’s Wi-Fi radio into a software-defined 10 MHz LTE transceiver (20 MHz experimental) with SoftSIM and TCP/UDP sockets on ESP-IDF 6.1.1—ideal for low-cost embedded RF prototyping without cellular modems.</p>
+      </li>
+      <li class="item" id="haber-30">
+        <div class="repo-head">
+          <span class="item-num">30</span>
+          <a class="repo-link" href="https://github.com/anthropics/rattle" rel="noopener noreferrer">anthropics/rattle</a>
+          <span class="repo-stat">Rust · 31.2k ★ · Apache-2.0 · GitHub Search (17.12)</span>
+        </div>
+        <p class="item-body">Unmaintained research preview of a dependently-typed, Rust-like language aiming for end-to-end formal verification down to binary bytes with &lt;100 ms incremental builds—useful to study LLM-assisted verification, not audited for production.</p>
+      </li>
+      <li class="item" id="haber-31">
+        <div class="repo-head">
+          <span class="item-num">31</span>
+          <a class="repo-link" href="https://github.com/Bndrwe/bob" rel="noopener noreferrer">Bndrwe/bob</a>
+          <span class="repo-stat">Python / Binary · v1.1.1 (22.12) · 3.0k ★ · MIT</span>
+        </div>
+        <p class="item-body">Single 1.16 MB dependency-free 3D CSG modeling and CPU path-tracing engine built for AI agents with Blender export and physical skies—handy for programmatic architectural massing and rapid daylight studies.</p>
+      </li>
+      <li class="item" id="haber-32">
+        <div class="repo-head">
+          <span class="item-num">32</span>
+          <a class="repo-link" href="https://github.com/lymvista/DeskDive" rel="noopener noreferrer">lymvista/DeskDive</a>
+          <span class="repo-stat">Rust · v0.4.2 (21.12) · 5.3k ★ · Apache-2.0</span>
+        </div>
+        <p class="item-body">Cross-platform ~10–14 MB native Rust desktop-control agent for macOS, Linux, and Windows with &lt;6 ms screen capture, stdio MCP integration, multi-model routing (Gemini Live, DeepSeek, Ollama), and instant manual takeover.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="sec-film">
+    <h2 id="sec-film">Film ve dizi</h2>
+    <ol class="items">
+      <li class="item" id="haber-33">
+        <div class="film-head">
+          <span class="item-num">33</span>
+          <span class="film-title">En nombre de otro (Im Namen der Anderen)</span>
+          <span class="film-meta">2026 · Netflix DE (JustWatch #3, +17) · Gerilim · IMDb 7,5/10 (17–18 bin oy) · JW %92</span>
+        </div>
+        <p class="item-body">Oriol Paulo’nun Eduard Fernández ve Mario Casas başrollü geriliminde 24 Aralık sabahı karakolda cinayet itiraf eden gizemli bir adam, kapanmış sanılan bir dosyayı tersine çeviriyor.<span class="sources"><a class="src-link" href="https://www.justwatch.com/de/Film/proxies" rel="noopener noreferrer">JustWatch DE</a><a class="src-link" href="https://www.netflix.com/de/title/82061938" rel="noopener noreferrer">Netflix DE</a></span></p>
+      </li>
+      <li class="item" id="haber-34">
+        <div class="film-head">
+          <span class="item-num">34</span>
+          <span class="film-title">Ray Gunn</span>
+          <span class="film-meta">2026 · Netflix DE (JustWatch #5, +289 · 18.12) · Bilimkurgu / Animasyon · IMDb 7,5/10 · JW %91</span>
+        </div>
+        <p class="item-body">Brad Bird’ün (Sam Rockwell, Scarlett Johansson) alternatif gelecek kenti Metropia’da geçen kara film animasyonu, mekanik düzenin hâkim olduğu şehirdeki son insan dedektifin zorlu bir vakasını izliyor.<span class="sources"><a class="src-link" href="https://www.netflix.com/de/title/81756797" rel="noopener noreferrer">Netflix DE</a><a class="src-link" href="https://www.justwatch.com/de/streaming-charts" rel="noopener noreferrer">JustWatch DE</a></span></p>
+      </li>
+      <li class="item" id="haber-35">
+        <div class="film-head">
+          <span class="item-num">35</span>
+          <span class="film-title">Blade Runner 2099</span>
+          <span class="film-meta">2026 (8 bölüm) · Prime Video DE (JustWatch #10, +1) · Bilimkurgu / Dram · Metacritic 65/100</span>
+        </div>
+        <p class="item-body">Silka Luisa imzalı ve Michelle Yeoh ile Hunter Schafer’ı buluşturan mini dizi, 2049’dan elli yıl sonra kaçak Cora’nın hayatta kalmak için Blade Runner kimliğine bürünmesini anlatıyor.<span class="sources"><a class="src-link" href="https://www.justwatch.com/de/Serie/blade-runner-2099" rel="noopener noreferrer">JustWatch DE</a><a class="src-link" href="https://www.metacritic.com/tv/blade-runner-2099/details/" rel="noopener noreferrer">Metacritic</a></span></p>
+      </li>
+    </ol>
+  </section>
+
+</main>
+</body>
+</html>
