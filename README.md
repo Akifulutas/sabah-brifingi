@@ -23,16 +23,19 @@ Bu dosya, **The Daily Briefing** otomasyonunu başka bir ortamda veya yedek bir 
 
 ## 2. Zamanlama Ayarları
 
-| Ayar | Birincil Görev | Yedek Görev Önerisi |
+| Ayar | Birincil Görev | Yedek Görev |
 | --- | --- | --- |
 | `schedule_type` | `cron` | `cron` |
-| `cron_expression` | `0 8,20 * * *` | `30 8,20 * * *` (çakışmayı önlemek için kaydırılmış) |
+| `cron_expression` | `0 8,20 * * *` | `20 8,20 * * *` (yayın saatinden **20 dk sonra**) |
 | `time_zone` | `Europe/Berlin` | `Europe/Berlin` |
 | `resume_current_conversation` | `false` (her çalışma temiz başlar) | `false` |
 | `skip_if_still_running` | `true` | `true` |
 
-- Her gün **08:00** ve **20:00** (`Europe/Berlin`) saatlerinde çalışır (yaz/kış saati `Europe/Berlin` üzerinden otomatik yönetilir).
-- **Yedek çakışma önlemi:** İkinci bir zamanlayıcı aktif çalıştırılacaksa, birincil görevle aynı dakikada `gh-pages` push yarışı olmaması için saati kaydırın (ör. `08:30` / `20:30`). İsterseniz yedek görev başında `git log -1 --format=%cI origin/gh-pages` kontrolüyle son 2 saat içinde `gh-pages` dalına zaten yeni bir `Briefing:` commit'i atılıp atılmadığına bakıp yayın varsa yalnızca "birincil yayın güncel, yedek atlandı" raporu döndürebilir. **Dikkat:** Yeni sayı üretileceğinde haber/film/dizi içeriği eski sayılarla karşılaştırılmaz; her sayı tamamen bağımsız üretilir.
+- Birincil görev her gün **08:00** ve **20:00** (`Europe/Berlin`) saatlerinde çalışır (yaz/kış saati `Europe/Berlin` üzerinden otomatik yönetilir).
+- **Yedek kuralı (+20 dk):** Yedek görev her gün **08:20** ve **20:20** (`Europe/Berlin`) saatlerinde çalışır. İlk iş olarak `origin/gh-pages` dalına son 90 dakika içinde yeni bir `Briefing:` / `Brifing:` commit'i gelip gelmediğine bakar:
+  - **Yayın varsa:** yeni sayı üretmez, "Birincil yayın güncel, yedek atlandı" raporu döndürür.
+  - **Yayın yoksa:** yeni sayıyı baştan sona kendisi üretip doğrular ve `gh-pages` dalına yayınlar.
+  - **Dikkat:** Yedek üretim yapacağında haber/film/dizi içeriğini eski sayılarla karşılaştırmaz; her sayı tamamen bağımsız üretilir. Push öncesinde `git fetch origin gh-pages` ile tekrar son commit kontrolü yapmak, gecikmiş bir birincil çalışmayla yarışı önler.
 
 ---
 
@@ -127,15 +130,12 @@ Aşağıdaki dosyalar repo dışında (ör. `scratch/briefing-work`) oluşturulu
 
 ## 5. Kopyala-Yapıştır Yedek Görev Promptu
 
-Yeni bir yedek zamanlanmış görev kurarken aşağıdaki metni doğrudan yapıştırabilirsiniz (önerilen yedek saat: `30 8,20 * * *`, `Europe/Berlin`, `resume_current_conversation: false`, `skip_if_still_running: true`):
+Yeni bir yedek zamanlanmış görev kurarken aşağıdaki metni doğrudan yapıştırabilirsiniz (yedek zamanlama: `20 8,20 * * *`, `Europe/Berlin`, `resume_current_conversation: false`, `skip_if_still_running: true`):
 
 ```text
-Yedek zamanlanmış görev (her gün Europe/Berlin 08:30 ve 20:30 — birincil görevle çakışmaması için 30 dk kaydırılmış):
+Yedek zamanlanmış görev (her gün Europe/Berlin 08:20 ve 20:20 — yayın saatinden 20 dk sonra kontrol eder, yoksa kendisi üretir):
 
-Public GitHub reposu `Akifulutas/the-daily-briefing` (canlı: `https://akifulutas.github.io/the-daily-briefing/`, dal: `gh-pages`) için yeni The Daily Briefing sayısını üret, doğrula ve `gh-pages` dalına yayınla.
-
-0. Yedek çakışma kontrolü (isteğe bağlı ama önerilen):
-- Fetch sonrası `git log -1 --format="%ct %s" origin/gh-pages` kontrol et. Son 2 saat içinde `Briefing:` başlıklı yeni bir yayın zaten push edildiyse yeni sayı üretme; "Birincil yayın güncel, yedek çalışma atlandı" diyerek dur. (İçerik karşılaştırması/haber elemesi yapma.)
+Public GitHub reposu `Akifulutas/the-daily-briefing` (canlı: `https://akifulutas.github.io/the-daily-briefing/`, dal: `gh-pages`) için güncel sayı yayınlanmış mı kontrol et; yayınlanmamışsa yeni The Daily Briefing sayısını üret, doğrula ve `gh-pages` dalına yayınla.
 
 1. Kimlik ve repo eşitleme:
 - `gh auth status` çalıştır (`gh auth login`/`setup-git` çalıştırma).
@@ -143,34 +143,40 @@ Public GitHub reposu `Akifulutas/the-daily-briefing` (canlı: `https://akifuluta
 - Repoyu klonla veya mevcut kopyayı eşitle (eski klasör adı `sabah-brifingi` ise remote'un `https://github.com/Akifulutas/the-daily-briefing.git` olduğunu doğrula).
 - `git fetch origin +refs/heads/main:refs/remotes/origin/main +refs/heads/gh-pages:refs/remotes/origin/gh-pages --prune`.
 
-2. Promptu `origin/main` dalından canlı oku:
+2. +20 dk yayın kontrolü (önce bak, yoksa üret):
+- `git log -10 --format="%ct %s" origin/gh-pages` ile son 90 dakika (`now - ct <= 5400`) içinde `Briefing:` veya `Brifing:` ile başlayan bir yayın commit'i olup olmadığını kontrol et.
+- Eğer bu dönem için yeni yayın **zaten varsa**: yeni sayı üretme; "Birincil yayın güncel (<commit ve saat>), yedek çalışma atlandı" diyerek dur.
+- Eğer **yoksa**: aşağıdaki adımlarla yeni sayıyı baştan sona kendin üret ve yayınla. (İçerik karşılaştırması/haber elemesi yapma.)
+
+3. Promptu `origin/main` dalından canlı oku:
 - `git show origin/main:The-Daily-Briefing.md` ile oku. Yeniden adlandırıldıysa `git ls-tree --name-only origin/main` çıktısından `README.md` hariç kökteki tek `.md` dosyasını oku.
 - Prompt sürümünü ve kısa `origin/main` SHA'sını not al. `main` dalına ASLA yazma/push etme.
 
-3. Bağımsız çalışma:
+4. Bağımsız çalışma:
 - Her çalışma tamamen bağımsızdır. Önceki `gh-pages` sayılarındaki haberleri veya film/dizileri eleme/karşılaştırma için okuma.
 
-4. Berlin saati ve gömülü `topla.py`:
+5. Berlin saati ve gömülü `topla.py`:
 - `TZ=Europe/Berlin` ile tarih/saat ve `YYYY-MM-DD-HHMM` zaman damgasını sabitle.
 - Repo dışında `$WORK` aç. Canlı prompttaki `# >>> topla.py BASLANGIC` ile `# <<< topla.py BITIS` arasını birebir `$WORK/topla.py` dosyasına kaydet ve `timeout 180 python3 topla.py > topla_out.txt 2>&1` çalıştır.
 - `topla_out.txt`, `basliklar.txt` tamamı ve seçilen numaralar için `adaylar.tsv` kullan; erişilemeyen kaynakları alternatiflerle tamamla.
 
-5. Araştırma, doğrulama ve HTML üretimi:
+6. Araştırma, doğrulama ve HTML üretimi:
 - Canlı prompttaki (v4.5 veya günceli) TÜM kuralları uygula.
 - Bölüm adetleri: Apple/Teknoloji/Mühendislik/Bilim 6–8; Radarımın Dışında 4–6 (+ gürültü varsa 2–4 yaygın iddia); Bugünden Önümüzdeki 7 Güne 4–8; GitHub & Tools 6–10; Film ve Dizi 5 film + 5 dizi (toplam 10).
 - Tasarım (v4.5): Apple News/Newsroom paleti ve tipografisi, ilk cümle yarı kalın / devamı normal, üst şeritte gün/tarih + `●` yayın saati + `🌐 MIX · 🇹🇷 TR · 🇩🇪 DE · 🇬🇧 EN` dil seçici (satır içi JS; harici JS/CDN/fetch yok), KPI ve piyasa tablosu adlarında tarih/parantez yok (ayrıntılar dipnotta), `"The Daily Briefing"` yalnız `<title>` içinde.
 - `$WORK/kanit.tsv` tut (A/B/C; A'da iki bağımsız kaynak ve tarafsız soru kontrolü). Yahoo Finance endekslerini ikinci kaynakla kontrol et; AI UCITS ETF (XAIX/AIAI/GOAI/WTAI) AuM, TR 5Y CDS, DE ifo, DE TÜFE doğrula. Eksik veriye `[VERİ DOĞRULANAMADI]` yaz.
 - Prompttaki "yayınlama" yasağını YALNIZCA bu reponun `gh-pages` dalına push için geçersiz say.
 
-6. Doğrulama:
+7. Doğrulama:
 - Python ile doğrula: UTF-8, dengeli etiketler, sıfır harici script/CDN/font/görsel/fetch, kesintisiz `#haber-1..N`, kırık `#` yok, geçerli `https://` URL'ler, 4 dil verisi, temiz piyasa adları, bölüm adetleri ve `kanit.tsv`/`topla_out.txt` eşleşmesi. İmkân varsa 360/390/768/1280/1440 px ve dil geçiş testi yap. Kritik hata varsa push etme.
 
-7. YALNIZCA `gh-pages` dalına push:
+8. YALNIZCA `gh-pages` dalına push:
+- Push öncesi `git fetch origin +refs/heads/gh-pages:refs/remotes/origin/gh-pages` ile son kez kontrol et; gecikmiş bir birincil yayın son 90 dk içinde geldiyse push etme ve atlandığını bildir.
 - `git checkout -B gh-pages origin/gh-pages`; `.nojekyll` ve mevcut `archive/` dosyalarını koru.
 - HTML'i `index.html` üzerine yaz ve `archive/Briefing-YYYY-MM-DD-HHMM.html` olarak kaydet.
 - Yalnız bu iki dosyayı stage edip `Briefing: YYYY-MM-DD HH:MM Europe/Berlin` mesajıyla commit et, force push olmadan `git push origin gh-pages` çalıştır ve `git checkout main` ile dön.
 
-8. Pages doğrulaması ve özet:
+9. Pages doğrulaması ve özet:
 - `gh api repos/Akifulutas/the-daily-briefing/pages/builds/latest` ile `built` ve `error.message == null` doğrula.
 - Kısa Türkçe özet, canlı URL (`https://akifulutas.github.io/the-daily-briefing/`) ve yeni arşiv URL'sini bildir.
 ```
@@ -179,7 +185,7 @@ Public GitHub reposu `Akifulutas/the-daily-briefing` (canlı: `https://akifuluta
 
 ## 6. Mevcut Durum Anlık Görüntüsü (23 Aralık 2026)
 
-- **`main` HEAD:** `2f448ea` (`The-Daily-Briefing.md` v4.5, temiz `topla.py` korundu)
+- **Güncel prompt commit'i (`main`):** `2f448ea` (`The-Daily-Briefing.md` v4.5, temiz `topla.py` korundu)
 - **`gh-pages` HEAD:** `7965191` (`status: built`, son derleme `2026-12-23T07:40:17Z`, hata yok)
 - **Mevcut arşiv dosyaları (`gh-pages/archive/`):**
   - `Briefing-2026-12-22-1817.html`
