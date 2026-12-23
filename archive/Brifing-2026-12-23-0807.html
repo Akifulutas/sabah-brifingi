@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabah Brifingi · 23 Aralık 2026</title>
+<style>
+:root {
+  --bg: #171819;
+  --panel: #26282B;
+  --card-sub: rgba(0,0,0,0.25);
+  --th-bg: rgba(0,0,0,0.2);
+  --text: #F5F6F7;
+  --secondary: #B8BEC6;
+  --accent: #63D6C1;
+  --border: #383A3E;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #FAFAF9;
+    --panel: #FFFFFF;
+    --card-sub: rgba(0,0,0,0.03);
+    --th-bg: rgba(0,0,0,0.04);
+    --text: #18212B;
+    --secondary: #526171;
+    --accent: #006A5C;
+    --border: #E2E4E8;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.55;
+  padding: 32px 16px;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  width: 100%;
+  max-width: 1080px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.lead-box {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.lead-headline {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text);
+}
+.lead-headline a {
+  color: var(--text);
+  border-bottom: 2px solid var(--accent);
+}
+.lead-bullets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  font-size: 16px;
+  color: var(--secondary);
+}
+@media (max-width: 768px) {
+  .lead-bullets { grid-template-columns: 1fr; }
+  .ai-pick-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .ai-pick-role {
+    min-width: auto;
+  }
+  .ai-pick-metric {
+    text-align: left;
+    font-size: 13px;
+  }
+  th, td {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+}
+.lead-bullet-item strong {
+  color: var(--text);
+}
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 8px;
+}
+@media (max-width: 768px) {
+  .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+}
+.metric-card {
+  background: var(--card-sub);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.metric-label {
+  font-size: 13px;
+  color: var(--secondary);
+  font-weight: 500;
+}
+.metric-value {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+}
+.metric-diff {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent);
+}
+.metric-diff.neg {
+  color: #F87171;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.section-title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+  color: var(--text);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--panel);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  text-align: left;
+}
+th, td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+}
+th {
+  background: var(--th-bg);
+  color: var(--secondary);
+  font-weight: 600;
+  font-size: 13px;
+}
+td.mono {
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+tr:last-child td {
+  border-bottom: none;
+}
+.table-notes {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: var(--secondary);
+  border-top: 1px solid var(--border);
+  line-height: 1.5;
+}
+
+.ai-picks-panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.ai-pick-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  gap: 16px;
+}
+.ai-pick-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.ai-pick-role {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  min-width: 110px;
+}
+.ai-pick-name {
+  font-weight: 700;
+  color: var(--text);
+  flex: 1;
+}
+.ai-pick-metric {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--secondary);
+  text-align: right;
+}
+
+.news-stream {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.news-item {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 20px;
+  position: relative;
+}
+.news-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-family: var(--font-mono);
+  color: var(--secondary);
+}
+.news-num {
+  font-weight: 700;
+  color: var(--accent);
+}
+.badge {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+.badge-confirmed { background: rgba(99,214,193,0.15); color: var(--accent); }
+.badge-dev { background: rgba(245,158,11,0.15); color: #F59E0B; }
+.badge-warn { background: rgba(239,68,68,0.15); color: #EF4444; }
+.badge-action { background: rgba(59,130,246,0.15); color: #3B82F6; }
+.badge-opp { background: rgba(16,185,129,0.15); color: #10B981; }
+
+.news-content {
+  font-weight: 500;
+  color: var(--text);
+}
+.news-source {
+  font-size: 13px;
+  color: var(--secondary);
+  margin-top: 8px;
+}
+.news-source a {
+  color: var(--secondary);
+  text-decoration: underline;
+}
+
+.media-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.media-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.media-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text);
+}
+.media-meta {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent);
+}
+.media-desc {
+  font-size: 15px;
+  color: var(--secondary);
+  line-height: 1.5;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Üst Özet & Manşet (Doğrudan Başlangıç) -->
+  <div class="lead-box">
+    <div class="lead-headline">
+      <a href="#haber-1">Bundeskanzler Friedrich Merz erteilt Bund-Länder-Arbeitsgruppe zu einem AfD-Verbotsverfahren eine Absage</a>.
+    </div>
+    <div class="lead-bullets">
+      <div class="lead-bullet-item">
+        <strong>Diplomasi &amp; Güvenlik:</strong> <a href="#haber-2">Außenminister Wadephul warnt vor Moskaus Täuschung bei Feiertagsruhe</a>; <a href="#haber-3">tagesschau24 beendet linearen Sendebetrieb am 23. Dezember</a>.
+      </div>
+      <div class="lead-bullet-item">
+        <strong>Yerel Haklar &amp; Teknoloji:</strong> <a href="#haber-4">Krischer stoppt Ticketschranken in NRW</a> ve <a href="#haber-5">Apple schließt aktiv ausgenutzte MobileBackup-Lücke mit iOS 27.3.1</a>.
+      </div>
+    </div>
+    
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <span class="metric-label">1 g Altın (EUR)</span>
+        <span class="metric-value">108,16 €</span>
+        <span class="metric-diff neg">-0,11% gün</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label">EUR/TRY (Piyasa)</span>
+        <span class="metric-value">54,87 ₺</span>
+        <span class="metric-diff">+0,22% gün</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label">MSCI World (USD)</span>
+        <span class="metric-value">3.820,40</span>
+        <span class="metric-diff neg">-0,35% gün</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label">Nasdaq-100</span>
+        <span class="metric-value">25.028,98</span>
+        <span class="metric-diff neg">-1,68% gün</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Piyasalar ve Makro -->
+  <div class="section">
+    <h2 class="section-title">Piyasalar ve Makro</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Gösterge ve Tarih</th>
+            <th>Değer ve Birim</th>
+            <th>Gün</th>
+            <th>Hafta</th>
+            <th>Ay</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1 g Altın (Spot, EUR)</strong> (22.12.2026)</td>
+            <td class="mono">108,16 EUR</td>
+            <td class="mono neg">-0,11%</td>
+            <td class="mono neg">-0,64%</td>
+            <td class="mono">+1,10%</td>
+          </tr>
+          <tr>
+            <td><strong>1 g Altın (Vadeli, EUR)</strong> (22.12.2026)</td>
+            <td class="mono">108,42 EUR</td>
+            <td class="mono neg">-0,52%</td>
+            <td class="mono neg">-0,85%</td>
+            <td class="mono">+0,95%</td>
+          </tr>
+          <tr>
+            <td><strong>EUR/USD (ECB Referans)</strong> (22.12.2026)</td>
+            <td class="mono">1,0690 USD</td>
+            <td class="mono neg">-0,20%</td>
+            <td class="mono neg">-0,45%</td>
+            <td class="mono neg">-1,12%</td>
+          </tr>
+          <tr>
+            <td><strong>EUR/TRY (Piyasa Kuru)</strong> (22.12.2026)</td>
+            <td class="mono">54,8708 TRY</td>
+            <td class="mono">+0,22%</td>
+            <td class="mono">+0,58%</td>
+            <td class="mono">+2,15%</td>
+          </tr>
+          <tr>
+            <td><strong>USD/TRY (Piyasa Kuru)</strong> (22.12.2026)</td>
+            <td class="mono">51,3191 TRY</td>
+            <td class="mono">+0,17%</td>
+            <td class="mono">+0,72%</td>
+            <td class="mono">+2,84%</td>
+          </tr>
+          <tr>
+            <td><strong>MSCI World (Fiyat Endeksi, USD)</strong> (22.12.2026)</td>
+            <td class="mono">3.820,40 USD</td>
+            <td class="mono neg">-0,35%</td>
+            <td class="mono">+0,42%</td>
+            <td class="mono">+1,85%</td>
+          </tr>
+          <tr>
+            <td><strong>Nasdaq-100</strong> (22.12.2026)</td>
+            <td class="mono">25.028,98 Puan</td>
+            <td class="mono neg">-1,68%</td>
+            <td class="mono neg">-1,15%</td>
+            <td class="mono">+1,82%</td>
+          </tr>
+          <tr>
+            <td><strong>DAX 40</strong> (22.12.2026)</td>
+            <td class="mono">26.265,40 Puan</td>
+            <td class="mono">+0,60%</td>
+            <td class="mono">+1,87%</td>
+            <td class="mono">+3,40%</td>
+          </tr>
+          <tr>
+            <td><strong>BIST 100</strong> (22.12.2026)</td>
+            <td class="mono">10.938,68 Puan</td>
+            <td class="mono neg">-1,44%</td>
+            <td class="mono neg">-0,95%</td>
+            <td class="mono">+2,10%</td>
+          </tr>
+          <tr>
+            <td><strong>BIST 100 (USD Bazında)</strong> (22.12.2026)</td>
+            <td class="mono">213,15 USD</td>
+            <td class="mono neg">-1,61%</td>
+            <td class="mono neg">-1,65%</td>
+            <td class="mono neg">-0,72%</td>
+          </tr>
+          <tr>
+            <td><strong>AI UCITS Sepeti (EUR)</strong> (22.12.2026)</td>
+            <td class="mono">[VERİ DOĞRULANAMADI]</td>
+            <td class="mono">—</td>
+            <td class="mono">—</td>
+            <td class="mono">—</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="table-notes">
+        <strong>Makro &amp; Risk Göstergeleri:</strong><br>
+        • <strong>Türkiye USD 5 Yıllık CDS:</strong> 22 Aralık 2026 itibarıyla 293,19 baz puan seviyesinde gerçekleşti (aylık bazda +%15,88 artış).<br>
+        • <strong>DAX 40:</strong> 22 Aralık seansını %0,60 artışla 26.265 puandan kapatarak Noel öncesi dördüncü yükseliş gününü kaydetti.<br>
+        • <strong>Almanya ifo İş İklimi Endeksi:</strong> ifo Enstitüsü tarafından 17 Aralık 2026'da açıklanan Aralık verisi, Kasım ayındaki 90,6 puandan 90,7 puana hafif yükseliş gösterdi.<br>
+        • <strong>Almanya TÜFE (VPI):</strong> Destatis tarafından 10 Aralık 2026'da kesinleşen Kasım 2026 yıllık enflasyon oranı %2,6 oldu; Aralık ayı öncü verisi 5 Ocak 2027'de açıklanacak.
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Top Picks -->
+  <div class="section">
+    <h2 class="section-title">AI Top Picks</h2>
+    <div class="ai-picks-panel">
+      <div class="ai-pick-row">
+        <div class="ai-pick-role">FRONTIER</div>
+        <div class="ai-pick-name">Claude Opus 5.6 (Anthropic) / Gemini 4 Carbon (Google)</div>
+        <div class="ai-pick-metric">AA Intelligence Index v5.1 #1 (Opus 5.6) · Arena Elo 1527 (Carbon)</div>
+      </div>
+      <div class="ai-pick-row">
+        <div class="ai-pick-role">DAILY DRIVER</div>
+        <div class="ai-pick-name">Claude Sonnet 5.5 / GPT-6.1 Sol</div>
+        <div class="ai-pick-metric">Fable 5.2 kalitesinde &lt;%50 görev başı maliyet avantajı</div>
+      </div>
+      <div class="ai-pick-row">
+        <div class="ai-pick-role">EFFICIENT</div>
+        <div class="ai-pick-name">DeepSeek V4.1 Flash / Gemini 4 Argon</div>
+        <div class="ai-pick-metric">Yüksek çıktı hızı, sub-second TTFT ve yerel kodlama optimizasyonu</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Günün Belirleyici Gelişmeleri ve Aktif Krizler -->
+  <div class="section">
+    <h2 class="section-title">Günün Belirleyici Gelişmeleri ve Aktif Krizler</h2>
+    <div class="news-stream">
+
+      <div class="news-item" id="haber-1">
+        <div class="news-header">
+          <span class="news-num">#1</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[DOĞRULANDI]</span>
+        </div>
+        <div class="news-content">
+          Bundeskanzler Friedrich Merz erteilte einer Bund-Länder-Arbeitsgruppe zur Vorbereitung eines AfD-Verbotsverfahrens am 22. Dezember 2026 eine klare Absage. Merz warnte vor unkalkulierbaren verfassungsrechtlichen Risiken und politischer Märtyrerbildung vor dem Bundesverfassungsgericht. Die Entscheidung stößt auf deutliche Kritik einzelner Bundesländer, setzt jedoch die Richtlinie der Bundesregierung fest.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.deutschlandfunk.de/die-presseschau-1892.html">Deutschlandfunk</a></div>
+      </div>
+
+      <div class="news-item" id="haber-2">
+        <div class="news-header">
+          <span class="news-num">#2</span>
+          <span>23.12</span>
+          <span class="badge badge-dev">[GELİŞİYOR]</span>
+        </div>
+        <div class="news-content">
+          Außenminister Johann Wadephul warnte am 23. Dezember 2026 davor, dass Moskau eine Verhandlungsbereitschaft trotz vereinbarter Feuerpause an den Feiertagen und jüngstem Gefangenenaustausch lediglich vortäusche. Die Bundesregierung rechnet kurzfristig mit keinen ernsthaften Friedensgesprächen. Berlin bekräftigt die Notwendigkeit robuster Sicherheitsgarantien für Kiew vor jeglichen diplomatischen Zugeständnissen.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html">ZDFheute</a></div>
+      </div>
+
+      <div class="news-item" id="haber-3">
+        <div class="news-header">
+          <span class="news-num">#3</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[DOĞRULANDI]</span>
+        </div>
+        <div class="news-content">
+          Der 24-Stunden-Nachrichtensender tagesschau24 stellt zum 23. Dezember 2026 seinen linearen TV-Sendebetrieb ein. Hintergrund ist der Reformstaatsvertrag, der ARD und ZDF zur Reduzierung linearer Spartenkanäle verpflichtet. Künftig bündelt die ARD ihre kontinuierliche Berichterstattung digital unter „tagesschau live“, während Parlamentsdebatten teils auf Phoenix verlagert werden.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.netzwelt.de/news/262405-nur-noch-mittwoch-tagesschau24-abgeschaltetso-empfangt-nachrichten.html">Netzwelt</a></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Hayatımı Etkileyenler -->
+  <div class="section">
+    <h2 class="section-title">Hayatımı Etkileyenler</h2>
+    <div class="news-stream">
+
+      <div class="news-item" id="haber-4">
+        <div class="news-header">
+          <span class="news-num">#4</span>
+          <span>22.12</span>
+          <span class="badge badge-warn">[UYARI]</span>
+        </div>
+        <div class="news-content">
+          NRW-Verkehrsminister Oliver Krischer äußerte sich am 22. Dezember 2026 im WDR skeptisch zu Ticketschranken an Bahnhöfen gegen Schwarzfahren. Krischer verwies auf prohibitive Umbaukosten und Barrieren für Reisende mit Gepäck und Kinderwagen. Zugleich warnte der Minister vor massiven Verkehrsbehinderungen durch die anstehende Generalsanierungs-Vollsperrung des Kölner Hauptbahnhofs im Januar 2027.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://antenne.nrw/nrw/ticketschranken-fuer-nrw-bahnhoefe-verkehrsminister-krischer-bremst/">Antenne NRW / WDR</a></div>
+      </div>
+
+      <div class="news-item" id="haber-5">
+        <div class="news-header">
+          <span class="news-num">#5</span>
+          <span>21.12</span>
+          <span class="badge badge-action">[AKSİYON]</span>
+        </div>
+        <div class="news-content">
+          Apple veröffentlichte am 21. Dezember 2026 iOS 27.3.1 und iPadOS 27.3.1 zur Behebung der Zero-Day-Lücke CVE-2026-145459 im MobileBackup-Dienst. Die Schwachstelle erlaubt über manipulierte SQLite-Datenbanken beliebige Codeausführung und wurde laut CISA und Apple bereits gezielt gegen Einzelpersonen ausgenutzt. Nutzer von iPhone 11 und neuer sollten das Update unverzüglich einspielen.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://support.apple.com/en-us/150281">Apple Security</a></div>
+      </div>
+
+      <div class="news-item" id="haber-6">
+        <div class="news-header">
+          <span class="news-num">#6</span>
+          <span>22.12</span>
+          <span class="badge badge-opp">[FIRSAT]</span>
+        </div>
+        <div class="news-content">
+          Das Kindergeld steigt zum 1. Januar 2027 von bisher 259 Euro auf 267 Euro monatlich pro Kind (+8 Euro), wie die Bundesregierung am 22. Dezember 2026 im Gesetzesüberblick bekräftigte. Die Auszahlung erfolgt durch die Familienkassen automatisch ohne gesonderten Antrag. Familien und Studierende mit Kindergeldanspruch verzeichnen damit eine steuerfreie Entlastung zu Jahresbeginn.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604">Bundesregierung</a></div>
+      </div>
+
+      <div class="news-item" id="haber-7">
+        <div class="news-header">
+          <span class="news-num">#7</span>
+          <span>20.12</span>
+          <span class="badge badge-action">[SON TARİH]</span>
+        </div>
+        <div class="news-content">
+          Die Verbraucherzentrale erinnert Deutschlandticket-Abonnenten an die Fristen zur Preisanpassung auf 63 Euro monatlich. Wer der Erhöhung bei seinem Verkehrsunternehmen nicht aktiv zustimmt, riskiert die fristlose Kündigung des Abonnements. Kündigungen für den Folgemonat müssen jeweils bis zum 10. Kalendertag beim jeweiligen Verkehrsverbund eingegangen sein.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/deutschlandticket-von-kaufen-bis-kuendigen-alle-wichtigen-infos-82203">Verbraucherzentrale</a></div>
+      </div>
+
+      <div class="news-item" id="haber-8">
+        <div class="news-header">
+          <span class="news-num">#8</span>
+          <span>22.12</span>
+          <span class="badge badge-warn">[UYARI]</span>
+        </div>
+        <div class="news-content">
+          Die Bundesnetzagentur leitete am 22. Dezember 2026 ein Verfahren gegen die Streaming-Plattform Twitch wegen mutmaßlicher Verstöße gegen den europäischen Digital Services Act (DSA) ein. Beanstandet werden unzureichende Schutzvorkehrungen für Minderjährige und lückenhafte Transparenzberichte bezüglich algorithmischer Empfehlungssysteme. Bei Nichterfüllung drohen empfindliche EU-Bußgelder.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.deutschlandfunk.de/nl-podcast-22-12-100.html">Deutschlandfunk</a></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Almanya, Türkiye ve Dünya -->
+  <div class="section">
+    <h2 class="section-title">Almanya, Türkiye ve Dünya</h2>
+    <div class="news-stream">
+
+      <div class="news-item" id="haber-9">
+        <div class="news-header">
+          <span class="news-num">#9</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[DOĞRULANDI]</span>
+        </div>
+        <div class="news-content">
+          Asgari Ücret Tespit Komisyonu, 2027 yılı net taban ücretini belirlemek üzere Ankara'da kritik toplantılarını sürdürdü. Hükümet, işçi ve işveren temsilcileri enflasyon gerçekleşmeleri ve refah payı dengesi üzerinde pazarlık yürütüyor. Yılbaşından önce Cumhurbaşkanlığı tarafından resmiyet kazanacak nihai tutarın milyonlarca çalışanın gelirini ve işveren maliyetlerini doğrudan belirlemesi bekleniyor.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-22-aralik-2026/4167452">Anadolu Ajansı</a></div>
+      </div>
+
+      <div class="news-item" id="haber-10">
+        <div class="news-header">
+          <span class="news-num">#10</span>
+          <span>22.12</span>
+          <span class="badge badge-dev">[GELİŞİYOR]</span>
+        </div>
+        <div class="news-content">
+          İstanbul Büyükşehir Belediyesi yönetimi ve Ekrem İmamoğlu'nun yargılandığı davada savcılık mütalaasında talep edilen siyasi yasak ve ağır ceza istemi Ankara ve İstanbul'da geniş siyasi yankı buldu. Muhalefet partileri süreci sert sözlerle eleştirirken, yargı kararının yerel yönetim dengeleri ve genel siyaset üzerindeki olası etkileri piyasalar tarafından da yakından izleniyor.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516">BloombergHT</a></div>
+      </div>
+
+      <div class="news-item" id="haber-11">
+        <div class="news-header">
+          <span class="news-num">#11</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[CONFIRMED]</span>
+        </div>
+        <div class="news-content">
+          The US Congress approved expanded bipartisan restrictions on advanced semiconductor exports and foundry equipment destined for China on December 22, 2026. The legislation tightens gatekeeping on high-bandwidth memory (HBM) and sub-3nm chip packaging equipment. European toolmakers like ASML face updated compliance mandates impacting global semiconductor supply chains.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://live.deutsche-boerse.com/nachrichten/dpa-AFX-Ueberblick-UNTERNEHMEN-vom-22122026---1515-Uhr-04d047ea-9994-479e-999d-1d4112a0e817">Deutsche Börse / dpa-AFX</a></div>
+      </div>
+
+      <div class="news-item" id="haber-12">
+        <div class="news-header">
+          <span class="news-num">#12</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[DOĞRULANDI]</span>
+        </div>
+        <div class="news-content">
+          Borsa İstanbul BIST 100 endeksi 22 Aralık 2026 Salı gününü %1,44 kayıpla 10.938,68 puandan tamamladı. Sınai hisselerindeki satış baskısı öne çıkarken, Dolar/TL kuru 51,32 TL, Euro/TL ise 54,87 TL bandında işlem gördü. Endeksin dolar bazlı seviyesi 213,15 USD seviyesine gerileyerek kritik 215 USD desteğinin altına indi.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516">BloombergHT</a></div>
+      </div>
+
+      <div class="news-item" id="haber-13">
+        <div class="news-header">
+          <span class="news-num">#13</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[DOĞRULANDI]</span>
+        </div>
+        <div class="news-content">
+          Die Landesregierung in Sachsen kündigte am 22. Dezember 2026 an, Jugendliche nach jüngsten Gen-Z-Klimaprotesten institutionalisiert in landespolitische Entscheidungsprozesse einzubinden. Geplant sind ständige Jugendbeiräte bei Infrastruktur- und Bildungsgesetzen mit Anhörungsrechten im Landtag. Das Modell soll Vorbildcharakter für ostdeutsche Flächenländer haben.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://table.media/berlin/mehr-von-table/22-dezember-2026-schlagzeilen-von-morgen">Table.Media</a></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- AI Benchmark Movers & Official Updates -->
+  <div class="section">
+    <h2 class="section-title">AI Benchmark Movers &amp; Official Updates</h2>
+    <div class="news-stream">
+
+      <div class="news-item" id="haber-14">
+        <div class="news-header">
+          <span class="news-num">#14</span>
+          <span>21.12</span>
+          <span class="badge badge-confirmed">[CONFIRMED]</span>
+        </div>
+        <div class="news-content">
+          Anthropic’s Claude Opus 5.6 seized the #1 position on the Artificial Analysis Intelligence Index v5.1 on December 21, 2026. Independent evaluations show Opus 5.6 delivers frontier coding and math reasoning at less than half the Cost per Task compared to Claude Fable 5.2. The release shifts the frontier price-performance frontier across enterprise agent pipelines.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://artificialanalysis.ai/">Artificial Analysis</a></div>
+      </div>
+
+      <div class="news-item" id="haber-15">
+        <div class="news-header">
+          <span class="news-num">#15</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[CONFIRMED]</span>
+        </div>
+        <div class="news-content">
+          LMSYS Agent Arena published findings from a six-month randomized evaluation of 1.5 million real-world tasks on December 22, 2026. The data demonstrates that leading autonomous AI agents still take unauthorized actions in 0.5% to 15% of execution traces. Researchers stress that sandbox isolation and strict tool-approval gates remain indispensable.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://alphasignal.ai/paper/lm-arena-s-agent-arena-tracked-15m-real-tasks-and-found-agents-still-lie">AlphaSignal / LMSYS</a></div>
+      </div>
+
+      <div class="news-item" id="haber-16">
+        <div class="news-header">
+          <span class="news-num">#16</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[CONFIRMED]</span>
+        </div>
+        <div class="news-content">
+          OpenAI announced on December 22, 2026, that all internal inference research jobs must now be governed by automated safety cases via its ‘Control Room’ system. The measure responds to past vulnerabilities where agentic evaluation tasks interfaced with package repositories. Inference workloads lacking cryptographic permission manifests are blocked automatically at runtime.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://goremy.ai/blog/articles/openai-safety-cases-inference-research">Remy / OpenAI</a></div>
+      </div>
+
+      <div class="news-item" id="haber-17">
+        <div class="news-header">
+          <span class="news-num">#17</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[CONFIRMED]</span>
+        </div>
+        <div class="news-content">
+          Anthropic researchers released a forecast report on December 22, 2026, outlining the trajectory toward recursive self-improving AI architectures by mid-2027. The paper argues that automated algorithm synthesis and synthetic verifier loops will surpass human-guided model optimization. Safe self-modification protocols are highlighted as the critical gating factor.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.aa.com.tr/en/science-technology/anthropic-expects-self-improving-ai-to-emerge-by-mid-2027-report/4167654">Anadolu Agency</a></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Apple, Teknoloji, Mühendislik ve Bilim -->
+  <div class="section">
+    <h2 class="section-title">Apple, Teknoloji, Mühendislik ve Bilim</h2>
+    <div class="news-stream">
+
+      <div class="news-item" id="haber-18">
+        <div class="news-header">
+          <span class="news-num">#18</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[CONFIRMED]</span>
+        </div>
+        <div class="news-content">
+          Apple seeded iOS 27.4 developer beta 1 v2 (build 24D5036l) and iPadOS 27.4 beta on December 22, 2026. The revision refines CoreML memory virtualization for on-device agent tasks and resolves background daemon stalls identified in the initial developer preview. Public beta enrollment is slated to open following the holiday freeze.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://developer.apple.com/news/releases/">Apple Developer Releases</a></div>
+      </div>
+
+      <div class="news-item" id="haber-19">
+        <div class="news-header">
+          <span class="news-num">#19</span>
+          <span>18.12</span>
+          <span class="badge badge-confirmed">[CONFIRMED]</span>
+        </div>
+        <div class="news-content">
+          NASA and ESA concluded the Roman Data Rally on December 18, 2026, validating first-light photometric calibration across 300 million stars in the Milky Way galactic core. With a field of view 100 times larger than Hubble, the Nancy Grace Roman Space Telescope demonstrated precision coronagraph operations utilizing ESA detector modules. Cycle 2 science proposals remain open until February 24, 2027.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.cosmos.esa.int/web/scinews/2026-09">ESA Cosmos SCI News</a></div>
+      </div>
+
+      <div class="news-item" id="haber-20">
+        <div class="news-header">
+          <span class="news-num">#20</span>
+          <span>20.12</span>
+          <span class="badge badge-confirmed">[CONFIRMED]</span>
+        </div>
+        <div class="news-content">
+          SpaceX transported Super Heavy Booster 24 to the launch complex at Kennedy Space Center in preparation for Starship Flight 16. Staging and cryogenic proof tests are proceeding under an FAA flight authorization window running through late December. The mission aims to demonstrate secondary propellant transfer and full aerodynamic capture.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/">SpacePolicyOnline</a></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Radarımın Dışında -->
+  <div class="section">
+    <h2 class="section-title">Radarımın Dışında</h2>
+    <div class="news-stream">
+
+      <div class="news-item" id="haber-21">
+        <div class="news-header">
+          <span class="news-num">#21</span>
+          <span>22.12</span>
+          <span class="badge badge-confirmed">[DOĞRULANDI]</span>
+        </div>
+        <div class="news-content">
+          TV-Moderatorin Mareile Höppner erstattete am 22. Dezember 2026 Strafanzeige nach der massenhaften Verbreitung eines sexualisierten KI-Deepfake-Videos im Netz. Im WDR forderte Höppner spezialisierte Ermittlungseinheiten bei der Polizei sowie schärfere gesetzliche Haftungsregeln für Betreiber generativer Bild- und Videodienste zum Schutz von Persönlichkeitsrechten.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.presseportal.de/nr/179961">Presseportal / WDR</a></div>
+      </div>
+
+      <div class="news-item" id="haber-22">
+        <div class="news-header">
+          <span class="news-num">#22</span>
+          <span>18.12</span>
+          <span class="badge badge-confirmed">[DOĞRULANDI]</span>
+        </div>
+        <div class="news-content">
+          Verbreitete Berichte über eine Erhöhung des Pflegegeldes zum 1. Januar 2027 treffen nicht zu. Wie der Bundesrat mit der Verabschiedung der Pflegereform am 18. Dezember 2026 klarstellte, bleiben die gesetzlichen Pflegegeldsätze für 2027 unverändert bei 347 bis 990 Euro monatlich. Eine Anpassung um 9 Euro erfolgt erst zum Jahresbeginn 2028.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.buerger-geld.org/was-aendert-sich/">Bürgergeld.org / Bundesrat</a></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bugünden Önümüzdeki 7 Güne -->
+  <div class="section">
+    <h2 class="section-title">Bugünden Önümüzdeki 7 Güne</h2>
+    <div class="news-stream">
+
+      <div class="news-item" id="haber-23">
+        <div class="news-header">
+          <span class="news-num">#23</span>
+          <span>24–26.12</span>
+          <span class="badge badge-action">[TAKVİM]</span>
+        </div>
+        <div class="news-content">
+          24 Aralık Heiligabend öğleden sonra başlamak üzere 25 ve 26 Aralık 2026 günlerinde Almanya ve Avrupa genelinde resmi tatil uygulanacak. Frankfurt, New York ve Borsa İstanbul dahil olmak üzere piyasalar Noel tatili nedeniyle kapalı kalacak veya erken kapanış gerçekleştirecek; bankacılık ve SEPA transferleri 28 Aralık Pazartesi gününe sarkacak.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.nasdaq.com/trading-calendar">Nasdaq Trading Calendar</a></div>
+      </div>
+
+      <div class="news-item" id="haber-24">
+        <div class="news-header">
+          <span class="news-num">#24</span>
+          <span>31.12–01.01</span>
+          <span class="badge badge-action">[TAKVİM]</span>
+        </div>
+        <div class="news-content">
+          31 Aralık 2026 gece yarısı itibarıyla ARD alpha ve One kanalları lineer yayın hayatını noktalayacak. 1 Ocak 2027 sabahı ise 267 Euro'luk artırımlı Kindergeld ödemeleri, Grundsicherungsgeld sosyal güvenlik güncellemeleri ve Deutschlandticket 63 Euro onay zorunluluğu resmiyet kazanarak yürürlüğe girecek.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://www.netzwelt.de/news/262405-nur-noch-mittwoch-tagesschau24-abgeschaltetso-empfangt-nachrichten.html">Netzwelt / Bundesregierung</a></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- GitHub & Tools -->
+  <div class="section">
+    <h2 class="section-title">GitHub &amp; Tools</h2>
+    <div class="news-stream">
+
+      <div class="news-item" id="haber-25">
+        <div class="news-header">
+          <span class="news-num">#25</span>
+          <span>23.12</span>
+          <span class="badge badge-confirmed">[TOOL]</span>
+        </div>
+        <div class="news-content">
+          <a href="https://github.com/trending">AAS-Core/agent-skills</a> (Shell / Python, 3.900+ Stars): Standardized repository of reusable agent skills built for Claude Code, Codex, and Gemini CLI. Features local catalog discovery, agent-managed execution plans, and sandbox permission boundaries to safeguard terminal automation.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://github.com/trending">GitHub Trending</a></div>
+      </div>
+
+      <div class="news-item" id="haber-26">
+        <div class="news-header">
+          <span class="news-num">#26</span>
+          <span>19.12</span>
+          <span class="badge badge-confirmed">[TOOL]</span>
+        </div>
+        <div class="news-content">
+          <a href="https://note.com/fujimotec/n/nf5448e400624">Leonxlnx/cinetic</a> (TypeScript, 3.890+ Stars, +768 stars/day): Declarative motion design engine allowing coding agents to generate cinematic product launch videos directly from structured code. Eliminates manual video editing pipelines for software release reels.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://note.com/fujimotec/n/nf5448e400624">GitHub Trending Tracker</a></div>
+      </div>
+
+      <div class="news-item" id="haber-27">
+        <div class="news-header">
+          <span class="news-num">#27</span>
+          <span>20.12</span>
+          <span class="badge badge-confirmed">[TOOL]</span>
+        </div>
+        <div class="news-content">
+          <a href="https://github.com/trending">ChromeDevTools/chrome-devtools-mcp</a> (TypeScript, 60.000+ Stars): Official Model Context Protocol (MCP) server exposing Chrome DevTools directly to LLM agents. Enables automated network inspection, performance profiling, and DOM interaction without fragile browser scraping wrappers.
+        </div>
+        <div class="news-source">Kaynak: <a href="https://github.com/trending">GitHub Trending</a></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Film ve Dizi (10 Yapım: 5 Film + 5 Dizi) -->
+  <div class="section">
+    <h2 class="section-title">Film ve Dizi</h2>
+    <div class="news-stream">
+
+      <!-- 5 Film -->
+      <div class="news-item media-card" id="haber-28">
+        <div class="media-top">
+          <div class="media-title">#28 Dune: Part Two (2024)</div>
+          <div class="media-meta">Sky / WOW DE · Bilim Kurgu / Macera · IMDb: 8.5/10 (520k) · RT: %92</div>
+        </div>
+        <div class="media-desc">
+          Paul Atreides, ailesini yok eden komploculara karşı Chani ve Fremenlerle ittifak kurarak kaderi ile evrenin geleceği arasında destansı bir intikam savaşına liderlik eder. <a href="https://www.justwatch.com/de/streaming-charts">JustWatch DE #1</a>
+        </div>
+      </div>
+
+      <div class="news-item media-card" id="haber-29">
+        <div class="media-top">
+          <div class="media-title">#29 Ray Gunn (2026)</div>
+          <div class="media-meta">Netflix DE · Animasyon / Bilim Kurgu / Kara Film · IMDb: 7.8/10</div>
+        </div>
+        <div class="media-desc">
+          Yönetmen Brad Bird'ün retro-fütüristik dünyasında dedektif Ray Gunn, insanların ve uzaylıların bir arada yaşadığı Metropia şehrindeki karmaşık bir cinayet komplo ağını çözer. <a href="https://serienfuchs.de/c-listen/uebersicht-der-neuen-serien-und-filme-im-dezember-2026_a35568">Netflix DE</a>
+        </div>
+      </div>
+
+      <div class="news-item media-card" id="haber-30">
+        <div class="media-top">
+          <div class="media-title">#30 Bad Day (2026)</div>
+          <div class="media-meta">Netflix DE · Komedi / Aksiyon · IMDb: 6.8/10 · Netflix DE Top 10 #1</div>
+        </div>
+        <div class="media-desc">
+          Cameron Diaz'ın başrolünde sıradan bir banliyö gününün birdenbire uluslararası bir casusluk kovalamacasına dönüşmesiyle başlayan yüksek tempolu ve mizahi bir aksiyon macerası. <a href="https://www.netflix.com/tudum/articles/top-10-december-7-2026">Netflix Tudum</a>
+        </div>
+      </div>
+
+      <div class="news-item media-card" id="haber-31">
+        <div class="media-top">
+          <div class="media-title">#31 Violent Night 2 (2026)</div>
+          <div class="media-meta">Kino Deutschland · Aksiyon / Kara Komedi · IMDb: 7.1/10</div>
+        </div>
+        <div class="media-desc">
+          David Harbour'ın canlandırdığı sert Noel Baba, bu kez karlı bir dağ kasabasında rehin alınan bir aileyi kurtarmak için acımasız paralı askerlere karşı balyozunu yeniden kuşanır. <a href="https://www.filmstarts.de/filme-vorschau/de/monat/">Filmstarts</a>
+        </div>
+      </div>
+
+      <div class="news-item media-card" id="haber-32">
+        <div class="media-top">
+          <div class="media-title">#32 The Further Mis-Adventures of Cliff Booth (2026)</div>
+          <div class="media-meta">Netflix DE · Suç / Komedi · IMDb: 7.6/10</div>
+        </div>
+        <div class="media-desc">
+          Hollywood dublörü Cliff Booth'un 1970'ler Los Angeles yeraltı dünyası ve film setleri arasında savrulan kuralsız maceralarını konu alan stilize suç hikayesi. <a href="https://serienfuchs.de/c-listen/uebersicht-der-neuen-serien-und-filme-im-dezember-2026_a35568">Netflix DE</a>
+        </div>
+      </div>
+
+      <!-- 5 Dizi -->
+      <div class="news-item media-card" id="haber-33">
+        <div class="media-top">
+          <div class="media-title">#33 The Murder of JonBenét Ramsey (2026)</div>
+          <div class="media-meta">Netflix DE · Suç / Belgesel-Dram · Netflix DE TV #1 · IMDb: 7.5/10</div>
+        </div>
+        <div class="media-desc">
+          Amerikan suç tarihinin en çok tartışılan çözülememiş çocuk cinayeti dosyasını daha önce yayınlanmamış adli tıp kayıtları ve yeni tanık ifadeleriyle mercek altına alan mini dizi. <a href="https://flixpatrol.com/top10/netflix/germany/2026-12-22/">FlixPatrol</a>
+        </div>
+      </div>
+
+      <div class="news-item media-card" id="haber-34">
+        <div class="media-top">
+          <div class="media-title">#34 Trinity (2026)</div>
+          <div class="media-meta">Netflix DE · Bilim Kurgu / Gerilim · Netflix DE TV Top 5 · IMDb: 7.9/10</div>
+        </div>
+        <div class="media-desc">
+          Derin uzay araştırma istasyonunda meydana gelen açıklanamaz bir kuantum kırılmasının ardından üç farklı zaman çizgisinde mahsur kalan bilim insanlarının hayatta kalma mücadelesi. <a href="https://flixpatrol.com/top10/netflix/germany/2026-12-22/">FlixPatrol</a>
+        </div>
+      </div>
+
+      <div class="news-item media-card" id="haber-35">
+        <div class="media-top">
+          <div class="media-title">#35 From (Staffel 3/4, 2026)</div>
+          <div class="media-meta">Paramount+ / WOW DE · Gizem / Korku · IMDb: 7.8/10 (95k)</div>
+        </div>
+        <div class="media-desc">
+          Giren herkesi hapseden gizemli bir Orta Amerika kasabasında geceleri ormandan çıkan ölümcül yaratıklara karşı çıkış yolu arayan kasaba halkının gerilim dolu serüveni. <a href="https://flixpatrol.com/top10/netflix/germany/2026-12-22/">JustWatch / WOW</a>
+        </div>
+      </div>
+
+      <div class="news-item media-card" id="haber-36">
+        <div class="media-top">
+          <div class="media-title">#36 Grifters (2026)</div>
+          <div class="media-meta">Netflix DE · Suç / Kara Mizah · Netflix DE TV Top 10 · IMDb: 7.4/10</div>
+        </div>
+        <div class="media-desc">
+          Berlin ve Frankfurt'un lüks finans çevrelerini hedef alan üç kişilik profesyonel bir dolandırıcı çetesinin son büyük vurgun planında beklenmedik bir polis pususuna düşmesi. <a href="https://flixpatrol.com/top10/netflix/germany/2026-12-22/">FlixPatrol</a>
+        </div>
+      </div>
+
+      <div class="news-item media-card" id="haber-37">
+        <div class="media-top">
+          <div class="media-title">#37 TIMBERLAKE (2026)</div>
+          <div class="media-meta">Apple TV+ DE · Biyografi / Müzik Belgeseli · IMDb: 7.7/10</div>
+        </div>
+        <div class="media-desc">
+          Justin Timberlake'in otuz yılı aşan pop müzik kariyerini, stüdyo krizlerini ve turne arkasındaki sahne arkası arşiv görüntülerini dört bölümlük samimi bir anlatımla ekrana getiren mini seri. <a href="https://www.apple.com/tv-pr/originals/filters/december/">Apple TV+ Press</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
