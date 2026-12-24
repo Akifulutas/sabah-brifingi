@@ -627,7 +627,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
     w('<header class="kunye">' + M.ic("slogan", ("Dünya yansa haberin olur, korkma.", "Selbst wenn die Welt brennt, erfährst du es. Keine Sorge.", "Even if the world burns, you’ll know. Don’t worry."), "h1") + "</header>\n<main>\n")
     # manset: ilk haber + iki yonlendirme; Turkce arayuz dilinde
     b = ilk_haber(I); w(f'<section class="manset"><div class="ana"><h2><a href="#haber-{no[b["id"]]}" data-t="m0">{esc(b["tr"][0])}</a></h2>'); M.ekle("m0", [b[d][0] for d in DILLER])
-    w(M.ic("m1", [b[d][1] for d in DILLER], "p") + '</div><div class="iki">')
+    w(M.ic("m1", [b[d][1] if len(b[d]) > 1 else "" for d in DILLER], "p") + '</div><div class="iki">')
     for i, o in enumerate(I["ozet"], 1): w(f'<a href="#haber-{no[o["haber"]]}">{M.ic(f"oe{i}", o["etiket"], "b")}{M.ic(f"om{i}", o["metin"])}</a>')
     w("</div></section>\n")
     # piyasa
