@@ -529,6 +529,7 @@ def lab_satirlari(I, P):
     return [(l, sorted(G[l], key=lambda q: q[0], reverse=True)) for l in sorted(G, key=lambda l: sira.index(l) if l in sira else 99)]
 
 
+YAYIN = {"Haberturk": "Habertürk", "Sozcu": "Sözcü", "DLF": "Deutschlandfunk", "AlJazeera": "Al Jazeera"}
 def hn_satirlari(I, P):
     """Hacker News'te konusulanlar: I['hn'] = [{id, url, tr, de, en}], her biri bir iki cumlelik haber. Aciklamasi yazilmayan baslik sayfaya girmez."""
     var = {x["id"]: x for x in P.get("hn", [])}; dolu = {u for h in I["haberler"] for _, u in h["kaynak"]}
@@ -539,15 +540,17 @@ def hn_satirlari(I, P):
 ATLA = re.compile(r"yaralı|yaralan|cinayet|öldürdü|ölü bulun|kaza(sı|da)?\b|göçük|cenaze|tutuklan|gözaltı|burç|Horoskop|horoscope|altın fiyat|Goldpreis|gram altın|TOTO|Lotto|çekiliş|Unfall|Messer|tödlich verletzt|transfer|Trabzonspor|Galatasaray|Fenerbahçe|Beşiktaş|Bundesliga|Premier League|NFL|NBA|boşanma|magazin|Promi|Royals|Borsa İstanbul güne|güne (yükseliş|düşüş)|hava durumu|Wetter:|stocks (open|close)|Dax (startet|schließt)|benzine zam|kaç TL|kaç lira|ne kadar oldu|son dakika|canlı|Darts|Aktuelles zum|çöktü mü|cansız beden|göçmen operasyon|yakalandı|Leiche|aus dem? \w+ Stock|LIVE|Newsblog|Liveblog", re.I)
 MASA = {"DUNYA": 0, "EKO": 0, "DE": 1, "NRW": 1, "TR": 2, "AI": 3, "TEK": 3, "TEKNO": 3, "BILIM": 3, "MUH": 3, "HAK": 1}
 def mansetler(I, P):
-    """En az uc yayinin verdigi ama sayida islenmeyen olaylar. Sayfaya baslik olarak girmez; denetim ajana 'kisa' haber adayi olarak gosterir."""
+    """En az uc yayinin verdigi ama sayida islenmeyen olaylar. 'metin': ajanin I['manset'] cumlesi; yoksa ve baslik olayi kendisi anlatiyorsa baslik; yoksa None (sayfaya girmez)."""
     import topla as T, denetim as N
-    ok = N.kapsama(I["haberler"], " ".join(x["olay"] for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay"))); G = {}; gor = []
+    ok = N.kapsama(I["haberler"], " ".join(x["olay"] for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay"))); G = {}; gor = []; yz = {x.get("url"): x for x in I.get("manset", []) if isinstance(x, dict) and aciklamali(x)}
     for o in P.get("olaylar", []):
         if o["yayin"] < 3 or not o.get("adres") or ATLA.search(o["baslik"]) or ok(o): continue
         hep = set().union(*(T.kok(b) for b in o["basliklar"][:8]))
         if any(len(hep & x) >= 3 for x in gor): continue        # ayni olayin baska dildeki kumesi
         L = G.setdefault(MASA.get(o.get("masa"), 0), [])
-        if len(L) < 7: gor.append(hep); L.append(o)
+        x = next((yz[u] for u in [o["adres"], *o["url"]] if u in yz), None); b = cizgisiz(o["baslik"])
+        yeter = len(b.split()) >= 8 and not re.search(r"\?|…|\.\.\.|^[^ ]+: *$", b)
+        if len(L) < 7: gor.append(hep); L.append(dict(o, metin=[x[d] for d in DILLER] if x else (b,) * 3 if yeter else None, adres=x["url"] if x else o["adres"], yazildi=bool(x)))
     return [(k, G[k]) for k in sorted(G)]
 
 
@@ -645,8 +648,20 @@ def uret(I, P, saat=None, sablon=None, ara=False):
             O.append(f'<li><span data-t="hb{i}">{esc(b[0])}</span> ' + (f'<a class="kn" href="{nit(x["url"])}" target="_blank" rel="noopener noreferrer">{esc(urlsplit(x["url"]).netloc.removeprefix("www."))}</a> ' if x["url"] != x["konusma"] else "") + f'<a class="kon" href="{nit(x["konusma"])}" target="_blank" rel="noopener noreferrer" data-t="hp{i}">{esc(pu[0])}</a></li>\n')
         uzun("hn", O, ILK, satirlar)
 
+    def manset_bol(MS):
+        alt_bas("s-manset", ("Manşetlerde ayrıca", "Außerdem in den Schlagzeilen", "Also in the headlines")); O = []
+        AD = (("Dünya basını", "Internat. Presse", "World press"), ("Alman basını", "Deutsche Presse", "German press"), ("Türk basını", "Türkische Presse", "Turkish press"), ("Teknoloji basını", "Technikpresse", "Tech press"))
+        for g, R in MS:
+            sat = ""
+            for j, o in enumerate(R):
+                ad = YAYIN.get(o["ad"], o["ad"].replace("-TR", " Türkçe")); y = o["yayin"]
+                sat += f'<li>{M.ic(f"mb{g}{j}", o["metin"])} <a class="kn" href="{nit(o["adres"])}" target="_blank" rel="noopener noreferrer">{esc(ad)}</a> {M.ic(f"mn{g}{j}", (f"{y} yayında", f"in {y} Medien", f"{y} outlets"), "small")}</li>'
+            O.append(f'<div class="haber liste"><div class="takvim"><div class="gun">{M.ic(f"mg{g}", AD[g])}</div><ul class="satirlar">{sat}</ul></div></div>\n')
+        w("".join(O))
+
+    MS = [(g, [o for o in R if o["metin"]]) for g, R in mansetler(I, P)]; MS = [x for x in MS if x[1]]
     # lab duyurulari ve Hacker News ayri kategori degildir: ilgili bolumun sonunda durur
-    ek = {"ai": (lab_bol, lab_satirlari(I, P)), "teknoloji": (hn_bol, hn_satirlari(I, P))}
+    ek = {"ai": (lab_bol, lab_satirlari(I, P)), "teknoloji": (hn_bol, hn_satirlari(I, P)), "kisa": (manset_bol, MS)}
 
     def madde(h):
         n = no[h["id"]]; bo = h["bolum"]; tk = f'{n}-h'; K = h["kaynak"]

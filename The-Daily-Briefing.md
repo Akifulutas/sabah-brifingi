@@ -1,4 +1,4 @@
-# The Daily Briefing · 6.1
+# The Daily Briefing · 6.2
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
@@ -110,7 +110,9 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 
 Bu hafta ve bu ay için ölçüt: kaç yayın yazdı (`hafta_ay.txt` içindeki `[n yayin]`), kaç kişiyi etkiledi, etkisi bugün sürüyor mu? Almanya, Türkiye, dünya, ekonomi ve AI'dan en az birer madde olsun.
 
-İki kısa liste bölümlerin sonunda durur ve sen yazarsın: `ai` altında **Lab'lerden son duyurular** (`lab` alanı), `teknoloji` altında **Hacker News'te konuşulanlar** (`hn` alanı). Ayrı haber yapmadığın duyuru ve konular buraya girer. Her satır, sayfası açılıp okunmuş bir iki cümlelik haberdir; açıklaması yazılmayan başlık sayfada hiç görünmez. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) son iki gündeki bütün duyurularını, diğer lab'lerin önemli olanlarını yaz; HN'den 6–10 konu yeter. Duyuru sayfalarını tek tek değil toplu aç: `python3 araclar/brifing.py sayfa ADRES1 ADRES2 …`. `denetle` ayrıca en az üç yayında olup yazmadığın olayları listeler; vakit varsa araştırıp `kisa` haber yap.
+İki kısa liste bölümlerin sonunda durur ve sen yazarsın: `ai` altında **Lab'lerden son duyurular** (`lab` alanı), `teknoloji` altında **Hacker News'te konuşulanlar** (`hn` alanı). Ayrı haber yapmadığın duyuru ve konular buraya girer. Her satır, sayfası açılıp okunmuş bir iki cümlelik haberdir; açıklaması yazılmayan başlık sayfada hiç görünmez. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) son iki gündeki bütün duyurularını, diğer lab'lerin önemli olanlarını yaz; HN'den 6–10 konu yeter. Duyuru sayfalarını tek tek değil toplu aç: `python3 araclar/brifing.py sayfa ADRES1 ADRES2 …`.
+
+`kisa` altında **Manşetlerde ayrıca** durur: en az üç yayında çıkan ama işlemediğin olaylar kendiliğinden eklenir. `denetle` bu başlıkları adresiyle listeler. Başlık olayı kendi başına doğru anlatıyorsa olduğu gibi kalır. Anlatmıyor, yanıltıyor, soru soruyor veya merak uyandırıyorsa sayfayı aç ve olayı `manset` alanına tek cümleyle yaz; sayfada başlığın yerine o cümle görünür. Çok kısa ve soru biçimli başlıklar cümlesi yazılmadan sayfaya girmez.
 
 Hafta ve ay maddeleri günün haberini tekrar etmez. Bir olay yalnız bir yerde anlatılır.
 
@@ -120,7 +122,7 @@ Hafta ve ay maddeleri günün haberini tekrar etmez. Bir olay yalnız bir yerde 
 
 | Boy | Nerede | Uzunluk |
 | --- | --- | --- |
-| Küçük | `kisa`, `lab`, `hn`, `takvim`, `github` | Bir iki cümle, 12–40 sözcük. 10 sözcükten kısasını denetim durdurur. |
+| Küçük | `kisa`, `lab`, `hn`, `manset`, `takvim`, `github` | Bir iki cümle, 12–40 sözcük. 10 sözcükten kısasını denetim durdurur. |
 | Normal | Diğer bütün bölümler | Tek paragraf, 3–4 cümle, 30–60 sözcük: ne oldu, önceki durum, şimdi ne geçerli, sırada ne var veya okuru nasıl etkiler |
 
 - Günün en önemli haberleri de tek paragraf kalır, en çok 5 cümle ve 75 sözcük; yeri geçmişe, bugünkü duruma ve sıradaki tarihe ayır. Uzun paragraf veya birden çok paragraf yazma. Gelecek için yalnız açıklanmış takvimi ve kaynağın kendi öngörüsünü kullan, tahmin yürütme.
@@ -185,6 +187,7 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
   ],
   "lab": [{"url": "ai_lablar.txt'deki adres", "tr": "Bir iki cümle.", "de": "…", "en": "…"}],
   "hn": [{"id": "hn.txt'deki id", "url": "açtığın sayfa", "tr": "Bir iki cümle.", "de": "…", "en": "…"}],
+  "manset": [{"url": "denetle listesindeki adres", "tr": "Tek cümle.", "de": "…", "en": "…"}],
   "dosya": [{"id": "secim-2027", "ad": ["Seçim 2027", "Wahl 2027", "Election 2027"], "sonra": "kriz"}],
   "disarida": [{"olay": "olaylar.txt'deki başlık", "neden": "tek cümle"}]
 }

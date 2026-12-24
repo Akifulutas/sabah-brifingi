@@ -12,6 +12,7 @@ Bu dosya insan içindir. Günlük çalıştırma onu okumaz; görünüşün tek 
 | Piyasa tablosunun satırları | `araclar/uret.py`, `PIYASA` |
 | Yeni grafik türü | `araclar/uret.py` içinde `g_ad` işlevi, `GORSEL` listesi ve şablonda stili; `araclar/denetim.py` içinde değer sınırı; `sablon/ornekler.json` içinde örneği |
 | Lab duyuruları ve Hacker News listesi | `araclar/uret.py`, `lab_satirlari`, `hn_satirlari` |
+| Manşetlerde ayrıca | `araclar/uret.py`, `mansetler` |
 
 20 görsel türünün tamamı [galeri.html](galeri.html) sayfasında örnek veriyle durur; dosyayı indirip aç veya `python3 araclar/brifing.py galeri` ile yeniden üret.
 

@@ -40,7 +40,7 @@ def kanitlar(ad="kanit.tsv"):
 def ek_haber(I):
     """lab ve hn satirlari da haberdir: kaynagi acilir, sayilari sayfada aranir"""
     return [dict(id=f"{a}:{str(x.get('id') or x['url'].rstrip('/').rsplit('/', 1)[-1])[:40]}", bolum="radar", kaynak=[["", x["url"]]], hesap=x.get("hesap", []), **{d: [x[d]] for d in S.DILLER})
-            for a in ("lab", "hn") for x in I.get(a, []) if isinstance(x, dict) and x.get("url") and S.aciklamali(x)]
+            for a in ("lab", "hn", "manset") for x in I.get(a, []) if isinstance(x, dict) and x.get("url") and S.aciklamali(x)]
 
 
 def imza(I, K): return hashlib.sha1(json.dumps([[h["id"], h["tr"], h["kaynak"], S.gorseller(h)] for h in I["haberler"] + ek_haber(I)] + sorted((k, v) for k, v in K.items()), ensure_ascii=False).encode()).hexdigest()[:16]
@@ -131,7 +131,7 @@ def denetle(I, P, K, D=None, olaylar=None):
         if not re.fullmatch(r"[a-z0-9-]{3,24}", str(x.get("id"))) or x["id"] in S.BOLUM or not uc(x.get("ad")) or max(map(len, S.uc(x["ad"]))) > 32 or x.get("sonra", "kriz") not in S.BOLUM: e(f"HATA dosya bolumu gecersiz: {x.get('id')} (kisa kimlik, uc dilde en cok 32 harflik ad, 'sonra' var olan bolum)")
         elif sum(h["bolum"] == x["id"] for h in L) < 3: e(f"UYARI dosya bolumu '{x['id']}' icin en az 3 haber gerekir; yoksa bolumu acma")
     if len(I.get("dosya", [])) > 2: e("HATA en cok iki dosya bolumu")
-    dt = " | ".join(str(v) for x in [*I["ozet"], *I.get("ai", []), *I.get("lab", []), *I.get("hn", []), *I.get("dosya", [])] for v in sum((list(S.uc(y)) for y in x.values() if isinstance(y, (str, list, tuple))), []))
+    dt = " | ".join(str(v) for x in [*I["ozet"], *I.get("ai", []), *I.get("lab", []), *I.get("hn", []), *I.get("manset", []), *I.get("dosya", [])] for v in sum((list(S.uc(y)) for y in x.values() if isinstance(y, (str, list, tuple))), []))
     if CIZGI.search(dt.replace(" | ", "\n")): e(f"HATA ozet, ai, lab veya hn metninde cumle cizgisi: {CIZGI.search(dt)[0].strip()}")
     if len(I["ozet"]) != 2: e("HATA ozet tam iki satir olmali")
     adres = defaultdict(set); alan = defaultdict(set); K = defaultdict(list, K)
@@ -223,7 +223,7 @@ def denetle(I, P, K, D=None, olaylar=None):
         for k, ad, *_ in S.PIYASA:
             if k not in P["satir"]: e(f"UYARI piyasa satiri bos: {ad[0]}")
     # lab ve hn satirlari: baslik degil, bir iki cumlelik haber
-    for a in ("lab", "hn"):
+    for a in ("lab", "hn", "manset"):
         for x in I.get(a, []):
             ad = f"{a} satiri {str(x.get('url') or x.get('id'))[-50:]}"
             if not x.get("url") or a == "hn" and not x.get("id"): e(f"HATA {ad}: 'url'{' ve id' if a == 'hn' else ''} gerekli"); continue
@@ -260,7 +260,9 @@ def denetle(I, P, K, D=None, olaylar=None):
             if not ok: e(f"{'HATA' if o['yayin'] >= 6 else 'UYARI'} KAPSAMA [{o['yayin']} yayin] sayida yok: {o['baslik'][:110]}")
     if P and P.get("olaylar"):
         ek = [o for _, R in S.mansetler(I, P) for o in R]
-        if ek: e(f"BILGI en az uc yayinda olup yazilmayan {len(ek)} olay; vakit varsa arastirip 'kisa' haber yap: " + "; ".join(f"{o['baslik'][:70]} [{o['yayin']}]" for o in ek[:12]))
+        ac_, var_ = [o for o in ek if not o["metin"]], [o for o in ek if o["metin"] and not o["yazildi"]]; yz = lambda L_: "".join(f"\n    {o['baslik'][:90]} [{o['yayin']} yayin] {o['adres']}" for o in L_[:14])
+        if ac_: e(f"UYARI Manşetlerde ayrica: {len(ac_)} baslik olayi anlatmiyor, sayfaya girmeyecek; arastirip 'manset' alanina tek cumle yaz:" + yz(ac_))
+        if var_: e(f"BILGI Manşetlerde ayrica: {len(var_)} baslik oldugu gibi gorunecek. Icerigi dogru ozetlemeyen, belirsiz veya merak uyandiran basliga 'manset' cumlesi yaz:" + yz(var_))
     # dogrulama sonuclari
     if D is None: e("UYARI kaynak dogrulamasi yok: 'kaydet' yapip GitHub sonucunu bekle")
     else:

@@ -36,7 +36,7 @@ Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi 
 3. **Bağımsız kontrol.** GitHub Actions her kaynağı yeniden açar; ifadeyi ve sayıları sayfada arar.
 4. **Kapsama kontrolü.** Birçok yayının yazdığı bir olay sayıda yoksa yayın durur.
 5. **İki kaynak kuralı.** Kriz, savaş, siyasi iddia ve hak haberlerinde birbirinden bağımsız iki kaynak gerekir.
-6. **Başlık haber değildir.** AI lab duyuruları ve Hacker News konuları dahil her satır, bağlantıya tıklamadan anlaşılan en az bir iki cümledir. Yalnız başlığı bilinen olay ya araştırılıp yazılır ya da sayfaya girmez.
+6. **Başlık haber değildir.** AI lab duyuruları ve Hacker News konuları dahil her satır, bağlantıya tıklamadan anlaşılan en az bir iki cümledir. Yalnız başlığı bilinen olay ya araştırılıp yazılır ya da sayfaya girmez. “Manşetlerde ayrıca” listesinde yalnız olayı kendi başına anlatan başlık olduğu gibi kalır, diğerleri tek cümleyle anlatılır; olduğu gibi kalanlar ayrıca doğrulanmaz.
 
 Yazılar yapay zekâ ile hazırlanır ve hata içerebilir. Önemli bir karardan önce haberin altındaki kaynağı aç.
 
