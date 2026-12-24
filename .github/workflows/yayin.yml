@@ -27,7 +27,7 @@ jobs:
       BRIFING_CALISMA: ${{ github.workspace }}/calisma
       BRIFING_REPO: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: main }
 
       - name: Saati bekle ve gh-pages'e yaz
@@ -40,9 +40,4 @@ jobs:
           set -uo pipefail
           # Actions'in kendi anahtariyla yazilan commit Pages'i kendiliginden baslatmaz
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::Pages derlemesi istenemedi"
-          URL="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
-          for i in $(seq 1 60); do
-            curl -sf "$URL?s=$(date +%s)" | grep -q 'name="sayi" content="${{ steps.yayin.outputs.sayi }}"' && echo "CANLI $(date +%H:%M:%S)" && exit 0
-            sleep 5
-          done
-          echo "::error::Sayi gh-pages dalinda ama canli sayfada gorunmuyor: Settings > Pages"; exit 1
+          python3 araclar/brifing.py canli '${{ steps.yayin.outputs.sayi }}'

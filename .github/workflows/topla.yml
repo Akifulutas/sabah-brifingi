@@ -8,8 +8,8 @@ on:
     - cron: "17 * * * *" # saatte bir: tek kosu gecikse de veri taze kalir; yaz/kis saati ayari gerekmez
   workflow_dispatch:
   push:
-    branches: [main]
-    paths: ["araclar/topla.py", ".github/workflows/topla.yml"]
+    branches: [main, taslak]      # taslak: ajan basladiginda taze veri; zamanlanmis is gecikirse de calisir
+    paths: ["araclar/topla.py", ".github/workflows/topla.yml", "taslak/durum.json"]
 
 permissions:
   contents: write
@@ -20,6 +20,7 @@ concurrency:
 
 jobs:
   topla:
+    if: github.ref != 'refs/heads/taslak' || contains(github.event.head_commit.message, 'basladi') || contains(github.event.head_commit.message, 'devraldi')
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
@@ -27,13 +28,14 @@ jobs:
       OZETSIZ: "1"
       BRIFING_CALISMA: ${{ github.workspace }}/calisma
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with: { ref: main }
 
       - name: Onceki arsivi al
         run: |
           mkdir -p calisma
           if git fetch -q --depth=1 origin veri; then
-            for f in arsiv.tsv olay_gunlugu.tsv piyasa.json ai_lablar.json ai_lablar.txt hn.json hn.txt; do git show FETCH_HEAD:$f > calisma/$f 2>/dev/null || rm -f calisma/$f; done
+            for f in arsiv.tsv olay_gunlugu.tsv piyasa.json ai_lablar.json ai_lablar.txt hn.json hn.txt github.json ekran.json; do git show FETCH_HEAD:$f > calisma/$f 2>/dev/null || rm -f calisma/$f; done
           fi
 
       - name: Topla
@@ -50,7 +52,7 @@ jobs:
           git init -q -b veri
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in olaylar.txt olaylar.json basliklar.txt hafta_ay.txt adaylar.tsv arsiv.tsv olay_gunlugu.tsv piyasa.json ai_lablar.json ai_lablar.txt hn.json hn.txt topla_out.txt zaman.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in olaylar.txt olaylar.json basliklar.txt hafta_ay.txt adaylar.tsv arsiv.tsv olay_gunlugu.tsv piyasa.json ai_lablar.json ai_lablar.txt hn.json hn.txt github.json ekran.json topla_out.txt zaman.txt; do [ -f "$f" ] && git add "$f"; done
           git commit -q -m "Veri: $(cat zaman.txt)"
           # Tek commit'lik dal: gecmis birikmez. Zorla yazma yalniz bu dal icindir.
           git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" veri

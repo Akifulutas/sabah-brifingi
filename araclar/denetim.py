@@ -18,7 +18,7 @@ duz = lambda x: re.sub(r"\s+", " ", x.replace("\u00ad", "").replace("’", "'").
 
 def dil_bul(t):
     """Kaba dil tahmini: yalniz cok belirgin karisikligi yakalar"""
-    w = re.findall(r"\w+", t.lower()); s = {"tr": "ve bir bu için ile da de olarak göre daha ya", "de": "der die das und mit von für den im ist zu auf ein eine", "en": "the and of to in for with on is at by from as"}
+    w = re.findall(r"\w+", re.sub(r"['’]\w+", "", t).lower()); s = {"tr": "ve bir bu için ile da de olarak göre daha ya", "de": "der die das und mit von für den im ist zu auf ein eine", "en": "the and of to in for with is by from as are has"}
     p = {k: sum(x in v.split() for x in w) for k, v in s.items()}; k = max(p, key=p.get); return k if p[k] >= 2 and p[k] >= 2 * sorted(p.values())[-2] else "?"
 
 
@@ -197,9 +197,13 @@ def denetle(I, P, K, D=None, olaylar=None):
     say = defaultdict(int)
     for h in L: say[h["bolum"]] += 1
     say["dunya ve avrupa"] = say["dunya"] + say["avrupa"]      # bolumlerin buyuklugu gunun yogunluguna gore degisir; yalniz belirgin bosluk uyarilir
-    for b, az in (("kriz", 3), ("hayat", 5), ("almanya", 3), ("turkiye", 3), ("dunya ve avrupa", 7), ("kisa", 12), ("hafta", 6), ("ay", 7), ("ai", 5), ("teknoloji", 6), ("takvim", 3)):
+    for b, az in (("kriz", 3), ("hayat", 5), ("almanya", 3), ("turkiye", 3), ("dunya ve avrupa", 7), ("hafta", 6), ("ay", 7), ("ai", 5), ("teknoloji", 6), ("takvim", 3)):
         if say[b] < az: e(f"UYARI '{b}' icin {say[b]} madde var, olagan en az {az}; o gun gercekten azsa sorun degil")
-    ek = [h.get("rozet") for h in L if h["bolum"] == "ekran"]
+    ek = [h.get("rozet") for h in L if h["bolum"] == "ekran"]; son = (P or {}).get("ekran_son") or {}
+    if not ek and son.get("tarih", "") >= str(gun - timedelta(days=2)): e(f"BILGI ekran: {son['tarih']} listesi yeniden gosterilecek; vakit varsa 'iskelet ekran' ile yenile")
+    elif min(ek.count("film"), ek.count("dizi")) < 5: e(f"HATA ekran: {ek.count('film')} film ve {ek.count('dizi')} dizi var, her sayida en az 5 film ve 5 dizi olur: python3 araclar/brifing.py iskelet ekran")
+    if say["github"] < 6 and len((P or {}).get("github", [])) >= 6: e(f"HATA github: {say['github']} proje var, en az 6 olur: python3 araclar/brifing.py iskelet github")
+    if say["radar"] < 3: e(f"UYARI 'radar' icin {say['radar']} madde var, olagan en az 5: basliklar.txt'den beklenmedik ve ise yarar olani sec")
     if ek.count("film") != ek.count("dizi"): e(f"UYARI ekran: {ek.count('film')} film ve {ek.count('dizi')} dizi var; yan yana durduklari icin sayilari esit olsun")
     for k, n in alan.items():
         if len(n) > 5 and k not in ("github.com", "justwatch.com"): e(f"UYARI {k} {len(n)} haberde kullanilmis, cesitlendir")
@@ -259,10 +263,8 @@ def denetle(I, P, K, D=None, olaylar=None):
             ok = ok_(o)
             if not ok: e(f"{'HATA' if o['yayin'] >= 6 else 'UYARI'} KAPSAMA [{o['yayin']} yayin] sayida yok: {o['baslik'][:110]}")
     if P and P.get("olaylar"):
-        ek = [o for _, R in S.mansetler(I, P) for o in R]
-        ac_, var_ = [o for o in ek if not o["metin"]], [o for o in ek if o["metin"] and not o["yazildi"]]; yz = lambda L_: "".join(f"\n    {o['baslik'][:90]} [{o['yayin']} yayin] {o['adres']}" for o in L_[:14])
-        if ac_: e(f"UYARI Manşetlerde ayrica: {len(ac_)} baslik olayi anlatmiyor, sayfaya girmeyecek; arastirip 'manset' alanina tek cumle yaz:" + yz(ac_))
-        if var_: e(f"BILGI Manşetlerde ayrica: {len(var_)} baslik oldugu gibi gorunecek. Icerigi dogru ozetlemeyen, belirsiz veya merak uyandiran basliga 'manset' cumlesi yaz:" + yz(var_))
+        ek = [o for _, R in S.mansetler(I, P) for o in R]; kn = say["kisa"] + len(S.manset_haber(I, P))
+        if ek: e(f"{'HATA' if kn < 12 and len(ek) >= 12 - kn else 'UYARI'} kisa: {kn} kisa haber var, en az uc yayinin yazdigi {len(ek)} olay islenmedi. Sayfasini ac, ne oldugunu 'manset' alanina bir cumleyle yaz (toplu liste: iskelet kisa):" + "".join(f"\n    {o['baslik'][:90]} [{o['yayin']} yayin] {o['adres']}" for o in ek[:16]))
     # dogrulama sonuclari
     if D is None: e("UYARI kaynak dogrulamasi yok: 'kaydet' yapip GitHub sonucunu bekle")
     else:

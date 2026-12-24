@@ -306,7 +306,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 .js .dahasi { display: flex; }
 .js .fazla { display: grid; grid-template-rows: 0fr; overflow-anchor: none; transition: grid-template-rows .52s cubic-bezier(.32, .72, 0, 1); } .js .fazla.acik { grid-template-rows: 1fr; }
 .js .fazla > .ic { overflow: hidden; visibility: hidden; transition: visibility 0s .52s; } .js .fazla.acik > .ic { visibility: visible; transition-delay: 0s; } .js .fazla > .ic[hidden] { visibility: visible; }
-.js .fazla .oge { opacity: 0; transform: translateY(-12px); transition: opacity .22s ease-out, transform .52s cubic-bezier(.32, .72, 0, 1); } .js .fazla.acik .oge { opacity: 1; transform: none; transition: opacity .36s ease-out calc(var(--i) * 34ms), transform .52s cubic-bezier(.32, .72, 0, 1) calc(var(--i) * 34ms); }
+.js .fazla .oge { opacity: 0; transform: translateY(-12px); transition: opacity 0s .52s, transform 0s .52s; } .js .fazla.acik .oge { opacity: 1; transform: none; transition: opacity .36s ease-out calc(var(--i) * 34ms), transform .52s cubic-bezier(.32, .72, 0, 1) calc(var(--i) * 34ms); }
 .js .fazla.hemen, .js .fazla.hemen * { transition: none !important; }
 @media (prefers-reduced-motion: reduce) { .js .fazla, .js .fazla > .ic, .js .fazla .oge, .js .fazla.acik .oge, .dahasi svg { transition: none; } }
 @media print { .js .fazla { display: block; } .js .fazla > .ic, .js .fazla .oge { visibility: visible; opacity: 1; transform: none; } .js .dahasi { display: none; } }
@@ -527,7 +527,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   } catch (e) { guncelleSonraki(); }
   setInterval(guncelleSonraki, 15000);
 
-  // Uzun listeler: yumusak acilma. Kapanirken dugme parmagin altinda kalir; sayfada arama ve #haber baglantisi kapali maddeyi de bulur
+  // Uzun listeler: dugmeye basinca asagi uzar, yeniden basinca alttan yukari kapanir. Liste ekrandan uzunsa dugme ekranin ust yarisinda durur; sayfada arama ve #haber baglantisi kapali maddeyi de bulur
   const sakin = matchMedia('(prefers-reduced-motion: reduce)');
   function kutu(b) {
     const f = document.getElementById(b.getAttribute('aria-controls')), ic = f.firstElementChild, bul = 'onbeforematch' in ic;
@@ -544,7 +544,8 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
       if (ac) return;
       const son = performance.now() + (hemen ? 0 : 620);
       (function sabit() {
-        window.scrollBy({ top: b.getBoundingClientRect().top - y, behavior: 'instant' });
+        const fark = b.getBoundingClientRect().top - Math.min(y, innerHeight * .4);
+        if (fark < 0) window.scrollBy({ top: fark, behavior: 'instant' });
         if (performance.now() < son && b.getAttribute('aria-expanded') === 'false') requestAnimationFrame(sabit);
         else if (bul && b.getAttribute('aria-expanded') === 'false') ic.hidden = 'until-found';
       })();

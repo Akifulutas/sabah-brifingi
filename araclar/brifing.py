@@ -6,6 +6,8 @@
   python3 araclar/brifing.py kaydet ASAMA     taslagi GitHub'a yaz: yedek + devir + kaynak dogrulamasi
   python3 araclar/brifing.py denetle          yapi, kapsama, kanit ve gorsel denetimi
   python3 araclar/brifing.py uret             HTML'yi yerelde uret (yayinlamaz)
+  python3 araclar/brifing.py iskelet BOLUM    hazir kalip: github, ekran, kisa
+  python3 araclar/brifing.py guncelle         yayindaki sayiyi ayni saatle duzelt
   python3 araclar/brifing.py yayinla          denetle + uret; saat gelmediyse siraya koy, geldiyse hemen yayinla
 
 GitHub Actions icin: topla, dogrula, saatinde. 'bekci' komutunu basla kendisi acar. Butun calisma dosyalari calisma/ altindadir ve git'e girmez.
@@ -95,6 +97,9 @@ def gonder(ileti):
         for f in TASLAK:
             if os.path.exists(f): shutil.copy(f, f"{ag}/taslak/{f}")
             elif os.path.exists(f"{ag}/taslak/{f}"): os.remove(f"{ag}/taslak/{f}")
+        if ben["asama"] in ("hazir", "bitti"):       # film ve dizi listesi: sonraki sayi yarida kalirsa bu liste gosterilir
+            I = N.oku("icerik.json", {}); E = [h for h in I.get("haberler", []) if h.get("bolum") == "ekran"]
+            if min(sum(h.get("rozet") == r for h in E) for r in ("film", "dizi")) >= 3: json.dump(dict(tarih=I["tarih"], haberler=E), open(f"{ag}/taslak/ekran_son.json", "w", encoding="utf8"), ensure_ascii=False)
         if ben["asama"] in ("hazir", "bitti") and ben.get("bas"):       # gercek sureler: baslama saatini buna gore gec tut
             with open(f"{ag}/taslak/sureler.tsv", "a", encoding="utf8") as f: f.write(f"{ben['dilim']}\t{ben['hesap']}\t{ben['bas'][11:]}\t{ben['zaman'][11:]}\t{(datetime.fromisoformat(ben['zaman']) - datetime.fromisoformat(ben['bas'])).total_seconds() / 60:.0f} dk\t{ben['asama']}\n")
         git("add", "-A", "taslak", cwd=ag); git("commit", "-q", "--allow-empty", "-m", ileti, cwd=ag)
@@ -134,6 +139,7 @@ def basla(hesap="A", erken=""):
     if not gonder(f"Taslak: {dilim()} hesap {hesap} {'devraldi' if devam else 'basladi'}"): print("UYARI: kilit yazilamadi; yazma izni var mi? Devir ve kaynak dogrulamasi calismaz.")
     if T.ag(): print("AG ACIK: akislar burada toplaniyor.\n"); _yerel()
     elif dal("veri"):
+        _veri_bekle()
         for f in T.DOSYA:
             b = goster("veri", f)
             if b: open(f, "wb").write(b)
@@ -145,6 +151,16 @@ def basla(hesap="A", erken=""):
 
 
     _bekci_ac()
+
+
+def _veri_bekle(yas=40, en_cok=5):
+    """'basla' kaydi GitHub'da yeni bir toplama baslatir (zamanlanmis is gecikebilir). Veri eskiyse onu bekle."""
+    y = lambda: (datetime.now(T.Z.utc) - T.when(goster("veri", "zaman.txt").decode().strip())).total_seconds() / 60
+    if y() <= yas: return
+    print(f"Veri {y():.0f} dk eski; GitHub yenisini topluyor, en cok {en_cok} dk bekleniyor...", flush=True)
+    for _ in range(en_cok * 4):
+        time.sleep(15); git("fetch", "-q", "--depth", "30", "origin", "+refs/heads/*:refs/remotes/origin/*")
+        if y() <= yas: return
 
 
 def _bekci_ac(): subprocess.Popen([sys.executable, os.path.abspath(__file__), "bekci"], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
@@ -183,7 +199,7 @@ def _sure(): k = kalan() / 60; return f"Yayina {k:.0f} dk var." if k > 0 else f"
 
 def _yerel():
     if dal("veri"):
-        for f in ("arsiv.tsv", "olay_gunlugu.tsv", "piyasa.json", "ai_lablar.json", "ai_lablar.txt", "hn.json", "hn.txt"):
+        for f in ("arsiv.tsv", "olay_gunlugu.tsv", "piyasa.json", "ai_lablar.json", "ai_lablar.txt", "hn.json", "hn.txt", "github.json", "ekran.json"):
             b = goster("veri", f)
             if b: open(f, "wb").write(b)
     s = io.StringIO()
@@ -196,7 +212,7 @@ def tazele():
     if T.ag() or not dal("veri"): return
     z = goster("veri", "zaman.txt").decode().strip()
     if z and (not os.path.exists("zaman.txt") or z > open("zaman.txt").read().strip()):
-        for f in ("olaylar.json", "olaylar.txt", "adaylar.tsv", "piyasa.json", "ai_lablar.json", "ai_lablar.txt", "hn.json", "hn.txt", "zaman.txt"):
+        for f in ("olaylar.json", "olaylar.txt", "adaylar.tsv", "piyasa.json", "ai_lablar.json", "ai_lablar.txt", "hn.json", "hn.txt", "github.json", "ekran.json", "zaman.txt"):
             b = goster("veri", f)
             if b: open(f, "wb").write(b)
         print(f"VERI TAZELENDI: {T.when(z).astimezone(T.B):%H:%M} toplamasi")
@@ -210,9 +226,11 @@ def kaydet(asama="yazim"):
 
 def _otomatik(P, uzak=False):
     """Sayfanin otomatik bolumleri: lab panosu ve islenmeyen mansetler"""
-    for ad, f in (("lablar", "ai_lablar.json"), ("olaylar", "olaylar.json"), ("hn", "hn.json")):
+    for ad, f in (("lablar", "ai_lablar.json"), ("olaylar", "olaylar.json"), ("hn", "hn.json"), ("github", "github.json")):
         try: P[ad] = json.loads(goster("veri", f)) if uzak else N.oku(f, [])
         except ValueError: P[ad] = []
+    try: P["ekran_son"] = json.loads(goster("taslak", "taslak/ekran_son.json"))
+    except ValueError: pass
     return P
 
 
@@ -244,12 +262,12 @@ def uret(saat=None):
     ad = f"Briefing-{I['tarih']}-{saat.replace(':', '')}.html"; open(ad, "w", encoding="utf8").write(S.uret(I, P, saat)); print("URETILDI:", os.path.join(CAL, ad)); return ad, saat
 
 
-def _bas(html, saat, ara=False):
+def _bas(html, saat, ara=False, yeniden=False):
     """gh-pages'e yaz: index.html + arsiv (kisa sayi arsive girmez). Zorla yazma yok; dilim bu arada yayinlandiysa durur."""
     ad = f"Briefing-{simdi().date()}-{saat.replace(':', '')}.html"; ag = os.path.join(CAL, "agac-yayin")
     for deneme in range(4):
         depo(); y = yayinlandi(ara)
-        if y: print("YAYIN VAR:", y, "- ikinci kez yayinlanmadi."); return None
+        if y and not yeniden: print("YAYIN VAR:", y, "- ikinci kez yayinlanmadi."); return None
         git("worktree", "remove", "--force", ag, sus=True); shutil.rmtree(ag, ignore_errors=True); git("worktree", "prune")
         git("worktree", "add", "-q", "--force", "--detach", ag, "origin/gh-pages"); os.makedirs(f"{ag}/archive", exist_ok=True)
         shutil.copy(html, f"{ag}/index.html"); ara or shutil.copy(html, f"{ag}/archive/{ad}"); open(f"{ag}/.nojekyll", "a").close()
@@ -272,6 +290,27 @@ def yayinla():
     if not _bas(ad, saat): sys.exit(10)
     yaz_durum(h, "bitti"); gonder(f"Taslak: {dilim()} bitti")
     print(f"YAYINLANDI: {ad}\nCanli sayfayi sayfa acma araciyla ac ve saatin {saat} oldugunu gor: https://akifulutas.github.io/the-daily-briefing/")
+
+
+def guncelle():
+    """Yayindaki sayiyi ayni saatle yeniden yazar: hata duzeltmek veya eksik bolum eklemek icin. Yeni sayi acmaz."""
+    depo(); y = yayinlandi()
+    if not y: raise SystemExit("Bu dilimde yayindaki tam sayi yok; 'yayinla' kullan.")
+    if denetle(): raise SystemExit("GUNCELLENMEDI: once hatalari duzelt.")
+    saat = re.search(r"\d\d:\d\d", y)[0]; ad, _ = uret(saat)
+    if _bas(ad, saat, yeniden=True): yaz_durum(N.oku("durum.json", {}).get("hesap", "A"), "bitti", saat=saat); gonder(f"Taslak: {dilim()} guncellendi"); print(f"GUNCELLENDI: {ad}")
+
+
+def canli(sayi):
+    """Actions: Pages derlemesinden sonra canli sayfada yeni sayi gorunene kadar bakar"""
+    import urllib.request
+    u = "https://{}.github.io/{}/".format(*os.environ["GITHUB_REPOSITORY"].split("/"))
+    for _ in range(60):
+        try:
+            if f'name="sayi" content="{sayi}"' in urllib.request.urlopen(f"{u}?s={time.time():.0f}", timeout=15).read(20000).decode("utf8", "ignore"): print(f"CANLI {simdi():%H:%M:%S}"); return
+        except OSError as e: print(e)
+        time.sleep(5)
+    print("::error::Sayi gh-pages dalinda ama canli sayfada gorunmuyor: Settings > Pages"); sys.exit(1)
 
 
 def _son_piyasa():
@@ -365,6 +404,34 @@ def ornek(*tip):
     if not tip: print("\nJSON ornegi icin: brifing.py ornek zaman harita ... (sayilar uydurmadir, yalniz bicim icin)")
 
 
+TUR = {"Action & Abenteuer": ("aksiyon", "Action", "action"), "Komödien": ("komedi", "Komödie", "comedy"), "Drama": ("dram", "Drama", "drama"), "Fantasy": ("fantastik", "Fantasy", "fantasy"), "Horror": ("korku", "Horror", "horror"),
+       "Krimi": ("suç", "Krimi", "crime"), "Mystery & Thriller": ("gerilim", "Thriller", "thriller"), "Romantik": ("romantik", "Romantik", "romance"), "Science-Fiction": ("bilim kurgu", "Science-Fiction", "sci-fi"), "Animation": ("animasyon", "Animation", "animation"),
+       "Dokumentationen": ("belgesel", "Doku", "documentary"), "Historisch": ("tarih", "Historie", "history"), "Kinder & Familie": ("aile", "Familie", "family"), "Kriegsfilme": ("savaş", "Krieg", "war"), "Western": ("western", "Western", "western"),
+       "Musik & Musical": ("müzik", "Musik", "music"), "Sport": ("spor", "Sport", "sport"), "Reality TV": ("reality", "Reality", "reality"), "Made in Europe": ("Avrupa yapımı", "aus Europa", "European")}
+
+
+def iskelet(bolum="", adet="0"):
+    """Hazir kalip: olgular (ad, sayi, adres, kanit) dolu gelir, ajan yalniz uc dilde cumleyi yazar"""
+    _, L = {}, []; n = int(adet); bos = ["YAZ"]; kim = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower().translate(str.maketrans("çğıöşüäß", "cgiosuas"))).strip("-")[:28]
+    if bolum == "github":
+        for x in N.oku("github.json", [])[:n or 12]: L.append((x["konu"], dict(id="gh-" + kim(x["repo"].split("/")[1]), bolum="github", mix="en", repo=x["repo"], dil=x["dil"] or "Metin", yildiz=x["yildiz"], bugun=x["bugun"], tr=bos * 2, de=bos * 2, en=bos * 2, kaynak=[["GitHub", x["url"]]]), " ".join(x["konu"].split()[:8]) or x["repo"]))
+        print("# En az 6 depo sec. Ilk cumle ne yaptigini, ikincisi kimin isine nasil yaradigini soyler. 'jailbreak', kopya icerik ve sahte yildiz kokan depoyu alma.")
+    elif bolum == "ekran":
+        E = N.oku("ekran.json", {})
+        for t in ("film", "dizi"):
+            for x in E.get(t, [])[:n or 9]: L.append((x["konu"], dict(id=f"{t}-" + kim(x["ad"]), bolum="ekran", rozet=t, mix="tr", ad=x["ad"].replace(" - ", ": "), yil=x["yil"], yer=", ".join(x["yer"]), tur=[", ".join(TUR.get(y, (y,) * 3)[i] for y in x["tur"]) for i in range(3)], puan=x["puan"], tr=bos, de=bos, en=bos, kaynak=[["JustWatch", x["url"]]]), x["ad"]))
+        print("# 5 film ve 5 dizi sec: yuksek puan, farkli tur, farkli platform. Ayni yapim onceki sayida olsa da onerilebilir. Cumle konuyu surprizi bozmadan anlatir, tanitimi kopyalama.")
+    elif bolum == "kisa":
+        I, P = N.oku("icerik.json", dict(haberler=[])), _otomatik({})
+        print("# Asagidaki olaylari en az uc yayin yazdi ve sayida yok. Sayfayi ac, OLANI anlat (basligi cevirme), 'manset' alanina ekle. Magazin veya yerel asayisse 'disarida' yaz.")
+        for _, R in S.mansetler(I, P):
+            for o in R: print(f"\n# [{o['yayin']} yayin] {o['baslik'][:120]}\n{json.dumps(dict(url=o['adres'], tr='YAZ', de='YAZ', en='YAZ'), ensure_ascii=False)}")
+        return
+    else: print("Kullanim: iskelet github | iskelet ekran | iskelet kisa"); return
+    for konu, h, kn in L: print(f"\n# {konu[:260]}\n{json.dumps(h, ensure_ascii=False)}\nkanit.tsv: {h['id']}\t{h['kaynak'][0][1]}\t{kn}")
+    if not L: print("Liste yok: sayfayi arama veya sayfa acma araciyla bul.")
+
+
 def galeri():
     """Butun gorsel turlerini tek sayfada gosterir: docs/galeri.html"""
     L = [dict(id=f"g{i}", bolum="teknoloji", mix="tr", tr=[f"{o['tip']}:", o["ne_zaman"]], de=[f"{o['tip']}:", o["ne_zaman"]], en=[f"{o['tip']}:", o["ne_zaman"]], kaynak=[["Örnek 1", "https://example.com/1"], ["Örnek 2", "https://example.com/2"]], gorsel={k: v for k, v in o["gorsel"].items() if k != "kaynak"}) for i, o in enumerate(_ornekler())]
@@ -374,12 +441,12 @@ def galeri():
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if not a or a[0] not in ("basla", "sayfa", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri"): print(__doc__); sys.exit(2)
+    if not a or a[0] not in ("basla", "sayfa", "kaydet", "denetle", "uret", "yayinla", "topla", "dogrula", "saatinde", "bekci", "ornek", "galeri", "iskelet", "guncelle", "canli"): print(__doc__); sys.exit(2)
     os.makedirs(CAL, exist_ok=True); os.chdir(CAL); k = a[0]
     if k == "sayfa": T.sayfa(a[1:])
     elif k == "topla": T.calistir()
     elif k == "denetle":
         with kilit(): sys.exit(1 if denetle() else 0)
-    elif k in ("basla", "kaydet", "yayinla"):
+    elif k in ("basla", "kaydet", "yayinla", "guncelle"):
         with kilit(): globals()[k](*a[1:3])
     else: globals()[k](*(a[1:] if k == "ornek" else a[1:3]))
