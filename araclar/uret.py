@@ -51,10 +51,10 @@ AYK = {"tr": "Oca Şub Mar Nis May Haz Tem Ağu Eyl Eki Kas Ara".split(), "de": 
 GUN = {"tr": "Pazartesi Salı Çarşamba Perşembe Cuma Cumartesi Pazar".split(), "de": "Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag".split(),
        "en": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()}
 # piyasa.json anahtari, ad, ondalik, tabloda gorunen birim
-PIYASA = [("Altin_spot", ("1 g altın", "1 g Gold", "1 g gold"), 2, "EUR"), ("Altin_vadeli_1g", ("Altın vadeli", "Gold-Future", "Gold futures"), 2, "EUR"),
+PIYASA = [("Altin_vadeli_1g", ("1 g altın", "1 g Gold", "1 g gold"), 2, "EUR"),
           ("ECB_referans_EURUSD", ("EUR/USD",) * 3, 4, "USD"), ("EURTRY", ("EUR/TRY",) * 3, 4, "TRY"), ("USDTRY", ("USD/TRY",) * 3, 4, "TRY"),
           ("MSCI_World", ("MSCI World",) * 3, 2, "USD"), ("Nasdaq100", ("Nasdaq-100",) * 3, 2, ""), ("DAX40", ("DAX 40",) * 3, 2, ""),
-          ("BIST100", ("BIST 100",) * 3, 2, ""), ("BIST100_USD", ("BIST 100 USD",) * 3, 2, "USD"),
+          ("BIST100_USD", ("BIST 100 USD",) * 3, 2, "USD"),
           ("AI_UCITS", ("AI UCITS sepeti", "AI-UCITS-Korb", "AI UCITS basket"), 0, "Mio EUR")]
 GORSEL = ("cubuk", "sutun", "cizgi", "degisim", "pay", "zaman", "taraflar", "adimlar", "karsilastir", "harita")
 
@@ -350,8 +350,8 @@ def uret(I, P, saat=None, sablon=None):
     X, Y = len(alanlar(L)), len(L) + sum(1 for k, *_ in PIYASA if k in P.get("satir", {})) + len(I.get("piyasa_ek", [])) + len(I.get("ai", []))
     M.ekle("baslik", [f"The Daily Briefing · {tarih(gun, d, yil=True)}" for d in DILLER])
     hg = lambda d: f"{GUN[d][gunler(gun).weekday()]}{',' if d != 'tr' else ''} {tarih(gun, d)}"
-    w('<div class="sayfa">\n<div class="serit">' + M.ic("gun", (f"{tarih(gun, 'tr')} {GUN['tr'][gunler(gun).weekday()]}", hg("de"), hg("en"))) + '<div class="sag"><span class="saat"><i aria-hidden="true">●</i> ' +
-      M.ic("saat", (f"Yayın {saat}", f"Stand {saat} Uhr", f"Published {saat}")) + '</span><div class="kontroller"><div class="diller" role="group" aria-label="Dil">' +
+    w('<div class="sayfa">\n<div class="serit"><div class="sol">' + M.ic("gun", (f"{tarih(gun, 'tr')} {GUN['tr'][gunler(gun).weekday()]}", hg("de"), hg("en"))) + '<span class="saat"><i aria-hidden="true">●</i> ' +
+      M.ic("saat", (f"Yayın {saat}", f"Stand {saat} Uhr", f"Published {saat}")) + '</span></div><div class="sag"><span class="kalan" id="sonraki-yazi"></span><div class="kontroller"><div class="diller" role="group" aria-label="Dil">' +
       "".join(f'<button type="button" data-dil="{d}" aria-pressed="{"true" if d == "mix" else "false"}">{d.upper()}</button>' for d in ("mix", *DILLER)) +
       '</div><button type="button" class="bilgi-btn" id="bilgi-ac" aria-haspopup="dialog" aria-controls="hakkinda" aria-label="Bu site neden var?" title="Bu site neden var?">' +
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><line x1="12" y1="11" x2="12" y2="16.5"/><circle cx="12" cy="7.5" r="0.6" fill="currentColor" stroke="none"/></svg></button></div></div></div>\n')
@@ -363,8 +363,7 @@ def uret(I, P, saat=None, sablon=None):
                     "Genau diese Sorge will diese Seite nehmen. Du musst keinem endlosen Feed folgen und nicht befürchten, etwas zu verpassen, nur weil du nicht ständig zuschaust. Alles Wichtige wird hier zweimal täglich, geprüft und ruhig zusammengefasst.",
                     "This site exists to take that worry away. You don’t need to chase an endless feed or feel like you’re falling behind by stepping back. Everything that genuinely matters is gathered here twice a day—verified, calm, and easy to read."))
     M.ekle("hk-3", ("Yayın saatleri: Her gün 08:00 ve 20:00 (Europe/Berlin).", "Ausgaben: Täglich um 08:00 und 20:00 Uhr (Europe/Berlin).", "Editions: Daily at 08:00 and 20:00 (Europe/Berlin)."))
-    w('<header class="kunye">' + M.ic("slogan", ("Dünya yansa haberin olur, korkma.", "Selbst wenn die Welt brennt, erfährst du es – keine Sorge.", "Even if the world burns, you’ll know. Don’t worry."), "h1") +
-      '<p class="sonraki" id="sonraki"><i aria-hidden="true"></i><span id="sonraki-yazi"></span></p></header>\n<main>\n')
+    w('<header class="kunye">' + M.ic("slogan", ("Dünya yansa haberin olur, korkma.", "Selbst wenn die Welt brennt, erfährst du es – keine Sorge.", "Even if the world burns, you’ll know. Don’t worry."), "h1") + "</header>\n<main>\n")
     # manset: ilk haber + iki yonlendirme; Turkce arayuz dilinde
     b = L[0]; w(f'<section class="manset"><div class="ana"><h2><a href="#haber-1" data-t="m0">{esc(b["tr"][0])}</a></h2>'); M.ekle("m0", [b[d][0] for d in DILLER])
     w(M.ic("m1", [b[d][1] for d in DILLER], "p") + '</div><div class="iki">')
@@ -386,9 +385,7 @@ def uret(I, P, saat=None, sablon=None):
             c = "bos" if v is None else "artis" if v > 0 else "dusus" if v < 0 else ""
             w(M.ic(f"pc{i}{j}", [degisim(v, d, pu) for d in DILLER], "td", c, f' data-ad="{TH[3 + j][0]}" data-k="th{3 + j}"'))
         w("</tr>\n")
-    w("</tbody></table>")
-    if I.get("yorum"): w('<dl class="yorum">' + "".join(M.ic(f"yb{i}", y["ad"], "dt") + M.ic(f"ym{i}", y["metin"], "dd") for i, y in enumerate(I["yorum"])) + "</dl>")
-    w(M.ic("pn", [a + (" " + b if b else "") for a, b in zip(piyasa_notu(P), uc(I.get("piyasa_not", "")))], "p", "dipnot") + "</div></section>\n")
+    w("</tbody></table></div></section>\n")
     # AI secimleri
     if I.get("ai"):
         en = max(x["puan"] for x in I["ai"]); w('<section class="bolum">' + M.ic("s-secim", ("AI Top Picks",) * 3, "h2") + '<div class="yuzey">')
