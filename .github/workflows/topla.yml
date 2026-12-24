@@ -1,0 +1,57 @@
+# Haberleri GitHub'in sunucusunda toplar ve "veri" dalina yazar; Antigravity kotasi harcanmaz.
+# Neden: Antigravity kabugunda dis baglanti kapali, git ise calisiyor.
+# main ve gh-pages dallarina dokunmaz. Yalniz baslik ve adres saklar, makale metni saklamaz.
+name: Haber verisi topla
+
+on:
+  schedule:
+    - cron: "37 5,6,17,18 * * *" # 08:00 ve 20:00 yayinindan once (yaz ve kis saati)
+    - cron: "7 */3 * * *"        # kisa akislar 24 saati tutmadigi icin ara toplama
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["araclar/topla.py", ".github/workflows/topla.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: haber-verisi
+  cancel-in-progress: false
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      TZ: Europe/Berlin
+      OZETSIZ: "1"
+      BRIFING_CALISMA: ${{ github.workspace }}/calisma
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Onceki arsivi al
+        run: |
+          mkdir -p calisma
+          if git fetch -q --depth=1 origin veri; then
+            for f in arsiv.tsv olay_gunlugu.tsv; do git show FETCH_HEAD:$f > calisma/$f 2>/dev/null || rm -f calisma/$f; done
+          fi
+
+      - name: Topla
+        run: |
+          set -euo pipefail
+          timeout 420 python3 araclar/brifing.py topla | tee topla_out.txt
+          mv topla_out.txt calisma/
+          test -s calisma/olaylar.txt && test -s calisma/hafta_ay.txt && test -s calisma/piyasa.json
+
+      - name: veri dalina yaz
+        run: |
+          set -euo pipefail
+          cd calisma
+          git init -q -b veri
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add olaylar.txt olaylar.json basliklar.txt hafta_ay.txt adaylar.tsv arsiv.tsv olay_gunlugu.tsv piyasa.json topla_out.txt zaman.txt
+          git commit -q -m "Veri: $(cat zaman.txt)"
+          # Tek commit'lik dal: gecmis birikmez. Zorla yazma yalniz bu dal icindir.
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" veri

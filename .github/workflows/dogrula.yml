@@ -1,0 +1,41 @@
+# Ajanin kanitlarini bagimsiz kontrol eder: taslaktaki her kaynagi acar,
+# alintinin ve sayilarin gercekten sayfada olup olmadigina bakar.
+name: Kaynaklari dogrula
+
+on:
+  push:
+    branches: [taslak]
+    paths: ["taslak/icerik.json", "taslak/kanit.tsv"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dogrula
+  cancel-in-progress: true
+
+jobs:
+  dogrula:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      TZ: Europe/Berlin
+      BRIFING_CALISMA: ${{ github.workspace }}/taslak-agaci/taslak
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, path: ana }
+      - uses: actions/checkout@v4
+        with: { ref: taslak, path: taslak-agaci }
+      - run: python3 ana/araclar/brifing.py dogrula
+      - name: Sonucu taslak dalina yaz
+        run: |
+          set -euo pipefail
+          cd taslak-agaci
+          test -f taslak/dogrulama.json || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add taslak/dogrulama.json
+          git commit -q -m "Dogrulama sonucu" || exit 0
+          for i in 1 2 3; do git push -q origin HEAD:taslak && exit 0; git pull -q --rebase origin taslak; done
+          exit 1
