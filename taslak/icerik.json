@@ -1,0 +1,1027 @@
+{
+"tarih": "2026-12-24",
+"ozet": [],
+"ai": [],
+"haberler": [
+{
+"id": "ateskes",
+"bolum": "kriz",
+"mix": "en",
+"tr": [
+"Rusya ile Ukrayna arasındaki 48 saatlik Noel ateşkesi büyük ölçüde tutuyor, ama iki taraf da ihlal bildiriyor.",
+"Zelenski büyük hava saldırısı olmadığını, küçük drone saldırılarında ve top atışında ise ölü ve yaralılar bulunduğunu söyledi. ABD'nin arabuluculuğuyla varılan plan üç ayrı 48 saatlik ara içeriyor; sıradakiler yılbaşında ve 6–8 Ocak'ta. Kiev ve Avrupalı müttefikleri aralıksız iki haftalık ateşkes istiyor."
+],
+"de": [
+"Die 48-stündige Weihnachtswaffenruhe zwischen Russland und der Ukraine hält weitgehend, beide Seiten melden aber Verstöße.",
+"Laut Selenskyj gab es keine großen Luftangriffe, durch kleinere Drohnenangriffe und Beschuss jedoch Tote und Verletzte. Der von den USA vermittelte Plan sieht drei Pausen von je 48 Stunden vor; die nächsten folgen zu Neujahr und vom 6. bis 8. Januar. Kyjiw und europäische Partner wollen eine durchgehende Ruhe von zwei Wochen."
+],
+"en": [
+"The 48-hour Christmas truce between Russia and Ukraine is largely holding, though each side reports violations.",
+"Zelensky said there were no major air attacks, but smaller drone strikes and shelling left people dead and injured. The US-brokered plan has three separate 48-hour pauses; the next come at New Year and on Jan. 6-8. Kyiv and European allies want an unbroken two-week truce."
+],
+"kaynak": [
+[
+"BBC",
+"https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+],
+[
+"Kyiv Independent",
+"https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/"
+],
+[
+"Euronews",
+"https://tr.euronews.com/2026/12/24/ukrayna-ve-muttefiklerinden-rusyaya-noel-ateskesini-ocak-ayina-kadar-uzatma-cagrisi"
+]
+],
+"rozet": "gelisiyor",
+"gorsel": {
+"tip": "zaman",
+"baslik": [
+"Planlanan üç ateşkes",
+"Drei geplante Feuerpausen",
+"Three planned pauses"
+],
+"olay": [
+{
+"tarih": "2026-12-24",
+"metin": [
+"Noel ateşkesi başladı",
+"Weihnachtsruhe beginnt",
+"Christmas pause begins"
+]
+},
+{
+"tarih": "2026-12-31",
+"metin": [
+"Yılbaşı ateşkesi, 2 Ocak'a kadar",
+"Neujahrspause bis 2. Januar",
+"New Year pause to Jan. 2"
+]
+},
+{
+"tarih": "2027-01-06",
+"metin": [
+"Ortodoks Noeli, 8 Ocak'a kadar",
+"Orthodoxe Weihnacht bis 8. Januar",
+"Orthodox Christmas to Jan. 8"
+]
+}
+]
+}
+},
+{
+"id": "meta-gozluk",
+"bolum": "kriz",
+"mix": "de",
+"tr": [
+"Amsterdam'da bir mahkeme, Meta'nın kameralı yapay zekâ gözlüklerinin Hollanda'da satışını derhal yasakladı.",
+"Mahkemeye göre gözlükler gizli çekime karşı yeterli koruma sunmuyor. Meta, Hollanda'da yaşayanların bu gözlüklerle çekilmiş görüntülerini de işleyemeyecek. Karar geçici tedbir niteliğinde; şirket itiraz edecek. Almanya'da satış bu kararla durmuyor."
+],
+"de": [
+"Ein Gericht in Amsterdam hat Meta den Verkauf seiner KI-Brillen mit Kamera in den Niederlanden sofort verboten.",
+"Die Geräte schützen Unbeteiligte laut Gericht nicht ausreichend vor heimlichen Aufnahmen. Meta darf auch Aufnahmen von Menschen aus den Niederlanden nicht mehr verarbeiten. Es ist eine einstweilige Verfügung, der Konzern will Berufung einlegen. In Deutschland gilt das Urteil nicht."
+],
+"en": [
+"An Amsterdam court has ordered Meta to stop selling its camera-equipped AI glasses in the Netherlands at once.",
+"The judges found too little protection against covert filming. Meta may also no longer process footage of people living in the Netherlands. The ruling is interim and Meta says it will appeal. It does not stop sales in Germany."
+],
+"kaynak": [
+[
+"BBC",
+"https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+],
+[
+"Handelsblatt",
+"https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
+]
+],
+"rozet": "hukuk"
+},
+{
+"id": "ticaret",
+"bolum": "kriz",
+"mix": "en",
+"tr": [
+"ABD ve Çin ticaret ateşkesini altı ay uzattı; ocak ortasında bitecek süre 10 Temmuz 2027'ye taşındı.",
+"Böylece karşılıklı gümrük artışları ve Çin'in nadir toprak elementlerine ek ihracat kısıtları askıda kalıyor. Pekin anlaşmayı doğruladı. İki ülke arasındaki yeni gerilim, Çin'in gelişmiş yapay zekâ çiplerine erişimini zorlaştıracak ABD yasa paketi."
+],
+"de": [
+"Die USA und China verlängern ihre Handelspause um sechs Monate; statt Mitte Januar endet sie nun am 10. Juli 2027.",
+"Damit bleiben höhere Zölle und schärfere chinesische Exportkontrollen für Seltene Erden ausgesetzt. Peking bestätigte die Einigung. Streit droht wegen eines US-Gesetzpakets, das China den Zugang zu starken KI-Chips erschweren soll."
+],
+"en": [
+"The US and China extended their trade truce by six months, moving its mid-January end to July 10, 2027.",
+"Higher tariffs and wider Chinese export controls on rare earths stay on hold. Beijing confirmed the deal. The next point of friction is a US bill that would tighten China's access to advanced AI chips."
+],
+"kaynak": [
+[
+"BBC",
+"https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+],
+[
+"Deutschlandfunk",
+"https://www.deutschlandfunk.de/usa-und-china-verlaengern-frist-im-zollstreit-100.html"
+],
+[
+"Euronews",
+"https://tr.euronews.com/2026/12/24/abd-ile-cin-ticaret-ateskesini-10-temmuz-2027ye-kadar-uzatti"
+]
+],
+"rozet": "ekonomi"
+},
+{
+"id": "pakistan",
+"bolum": "kriz",
+"mix": "en",
+"tr": [
+"Pakistan'ın kuzeybatısında bir cenazeye düzenlenen intihar saldırısında en az 27 kişi öldü.",
+"Saldırı, Afganistan sınırındaki Hayber Pahtunhva eyaletinde, bir gün önce vurulan iki kişinin cenazesinde oldu. BBC'nin aktardığı ilk sayı en az 19 ölüydü. Üstlenen olmadı; polis yasaklı militanları suçluyor. Saldırı, Pakistan ile Afganistan arasındaki yeni sınır çatışmalarının ertesi günü geldi."
+],
+"de": [
+"Bei einem Selbstmordanschlag auf eine Beerdigung im Nordwesten Pakistans sind mindestens 27 Menschen getötet worden.",
+"Der Anschlag traf in der Provinz Khyber Pakhtunkhwa die Beisetzung von zwei am Vortag Erschossenen. Die BBC nannte zunächst mindestens 19 Tote. Niemand bekannte sich, die Polizei beschuldigt verbotene Extremisten. Tags zuvor hatten sich Pakistan und Afghanistan erneut an der Grenze beschossen."
+],
+"en": [
+"A suicide bombing at a funeral in northwest Pakistan has killed at least 27 people.",
+"It struck in Khyber Pakhtunkhwa province at the burial of two people shot the day before. The BBC's earlier count was at least 19 dead. Nobody has claimed the attack; police blame banned militants. It came a day after new cross-border strikes between Pakistan and Afghanistan."
+],
+"kaynak": [
+[
+"DW",
+"https://www.dw.com/tr/pakistan-da-cenaze-törenine-saldırı-27-ölü/a-80292048"
+],
+[
+"BBC",
+"https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+],
+[
+"Al Jazeera",
+"https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan"
+]
+],
+"rozet": "gelisiyor"
+},
+{
+"id": "hurmuz",
+"bolum": "kriz",
+"mix": "en",
+"tr": [
+"Hürmüz Boğazı'nın doğusunda bir petrol tankeri daha mayına çarptı; İran ordusuna göre iki günde alev alan gemi sayısı 12'ye çıktı.",
+"Rakam İran ordusunun açıklamasıdır, bağımsız doğrulanmadı. Ordu, geminin uyarılara uymadığını öne sürüyor. İran, şubatta başlayan savaşın ardından geçişleri kısıtlamış, haziranda Washington'la varılan mutabakattan sonra trafik yeniden başlamıştı."
+],
+"de": [
+"Östlich der Straße von Hormus ist ein weiterer Öltanker auf eine Mine gelaufen; laut Irans Armee brannten in zwei Tagen 12 Schiffe.",
+"Die Zahl stammt vom iranischen Militär und ist nicht unabhängig bestätigt. Es behauptet, das Schiff habe Warnungen missachtet. Nach Kriegsbeginn im Februar hatte Iran die Durchfahrt beschränkt, nach einer Einigung mit Washington im Juni lief der Verkehr wieder an."
+],
+"en": [
+"Another oil tanker hit a mine east of the Strait of Hormuz; Iran's army says 12 ships have caught fire in two days.",
+"The figure comes from Iran's military and is not independently confirmed. It claims the ship ignored warnings. Iran restricted passage after war began in February, and traffic resumed after a June understanding with Washington."
+],
+"kaynak": [
+[
+"AA",
+"https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi/4170340"
+]
+],
+"rozet": "gelisiyor",
+"gorsel": {
+"tip": "harita",
+"derece": 12,
+"nokta": [
+{
+"ad": [
+"Hürmüz Boğazı",
+"Straße von Hormus",
+"Strait of Hormuz"
+],
+"enlem": 26.4,
+"boylam": 56.8
+},
+{
+"ad": [
+"İran",
+"Iran",
+"Iran"
+],
+"enlem": 29.5,
+"boylam": 56,
+"yazi": true
+},
+{
+"ad": [
+"BAE",
+"VAE",
+"UAE"
+],
+"enlem": 24,
+"boylam": 54.5,
+"yazi": true
+}
+]
+}
+},
+{
+"id": "kasse",
+"bolum": "hayat",
+"mix": "de",
+"tr": [
+"Ocakta 15 yasal sağlık sigortası primini düşürüyor, dokuzu artırıyor.",
+"Stiftung Warentest'e göre artıranlar arasında şimdiye kadarki en ucuz beş kasa da var; 41 kasa primini değiştirmiyor. Kasanın ek prim oranını kontrol et: artış varsa özel fesih hakkın doğar ve geçiş yapabilirsin."
+],
+"de": [
+"Zum Januar senken 15 gesetzliche Krankenkassen ihren Beitrag, neun erhöhen ihn.",
+"Laut Stiftung Warentest sind darunter die fünf bisher günstigsten; 41 Kassen bleiben stabil. Prüfe den Zusatzbeitrag deiner Kasse: Bei einer Erhöhung hast du ein Sonderkündigungsrecht und kannst wechseln."
+],
+"en": [
+"Fifteen German public health insurers will cut contributions in January while nine raise them.",
+"Stiftung Warentest says those raising include the five cheapest so far; 41 stay unchanged. Check your insurer's additional rate: an increase gives you a special right to cancel and switch."
+],
+"kaynak": [
+[
+"Stiftung Warentest",
+"https://www.test.de/Gesetzliche-Krankenkassen-2027-Das-koennen-Sie-tun-wenn-es-teurer-wird-5898858-0/"
+]
+],
+"rozet": "tasarruf",
+"gorsel": {
+"tip": "pay",
+"baslik": [
+"Sağlık sigortaları ocakta ne yapıyor",
+"Was die Kassen im Januar tun",
+"What insurers do in January"
+],
+"parca": [
+{
+"ad": [
+"Düşürüyor",
+"Senken",
+"Cutting"
+],
+"deger": 15
+},
+{
+"ad": [
+"Aynı kalıyor",
+"Stabil",
+"Unchanged"
+],
+"deger": 41
+},
+{
+"ad": [
+"Artırıyor",
+"Erhöhen",
+"Raising"
+],
+"deger": 9
+}
+]
+}
+},
+{
+"id": "mindestlohn",
+"bolum": "hayat",
+"mix": "de",
+"tr": [
+"Almanya'da saatlik asgari ücret 1 Ocak'ta 13,90 avrodan 14,60 avroya çıkıyor.",
+"Minijob kazanç sınırı da yükseliyor. Hükümete göre yedi milyona kadar kişi bu değişikliklerden yararlanabilir. Saatlik çalışıyorsan ocak bordrosunda yeni ücreti kontrol et."
+],
+"de": [
+"Der gesetzliche Mindestlohn steigt am 1. Januar von 13,90 Euro auf 14,60 Euro pro Stunde.",
+"Auch die Verdienstgrenze für Minijobs wird angehoben. Laut Bundesregierung können bis zu sieben Millionen Menschen profitieren. Wer stundenweise arbeitet, sollte die Januarabrechnung prüfen."
+],
+"en": [
+"Germany's minimum wage rises on January 1 from 13.90 euros to 14.60 euros an hour.",
+"The earnings limit for mini-jobs goes up too. The government says up to seven million people may benefit. If you are paid by the hour, check your January payslip."
+],
+"kaynak": [
+[
+"Bundesregierung",
+"https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604"
+]
+],
+"rozet": "odeme",
+"gorsel": {
+"tip": "degisim",
+"baslik": [
+"Saatlik asgari ücret",
+"Mindestlohn pro Stunde",
+"Hourly minimum wage"
+],
+"birim": "€",
+"hane": 2,
+"sutun": [
+[
+"2026",
+"2026",
+"2026"
+],
+[
+"2027",
+"2027",
+"2027"
+]
+],
+"satir": [
+{
+"ad": [
+"Asgari ücret",
+"Mindestlohn",
+"Minimum wage"
+],
+"once": 13.9,
+"simdi": 14.6
+}
+]
+}
+},
+{
+"id": "backfisch",
+"bolum": "hayat",
+"mix": "de",
+"tr": [
+"REWE'de satılan ja! Backfisch-Stäbchen, içinde yabancı madde olabileceği için geri çağrıldı.",
+"Üretici Greenland Seafood Europe, 405 gramlık ve son kullanma tarihi 31.03.2028 olan paketleri bildirdi. Bu paketi yeme, mağazaya geri götür."
+],
+"de": [
+"Die bei REWE verkauften ja! Backfisch-Stäbchen werden wegen möglicher Fremdkörper zurückgerufen.",
+"Hersteller Greenland Seafood Europe nennt die 405-Gramm-Packung mit Mindesthaltbarkeit 31.03.2028. Nicht essen, sondern in den Markt zurückbringen."
+],
+"en": [
+"Fish sticks sold at REWE under the ja! label are being recalled because they may contain foreign objects.",
+"Maker Greenland Seafood Europe names the 405-gram pack with best-before date 31.03.2028. Do not eat them; take them back to the store."
+],
+"kaynak": [
+[
+"Produktwarnung",
+"https://www.produktwarnung.eu/2026/12/23/rueckruf-wegen-fremdkoerpern-hersteller-ruft-ja-backfisch-staebchen-via-rewe-zurueck/10106944"
+]
+],
+"rozet": "uyari"
+},
+{
+"id": "pflege-eltern",
+"bolum": "hayat",
+"mix": "de",
+"tr": [
+"Yılda 100.000 avrodan az kazananlar, anne babasının bakım masrafına katılmak zorunda kalmayacak.",
+"NRW'den beş kent ve iki ilçe bu sınıra karşı Federal Anayasa Mahkemesi'ne başvurmuştu; mahkeme başvuruyu reddetti. Sınır brüt yıllık gelir üzerinden hesaplanıyor, üstündekilerden katkı istenebilir."
+],
+"de": [
+"Wer weniger als 100.000 Euro im Jahr verdient, muss auch künftig nicht für die Pflegekosten der Eltern zahlen.",
+"Fünf Städte und zwei Kreise aus NRW hatten sich gegen die Grenze an das Bundesverfassungsgericht gewandt und scheiterten. Maßgeblich ist das Bruttojahreseinkommen; wer darüber liegt, kann herangezogen werden."
+],
+"en": [
+"People earning under 100,000 euros a year still will not have to pay for their parents' care in Germany.",
+"Five cities and two districts in NRW challenged the limit at the Constitutional Court and lost. Gross annual income counts; those above it can be asked to contribute."
+],
+"kaynak": [
+[
+"WDR",
+"https://www1.wdr.de/nrw/pflegeheim-kosten-elternunterhalt-einkommensgrenze-100.html"
+]
+],
+"rozet": "hukuk"
+},
+{
+"id": "whatsapp",
+"bolum": "hayat",
+"mix": "en",
+"tr": [
+"WhatsApp birebir sohbetlere, geleceğin kuantum bilgisayarlarına da dayanacak yeni bir şifreleme ekliyor.",
+"Dağıtım pazartesi iPhone, Android ve web'de başladı, kullanıcılara kademeli ulaşıyor. Bir ayar açman gerekmiyor; uygulamayı güncel tutman yeterli."
+],
+"de": [
+"WhatsApp schützt Einzelchats künftig mit einer Verschlüsselung, die auch Quantencomputern standhalten soll.",
+"Die Verteilung begann am Montag für iPhone, Android und Web und erreicht Nutzer schrittweise. Einschalten musst du nichts, halte nur die App aktuell."
+],
+"en": [
+"WhatsApp is adding encryption to one-to-one chats that is meant to withstand future quantum computers.",
+"The rollout started on Monday for iPhone, Android and the web and reaches users gradually. There is nothing to switch on; just keep the app updated."
+],
+"kaynak": [
+[
+"MacRumors",
+"https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/"
+]
+],
+"rozet": "guvenlik"
+},
+{
+"id": "regen",
+"bolum": "hayat",
+"mix": "de",
+"tr": [
+"NRW'de Noel arifesi yağmurlu ve rüzgârlı; yarın hava düzeliyor.",
+"Alman Meteoroloji Servisi özellikle Sauerland ve Bergisches Land'da metrekareye 40 ila 50 litre yağış bekliyor. İki Noel gününde hava çoğunlukla kuru ve ılık. Bu gece yolculukta su birikintilerine dikkat et."
+],
+"de": [
+"Heiligabend ist in NRW nass und windig, ab morgen wird es ruhiger.",
+"Der Deutsche Wetterdienst erwartet vor allem im Sauerland und im Bergischen Land 40 bis 50 Liter Regen pro Quadratmeter. Die Feiertage bleiben meist trocken und mild. Heute Nacht auf Wasser auf der Straße achten."
+],
+"en": [
+"Christmas Eve is wet and windy in NRW, with calmer weather from tomorrow.",
+"The German weather service expects 40 to 50 litres of rain per square metre, mainly in the Sauerland and Bergisches Land. The two holidays should be mostly dry and mild. Watch for standing water tonight."
+],
+"kaynak": [
+[
+"WDR",
+"https://www1.wdr.de/nrw/wetter-dauerregen-heiligabend-100.html"
+]
+],
+"rozet": "uyari"
+},
+{
+"id": "ford",
+"bolum": "almanya",
+"mix": "de",
+"tr": [
+"NRW hükümeti, Köln'deki eski Ford üretim alanı için iki savunma şirketiyle görüşüyor.",
+"Eyalet başbakanlığı, Lockheed Martin ve Rafael ile NRW'ye yerleşme görüşmeleri yapıldığını WDR'ye doğruladı. Rheinische Post'a göre Köln-Niehl'deki Ford arazisi de seçenekler arasında. Karar verilmiş değil."
+],
+"de": [
+"NRW spricht mit zwei Rüstungskonzernen, für die auch das Ford-Gelände in Köln infrage kommt.",
+"Die Staatskanzlei bestätigte dem WDR Gespräche mit Lockheed Martin und Rafael über eine Ansiedlung im Land. Laut Rheinischer Post ist das Gelände in Köln-Niehl eine Option. Entschieden ist nichts."
+],
+"en": [
+"NRW is in talks with two arms makers that could move onto Ford's former production site in Cologne.",
+"The state chancellery confirmed to WDR that it is speaking with Lockheed Martin and Rafael about settling in the state. Rheinische Post says the Cologne-Niehl site is one option. Nothing has been decided."
+],
+"kaynak": [
+[
+"tagesschau",
+"https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html"
+]
+],
+"rozet": "ekonomi"
+},
+{
+"id": "juelich",
+"bolum": "almanya",
+"mix": "de",
+"tr": [
+"Aachen yakınındaki Jülich'te bir ev patlamayla yıkıldı, bir kişi aranıyor.",
+"Patlama bugün saat 15 civarında oldu ve nedeni henüz bilinmiyor. İtfaiye, polis, THW ve bir helikopter olay yerinde çalıştı. Kurtarma çalışması akşam da sürüyordu."
+],
+"de": [
+"In Jülich bei Aachen ist ein Wohnhaus explodiert, eine Person wird vermisst.",
+"Der Knall war heute gegen 15 Uhr zu hören, die Ursache ist unklar. Feuerwehr, Polizei, THW und ein Hubschrauber waren im Einsatz. Am Abend dauerten die Arbeiten noch an."
+],
+"en": [
+"A house has exploded in Jülich, near Aachen, and one person is missing.",
+"The blast was heard at about 3 p.m. today and its cause is unknown. Firefighters, police, civil protection teams and a helicopter were deployed. Work was still going on in the evening."
+],
+"kaynak": [
+[
+"WDR",
+"https://www1.wdr.de/nrw/aachen-eifel/kreis-dueren/explosion-wohnhaus-juelich-100.html"
+]
+],
+"rozet": "gelisiyor"
+},
+{
+"id": "wind-nrw",
+"bolum": "almanya",
+"mix": "de",
+"tr": [
+"NRW'de kasım sonuna kadar 227 yeni rüzgâr türbini devreye girdi; kurulu güçte eyalet ülke ikincisi.",
+"76 eski türbin kapatıldı. Kurulu güç 2025 sonundaki 9,1 gigavattan 10,3 gigavata çıktı. Veriler eyalet çevre dairesinin ön sonuçları."
+],
+"de": [
+"In NRW gingen bis Ende November 227 neue Windräder ans Netz; bei der Leistung liegt das Land bundesweit auf Platz zwei.",
+"76 alte Anlagen wurden abgeschaltet. Die installierte Leistung stieg von 9,1 Gigawatt Ende 2025 auf 10,3 Gigawatt. Die Daten des Landesumweltamts sind vorläufig."
+],
+"en": [
+"NRW connected 227 new wind turbines by the end of November and ranks second in Germany by capacity.",
+"Another 76 old turbines were shut down. Installed capacity rose from 9.1 gigawatts at the end of 2025 to 10.3 gigawatts. The state environment agency's figures are preliminary."
+],
+"kaynak": [
+[
+"tagesschau",
+"https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-227-neue-windraeder-nrw-liegt-bundesweit-auf-platz-zwei-100.html"
+]
+],
+"rozet": "enerji"
+},
+{
+"id": "bahn",
+"bolum": "almanya",
+"mix": "de",
+"tr": [
+"Ekim sonuna kadar demiryolu çalışanlarına 3100'den fazla saldırı bildirildi; geçen yıl aynı dönemde 2650 idi.",
+"Federal Polis'e göre bunların 1200'den fazlası bedensel yaralama, 1100'den fazlası tehdit. 2025'in tamamında 3202 olay kaydedilmişti."
+],
+"de": [
+"Bis Oktober wurden mehr als 3100 Angriffe auf Beschäftigte im Bahnverkehr gemeldet, im Vorjahreszeitraum waren es 2650.",
+"Darunter sind laut Bundespolizei mehr als 1200 Körperverletzungen und mehr als 1100 Bedrohungen. Im ganzen Jahr 2025 wurden 3202 Delikte gezählt."
+],
+"en": [
+"More than 3,100 attacks on German rail staff were reported through October, up from 2,650 a year earlier.",
+"Federal police count over 1,200 cases of bodily harm and over 1,100 threats. All of 2025 saw 3,202 offences."
+],
+"kaynak": [
+[
+"Spiegel",
+"https://www.spiegel.de/panorama/justiz/deutsche-bahn-flixtrain-und-co-mehr-als-3100-angriffe-auf-bahn-beschaeftigte-gezaehlt-a-91e5faf8-1766-43f1-95be-d8a6e8dbebf5"
+]
+],
+"rozet": "guvenlik"
+},
+{
+"id": "pflegereform",
+"bolum": "almanya",
+"mix": "de",
+"tr": [
+"Hükümetin baş ekonomi danışmanı Monika Schnitzer, bakım sigortasında daha sert kesinti istiyor.",
+"Aylık 131 avroluk destek ödemesinin kalkmasını savunuyor ve bakım gerektiğinde evin satılmasını makul buluyor. Bakımevindeki öz katkıya üst sınır konmasına da karşı. Bu bir öneri, yasa değil."
+],
+"de": [
+"Die Vorsitzende der Wirtschaftsweisen, Monika Schnitzer, fordert härtere Einschnitte in der Pflegeversicherung.",
+"Sie will den monatlichen Entlastungsbetrag von 131 Euro abschaffen und hält den Verkauf des Eigenheims im Pflegefall für zumutbar. Gegen einen Deckel für Eigenanteile im Heim ist sie ebenfalls. Es ist ein Vorschlag, kein Gesetz."
+],
+"en": [
+"Germany's chief economic adviser Monika Schnitzer wants deeper cuts to long-term care insurance.",
+"She would scrap the monthly 131-euro relief payment and says selling the family home to fund care is reasonable. She also opposes capping residents' own share in care homes. This is a proposal, not law."
+],
+"kaynak": [
+[
+"Deutschlandfunk",
+"https://www.deutschlandfunk.de/schnitzer-fuer-schaerfere-pflegereform-haus-verkauf-ist-zumutbar-102.html"
+]
+],
+"rozet": "siyaset"
+},
+{
+"id": "s400",
+"bolum": "turkiye",
+"mix": "tr",
+"tr": [
+"Türkiye, Rusya'dan aldığı S-400 hava savunma sistemlerini elinden çıkarma sürecini başlattı.",
+"Milli Savunma Bakanlığı'na göre devir bitince ABD'nin CAATSA yaptırımlarının kalkması ve F-35 alımı için süreç eş zamanlı yürüyecek. İlk parçalar 2019'da gelmişti. Sistemlerin kime gideceği bu açıklamada belirtilmedi."
+],
+"de": [
+"Die Türkei hat begonnen, sich von ihren russischen Flugabwehrsystemen S-400 zu trennen.",
+"Laut Verteidigungsministerium sollen nach der Übergabe parallel das Ende der US-Sanktionen nach CAATSA und der Kauf von F-35 vorangetrieben werden. Die ersten Teile kamen 2019 ins Land. Wer die Systeme erhält, wurde nicht gesagt."
+],
+"en": [
+"Turkey has started the process of giving up its Russian S-400 air defence systems.",
+"The defence ministry says that once the transfer is done, lifting US CAATSA sanctions and buying F-35 jets can proceed in parallel. The first parts arrived in 2019. It did not say who will receive them."
+],
+"kaynak": [
+[
+"BBC Türkçe",
+"https://www.bbc.com/turkce/articles/cr1554l0j4y8o"
+],
+[
+"NTV",
+"https://www.ntv.com.tr/turkiye/msb-s-400den-cikma-sureci-basladi-1757051"
+]
+],
+"rozet": "dogrulandi"
+},
+{
+"id": "kaan",
+"bolum": "turkiye",
+"mix": "tr",
+"tr": [
+"Milli muharip uçak KAAN'ın P1 adlı yeni prototipi bugün Ankara'da ilk uçuşunu yaptı.",
+"P1, seri üretime temel alınacak ilk prototip; önceki P0'ın geliştirilmiş hâli. Uçuş TUSAŞ tesislerinde gerçekleşti ve iniş takımları açık yapıldı."
+],
+"de": [
+"Der neue Prototyp P1 des türkischen Kampfjets KAAN hat heute in Ankara seinen Erstflug absolviert.",
+"P1 ist der erste Prototyp, der als Grundlage für die Serie dient, und eine Weiterentwicklung von P0. Geflogen wurde vom Gelände des Herstellers TUSAŞ, mit ausgefahrenem Fahrwerk."
+],
+"en": [
+"The new P1 prototype of Turkey's KAAN fighter jet made its first flight in Ankara today.",
+"P1 is the first prototype meant as the basis for serial production and improves on the earlier P0. It flew from the TUSAŞ site with its landing gear down."
+],
+"kaynak": [
+[
+"NTV",
+"https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105"
+]
+],
+"rozet": "bilgi"
+},
+{
+"id": "sayac",
+"bolum": "turkiye",
+"mix": "tr",
+"tr": [
+"Türkiye'de 2016'da piyasaya çıkan veya o yıl muayene edilen elektrik sayaçları için süre 31 Aralık 2027'ye uzadı.",
+"Yönetmelik bugün yürürlüğe girdi. Sayacın mutlaka değişmesi gerekmiyor; muayeneden geçen cihaz kullanılabilir. Su ve gaz sayaçları kapsam dışında."
+],
+"de": [
+"In der Türkei gilt für Stromzähler aus dem Jahr 2016 nun eine Frist bis zum 31. Dezember 2027.",
+"Betroffen sind Zähler, die 2016 auf den Markt kamen oder zuletzt geprüft wurden. Die Regel gilt seit heute. Ein Austausch ist nicht zwingend, geprüfte Geräte dürfen bleiben. Wasser- und Gaszähler sind ausgenommen."
+],
+"en": [
+"Turkey has extended the deadline for electricity meters from 2016 to December 31, 2027.",
+"It covers meters sold or last inspected in 2016 and took effect today. Replacement is not mandatory, since devices that pass inspection can stay. Water and gas meters are excluded."
+],
+"kaynak": [
+[
+"Evrensel",
+"https://www.evrensel.net/haber/6015343/elektrik-sayaclarinda-2027-sonuna-kadar-muayene-ve-degisim-zorunlulugu"
+]
+],
+"rozet": "sontarih"
+},
+{
+"id": "tekerek",
+"bolum": "turkiye",
+"mix": "tr",
+"tr": [
+"Gazeteci Tuğba Tekerek ile Kaos GL derneğinin tutuklu yöneticileri ilk duruşmada tahliye edildi.",
+"17 kişinin yargılandığı davada tüm tutuklular için tahliye kararı çıktı. Tekerek 15 Eylül'den beri tutukluydu ve sekiz yıla kadar hapsi isteniyor; suçlamayı reddediyor."
+],
+"de": [
+"Die Journalistin Tuğba Tekerek und inhaftierte Vorstände des LGBTI-Vereins Kaos GL kommen nach dem ersten Prozesstag frei.",
+"In dem Verfahren gegen 17 Menschen ordnete das Gericht die Freilassung aller Inhaftierten an. Tekerek saß seit dem 15. September in Haft, ihr drohen bis zu acht Jahre. Sie bestreitet den Vorwurf."
+],
+"en": [
+"Journalist Tuğba Tekerek and jailed board members of the LGBTI group Kaos GL were released at their first hearing.",
+"The court ordered the release of every detainee in the case against 17 people. Tekerek had been held since September 15 and faces up to eight years. She denies the charge."
+],
+"kaynak": [
+[
+"BBC Türkçe",
+"https://www.bbc.com/turkce/articles/c6n00dq5ppxyo"
+]
+],
+"rozet": "hukuk",
+"hesap": [
+"8"
+]
+},
+{
+"id": "kalkinma",
+"bolum": "turkiye",
+"mix": "tr",
+"tr": [
+"Türkiye ile Irak, Basra Körfezi'ni Avrupa'ya bağlayacak Kalkınma Yolu'nun inşaat ve finansmanı için mutabakat imzaladı.",
+"Irak'ın projeye ayıracağı petrolün geliri Türkiye'de açılacak bir hesapta toplanacak. Metin iki ülkenin parlamentolarına gidecek."
+],
+"de": [
+"Die Türkei und der Irak haben Bau und Finanzierung der Entwicklungsstraße vereinbart, die den Golf mit Europa verbinden soll.",
+"Erlöse aus irakischem Öl für das Projekt sollen auf ein Konto in der Türkei fließen. Beide Parlamente müssen noch zustimmen."
+],
+"en": [
+"Turkey and Iraq signed a memorandum on building and financing the Development Road linking the Gulf with Europe.",
+"Income from Iraqi oil set aside for the project will go into an account in Turkey. Both parliaments still have to approve it."
+],
+"kaynak": [
+[
+"Evrensel",
+"https://www.evrensel.net/haber/6015387/kalkinma-yolu-icin-turkiye-irak-mutabakati-irak-in-petrol-gelirleri-turkiye-deki-hesapta-toplanacak"
+]
+],
+"rozet": "ekonomi"
+},
+{
+"id": "rezerv",
+"bolum": "turkiye",
+"mix": "tr",
+"tr": [
+"Merkez Bankası'nın toplam rezervi 18 Aralık haftasında 1 milyar 41 milyon dolar azalarak 143 milyar 260 milyon dolara indi.",
+"Döviz rezervi arttı, altın rezervindeki düşüş toplamı aşağı çekti. Rezerv, liranın dış şoklara karşı tamponu olarak izleniyor."
+],
+"de": [
+"Die Reserven der türkischen Zentralbank sanken in der Woche bis 18. Dezember um 1,041 Milliarden auf 143,26 Milliarden Dollar.",
+"Die Devisen nahmen zu, doch ein Rückgang beim Gold drückte die Summe. Die Reserven gelten als Puffer der Lira gegen Schocks."
+],
+"en": [
+"The Turkish central bank's reserves fell by $1.041 billion to $143.26 billion in the week of December 18.",
+"Foreign currency holdings rose, but a drop in gold pulled the total down. Reserves are watched as the lira's buffer against shocks."
+],
+"kaynak": [
+[
+"Cumhuriyet",
+"https://www.cumhuriyet.com.tr/ekonomi/merkez-bankasi-haftalik-verileri-acikladi-altin-ve-doviz-rezervleri-ne-kadar-oldu-2567781"
+]
+],
+"rozet": "ekonomi",
+"hesap": [
+"1,041",
+"1.041",
+"143,26",
+"143.26"
+]
+},
+{
+"id": "lng",
+"bolum": "avrupa",
+"mix": "en",
+"tr": [
+"ABD, 13 yılda Avrupa'ya 45 milyar dolarlık sıvılaştırılmış gaz satmayı planlıyor.",
+"Amaç, AB yaptırımıyla 1 Ocak'tan itibaren kesilecek Rus LNG'sinin yerini almak. Bilgi, ABD'nin Belçika büyükelçisinin Financial Times'a sözlerine dayanıyor; ayrıntı önümüzdeki günlerde açıklanacak."
+],
+"de": [
+"Die USA wollen in 13 Jahren Flüssiggas für 45 Milliarden Dollar nach Europa liefern.",
+"Es soll russisches LNG ersetzen, das wegen der EU-Sanktionen ab 1. Januar wegfällt. Das sagte der US-Botschafter in Belgien der Financial Times; Details sollen in den kommenden Tagen folgen."
+],
+"en": [
+"The US plans to ship $45 billion of liquefied gas to Europe over 13 years.",
+"It would replace Russian LNG, which EU sanctions cut off from January 1. The US ambassador to Belgium told the Financial Times; details are due in the coming days."
+],
+"kaynak": [
+[
+"WiWo",
+"https://www.wiwo.de/politik/ausland/fluessigerdgas-usa-planen-lng-lieferungen-fuer-45-milliarden-dollar-nach-europa/100280123.html"
+]
+],
+"rozet": "enerji"
+},
+{
+"id": "finlandiya",
+"bolum": "avrupa",
+"mix": "en",
+"tr": [
+"Finlandiya, hava sahasına doğudan girdiği düşünülen bir insansız aracı F/A-18 uçaklarıyla düşürdü.",
+"Araç çarşamba günü ülkenin ortasındaki Pihtipudas yakınında vuruldu. Hava Kuvvetleri nereden geldiğini araştırıyor. Yaralanan olduğuna dair bilgi verilmedi."
+],
+"de": [
+"Finnland hat mit F/A-18-Jets eine mutmaßliche Drohne abgeschossen, die von Osten eingeflogen sein soll.",
+"Sie wurde am Mittwoch bei Pihtipudas in Mittelfinnland getroffen. Die Luftwaffe untersucht die Herkunft. Verletzte wurden nicht gemeldet."
+],
+"en": [
+"Finland used F/A-18 jets to shoot down a suspected drone believed to have entered from the east.",
+"It was hit on Wednesday near Pihtipudas in Central Finland. The air force is investigating where it came from. No injuries were reported."
+],
+"kaynak": [
+[
+"Yle",
+"https://yle.fi/a/74-20263893"
+]
+],
+"rozet": "gelisiyor"
+},
+{
+"id": "dias",
+"bolum": "avrupa",
+"mix": "en",
+"tr": [
+"Yunanistan'ın bankalar arası ödeme şirketi DIAS'a siber saldırıda sınırlı sayıda kişinin kimlik ve IBAN bilgileri çalındı.",
+"Saldırı 21 Aralık'ta fark edildi. Şirkete göre ödemeler aksamadı, hesaplardan para gitmedi. Çalınan verilerle dolandırıcılık mesajları gelebilir."
+],
+"de": [
+"Bei einem Cyberangriff auf Griechenlands Interbanken-Zahlungsdienst DIAS wurden Namen und IBANs einiger Kunden gestohlen.",
+"Entdeckt wurde er am 21. Dezember. Laut DIAS liefen Zahlungen weiter und kein Geld ging verloren. Mit den Daten sind Betrugsnachrichten möglich."
+],
+"en": [
+"Hackers stole names and IBANs of a limited number of people from Greece's interbank payment firm DIAS.",
+"The attack was spotted on December 21. DIAS says payments kept running and no money was lost. The data could be used for scam messages."
+],
+"kaynak": [
+[
+"AA",
+"https://www.aa.com.tr/tr/ekonomi/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi/4170146"
+]
+],
+"rozet": "guvenlik"
+},
+{
+"id": "pollard",
+"bolum": "dunya",
+"mix": "en",
+"tr": [
+"Guyanalı diplomat Catherine Pollard, 1 Ocak'ta BM Genel Sekreterliği'ni geçici olarak devralıyor ve bu görevdeki ilk kadın oluyor.",
+"Güvenlik Konseyi, António Guterres'in kalıcı halefinde anlaşamadı. Pollard iki ay görev yapacak ve büyük kararlar alması beklenmiyor."
+],
+"de": [
+"Die Diplomatin Catherine Pollard aus Guyana führt die UNO ab 1. Januar übergangsweise, als erste Frau überhaupt.",
+"Der Sicherheitsrat einigte sich nicht auf eine reguläre Nachfolge für António Guterres. Pollard übernimmt für zwei Monate, große Entscheidungen werden nicht erwartet."
+],
+"en": [
+"Guyanese diplomat Catherine Pollard will lead the UN on an interim basis from January 1, the first woman to do so.",
+"The Security Council could not agree on a permanent successor to António Guterres. Pollard serves for two months and is not expected to take major decisions."
+],
+"kaynak": [
+[
+"Deutschlandfunk",
+"https://www.deutschlandfunk.de/diplomatin-pollard-als-kommissarische-uno-generalsekretaerin-bestaetigt-108.html"
+],
+[
+"Cumhuriyet",
+"https://www.cumhuriyet.com.tr/dunya/catherine-pollard-kimdir-bm-nin-ilk-kadin-genel-sekreteri-catherine-pollard-nereli-2567687"
+]
+],
+"rozet": "dogrulandi"
+},
+{
+"id": "elnino",
+"bolum": "dunya",
+"mix": "en",
+"tr": [
+"Peru'da bir çamur seli en az 61 kişiyi öldürdü; Paraguay ve Ekvador ulusal acil durum ilan etti.",
+"Aşırı yağışların nedeni El Niño. Meteorologlara göre bu, ölçümler başladığından beri en güçlüsü. Bolivya'da su basan altın madeninde mahsur kalan işçiler kurtarıldı, bir kişi öldü."
+],
+"de": [
+"In Peru hat eine Schlammlawine mindestens 61 Menschen getötet, Paraguay und Ecuador riefen den Notstand aus.",
+"Auslöser der Regenfälle ist El Niño, laut Meteorologen der stärkste seit Beginn der Aufzeichnungen. In Bolivien wurden eingeschlossene Bergleute aus einer Goldmine gerettet, ein Mensch starb."
+],
+"en": [
+"A mudslide in Peru has killed at least 61 people, while Paraguay and Ecuador declared national emergencies.",
+"El Niño is driving the heavy rain; meteorologists call it the strongest on record. In Bolivia, trapped workers were rescued from a gold mine, though one person died."
+],
+"kaynak": [
+[
+"Deutschlandfunk",
+"https://www.deutschlandfunk.de/verschuettete-bergleute-in-bolivien-gerettet-mindestens-61-tote-nach-schlammlawine-in-peru-100.html"
+]
+],
+"rozet": "afet"
+},
+{
+"id": "starlink",
+"bolum": "dunya",
+"mix": "en",
+"tr": [
+"SpaceX, ekimde Ukrayna'nın Starlink hızını izinsiz drone kullanımı şüphesiyle kendisinin sınırladığını açıkladı.",
+"Yavaşlatmayı kimin emrettiği Zelenski, Beyaz Saray ve Elon Musk arasında tartışma konusuydu. SpaceX, Starlink'in ticari bir hizmet olduğunu, askerî kullanımın Starshield adlı ayrı hizmete ait olduğunu söylüyor."
+],
+"de": [
+"SpaceX hat nach eigenen Angaben das Starlink-Tempo der Ukraine im Oktober selbst gedrosselt, wegen mutmaßlich unerlaubter Drohnennutzung.",
+"Wer das angeordnet hatte, war zwischen Selenskyj, dem Weißen Haus und Elon Musk strittig. SpaceX verweist darauf, dass Starlink ein ziviler Dienst sei und Starshield der militärische."
+],
+"en": [
+"SpaceX says it was behind October's slowdown of Starlink in Ukraine, citing suspected unauthorised drone use.",
+"Who ordered it had been disputed between Zelensky, the White House and Elon Musk. SpaceX points out that Starlink is a commercial service, while its Starshield is the military one."
+],
+"kaynak": [
+[
+"The Guardian",
+"https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+]
+],
+"rozet": "iddia"
+},
+{
+"id": "abd-kar",
+"bolum": "dunya",
+"mix": "en",
+"tr": [
+"ABD'de kar fırtınası ve sel tehlikesi Noel yolculuğunu aksatıyor; 226.000'den fazla ev ve işyeri elektriksiz kaldı.",
+"En çok New York eyaleti etkilendi, New Jersey'de olağanüstü hâl geçerli. Buffalo çevresine yarına kadar 60 santimetreye varan kar bekleniyor. ABD aktarmalı uçuşu olanlar sefer durumunu kontrol etmeli."
+],
+"de": [
+"Schneestürme und drohende Fluten stören in den USA den Weihnachtsverkehr; mehr als 226.000 Haushalte und Betriebe waren ohne Strom.",
+"Am stärksten traf es den Staat New York, in New Jersey gilt der Notstand. Um Buffalo werden bis morgen bis zu 60 Zentimeter Schnee erwartet. Wer über die USA fliegt, sollte den Flugstatus prüfen."
+],
+"en": [
+"Snowstorms and flood risk are disrupting US Christmas travel, with more than 226,000 homes and businesses without power.",
+"New York state is hit hardest and New Jersey is under a state of emergency. Up to 60 centimetres of snow is forecast around Buffalo by tomorrow. Check flight status if you connect through the US."
+],
+"kaynak": [
+[
+"Deutschlandfunk",
+"https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-100.html"
+]
+],
+"rozet": "afet"
+},
+{
+"id": "singapur",
+"bolum": "kisa",
+"mix": "en",
+"tr": [
+"Singapur'da polis, boş bir belediye otobüsüyle otoyolda çok sayıda araca çarpan sürücüyü vurarak öldürdü; 21 kişi yaralandı."
+],
+"de": [
+"In Singapur erschoss die Polizei einen Busfahrer, der auf Schnellstraßen zahlreiche Fahrzeuge gerammt hatte; 21 Menschen wurden verletzt."
+],
+"en": [
+"Singapore police shot dead a driver who rammed an empty bus into multiple vehicles on expressways, injuring 21 people."
+],
+"kaynak": [
+[
+"The Guardian",
+"https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage"
+]
+]
+},
+{
+"id": "limpopo",
+"bolum": "kisa",
+"mix": "tr",
+"tr": [
+"Güney Afrika'nın Limpopo eyaletinde bir futbol turnuvasına yıldırım düştü; 6 kişi öldü, 16 kişi yaralandı."
+],
+"de": [
+"In der südafrikanischen Provinz Limpopo schlug bei einem Fußballturnier ein Blitz ein; 6 Menschen starben, 16 wurden verletzt."
+],
+"en": [
+"Lightning struck a football tournament in South Africa's Limpopo province, killing 6 people and injuring 16."
+],
+"kaynak": [
+[
+"Cumhuriyet",
+"https://www.cumhuriyet.com.tr/dunya/futbol-sahasinda-yildirim-dehseti-6-can-kaybi-16-yarali-2567863"
+]
+]
+},
+{
+"id": "prim",
+"bolum": "kisa",
+"mix": "tr",
+"tr": [
+"Türkiye'de imalat sektöründeki işverenlere verilen 5 puanlık sigorta primi indirimi 31 Aralık 2027'ye uzatıldı. Karar Resmî Gazete'de yayımlandı."
+],
+"de": [
+"Die Türkei verlängert den Rabatt von 5 Punkten auf Sozialbeiträge für Arbeitgeber der Industrie bis zum 31. Dezember 2027. Der Beschluss steht im Amtsblatt."
+],
+"en": [
+"Turkey extended a 5-point cut in social security contributions for manufacturing employers to December 31, 2027. The decision was published in the official gazette."
+],
+"kaynak": [
+[
+"AA",
+"https://www.aa.com.tr/tr/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-5-puanlik-prim-indiriminin-suresi-uzatildi/4169797"
+]
+]
+},
+{
+"id": "grip",
+"bolum": "kisa",
+"mix": "tr",
+"tr": [
+"Türkiye'de Sağlık Bakanlığı, solunum yolu hastalıklarındaki artışın mevsimsel olduğunu ve salgın bulunmadığını açıkladı. Avrupa'da grip ve Covid-19 vakaları hızla artıyor."
+],
+"de": [
+"Das türkische Gesundheitsministerium nennt die Zunahme von Atemwegsinfekten saisonal und sieht keine Epidemie. In vielen Ländern Europas steigen Grippe- und Coronafälle schnell."
+],
+"en": [
+"Turkey's health ministry says the rise in respiratory infections is seasonal and not an epidemic. Flu and Covid cases are climbing fast in many European countries."
+],
+"kaynak": [
+[
+"Diken",
+"https://www.diken.com.tr/saglik-bakanligi-su-an-icin-bir-salgin-yok/"
+]
+]
+},
+{
+"id": "steinmeier",
+"bolum": "kisa",
+"mix": "de",
+"tr": [
+"Cumhurbaşkanı Steinmeier Noel konuşmasında gönüllü çalışmayı övdü ve başkaları için çabalamayı nefrete karşı en iyi çare olarak tanımladı."
+],
+"de": [
+"Bundespräsident Steinmeier würdigte in seiner Weihnachtsansprache das Ehrenamt. Einsatz für andere nannte er das beste Mittel gegen Hass."
+],
+"en": [
+"President Steinmeier used his Christmas address to praise volunteering, calling work for others the best remedy against hatred."
+],
+"kaynak": [
+[
+"Deutschlandfunk",
+"https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html"
+]
+]
+},
+{
+"id": "roblox",
+"bolum": "kisa",
+"mix": "en",
+"tr": [
+"Oyun platformu Roblox, çocukların güvenliğini koruyamadığı suçlamasıyla Teksas'ın açtığı davayı 75 milyon dolar ödeyerek kapatıyor ve koruma önlemleri ekleyecek."
+],
+"de": [
+"Die Spieleplattform Roblox zahlt 75 Millionen Dollar, um eine Klage von Texas wegen mangelnden Kinderschutzes beizulegen, und muss Schutzmaßnahmen ergänzen."
+],
+"en": [
+"Gaming platform Roblox will pay $75 million to settle a Texas lawsuit over child safety and must add new protections."
+],
+"kaynak": [
+[
+"TechCrunch",
+"https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+]
+]
+},
+{
+"id": "sachsen-anhalt",
+"bolum": "kisa",
+"mix": "de",
+"tr": [
+"Saksonya-Anhalt'ta AfD'li Adalet Bakanı Brämer, Spiegel'e göre şiddetten hükümlü bir aşırı sağcıyı büro şefi yaptı. Yargıçlar birliği bakandan açıklama istiyor."
+],
+"de": [
+"In Sachsen-Anhalt hat AfD-Justizminister Brämer laut Spiegel einen rechtsextremen Gewalttäter zum Büroleiter gemacht. Der Richterbund verlangt eine Erklärung."
+],
+"en": [
+"In Saxony-Anhalt, AfD justice minister Brämer made a violent far-right offender his chief of staff, Spiegel reports. The judges' association demands an explanation."
+],
+"kaynak": [
+[
+"Spiegel",
+"https://www.spiegel.de/politik/rechtsextremer-gewalttaeter-als-bueroleiter-richterbund-fordert-erklaerung-von-afd-justizminister-bennet-braemer-a-9484bb03-2c8f-4b25-a5e2-cc18b33c1b67"
+]
+]
+}
+],
+"lab": [],
+"hn": [],
+"disarida": []
+}
