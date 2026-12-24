@@ -271,10 +271,11 @@ def g_yigin(g, M, a):
 
 def g_dagilim(g, M, a):
     """Iki olcunun iliskisi (kalite ve fiyat gibi): adli noktalar"""
-    N = g["nokta"]; X = _guzel(min(n["x"] for n in N), max(n["x"] for n in N)); Y = _guzel(min(n["y"] for n in N), max(n["y"] for n in N)); o = []
+    N = g["nokta"]; X = _guzel(min(n["x"] for n in N), max(n["x"] for n in N)); Y = _guzel(min(n["y"] for n in N), max(n["y"] for n in N)); o = []; yer = []
     for n in sorted(N, key=lambda n: -n["y"]):
-        x, y = _pay100(n["x"], X[0], X[-1]), 100 - _pay100(n["y"], Y[0], Y[-1])
-        o.append(f'<span class="{"vur" if n.get("vurgu") else ""}{" sol" if x > 60 else ""}" style="left:{x:.1f}%;top:{y:.1f}%">{M.ic(a(), n["ad"])}</span>')
+        x, y = _pay100(n["x"], X[0], X[-1]), 100 - _pay100(n["y"], Y[0], Y[-1]); s = "sol" if x > 50 else "sag"
+        kay = next((k for k in (0, 9, -9, 18, -18) if all(abs(y + k - q) >= 8.5 or z != s for z, q in yer)), 0); yer.append((s, y + kay))      # yakin noktalarin adlari ust uste binmesin
+        o.append(f'<span class="{"vur" if n.get("vurgu") else ""}{" sol" if x > 50 else ""}" style="left:{x:.1f}%;top:{y:.1f}%">{M.ic(a(), n["ad"], "span", "", f' style="display:inline-block;transform:translateY({kay * 2.1:.0f}px)"') if kay else M.ic(a(), n["ad"])}</span>')
     ey = "".join(f'<u style="top:{100 - _pay100(v, Y[0], Y[-1]):.1f}%">{M.ic(a(), [birimli(v, g.get("birim_y"), d) for d in DILLER])}</u>' for v in Y)
     ex = "".join(M.ic(a(), [birimli(v, g.get("birim_x"), d) for d in DILLER]) for v in (X[0], X[len(X) // 2], X[-1]))
     tb = "".join(f'<tr><td>{M.ic(a(), n["ad"])}</td><td>{M.ic(a(), [birimli(n["x"], g.get("birim_x"), d) for d in DILLER])}</td><td>{M.ic(a(), [birimli(n["y"], g.get("birim_y"), d) for d in DILLER])}</td></tr>' for n in N)
@@ -563,9 +564,24 @@ def manset_haber(I, P):
     return R
 
 
+def _iki(x):
+    """Kisa metni ilk cumle ve devami olarak ayirir; obur haberlerle ayni gorunur"""
+    p = re.split(r"(?<=[a-zçğıöşüäß0-9)”\"][.!?])\s+(?=[A-ZÇĞİÖŞÜÄ0-9“\"])", x.strip(), maxsplit=1); return p if len(p) == 2 else p + [""]
+
+
+def lab_hn_haber(I, P):
+    """Lab duyurulari 'ai', Hacker News konulari 'teknoloji' bolumunun siradan maddeleridir. Ic baslik yoktur; etikette sirketin adi veya Hacker News yazar."""
+    R = []
+    for i, (lab, S_) in enumerate(lab_satirlari(I, P)):
+        for j, (_, b, u) in enumerate(S_): m = [_iki(x) for x in b]; R.append(dict(id=f"lab-{i}-{j}", bolum="ai", mix="en", etiket=(lab, "lavender" if lab in BES else "mist"), tr=m[0], de=m[1], en=m[2], kaynak=[["Hugging Face" if "huggingface.co" in u else lab, u]]))
+    for i, (x, b) in enumerate(hn_satirlari(I, P)):
+        m = [_iki(y) for y in b]; al = urlsplit(x["url"]).netloc.removeprefix("www."); R.append(dict(id=f"hn-{i}", bolum="teknoloji", mix="en", etiket=("Hacker News", "peach"), tr=m[0], de=m[1], en=m[2], kaynak=([[YAYIN.get(al, al), x["url"]]] if x["url"] != x["konusma"] else []) + [["Hacker News", x["konusma"]]]))
+    return R
+
+
 def tamamla(I, P):
     """Sayfaya giden son liste: manset cumleleri 'kisa'ya karisir. Film veya dizi listesi eksikse son yayinlanan liste gosterilir; bu bolum hic bos kalmaz."""
-    L = I["haberler"] + manset_haber(I, P); E = [h for h in L if h["bolum"] == "ekran"]; son = (P.get("ekran_son") or {}).get("haberler", [])
+    L = I["haberler"] + manset_haber(I, P) + lab_hn_haber(I, P); E = [h for h in L if h["bolum"] == "ekran"]; son = (P.get("ekran_son") or {}).get("haberler", [])
     if son and min(sum(h.get("rozet") == r for h in E) for r in ("film", "dizi")) < 3: L = [h for h in L if h["bolum"] != "ekran"] + son
     return dict(I, haberler=L)
 
@@ -637,35 +653,14 @@ def uret(I, P, saat=None, sablon=None, ara=False):
     # haberler
     BOS = '<div class="haber bos" aria-hidden="true"></div>'
     ILK = 7                 # bir listede ilk gorunen madde sayisi; kalani dugmeyle acilir
-    def uzun(ad, R, ilk=ILK, sar=None):
+    def uzun(ad, R, ilk=ILK):
         """Yazilmis satirlari basar; ilk sayisini asarsa kalani kapali kutuya koyar ve dugme ekler"""
-        sar = sar or (lambda x: "".join(x))
+        sar = "".join
         if len(R) <= ilk: w(sar(R)); return
         w(sar(R[:ilk]) + f'<div class="fazla" id="fazla-{ad}"><div class="ic">' + sar(R[ilk:]) + '</div></div>')
         k = sum(x != BOS for x in R[ilk:]); M.ekle("dk", ("Daha az göster", "Weniger anzeigen", "Show less"))
         w(f'<button type="button" class="dahasi" aria-expanded="false" aria-controls="fazla-{ad}">{M.ic(f"da-{ad}", (f"{k} tane daha göster", f"{k} weitere anzeigen", f"Show {k} more"), "span", "ac")}<span class="az" data-t="dk">{esc(M.t["tr"]["dk"])}</span>'
           '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>\n')
-
-    alt_bas = lambda k, ad: w(f'<div class="haber altbas">{M.ic(k, ad, "h3", "ad")}</div>\n')
-    satirlar = lambda x: '<div class="haber"><ul class="satirlar">' + "".join(x) + "</ul></div>"
-
-    def lab_bol(LS):
-        alt_bas("s-lab", ("Lab'lerden son duyurular", "Neues aus den KI-Laboren", "Latest from the labs")); O = []
-        for i, (lab, R) in enumerate(LS):
-            for j, (t, b, u) in enumerate(R): M.ekle(f"lb{i}{j}", b)
-            sat = "".join(f'<li><span data-t="lb{i}{j}">{esc(b[0])}</span> <a class="kn" href="{nit(u)}" target="_blank" rel="noopener noreferrer">{"Hugging Face" if "huggingface.co" in u else esc(lab)}</a> {M.ic(f"lt{i}{j}", [tarih(t, d, True) for d in DILLER], "small")}</li>' for j, (t, b, u) in enumerate(R))
-            O.append(f'<div class="haber liste"><div class="takvim"><div class="gun">{esc(lab)}</div><ul class="satirlar">{sat}</ul></div></div>\n')
-        uzun("lab", O, max(3, sum(l in BES for l, _ in LS)))
-
-    def hn_bol(R):
-        alt_bas("s-hn", ("Hacker News'te konuşulanlar", "Gespräch auf Hacker News", "Talk of Hacker News")); O = []
-        for i, (x, b) in enumerate(R):
-            pu = [f"{sayi(x['puan'], d)} {p}, {sayi(x['yorum'], d)} {y}" for d, p, y in (("tr", "puan", "yorum"), ("de", "Punkte", "Kommentare"), ("en", "points", "comments"))]; M.ekle(f"hb{i}", b); M.ekle(f"hp{i}", pu)
-            O.append(f'<li><span data-t="hb{i}">{esc(b[0])}</span> ' + (f'<a class="kn" href="{nit(x["url"])}" target="_blank" rel="noopener noreferrer">{esc(urlsplit(x["url"]).netloc.removeprefix("www."))}</a> ' if x["url"] != x["konusma"] else "") + f'<a class="kon" href="{nit(x["konusma"])}" target="_blank" rel="noopener noreferrer" data-t="hp{i}">{esc(pu[0])}</a></li>\n')
-        uzun("hn", O, ILK, satirlar)
-
-    # lab duyurulari ve Hacker News ayri kategori degildir: ilgili bolumun sonunda durur
-    ek = {"ai": (lab_bol, lab_satirlari(I, P)), "teknoloji": (hn_bol, hn_satirlari(I, P))}
 
     def madde(h):
         n = no[h["id"]]; bo = h["bolum"]; tk = f'{n}-h'; K = h["kaynak"]
@@ -674,6 +669,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         if gov: M.ekle(f"{n}-p", [h[d][1] for d in DILLER])
         kay = "" if not K else '<div class="kaynak">' + "".join(f'<a href="{nit(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in K) + "</div>"
         ust = '<div class="ust">' + M.ic("r-" + h["rozet"], rz[1:], "span", "rozet", f' data-cat="{rz[0]}"') + "</div>" if rz else ""
+        if h.get("etiket"): ust = f'<div class="ust"><span class="rozet" data-cat="{h["etiket"][1]}">{esc(h["etiket"][0])}</span></div>'
         bas = f'<strong data-t="{tk}">{esc(h[dil][0])}</strong>'; par = f' <span data-t="{n}-p">{esc(h[dil][1])}</span>' if gov else ""
         gor = "".join(gorsel(g, n, M, K, gun, j) for j, g in enumerate(gorseller(h)))
         o_ = []; w = o_.append
@@ -694,15 +690,14 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         w("</article>\n"); return "".join(o_)
     BL, tasi = bolumler(I)
     for bo in BL:
-        LB = [h for h in L if tasi.get(h["bolum"], h["bolum"]) == bo]; yaz, veri = ek.get(bo, (None, None))
-        if not LB and not veri: continue
+        LB = [h for h in L if tasi.get(h["bolum"], h["bolum"]) == bo]
+        if not LB: continue
         w(f'<section class="bolum b-{bo}">' + M.ic("s-" + bo, BL[bo], "h2") + f'<div class="yuzey{" filmler" if bo == "ekran" else ""}">\n')
         if bo == "ekran":           # solda hep film, sagda hep dizi; sayilar esit degilse karsi hucre bos kalir
             F, D_ = [h for h in LB if h.get("rozet") != "dizi"], [h for h in LB if h.get("rozet") == "dizi"]; O = []
             for i in range(max(len(F), len(D_))): O += [madde(X_[i]) if i < len(X_) else BOS for X_ in (F, D_)]
             uzun(bo, O, 6)
-        elif LB: uzun(bo, [madde(h) for h in LB], len(LB) if bo == "kisa" else ILK)      # kisa haberler hep acik
-        if veri: yaz(veri)
+        else: uzun(bo, [madde(h) for h in LB], len(LB) if bo == "kisa" else ILK)      # kisa haberler hep acik
         w("</div></section>\n")
     w('</main>\n<footer class="altbilgi">' +
       M.ic("imza", (f"Mehmet Akif Ulutaş · {X} kaynaktan {Y} veriyle hazırlanmıştır.", f"Mehmet Akif Ulutaş · erstellt aus {X} Quellen und {Y} Datenpunkten.", f"Mehmet Akif Ulutaş · prepared from {X} sources and {Y} data points."), "p") +

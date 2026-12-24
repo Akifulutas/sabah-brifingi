@@ -293,13 +293,10 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 .harita .uad { transform: translate(-50%, -50%); font-size: .8125rem; font-weight: 640; text-shadow: 0 0 3px var(--tuval), 0 0 3px var(--tuval), 0 0 3px var(--tuval); }
 .harita path.u1 { fill: var(--s1); } .harita path.u2 { fill: var(--s2); } .harita path.u3 { fill: var(--s3); } i.u1 { --r: var(--s1); } i.u2 { --r: var(--s2); } i.u3 { --r: var(--s3); }
 
-.satirlar { margin: 0; padding: 0; list-style: none; } .satirlar li { max-width: 68ch; padding: 7px 0; line-height: 1.46; } .satirlar .kn { margin-left: 2px; color: var(--mavi); font-size: .875rem; font-weight: 500; white-space: nowrap; } .satirlar small { margin-left: 4px; color: var(--ikincil); white-space: nowrap; } .satirlar a { color: inherit; text-decoration: none; } .satirlar a:hover { color: var(--mavi); text-decoration: underline; } .satirlar .kon { margin-left: 4px; color: var(--ikincil); font-size: .875rem; white-space: nowrap; } .b-manset .gk { padding: 0 0 4px; }
 
 /* Uzun listeler: ilk maddeler gorunur, kalani dugmeyle acilir. Betik yoksa hepsi aciktir. */
-.altbas { padding-bottom: 0; } .altbas + .haber::before { display: none; } .altbas + .haber { padding-top: 12px; } .altbas h3 { margin: 0; } .dahasi + .altbas { border-top: 1px solid var(--cizgi); } .liste .gun { font-size: 1.0625rem; font-weight: 640; line-height: 1.6; letter-spacing: -.008em; } .haber.liste { padding-block: 14px; } .mnot { padding: 0 var(--kenar) 18px !important; }
 .fazla > .ic { min-height: 0; } .fazla > .ic > .haber:first-child::before { content: ""; position: absolute; top: 0; left: var(--kenar); right: var(--kenar); border-top: 1px solid var(--cizgi); }
 .filmler .fazla, .filmler .dahasi { grid-column: 1 / -1; } .filmler .fazla > .ic { display: grid; grid-template-columns: 1fr 1fr; } .filmler .fazla .haber { border-top: 1px solid var(--cizgi); }
-.haber:has(> .satirlar):has(+ .fazla) { padding-bottom: 0; } .fazla .haber:has(> .satirlar) { padding-top: 0; } .fazla > .ic > .haber:has(> .satirlar)::before { display: none; }
 .dahasi { display: none; align-items: center; justify-content: center; gap: 7px; width: 100%; min-height: 52px; padding: 0 18px; border: 0; border-top: 1px solid var(--cizgi); border-radius: 0 0 20px 20px; background: none; color: var(--mavi); font: 560 .9375rem/1.2 var(--yazi); cursor: pointer; }
 .dahasi svg { transition: transform .5s cubic-bezier(.32, .72, 0, 1); } .dahasi .az, .dahasi[aria-expanded="true"] .ac { display: none; } .dahasi[aria-expanded="true"] .az { display: inline; } .dahasi[aria-expanded="true"] svg { transform: rotate(180deg); }
 .dahasi:active { opacity: .55; } .dahasi:focus-visible { outline: 3px solid var(--mavi); outline-offset: -3px; } @media (hover: hover) { .dahasi:hover { background: color-mix(in srgb, var(--mavi) 5%, transparent); } }
@@ -528,16 +525,17 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   setInterval(guncelleSonraki, 15000);
 
   // Uzun listeler: dugmeye basinca asagi uzar, yeniden basinca alttan yukari kapanir. Liste ekrandan uzunsa dugme ekranin ust yarisinda durur; sayfada arama ve #haber baglantisi kapali maddeyi de bulur
-  const sakin = matchMedia('(prefers-reduced-motion: reduce)');
+  const kok = document.documentElement.style, sakin = matchMedia('(prefers-reduced-motion: reduce)');
   function kutu(b) {
     const f = document.getElementById(b.getAttribute('aria-controls')), ic = f.firstElementChild, bul = 'onbeforematch' in ic;
-    const oge = ic.querySelector(':scope > .haber > .satirlar') && !ic.querySelector(':scope > .haber > .takvim') ? ic.querySelectorAll('li') : ic.children;
+    const oge = ic.children;
     [...oge].forEach((x, i) => { x.classList.add('oge'); x.style.setProperty('--i', Math.min(i, 9)); });
     if (bul) ic.hidden = 'until-found';
     f.degis = (ac, hemen) => {
       hemen = hemen || sakin.matches;
       const y = b.getBoundingClientRect().top;
       f.classList.toggle('hemen', hemen);
+      kok.overflowAnchor = 'none';      // tarayici sayfayi kendisi kaydirmasin
       if (ac) ic.removeAttribute('hidden');
       void f.offsetHeight;
       f.classList.toggle('acik', ac); b.setAttribute('aria-expanded', String(ac));
@@ -547,7 +545,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
         const fark = b.getBoundingClientRect().top - Math.min(y, innerHeight * .4);
         if (fark < 0) window.scrollBy({ top: fark, behavior: 'instant' });
         if (performance.now() < son && b.getAttribute('aria-expanded') === 'false') requestAnimationFrame(sabit);
-        else if (bul && b.getAttribute('aria-expanded') === 'false') ic.hidden = 'until-found';
+        else { kok.overflowAnchor = ''; if (bul && b.getAttribute('aria-expanded') === 'false') ic.hidden = 'until-found'; }
       })();
     };
     b.addEventListener('click', () => f.degis(b.getAttribute('aria-expanded') !== 'true'));
