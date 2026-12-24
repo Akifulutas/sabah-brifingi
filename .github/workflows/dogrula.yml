@@ -23,9 +23,9 @@ jobs:
       TZ: Europe/Berlin
       BRIFING_CALISMA: ${{ github.workspace }}/taslak-agaci/taslak
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: main, path: ana }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: taslak, path: taslak-agaci }
       - run: python3 ana/araclar/brifing.py dogrula
       - name: Sonucu taslak dalina yaz

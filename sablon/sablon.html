@@ -293,7 +293,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 .harita .uad { transform: translate(-50%, -50%); font-size: .8125rem; font-weight: 640; text-shadow: 0 0 3px var(--tuval), 0 0 3px var(--tuval), 0 0 3px var(--tuval); }
 .harita path.u1 { fill: var(--s1); } .harita path.u2 { fill: var(--s2); } .harita path.u3 { fill: var(--s3); } i.u1 { --r: var(--s1); } i.u2 { --r: var(--s2); } i.u3 { --r: var(--s3); }
 
-.satirlar { margin: 0; padding: 0; list-style: none; } .satirlar li { padding: 3px 0; } .satirlar small { margin-left: 4px; color: var(--ikincil); white-space: nowrap; } .satirlar a { color: inherit; text-decoration: none; } .satirlar a:hover { color: var(--mavi); text-decoration: underline; } .satirlar .kon { margin-left: 4px; color: var(--ikincil); font-size: .875rem; white-space: nowrap; } .b-manset .gk { padding: 0 0 4px; }
+.satirlar { margin: 0; padding: 0; list-style: none; } .satirlar li { max-width: 68ch; padding: 7px 0; line-height: 1.46; } .satirlar .kn { margin-left: 2px; color: var(--mavi); font-size: .875rem; font-weight: 500; white-space: nowrap; } .satirlar small { margin-left: 4px; color: var(--ikincil); white-space: nowrap; } .satirlar a { color: inherit; text-decoration: none; } .satirlar a:hover { color: var(--mavi); text-decoration: underline; } .satirlar .kon { margin-left: 4px; color: var(--ikincil); font-size: .875rem; white-space: nowrap; } .b-manset .gk { padding: 0 0 4px; }
 
 /* Uzun listeler: ilk maddeler gorunur, kalani dugmeyle acilir. Betik yoksa hepsi aciktir. */
 .altbas { padding-bottom: 0; } .altbas + .haber::before { display: none; } .altbas + .haber { padding-top: 12px; } .altbas h3 { margin: 0; } .dahasi + .altbas { border-top: 1px solid var(--cizgi); } .liste .gun { font-size: 1.0625rem; font-weight: 640; line-height: 1.6; letter-spacing: -.008em; } .haber.liste { padding-block: 14px; } .mnot { padding: 0 var(--kenar) 18px !important; }
@@ -306,7 +306,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 .js .dahasi { display: flex; }
 .js .fazla { display: grid; grid-template-rows: 0fr; overflow-anchor: none; transition: grid-template-rows .52s cubic-bezier(.32, .72, 0, 1); } .js .fazla.acik { grid-template-rows: 1fr; }
 .js .fazla > .ic { overflow: hidden; visibility: hidden; transition: visibility 0s .52s; } .js .fazla.acik > .ic { visibility: visible; transition-delay: 0s; } .js .fazla > .ic[hidden] { visibility: visible; }
-.js .fazla .oge { opacity: 0; transform: translateY(-12px); transition: opacity .22s ease-out, transform .52s cubic-bezier(.32, .72, 0, 1); } .js .fazla.acik .oge { opacity: 1; transform: none; transition: opacity .36s ease-out calc(var(--i) * 34ms), transform .52s cubic-bezier(.32, .72, 0, 1) calc(var(--i) * 34ms); }
+.js .fazla .oge { opacity: 0; transform: translateY(-12px); transition: opacity 0s .52s, transform 0s .52s; } .js .fazla.acik .oge { opacity: 1; transform: none; transition: opacity .36s ease-out calc(var(--i) * 34ms), transform .52s cubic-bezier(.32, .72, 0, 1) calc(var(--i) * 34ms); }
 .js .fazla.hemen, .js .fazla.hemen * { transition: none !important; }
 @media (prefers-reduced-motion: reduce) { .js .fazla, .js .fazla > .ic, .js .fazla .oge, .js .fazla.acik .oge, .dahasi svg { transition: none; } }
 @media print { .js .fazla { display: block; } .js .fazla > .ic, .js .fazla .oge { visibility: visible; opacity: 1; transform: none; } .js .dahasi { display: none; } }
@@ -527,7 +527,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   } catch (e) { guncelleSonraki(); }
   setInterval(guncelleSonraki, 15000);
 
-  // Uzun listeler: yumusak acilma. Kapanirken dugme parmagin altinda kalir; sayfada arama ve #haber baglantisi kapali maddeyi de bulur
+  // Uzun listeler: dugmeye basinca asagi uzar, yeniden basinca alttan yukari kapanir. Liste ekrandan uzunsa dugme ekranin ust yarisinda durur; sayfada arama ve #haber baglantisi kapali maddeyi de bulur
   const sakin = matchMedia('(prefers-reduced-motion: reduce)');
   function kutu(b) {
     const f = document.getElementById(b.getAttribute('aria-controls')), ic = f.firstElementChild, bul = 'onbeforematch' in ic;
@@ -544,7 +544,8 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
       if (ac) return;
       const son = performance.now() + (hemen ? 0 : 620);
       (function sabit() {
-        window.scrollBy({ top: b.getBoundingClientRect().top - y, behavior: 'instant' });
+        const fark = b.getBoundingClientRect().top - Math.min(y, innerHeight * .4);
+        if (fark < 0) window.scrollBy({ top: fark, behavior: 'instant' });
         if (performance.now() < son && b.getAttribute('aria-expanded') === 'false') requestAnimationFrame(sabit);
         else if (bul && b.getAttribute('aria-expanded') === 'false') ic.hidden = 'until-found';
       })();

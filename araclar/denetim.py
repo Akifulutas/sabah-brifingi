@@ -18,7 +18,7 @@ duz = lambda x: re.sub(r"\s+", " ", x.replace("\u00ad", "").replace("’", "'").
 
 def dil_bul(t):
     """Kaba dil tahmini: yalniz cok belirgin karisikligi yakalar"""
-    w = re.findall(r"\w+", t.lower()); s = {"tr": "ve bir bu için ile da de olarak göre daha ya", "de": "der die das und mit von für den im ist zu auf ein eine", "en": "the and of to in for with on is at by from as"}
+    w = re.findall(r"\w+", re.sub(r"['’]\w+", "", t).lower()); s = {"tr": "ve bir bu için ile da de olarak göre daha ya", "de": "der die das und mit von für den im ist zu auf ein eine", "en": "the and of to in for with is by from as are has"}
     p = {k: sum(x in v.split() for x in w) for k, v in s.items()}; k = max(p, key=p.get); return k if p[k] >= 2 and p[k] >= 2 * sorted(p.values())[-2] else "?"
 
 
@@ -37,7 +37,13 @@ def kanitlar(ad="kanit.tsv"):
     return K
 
 
-def imza(I, K): return hashlib.sha1(json.dumps([[h["id"], h["tr"], h["kaynak"], S.gorseller(h)] for h in I["haberler"]] + sorted((k, v) for k, v in K.items()), ensure_ascii=False).encode()).hexdigest()[:16]
+def ek_haber(I):
+    """lab ve hn satirlari da haberdir: kaynagi acilir, sayilari sayfada aranir"""
+    return [dict(id=f"{a}:{str(x.get('id') or x['url'].rstrip('/').rsplit('/', 1)[-1])[:40]}", bolum="radar", kaynak=[["", x["url"]]], hesap=x.get("hesap", []), **{d: [x[d]] for d in S.DILLER})
+            for a in ("lab", "hn", "manset") for x in I.get(a, []) if isinstance(x, dict) and x.get("url") and S.aciklamali(x)]
+
+
+def imza(I, K): return hashlib.sha1(json.dumps([[h["id"], h["tr"], h["kaynak"], S.gorseller(h)] for h in I["haberler"] + ek_haber(I)] + sorted((k, v) for k, v in K.items()), ensure_ascii=False).encode()).hexdigest()[:16]
 
 
 def sayilar(x):
@@ -67,7 +73,7 @@ def gorsel_metin(g):
 # ------------------------------------------------------------ dogrula (ag gerekir)
 def dogrula(I, K):
     """Her adresi bir kez acar. Donen satirlar: (kimlik, adres, durum, ayrinti)"""
-    adres = {u for h in I["haberler"] for _, u in h["kaynak"]} | {u for v in K.values() for u, _ in v}
+    H_ = I["haberler"] + ek_haber(I); adres = {u for h in H_ for _, u in h["kaynak"]} | {u for v in K.values() for u, _ in v}
     def ac(u):
         try: b = T.get(u, 25)
         except Exception as e: return u, None, str(e)[:60], None
@@ -79,7 +85,7 @@ def dogrula(I, K):
         if P[u][0] is None and os.path.exists(T.sf(u)):
             s = open(T.sf(u), encoding="utf8").read().split("\n", 3); P[u] = [s[3], s[1], None]
     O = []
-    for h in I["haberler"]:
+    for h in H_:
         n = h["id"]; tum = ""; eksik = False
         for u in dict.fromkeys([u for _, u in h["kaynak"]] + [u for u, _ in K[n]]):
             m, t, d = P[u]
@@ -100,6 +106,7 @@ def dogrula(I, K):
 
 # ------------------------------------------------------------ denetle (agsiz)
 CIZGI = re.compile(r"\S*\s[-–—]\s\S*|\S*—\S*|[^\W\d_]+–[^\W\d_]+")       # sayi ve tarih araligi (24–26) serbest
+EN_AZ = 10       # Turkce sozcuk: bundan kisasi baslik sayilir
 def kapsama(L, dis=""):
     """Bir olay sayida islenmis mi: adresi ya da degismeyen cekirdek kelimeleri tutuyorsa evet"""
     kume = [(T.kok(" ".join(sum((h[d] for d in S.DILLER), [])) + " " + " ".join(map(gorsel_metin, S.gorseller(h)))), {u for _, u in h["kaynak"]}) for h in L]; dk = T.kok(dis)
@@ -124,7 +131,7 @@ def denetle(I, P, K, D=None, olaylar=None):
         if not re.fullmatch(r"[a-z0-9-]{3,24}", str(x.get("id"))) or x["id"] in S.BOLUM or not uc(x.get("ad")) or max(map(len, S.uc(x["ad"]))) > 32 or x.get("sonra", "kriz") not in S.BOLUM: e(f"HATA dosya bolumu gecersiz: {x.get('id')} (kisa kimlik, uc dilde en cok 32 harflik ad, 'sonra' var olan bolum)")
         elif sum(h["bolum"] == x["id"] for h in L) < 3: e(f"UYARI dosya bolumu '{x['id']}' icin en az 3 haber gerekir; yoksa bolumu acma")
     if len(I.get("dosya", [])) > 2: e("HATA en cok iki dosya bolumu")
-    dt = " | ".join(str(v) for x in [*I["ozet"], *I.get("ai", []), *I.get("lab", []), *I.get("hn", []), *I.get("dosya", [])] for v in sum((list(S.uc(y)) for y in x.values() if isinstance(y, (str, list, tuple))), []))
+    dt = " | ".join(str(v) for x in [*I["ozet"], *I.get("ai", []), *I.get("lab", []), *I.get("hn", []), *I.get("manset", []), *I.get("dosya", [])] for v in sum((list(S.uc(y)) for y in x.values() if isinstance(y, (str, list, tuple))), []))
     if CIZGI.search(dt.replace(" | ", "\n")): e(f"HATA ozet, ai, lab veya hn metninde cumle cizgisi: {CIZGI.search(dt)[0].strip()}")
     if len(I["ozet"]) != 2: e("HATA ozet tam iki satir olmali")
     adres = defaultdict(set); alan = defaultdict(set); K = defaultdict(list, K)
@@ -138,8 +145,10 @@ def denetle(I, P, K, D=None, olaylar=None):
             g = dil_bul(" ".join(h[d]))
             if g not in ("?", d): e(f"HATA {n}: {d} metni {g} gibi gorunuyor")
         k = len(" ".join(h["tr"]).split())
-        if b not in ("kisa", "takvim", "github", "ekran") and not 20 <= k <= 60: e(f"UYARI {n}: Turkce metin {k} sozcuk (hedef 25-55)")
-        if b == "kisa" and (len(h["tr"]) != 1 or k > 26): e(f"UYARI {n}: kisa madde tek cumle ve en cok 26 sozcuk olmali ({k})")
+        if len(h["tr"]) > 2: e(f"HATA {n}: her dilde en cok iki oge olur (ilk cumle ve devami)")
+        if b not in ("kisa", "takvim", "github", "ekran") and not 25 <= k <= 75: e(f"UYARI {n}: Turkce metin {k} sozcuk (3-4 cumle, olagan 30-60)")
+        if b == "kisa" and (len(h["tr"]) != 1 or k > 42): e(f"UYARI {n}: kisa madde bir iki cumle ve en cok 40 sozcuk olmali ({k})")
+        if k < EN_AZ: e(f"HATA {n}: yalniz baslik gibi ({k} sozcuk); baglantiya tiklamadan anlasilacak bir iki cumle yaz")
         gm = " ".join(map(gorsel_metin, S.gorseller(h)))
         if CIZGI.search(hepsi) or CIZGI.search(gm): e(f"HATA {n}: cumle cizgisi kullanilmis ({(CIZGI.search(hepsi) or CIZGI.search(gm))[0].strip()}); nokta, virgul veya iki noktayla yaz")
         if re.search(ORTAM, hepsi, re.I): e(f"HATA {n}: calisma ortami notu okura yazilmis")
@@ -188,9 +197,13 @@ def denetle(I, P, K, D=None, olaylar=None):
     say = defaultdict(int)
     for h in L: say[h["bolum"]] += 1
     say["dunya ve avrupa"] = say["dunya"] + say["avrupa"]      # bolumlerin buyuklugu gunun yogunluguna gore degisir; yalniz belirgin bosluk uyarilir
-    for b, az in (("kriz", 3), ("hayat", 5), ("almanya", 3), ("turkiye", 3), ("dunya ve avrupa", 7), ("kisa", 12), ("hafta", 6), ("ay", 7), ("ai", 5), ("teknoloji", 6), ("takvim", 3)):
+    for b, az in (("kriz", 3), ("hayat", 5), ("almanya", 3), ("turkiye", 3), ("dunya ve avrupa", 7), ("hafta", 6), ("ay", 7), ("ai", 5), ("teknoloji", 6), ("takvim", 3)):
         if say[b] < az: e(f"UYARI '{b}' icin {say[b]} madde var, olagan en az {az}; o gun gercekten azsa sorun degil")
-    ek = [h.get("rozet") for h in L if h["bolum"] == "ekran"]
+    ek = [h.get("rozet") for h in L if h["bolum"] == "ekran"]; son = (P or {}).get("ekran_son") or {}
+    if not ek and son.get("tarih", "") >= str(gun - timedelta(days=2)): e(f"BILGI ekran: {son['tarih']} listesi yeniden gosterilecek; vakit varsa 'iskelet ekran' ile yenile")
+    elif min(ek.count("film"), ek.count("dizi")) < 5: e(f"HATA ekran: {ek.count('film')} film ve {ek.count('dizi')} dizi var, her sayida en az 5 film ve 5 dizi olur: python3 araclar/brifing.py iskelet ekran")
+    if say["github"] < 6 and len((P or {}).get("github", [])) >= 6: e(f"HATA github: {say['github']} proje var, en az 6 olur: python3 araclar/brifing.py iskelet github")
+    if say["radar"] < 3: e(f"UYARI 'radar' icin {say['radar']} madde var, olagan en az 5: basliklar.txt'den beklenmedik ve ise yarar olani sec")
     if ek.count("film") != ek.count("dizi"): e(f"UYARI ekran: {ek.count('film')} film ve {ek.count('dizi')} dizi var; yan yana durduklari icin sayilari esit olsun")
     for k, n in alan.items():
         if len(n) > 5 and k not in ("github.com", "justwatch.com"): e(f"UYARI {k} {len(n)} haberde kullanilmis, cesitlendir")
@@ -213,11 +226,26 @@ def denetle(I, P, K, D=None, olaylar=None):
         if yas > 4: e(f"UYARI piyasa verisi {yas:.1f} saat onceye ait")
         for k, ad, *_ in S.PIYASA:
             if k not in P["satir"]: e(f"UYARI piyasa satiri bos: {ad[0]}")
-    # AI lab'leri: yeni resmi duyurular sayfada otomatik listelenir; onemlileri haber olarak da yazilmali
+    # lab ve hn satirlari: baslik degil, bir iki cumlelik haber
+    for a in ("lab", "hn", "manset"):
+        for x in I.get(a, []):
+            ad = f"{a} satiri {str(x.get('url') or x.get('id'))[-50:]}"
+            if not x.get("url") or a == "hn" and not x.get("id"): e(f"HATA {ad}: 'url'{' ve id' if a == 'hn' else ''} gerekli"); continue
+            if not S.aciklamali(x): e(f"HATA {ad}: tr, de ve en metni gerekli"); continue
+            k = len(x["tr"].split())
+            if k < EN_AZ or not re.search(r"[.!?…”\"')]$", x["tr"].strip()): e(f"HATA {ad}: yalniz baslik gibi; ne oldugunu ve neden onemli oldugunu anlatan bir iki cumle yaz")
+            elif k > 45: e(f"UYARI {ad}: {k} sozcuk, iki cumleye indir")
+            for d in S.DILLER:
+                g = dil_bul(x[d])
+                if g not in ("?", d): e(f"HATA {ad}: {d} metni {g} gibi gorunuyor")
+            if a == "lab" and x["url"] not in {y["url"] for y in (P or {}).get("lablar", [])} and not (x.get("lab") and x.get("tarih")): e(f"HATA {ad}: listede olmayan duyuru icin 'lab' ve 'tarih' yaz")
     if P and P.get("lablar"):
-        dolu = {u for h in L for _, u in h["kaynak"]} | {x["url"] for x in I.get("lab", [])}; dm = " ".join(x["olay"] for x in I.get("disarida", []))
-        ge = [x for x in P["lablar"] if x["lab"] in S.BES and x["yeni"] and x["url"] not in dolu and x["baslik"][:25] not in dm]
-        if ge: e("UYARI yeni lab duyurusu islenmedi (onemliyse 'ai' haberi, degilse 'lab' satiri): " + "; ".join(f"{x['lab']}: {x['baslik'][:60]}" for x in ge[:8]))
+        dolu = {u for h in L for _, u in h["kaynak"]} | {x.get("url") for x in I.get("lab", [])}; dm = " ".join(x["olay"] for x in I.get("disarida", []))
+        ge = [x for x in P["lablar"] if x["lab"] in S.BES and x["tarih"] >= str(gun - timedelta(days=2)) and x["url"] not in dolu and x["baslik"][:25] not in dm]
+        if ge: e("UYARI son iki gunun lab duyurulari yazilmadi ('ai' haberi veya bir iki cumlelik 'lab' satiri): " + "; ".join(f"{x['lab']}: {x['baslik'][:60]}" for x in ge[:10]))
+        for l in S.BES:
+            son = [x for x in P["lablar"] if x["lab"] == l and x["tarih"] >= str(gun - timedelta(days=7))]
+            if son and not any(x["url"] in dolu for x in son) and l not in {x.get("lab") for x in I.get("lab", [])}: e(f"HATA {l}: son 7 gunde {len(son)} resmi duyurusu var, sayida hicbiri yok: {son[0]['baslik'][:80]} {son[0]['url']}")
         am = " ".join(" ".join(h["en"]) for h in L if h["bolum"] == "ai").lower(); eks = [x for x, r in (("OpenAI", "openai|chatgpt|gpt-"), ("Anthropic", "anthropic|claude"), ("Google", "google|gemini|deepmind"), ("Meta", r"\bmeta\b|muse|llama"), ("xAI", "xai|grok")) if not re.search(r, am)]
         if len(eks) > 2: e(f"UYARI 'ai' bolumunde {', '.join(eks)} yok; ai_lablar.txt ve arama ile son duyurularina bak")
         for x in S.BES:
@@ -225,21 +253,25 @@ def denetle(I, P, K, D=None, olaylar=None):
             if t < str(gun - timedelta(days=14)): e(f"UYARI {x}: son 14 gunde resmi kayit yok, arama araciyla bak ve bulursan 'lab' satiri ekle")
     if P and P.get("hn"):
         dolu = {u for h in L for _, u in h["kaynak"]}; ok_ = kapsama(L); ust = P["hn"][:12]; ele = [x for x in ust if dolu & {x["url"], *x["benzer"]} or ok_(dict(basliklar=[x["baslik"]], url=[x["url"]]))]
-        if len(ele) < 3: e(f"UYARI Hacker News'in ilk 12 basligindan {len(ele)} tanesi haber olmus, hedef en az 3: " + "; ".join(f"{x['baslik'][:60]} ({x['puan']})" for x in ust if x not in ele)[:420])
+        yz = {str(x.get("id")) for x in I.get("hn", [])}; ol = len(ele) + sum(x["id"] in yz for x in P["hn"] if x not in ele)
+        if ol < 6: e(f"UYARI Hacker News'ten {ol} konu anlatilmis, olagan en az 6 ('teknoloji'/'ai' haberi veya bir iki cumlelik 'hn' satiri): " + "; ".join(f"{x['baslik'][:60]} ({x['puan']}, id {x['id']})" for x in ust if x not in ele and x["id"] not in yz)[:600])
     # kapsama: cok yayinin yazdigi olay ya sayida olmali ya da gerekceyle disarida birakilmali
     if olaylar:
-        ok_ = kapsama(L, " ".join(x["olay"] for x in I.get("disarida", [])))
+        ok_ = kapsama(L + S.manset_haber(I, P or {}), " ".join(x["olay"] for x in I.get("disarida", [])))
         for o in olaylar:
             if o["yayin"] < 4: continue
             ok = ok_(o)
             if not ok: e(f"{'HATA' if o['yayin'] >= 6 else 'UYARI'} KAPSAMA [{o['yayin']} yayin] sayida yok: {o['baslik'][:110]}")
+    if P and P.get("olaylar"):
+        ek = [o for _, R in S.mansetler(I, P) for o in R]; kn = say["kisa"] + len(S.manset_haber(I, P))
+        if ek: e(f"{'HATA' if kn < 12 and len(ek) >= 12 - kn else 'UYARI'} kisa: {kn} kisa haber var, en az uc yayinin yazdigi {len(ek)} olay islenmedi. Sayfasini ac, ne oldugunu 'manset' alanina bir cumleyle yaz (toplu liste: iskelet kisa):" + "".join(f"\n    {o['baslik'][:90]} [{o['yayin']} yayin] {o['adres']}" for o in ek[:16]))
     # dogrulama sonuclari
     if D is None: e("UYARI kaynak dogrulamasi yok: 'kaydet' yapip GitHub sonucunu bekle")
     else:
         for n, u, d, a in D:
             if d == "YOK": e(f"HATA {n}: kanit ifadesi sayfada yok: “{a[:80]}” {u}")
             elif d == "OLU": e(f"HATA {n}: olu baglanti: {u}")
-            elif d == "SAYI": e(f"HATA {n}: sayi hicbir kaynakta yok: {a} (yuvarlama veya saat cevirisiyse 'hesap' alanina yaz)" if a not in sayilar(" ".join(map(str, next((h.get("hesap", []) for h in L if h["id"] == n), [])))) else f"BILGI {n}: hesaplanan sayi: {a}")
+            elif d == "SAYI": e(f"HATA {n}: sayi hicbir kaynakta yok: {a} (yuvarlama veya saat cevirisiyse 'hesap' alanina yaz)" if a not in sayilar(" ".join(map(str, next((h.get("hesap", []) for h in L + ek_haber(I) if h["id"] == n), [])))) else f"BILGI {n}: hesaplanan sayi: {a}")
             elif d == "ILGISIZ": e(f"HATA {n}: sayfa haberle ilgisiz gorunuyor: {a} | {u}")
             elif d == "ESKI": e(f"UYARI {n}: kaynak {a} tarihli, guncel mi? {u}")
             elif d == "ACILAMADI": e(f"BILGI {n}: otomatik acilamadi ({a}); sayfayi kendin ac ve ifadeyi gor: {u}")

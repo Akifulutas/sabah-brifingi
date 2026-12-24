@@ -14,7 +14,7 @@ DILLER = ("tr", "de", "en")
 # anahtar: (Turkce, Almanca, Ingilizce); sayfadaki sira bu siradir
 BOLUM = {
     "kriz": ("Günün gündemi", "Das Wichtigste heute", "Top stories today"),
-    "hayat": ("Günlük hayat ve para", "Alltag und Geld", "Daily life and money"),
+    "hayat": ("Günlük hayat", "Alltag", "Daily life"),
     "almanya": ("Almanya", "Deutschland", "Germany"),
     "turkiye": ("Türkiye", "Türkei", "Türkiye"),
     "avrupa": ("Avrupa", "Europa", "Europe"),
@@ -516,47 +516,65 @@ def cizgisiz(t):
 
 # --- otomatik bolumler: toplayicinin buldugu, ajanin kota harcamadigi satirlar ---
 BES = ("OpenAI", "Anthropic", "Google", "Meta", "xAI")
+def aciklamali(x): return all(isinstance(x.get(d), str) and x[d].strip() for d in DILLER)
+
+
 def lab_satirlari(I, P):
-    """Lab'larin kendi sayfalarindaki son duyurular. I['lab'] = [{url, tr, de, en}] varsa o ceviri kullanilir; {lab, tarih, url, tr, de, en} yeni satir ekler."""
-    bug = gunler(I["tarih"]); cev = {x["url"]: x for x in I.get("lab", [])}; dolu = {u for h in I["haberler"] for _, u in h["kaynak"]}; G = {}
-    ham = [dict(x) for x in P.get("lablar", [])]; var = {x["url"] for x in ham}
-    ham += [dict(lab=x["lab"], tarih=x["tarih"], url=x["url"], baslik=x["en"]) for x in cev.values() if x.get("lab") and x["url"] not in var]
-    for x in sorted(ham, key=lambda x: (x["url"] not in cev, -gunler(x["tarih"]).toordinal())):
-        yas = (bug - gunler(x["tarih"])).days; L = G.setdefault(x["lab"], [])
-        if x["url"] in dolu or yas < 0 or len(L) >= (4 if x["lab"] in BES else 2) or yas > (60 if x["lab"] in BES and not L else 10) and x["url"] not in cev: continue
-        c = cev.get(x["url"]); b = cizgisiz(x["baslik"]); m = b.removeprefix("Yeni model: ")
-        L.append((x["tarih"], [c[d] for d in DILLER] if c else (b, "Neues Modell: " + m, "New model: " + m) if m != b else (b,) * 3, x["url"]))
+    """Lab duyurulari: I['lab'] = [{url, tr, de, en}], her biri bir iki cumlelik haber. Aciklamasi yazilmayan baslik sayfaya girmez."""
+    var = {x["url"]: x for x in P.get("lablar", [])}; dolu = {u for h in I["haberler"] for _, u in h["kaynak"]}; G = {}
+    for x in I.get("lab", []):
+        o = {**var.get(x.get("url"), {}), **x}
+        if aciklamali(x) and o.get("lab") and o.get("tarih") and x["url"] not in dolu: G.setdefault(o["lab"], []).append((o["tarih"], [x[d] for d in DILLER], x["url"]))
     sira = [*BES, "DeepSeek", "Mistral", "Microsoft", "NVIDIA", "Amazon", "Apple", "Qwen", "Kimi", "Z.ai", "MiniMax", "Tencent", "ByteDance", "Cohere"]
-    return [(l, sorted(G[l], key=lambda q: q[0], reverse=True)) for l in sorted(G, key=lambda l: sira.index(l) if l in sira else 99) if G[l]]
+    return [(l, sorted(G[l], key=lambda q: q[0], reverse=True)) for l in sorted(G, key=lambda l: sira.index(l) if l in sira else 99)]
 
 
 YAYIN = {"Haberturk": "Habertürk", "Sozcu": "Sözcü", "DLF": "Deutschlandfunk", "AlJazeera": "Al Jazeera"}
 def hn_satirlari(I, P):
-    """Hacker News'in en cok konusulanlari; sayida zaten haber olanlar cikar. I['hn'] = [{id, tr, de, en}] varsa o ceviri kullanilir."""
-    cev = {str(x["id"]): x for x in I.get("hn", [])}; dolu = {u for h in I["haberler"] for _, u in h["kaynak"]}
-    return [(x, [cev[x["id"]][d] for d in DILLER] if x["id"] in cev else (cizgisiz(x["baslik"]),) * 3) for x in P.get("hn", []) if not dolu & {x["url"], x["konusma"], *x["benzer"]}][:15]
+    """Hacker News'te konusulanlar: I['hn'] = [{id, url, tr, de, en}], her biri bir iki cumlelik haber. Aciklamasi yazilmayan baslik sayfaya girmez."""
+    var = {x["id"]: x for x in P.get("hn", [])}; dolu = {u for h in I["haberler"] for _, u in h["kaynak"]}
+    R = [(var[str(x["id"])], [x[d] for d in DILLER]) for x in I.get("hn", []) if str(x.get("id")) in var and aciklamali(x)]
+    return sorted((r for r in R if not dolu & {r[0]["url"], *r[0]["benzer"]}), key=lambda r: -r[0]["puan"])
 
 
 ATLA = re.compile(r"yaralı|yaralan|cinayet|öldürdü|ölü bulun|kaza(sı|da)?\b|göçük|cenaze|tutuklan|gözaltı|burç|Horoskop|horoscope|altın fiyat|Goldpreis|gram altın|TOTO|Lotto|çekiliş|Unfall|Messer|tödlich verletzt|transfer|Trabzonspor|Galatasaray|Fenerbahçe|Beşiktaş|Bundesliga|Premier League|NFL|NBA|boşanma|magazin|Promi|Royals|Borsa İstanbul güne|güne (yükseliş|düşüş)|hava durumu|Wetter:|stocks (open|close)|Dax (startet|schließt)|benzine zam|kaç TL|kaç lira|ne kadar oldu|son dakika|canlı|Darts|Aktuelles zum|çöktü mü|cansız beden|göçmen operasyon|yakalandı|Leiche|aus dem? \w+ Stock|LIVE|Newsblog|Liveblog", re.I)
 MASA = {"DUNYA": 0, "EKO": 0, "DE": 1, "NRW": 1, "TR": 2, "AI": 3, "TEK": 3, "TEKNO": 3, "BILIM": 3, "MUH": 3, "HAK": 1}
 def mansetler(I, P):
-    """En az uc yayinin verdigi ama sayida islenmeyen olaylar (denetim.kapsama ile ayni olcu)"""
+    """En az uc yayinin verdigi ama sayida islenmeyen olaylar: yalniz denetim ve iskelet icin. Ajan sayfayi acip cumlesini yazmadikca hicbiri sayfaya girmez."""
     import topla as T, denetim as N
-    ok = N.kapsama(I["haberler"], " ".join(x["olay"] for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay"))); G = {}; gor = []
+    ok = N.kapsama(I["haberler"], " ".join(x["olay"] for x in I.get("disarida", []) if isinstance(x, dict) and x.get("olay"))); G = {}; gor = []; yz = {x.get("url"): x for x in I.get("manset", []) if isinstance(x, dict) and aciklamali(x)}
     for o in P.get("olaylar", []):
         if o["yayin"] < 3 or not o.get("adres") or ATLA.search(o["baslik"]) or ok(o): continue
         hep = set().union(*(T.kok(b) for b in o["basliklar"][:8]))
         if any(len(hep & x) >= 3 for x in gor): continue        # ayni olayin baska dildeki kumesi
         L = G.setdefault(MASA.get(o.get("masa"), 0), [])
-        if len(L) < 7: gor.append(hep); L.append(o)
+        if len(L) < 9 and not any(u in yz for u in [o["adres"], *o["url"]]): gor.append(hep); L.append(o)
     return [(k, G[k]) for k in sorted(G)]
+
+
+def manset_haber(I, P):
+    """I['manset'] cumleleri 'kisa' bolumunun siradan maddeleridir: ayni gorunum, ayri baslik ve yayin sayisi yok."""
+    O = {u: o for o in P.get("olaylar", []) for u in [o.get("adres"), *o["url"]]}; dolu = {u for h in I["haberler"] for _, u in h["kaynak"]}; R = []
+    for i, x in enumerate(I.get("manset") or []):
+        if not (isinstance(x, dict) and x.get("url") and aciklamali(x)) or x["url"] in dolu: continue
+        dolu.add(x["url"]); o = O.get(x["url"], {}); al = urlsplit(x["url"]).netloc.removeprefix("www."); ad = o.get("ad") if o.get("adres") == x["url"] else None
+        ad = x.get("ad") or (YAYIN.get(ad, ad.replace("-TR", " Türkçe")) if ad else al); g = MASA.get(o.get("masa"), 1 if al.endswith(".de") else 2 if al.endswith(".tr") else 0)
+        R.append(dict(id=f"manset-{i}", bolum="kisa", mix={1: "de", 2: "tr"}.get(g, "en"), tr=[x["tr"]], de=[x["de"]], en=[x["en"]], kaynak=[[ad, x["url"]]]))
+    return R
+
+
+def tamamla(I, P):
+    """Sayfaya giden son liste: manset cumleleri 'kisa'ya karisir. Film veya dizi listesi eksikse son yayinlanan liste gosterilir; bu bolum hic bos kalmaz."""
+    L = I["haberler"] + manset_haber(I, P); E = [h for h in L if h["bolum"] == "ekran"]; son = (P.get("ekran_son") or {}).get("haberler", [])
+    if son and min(sum(h.get("rozet") == r for h in E) for r in ("film", "dizi")) < 3: L = [h for h in L if h["bolum"] != "ekran"] + son
+    return dict(I, haberler=L)
 
 
 def alanlar(L): return {urlsplit(u).netloc.removeprefix("www.") for h in L for _, u in h["kaynak"]}
 
 
 def uret(I, P, saat=None, sablon=None, ara=False):
-    no, L = sirala(I); M = Metin(); M.mix = {str(no[h["id"]]): h.get("mix", "tr") for h in L}; gun = I["tarih"]; saat = saat or I["saat"]; h_ = []; w = h_.append
+    I = tamamla(I, P); no, L = sirala(I); M = Metin(); M.mix = {str(no[h["id"]]): h.get("mix", "tr") for h in L}; gun = I["tarih"]; saat = saat or I["saat"]; h_ = []; w = h_.append
     X, Y = len(alanlar(L)), len(L) + sum(1 for k, *_ in PIYASA if k in P.get("satir", {})) + len(I.get("piyasa_ek", [])) + len(I.get("ai", []))
     M.ekle("baslik", [f"The Daily Briefing · {tarih(gun, d, yil=True)}" for d in DILLER])
     hg = lambda d: f"{GUN[d][gunler(gun).weekday()]}{',' if d != 'tr' else ''} {tarih(gun, d)}"
@@ -635,7 +653,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         alt_bas("s-lab", ("Lab'lerden son duyurular", "Neues aus den KI-Laboren", "Latest from the labs")); O = []
         for i, (lab, R) in enumerate(LS):
             for j, (t, b, u) in enumerate(R): M.ekle(f"lb{i}{j}", b)
-            sat = "".join(f'<li><a href="{nit(u)}" target="_blank" rel="noopener noreferrer" data-t="lb{i}{j}">{esc(b[0])}</a> {M.ic(f"lt{i}{j}", [tarih(t, d, True) for d in DILLER], "small")}</li>' for j, (t, b, u) in enumerate(R))
+            sat = "".join(f'<li><span data-t="lb{i}{j}">{esc(b[0])}</span> <a class="kn" href="{nit(u)}" target="_blank" rel="noopener noreferrer">{"Hugging Face" if "huggingface.co" in u else esc(lab)}</a> {M.ic(f"lt{i}{j}", [tarih(t, d, True) for d in DILLER], "small")}</li>' for j, (t, b, u) in enumerate(R))
             O.append(f'<div class="haber liste"><div class="takvim"><div class="gun">{esc(lab)}</div><ul class="satirlar">{sat}</ul></div></div>\n')
         uzun("lab", O, max(3, sum(l in BES for l, _ in LS)))
 
@@ -643,20 +661,11 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         alt_bas("s-hn", ("Hacker News'te konuşulanlar", "Gespräch auf Hacker News", "Talk of Hacker News")); O = []
         for i, (x, b) in enumerate(R):
             pu = [f"{sayi(x['puan'], d)} {p}, {sayi(x['yorum'], d)} {y}" for d, p, y in (("tr", "puan", "yorum"), ("de", "Punkte", "Kommentare"), ("en", "points", "comments"))]; M.ekle(f"hb{i}", b); M.ekle(f"hp{i}", pu)
-            O.append(f'<li><a href="{nit(x["url"])}" target="_blank" rel="noopener noreferrer" data-t="hb{i}">{esc(b[0])}</a> <a class="kon" href="{nit(x["konusma"])}" target="_blank" rel="noopener noreferrer" data-t="hp{i}">{esc(pu[0])}</a></li>\n')
+            O.append(f'<li><span data-t="hb{i}">{esc(b[0])}</span> ' + (f'<a class="kn" href="{nit(x["url"])}" target="_blank" rel="noopener noreferrer">{esc(urlsplit(x["url"]).netloc.removeprefix("www."))}</a> ' if x["url"] != x["konusma"] else "") + f'<a class="kon" href="{nit(x["konusma"])}" target="_blank" rel="noopener noreferrer" data-t="hp{i}">{esc(pu[0])}</a></li>\n')
         uzun("hn", O, ILK, satirlar)
 
-    def manset_bol(MS):
-        alt_bas("s-manset", ("Manşetlerde ayrıca", "Außerdem in den Schlagzeilen", "Also in the headlines")); O = []
-        AD = (("Dünya basını", "Internat. Presse", "World press"), ("Alman basını", "Deutsche Presse", "German press"), ("Türk basını", "Türkische Presse", "Turkish press"), ("Teknoloji basını", "Technikpresse", "Tech press"))
-        for g, R in MS:
-            R = [dict(o, baslik=cizgisiz(o["baslik"]), ad=YAYIN.get(o["ad"], o["ad"].replace("-TR", " Türkçe"))) for o in R]
-            sat = "".join(f'<li><a href="{nit(o["adres"])}" target="_blank" rel="noopener noreferrer">{esc(o["baslik"])}</a> {M.ic(f"mn{g}{j}", (f"{o['ad']}, {o['yayin']} yayında", f"{o['ad']}, in {o['yayin']} Medien", f"{o['ad']}, {o['yayin']} outlets"), "small")}</li>' for j, o in enumerate(R))
-            O.append(f'<div class="haber liste"><div class="takvim"><div class="gun">{M.ic(f"mg{g}", AD[g])}</div><ul class="satirlar">{sat}</ul></div></div>\n')
-        w("".join(O) + M.ic("mnot", ("Otomatik liste: en az üç yayında çıkan, bu sayıda ayrıca doğrulanmayan başlıklar.", "Automatische Liste: Schlagzeilen aus mindestens drei Medien, hier nicht eigens geprüft.", "Automatic list: headlines carried by at least three outlets, not separately verified here."), "p", "gk mnot"))
-
-    # otomatik listeler ayri kategori degildir: ilgili bolumun sonunda durur
-    ek = {"ai": (lab_bol, lab_satirlari(I, P)), "teknoloji": (hn_bol, hn_satirlari(I, P)), "kisa": (manset_bol, mansetler(I, P))}
+    # lab duyurulari ve Hacker News ayri kategori degildir: ilgili bolumun sonunda durur
+    ek = {"ai": (lab_bol, lab_satirlari(I, P)), "teknoloji": (hn_bol, hn_satirlari(I, P))}
 
     def madde(h):
         n = no[h["id"]]; bo = h["bolum"]; tk = f'{n}-h'; K = h["kaynak"]
@@ -692,7 +701,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
             F, D_ = [h for h in LB if h.get("rozet") != "dizi"], [h for h in LB if h.get("rozet") == "dizi"]; O = []
             for i in range(max(len(F), len(D_))): O += [madde(X_[i]) if i < len(X_) else BOS for X_ in (F, D_)]
             uzun(bo, O, 6)
-        elif LB: uzun(bo, [madde(h) for h in LB])
+        elif LB: uzun(bo, [madde(h) for h in LB], len(LB) if bo == "kisa" else ILK)      # kisa haberler hep acik
         if veri: yaz(veri)
         w("</div></section>\n")
     w('</main>\n<footer class="altbilgi">' +

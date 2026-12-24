@@ -414,6 +414,36 @@ def hn():
         print(f"HACKER NEWS hn.txt: {len(R)} baslik, en cok {R[0]['puan']} puan" if R else "HACKER NEWS: kayit yok")
     except Exception as e:print("HACKER NEWS | VERI YOK |",str(e)[:60])
 H7=H(days=7)
+# GitHub Trending (Today): ajan sayfayi yeniden acmasin diye ad, aciklama, yildiz hazir gelir
+def git_trend():
+    try:b=get("https://github.com/trending?since=daily",25);b=b if isinstance(b,str) else b.decode("utf8","ignore")
+    except Exception as e:print("GitHub Trending alinamadi, onceki liste kalir:",str(e)[:60]);return
+    R=[];n=lambda s:int(re.sub(r"\D","",s) or 0)
+    for a in re.findall(r"<article.*?</article>",b,re.S):
+        m=re.search(r'<h2.*?href="/([^"/]+/[^"/]+)"',a,re.S);s=re.search(r"([\d,]+) stars today",a);p=re.search(r"<p[^>]*>(.*?)</p>",a,re.S);l=re.search(r'programmingLanguage">([^<]+)',a);y=re.search(r'href="/[^"]+/stargazers"[^>]*>(.*?)</a>',a,re.S)
+        if m and s and y:R.append(dict(repo=m[1],dil=l[1] if l else "",yildiz=n(duz(y[1])),bugun=n(s[1]),konu=re.sub(r"^(?:Sponsor )?(?:Star )?\S+ / \S+ ","",duz(p[1])) if p else "",url="https://github.com/"+m[1]))
+    if len(R)<5:print("GitHub Trending bicimi degismis olabilir:",len(R),"depo");return
+    json.dump(R,open("github.json","w",encoding="utf8"),ensure_ascii=False,indent=0);print(f"GITHUB github.json: {len(R)} depo")
+# JustWatch Almanya: en cok izlenen film ve diziler, IMDb puani ve nerede izlendigi
+JWQ="""query P($f:TitleFilter){popularTitles(country:DE,first:70,filter:$f){edges{node{content(country:DE,language:"de"){title originalReleaseYear fullPath shortDescription genres{translation(language:"de")} scoring{imdbScore imdbVotes}} offers(country:DE,platform:WEB){monetizationType package{clearName}}}}}}"""
+ONCE=("Kino","Netflix","Prime Video","Disney+","Apple TV","ARD","ZDF","HBO Max","Paramount+","WOW","RTL+","Joyn","Magenta","Crunchyroll","MUBI")
+def vizyon():
+    O={}
+    for ad,t in (("film","MOVIE"),("dizi","SHOW")):
+        try:d=json.loads(get("https://apis.justwatch.com/graphql",25,json.dumps(dict(query=JWQ,variables=dict(f=dict(objectTypes=[t])))).encode(),{"Content-Type":"application/json"}))
+        except Exception as e:print("JustWatch alinamadi, onceki liste kalir:",str(e)[:60]);return
+        L=[]
+        for x in ((d.get("data") or {}).get("popularTitles") or {}).get("edges",[]):
+            c=x["node"]["content"];s=c.get("scoring") or {};yer=[]
+            for o in x["node"].get("offers") or []:
+                if o["monetizationType"] in ("FLATRATE","FREE","ADS","CINEMA"):
+                    y="Kino" if o["monetizationType"]=="CINEMA" else re.sub(r" (Standard )?with Ads| Free with Ads|(?: Apple TV| Amazon) [Cc]hannel","",o["package"]["clearName"]).replace("Disney Plus","Disney+").replace("Paramount Plus","Paramount+").replace("Amazon Prime Video","Prime Video")
+                    y=y.strip()
+                    if y not in yer:yer.append(y)
+            if yer and (s.get("imdbScore") or 0)>=6.5 and (s.get("imdbVotes") or 0)>=8000 and c.get("shortDescription"):L.append(dict(ad=c["title"],yil=c["originalReleaseYear"],puan=s["imdbScore"],yer=sorted(yer,key=lambda y:next((i for i,z in enumerate(ONCE) if y.startswith(z)),99))[:3],tur=[g["translation"] for g in c.get("genres") or []][:2],konu=" ".join(c["shortDescription"].split()),url="https://www.justwatch.com"+c["fullPath"]))
+        if len(L)<5:print(f"JustWatch {ad}: yalniz {len(L)} kayit, onceki liste kalir");return
+        O[ad]=L[:16]
+    json.dump(O,open("ekran.json","w",encoding="utf8"),ensure_ascii=False,indent=0);print(f"EKRAN ekran.json: {len(O['film'])} film, {len(O['dizi'])} dizi")
 def temiz_b(t):return html.unescape(re.sub(r"\s+"," ",t)).strip()[:150]
 # Son 7 ve 35 gunun ufku: her sayi kendi basina tam olsun, onceki sayiya bakmak gerekmesin
 def gunluk(G):
@@ -594,12 +624,12 @@ def ag():
         try:get(u,8);return 1
         except Exception:return 0
     with T(4) as e:return sum(e.map(d,("https://www.tagesschau.de/index~rss2.xml","https://feeds.bbci.co.uk/news/world/rss.xml","https://www.ecb.europa.eu/rss/press.html","https://feeds.arstechnica.com/arstechnica/index")))
-DOSYA=("olaylar.txt","olaylar.json","basliklar.txt","hafta_ay.txt","adaylar.tsv","arsiv.tsv","olay_gunlugu.tsv","piyasa.json","ai_lablar.json","ai_lablar.txt","hn.json","hn.txt","topla_out.txt","zaman.txt")
+DOSYA=("olaylar.txt","olaylar.json","basliklar.txt","hafta_ay.txt","adaylar.tsv","arsiv.tsv","olay_gunlugu.tsv","piyasa.json","ai_lablar.json","ai_lablar.txt","hn.json","hn.txt","github.json","ekran.json","topla_out.txt","zaman.txt")
 def calistir():
     """Ag olan yerde (GitHub Actions veya kendi bilgisayarin) topla ve piyasayi hesapla."""
     try:E=json.load(open("piyasa.json",encoding="utf8"))["satir"]
     except Exception:E={}
-    topla();lablar();hn();piyasa();makro()
+    topla();lablar();hn();git_trend();vizyon();piyasa();makro()
     for k,r in E.items():      # kaynak bir kosuda yanit vermezse kendi tarihiyle onceki deger kalir
         if k not in PJ and (r.get("aylik") or str(r.get("tarih",""))[:10]>=str((NOW-H(days=5)).date())):PJ[k]=r
     json.dump(dict(alindi=D.now(B).isoformat()[:16],satir=PJ),open("piyasa.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
