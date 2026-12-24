@@ -2075,6 +2075,618 @@
 ],
 "rozet": "siyaset",
 "tarih": "2026-12-12"
+},
+{
+"id": "gh-orca",
+"bolum": "github",
+"mix": "en",
+"tr": [
+"Birden çok kodlama ajanını kendi aboneliklerinle yan yana çalıştıran uygulama.",
+"Claude Code, Codex ve benzerlerini masaüstünden veya telefondan izleyip yönetmek isteyenlere yarıyor."
+],
+"de": [
+"Eine App, die mehrere Programmieragenten mit den eigenen Abos nebeneinander laufen lässt.",
+"Praktisch, um Claude Code, Codex und andere vom Rechner oder Handy aus zu steuern."
+],
+"en": [
+"An app that runs several coding agents side by side on your own subscriptions.",
+"Useful for steering Claude Code, Codex and others from a desktop or a phone."
+],
+"kaynak": [
+[
+"GitHub",
+"https://github.com/stablyai/orca"
+]
+],
+"repo": "stablyai/orca",
+"dil": "TypeScript",
+"yildiz": 210474,
+"bugun": 3015
+},
+{
+"id": "gh-noca",
+"bolum": "github",
+"mix": "en",
+"tr": [
+"NVIDIA'nın masaüstü, tarayıcı ve terminalde kendi başına iş yapan açık bilgisayar ajanı.",
+"Yalıtılmış makinelerde çalıştığı için otomasyonu ana bilgisayarını riske atmadan deneyebilirsin."
+],
+"de": [
+"NVIDIAs offener Computer-Agent bedient selbstständig Desktop, Browser und Terminal.",
+"Er läuft auf isolierten Maschinen, so lässt sich Automatisierung ohne Risiko für den eigenen Rechner testen."
+],
+"en": [
+"NVIDIA's open computer agent operates desktops, browsers and terminals on its own.",
+"It works on isolated machines, so you can try automation without risking your main computer."
+],
+"kaynak": [
+[
+"GitHub",
+"https://github.com/NVIDIA/NOCA"
+]
+],
+"repo": "NVIDIA/NOCA",
+"dil": "Python",
+"yildiz": 12101,
+"bugun": 1654
+},
+{
+"id": "gh-reverse-api-engineer",
+"bolum": "github",
+"mix": "en",
+"tr": [
+"Bir web sitesinin arka plandaki isteklerini çözüp tür denetimli bir API istemcisine çeviren araç.",
+"Resmî API'si olmayan servislerle çalışan geliştiriciye zaman kazandırır; önce sitenin kullanım koşullarına bak."
+],
+"de": [
+"Das Werkzeug leitet aus den Anfragen einer Website einen typisierten API-Client ab.",
+"Das spart Zeit bei Diensten ohne offizielle Schnittstelle; vorher die Nutzungsbedingungen der Seite prüfen."
+],
+"en": [
+"A tool that turns any website's traffic into a typed API client.",
+"It saves time with services that lack an official API; check the site's terms of use first."
+],
+"kaynak": [
+[
+"GitHub",
+"https://github.com/kalil0321/reverse-api-engineer"
+]
+],
+"repo": "kalil0321/reverse-api-engineer",
+"dil": "Python",
+"yildiz": 9736,
+"bugun": 851
+},
+{
+"id": "gh-anarlog",
+"bolum": "github",
+"mix": "en",
+"tr": [
+"Toplantı notlarını bilgisayarında tutan, görüşmeye bot sokmayan açık kaynak yapay zekâ not defteri.",
+"Veriler yerel SQLite dosyasında kalıyor; Granola gibi bulut hizmetlerine gizlilik odaklı bir seçenek."
+],
+"de": [
+"Ein quelloffenes KI-Notizbuch für Besprechungen, das ohne Bot im Anruf auskommt.",
+"Die Daten bleiben lokal in SQLite, eine datensparsame Alternative zu Cloud-Diensten wie Granola."
+],
+"en": [
+"An open-source AI notepad for meetings that keeps notes on your machine and needs no bot in the call.",
+"Data stays in a local SQLite file, a private alternative to cloud services such as Granola."
+],
+"kaynak": [
+[
+"GitHub",
+"https://github.com/fastrepl/anarlog"
+]
+],
+"repo": "fastrepl/anarlog",
+"dil": "Rust",
+"yildiz": 14067,
+"bugun": 378
+},
+{
+"id": "gh-sandbox-runtime",
+"bolum": "github",
+"mix": "en",
+"tr": [
+"Bir programın dosya ve ağ erişimini işletim sistemi düzeyinde kısıtlayan hafif araç.",
+"Konteyner kurmadan, güvenmediğin bir betiği veya yapay zekâ ajanını sınırlı izinle çalıştırabilirsin."
+],
+"de": [
+"Ein schlankes Werkzeug, das Datei- und Netzzugriffe beliebiger Programme auf Betriebssystemebene begrenzt.",
+"So laufen fremde Skripte oder KI-Agenten ohne Container mit eingeschränkten Rechten."
+],
+"en": [
+"A lightweight tool that restricts any program's file and network access at operating system level.",
+"It lets you run untrusted scripts or AI agents with limited permissions and no container."
+],
+"kaynak": [
+[
+"GitHub",
+"https://github.com/anthropics/sandbox-runtime"
+]
+],
+"repo": "anthropics/sandbox-runtime",
+"dil": "TypeScript",
+"yildiz": 8291,
+"bugun": 429
+},
+{
+"id": "gh-monty",
+"bolum": "github",
+"mix": "en",
+"tr": [
+"Yapay zekânın yazdığı Python kodunu güvenli biçimde çalıştırmak için Rust ile geliştirilmiş korumalı alan.",
+"Ajan geliştirenler, modelin ürettiği kodu ana sisteme dokundurmadan deneyebilir."
+],
+"de": [
+"Eine in Rust geschriebene Sandbox, die von KI erzeugten Python-Code sicher ausführt.",
+"Wer Agenten entwickelt, kann Modellcode testen, ohne dass er das Hauptsystem berührt."
+],
+"en": [
+"A sandbox written in Rust for safely running Python code produced by AI.",
+"Agent developers can test model output without letting it touch the main system."
+],
+"kaynak": [
+[
+"GitHub",
+"https://github.com/pydantic/monty"
+]
+],
+"repo": "pydantic/monty",
+"dil": "Rust",
+"yildiz": 9816,
+"bugun": 124
+},
+{
+"id": "gh-open-code-review",
+"bolum": "github",
+"mix": "en",
+"tr": [
+"Alibaba'nın kendi içinde kullandığı kod inceleme aracı açık kaynak oldu.",
+"Sabit kurallarla dil modelini birleştirip satır düzeyinde yorum yazıyor; ekipler ve dönem projeleri için denenebilir."
+],
+"de": [
+"Alibabas intern erprobtes Werkzeug für Code-Reviews ist quelloffen.",
+"Es kombiniert feste Regeln mit einem Sprachmodell und kommentiert einzelne Zeilen, brauchbar für Teams und Uni-Projekte."
+],
+"en": [
+"Alibaba's in-house code review tool is available as open source.",
+"It pairs fixed rules with a language model and comments line by line, handy for teams and student projects."
+],
+"kaynak": [
+[
+"GitHub",
+"https://github.com/alibaba/open-code-review"
+]
+],
+"repo": "alibaba/open-code-review",
+"dil": "Go",
+"yildiz": 60773,
+"bugun": 440
+},
+{
+"id": "gh-horizon",
+"bolum": "github",
+"mix": "en",
+"tr": [
+"Kendi haber kaynaklarını tarayıp yapay zekâyla günlük İngilizce ve Çince özet çıkaran araç.",
+"Kişisel bir haber bülteni kurmak isteyenler için hazır bir başlangıç noktası."
+],
+"de": [
+"Das Projekt durchsucht eigene Nachrichtenquellen und erstellt per KI ein tägliches Briefing auf Englisch und Chinesisch.",
+"Ein guter Ausgangspunkt für alle, die einen persönlichen Nachrichtendienst bauen möchten."
+],
+"en": [
+"The project scans your chosen news sources and writes a daily AI briefing in English and Chinese.",
+"A ready starting point for anyone who wants to build a personal news digest."
+],
+"kaynak": [
+[
+"GitHub",
+"https://github.com/Thysrael/Horizon"
+]
+],
+"repo": "Thysrael/Horizon",
+"dil": "Python",
+"yildiz": 16823,
+"bugun": 360
+},
+{
+"id": "film-the-odyssey-2026",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"Truva Savaşı'nı kazanan Odysseus, tanrıların ve fırtınaların engellediği uzun bir deniz yolculuğuyla ailesine dönmeye çalışıyor."
+],
+"de": [
+"Nach dem Sieg über Troja kämpft sich Odysseus gegen Stürme und Götter über das Meer zurück zu seiner Familie."
+],
+"en": [
+"After winning the Trojan War, Odysseus struggles against storms and gods on the long voyage home to his family."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Film/the-odyssey-2026"
+]
+],
+"rozet": "film",
+"ad": "Die Odyssee",
+"yil": 2026,
+"yer": "Kino",
+"tur": [
+"aksiyon, dram",
+"Action, Drama",
+"action, drama"
+],
+"puan": 8.3
+},
+{
+"id": "film-spider-man-4",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"Herkesin unuttuğu Peter Parker, New York'ta tek başına suçla savaşırken kendi hayatını yeniden kurmaya çalışıyor."
+],
+"de": [
+"Peter Parker, an den sich niemand mehr erinnert, bekämpft allein in New York das Verbrechen und sucht nach einem neuen Leben."
+],
+"en": [
+"Forgotten by everyone he knew, Peter Parker fights crime alone in New York and tries to rebuild his life."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Film/spider-man-4"
+]
+],
+"rozet": "film",
+"ad": "Spider-Man: Brand New Day",
+"yil": 2026,
+"yer": "Kino, Netflix",
+"tur": [
+"aksiyon, fantastik",
+"Action, Fantasy",
+"action, fantasy"
+],
+"puan": 7.8
+},
+{
+"id": "film-dune-part-two",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"Ailesini kaybeden Paul Atreides, çöl halkı Fremen'in yanında intikam ararken aşk ile kaderi arasında kalıyor."
+],
+"de": [
+"Paul Atreides sucht an der Seite des Wüstenvolks der Fremen Rache für seine Familie und steht zwischen Liebe und Schicksal."
+],
+"en": [
+"Paul Atreides joins the desert Fremen to avenge his family and is torn between love and destiny."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Film/Dune-Part-Two"
+]
+],
+"rozet": "film",
+"ad": "Dune: Part Two",
+"yil": 2024,
+"yer": "Kino, Netflix, Prime Video",
+"tur": [
+"aksiyon, dram",
+"Action, Drama",
+"action, drama"
+],
+"puan": 8.4
+},
+{
+"id": "film-systemsprenger",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"Hiçbir kurumun baş edemediği dokuz yaşındaki Benni, tek isteği olan annesine kavuşmak için her şeyi göze alıyor."
+],
+"de": [
+"Die neunjährige Benni fliegt aus jeder Einrichtung und will doch nur zurück zu ihrer Mutter."
+],
+"en": [
+"Nine-year-old Benni is thrown out of every care home, yet all she wants is to live with her mother again."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Film/Systemsprenger"
+]
+],
+"rozet": "film",
+"ad": "Systemsprenger",
+"yil": 2019,
+"yer": "Netflix, JustWatch TV Free, JustWatch TV Plus",
+"tur": [
+"dram",
+"Drama",
+"drama"
+],
+"puan": 7.8
+},
+{
+"id": "film-kevin-allein-zu-haus",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"Ailesi Noel tatiline giderken evde unutulan Kevin, eve girmeye çalışan iki hırsıza karşı kendi tuzaklarını kuruyor."
+],
+"de": [
+"Die Familie fliegt in den Weihnachtsurlaub und vergisst Kevin, der das Haus mit eigenen Fallen gegen zwei Einbrecher verteidigt."
+],
+"en": [
+"Left behind when his family flies off for Christmas, Kevin defends the house against two burglars with homemade traps."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Film/Kevin-Allein-zu-Haus"
+]
+],
+"rozet": "film",
+"ad": "Kevin: Allein zu Haus",
+"yil": 1990,
+"yer": "Disney+",
+"tur": [
+"komedi, aile",
+"Komödie, Familie",
+"comedy, family"
+],
+"puan": 7.8
+},
+{
+"id": "dizi-tulsa-king",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"25 yıl hapis yatan New Yorklu bir mafya lideri Oklahoma'ya sürülüyor ve orada sıfırdan yeni bir çete kuruyor."
+],
+"de": [
+"Nach 25 Jahren Haft wird ein New Yorker Mafioso nach Oklahoma abgeschoben und baut dort eine neue Truppe auf."
+],
+"en": [
+"After 25 years in prison, a New York mobster is sent off to Oklahoma and builds a new crew from scratch."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Serie/Tulsa-King"
+]
+],
+"rozet": "dizi",
+"ad": "Tulsa King",
+"yil": 2022,
+"yer": "Paramount+",
+"tur": [
+"aksiyon, suç",
+"Action, Krimi",
+"action, crime"
+],
+"puan": 7.9
+},
+{
+"id": "dizi-only-murders-in-the",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"Gerçek suç hikâyelerine meraklı üç komşu, apartmanlarındaki şüpheli bir ölümü kendileri araştırmaya başlıyor."
+],
+"de": [
+"Drei Nachbarn mit einer Schwäche für wahre Verbrechen ermitteln, als in ihrem New Yorker Haus jemand stirbt."
+],
+"en": [
+"Three neighbours obsessed with true crime start investigating a suspicious death in their New York building."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Serie/Only-Murders-in-the-Building"
+]
+],
+"rozet": "dizi",
+"ad": "Only Murders in the Building",
+"yil": 2021,
+"yer": "Disney+",
+"tur": [
+"komedi, suç",
+"Komödie, Krimi",
+"comedy, crime"
+],
+"puan": 8
+},
+{
+"id": "dizi-mobland",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"İki suç ailesi savaşa tutuşurken onların işlerini çözen Harry arada kalıyor ve sadakatini kanıtlamak zorunda."
+],
+"de": [
+"Zwei verfeindete Verbrecherfamilien ziehen in den Krieg, und ihr Mann fürs Grobe, Harry, gerät zwischen die Fronten."
+],
+"en": [
+"Two crime families go to war, and their fixer Harry is caught in the crossfire with his loyalty on trial."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Serie/mobland"
+]
+],
+"rozet": "dizi",
+"ad": "MobLand: Familie bis aufs Blut",
+"yil": 2025,
+"yer": "Paramount+",
+"tur": [
+"suç, dram",
+"Krimi, Drama",
+"crime, drama"
+],
+"puan": 8.4
+},
+{
+"id": "dizi-lazarus",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"Bir seri katilin öldüğü sanılan kurbanı sağ bulununca dedektif Jonah Lynn, hâlâ kayıp olan kişi için zamanla yarışıyor."
+],
+"de": [
+"Ein totgeglaubtes Opfer eines Serienmörders taucht lebend auf, und Ermittler Jonah Lynn sucht gegen die Zeit nach einem weiteren vermissten Menschen."
+],
+"en": [
+"When a serial killer's presumed victim turns up alive, detective Jonah Lynn races to find another person still missing."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Serie/lazarus"
+]
+],
+"rozet": "dizi",
+"ad": "Nocturne",
+"yil": 2026,
+"yer": "Apple TV",
+"tur": [
+"suç, dram",
+"Krimi, Drama",
+"crime, drama"
+],
+"puan": 7.4
+},
+{
+"id": "dizi-percy-jackson-and-th",
+"bolum": "ekran",
+"mix": "tr",
+"tr": [
+"Yunan tanrılarının dünyasına karışan genç Percy, bir savaşı önlemek için Zeus'un çalınan şimşeğini arıyor."
+],
+"de": [
+"Der junge Percy gerät in die Welt der griechischen Götter und sucht den Blitz des Zeus, um einen Krieg zu verhindern."
+],
+"en": [
+"Young Percy is drawn into the world of the Greek gods and hunts for Zeus's lightning bolt to prevent a war."
+],
+"kaynak": [
+[
+"JustWatch",
+"https://www.justwatch.com/de/Serie/Percy-Jackson-and-the-Olympians"
+]
+],
+"rozet": "dizi",
+"ad": "Percy Jackson: Die Serie",
+"yil": 2023,
+"yer": "Netflix, Disney+",
+"tur": [
+"aksiyon, dram",
+"Action, Drama",
+"action, drama"
+],
+"puan": 7
+},
+{
+"id": "eurostar",
+"bolum": "radar",
+"mix": "en",
+"tr": [
+"Yaklaşık 1800 Eurostar yolcusuna, biletinin iptal edildiğini söyleyen sahte e-posta gönderildi.",
+"Mesajlar Kasım 2027'ye kadar olan yolculukları kapsıyor. Eurostar yolculara tek tek ulaşıyor ve seferlerin geçerli olduğunu bildiriyor. Bileti olan bağlantıya tıklamasın, rezervasyonunu Eurostar uygulamasında kontrol etsin."
+],
+"de": [
+"Rund 1800 Eurostar-Reisende haben gefälschte E-Mails erhalten, die ihre Buchung für storniert erklären.",
+"Betroffen sind Reisen bis November 2027. Eurostar kontaktiert die Kunden direkt, die Fahrten finden statt. Klicke keinen Link an und prüfe die Buchung in der Eurostar-App."
+],
+"en": [
+"About 1,800 Eurostar passengers received fake emails saying their bookings had been cancelled.",
+"They cover trips up to November 2027. Eurostar is contacting customers directly and says journeys go ahead. Do not click any link; check your booking in the Eurostar app."
+],
+"kaynak": [
+[
+"Bloomberg HT",
+"https://www.bloomberght.com/eurostar-yolcularina-sahte-rezervasyon-iptali-mesajlari-gonderildi-3798787"
+]
+],
+"rozet": "uyari"
+},
+{
+"id": "raclette",
+"bolum": "radar",
+"mix": "de",
+"tr": [
+"Noel'de raclette yapıyorsan boş tavayı kızgın ızgarada bırakma; yapışmaz kaplama aşırı ısınınca zararlı gaz çıkarabilir.",
+"Hamburg tüketici merkezine göre buharı soluyanlarda grip benzeri şikâyetler görülebiliyor. Muhabbet kuşları için ise ölümcül olabilir. Boşalan tavayı masaya al ve odayı havalandır."
+],
+"de": [
+"Leere Raclette-Pfännchen gehören nicht auf den heißen Grill, denn überhitzte Antihaftschichten setzen schädliche Gase frei.",
+"Laut Verbraucherzentrale Hamburg drohen grippeähnliche Beschwerden, für Wellensittiche kann der Dampf tödlich sein. Pfännchen vom Gerät nehmen und lüften."
+],
+"en": [
+"Do not leave empty raclette pans on a hot grill, because overheated non-stick coating can give off harmful fumes.",
+"Hamburg's consumer centre says people may get flu-like symptoms, and the vapour can kill budgies. Take empty pans off the heat and air the room."
+],
+"kaynak": [
+[
+"n-tv",
+"https://www.n-tv.de/ratgeber/Vorsicht-vor-Chemie-Dampf-beim-Fest-Raclette-id31619284.html"
+]
+],
+"rozet": "saglik"
+},
+{
+"id": "fwu",
+"bolum": "radar",
+"mix": "de",
+"tr": [
+"Tasfiye edilen FWU Life Insurance Lux'te hayat sigortası olanlar alacaklarını 31 Ocak 2028'e kadar bildirmek zorunda.",
+"Alman denetim kurumu BaFin, süreyi kaçıranların tasfiyeden pay alamayacağını hatırlatıyor. Başvuru Lüksemburg'daki tasfiye memuruna yapılıyor. Eski poliçelerini bu ad için kontrol et."
+],
+"de": [
+"Wer eine Police der FWU Life Insurance Lux hat, muss seine Forderung bis zum 31. Januar 2028 anmelden.",
+"Die BaFin warnt, dass verspätete Anträge kein Geld aus der Liquidation erhalten. Zuständig ist der Liquidator in Luxemburg. Ein Blick in alte Verträge lohnt sich."
+],
+"en": [
+"Holders of FWU Life Insurance Lux policies must file their claims by January 31, 2028.",
+"German regulator BaFin warns that late claims will receive nothing from the liquidation. Claims go to the liquidator in Luxembourg. Check old contracts for the name."
+],
+"kaynak": [
+[
+"BaFin",
+"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/weitere/2026/meldung_2026_12_22_liquidation_fwu_life_insurance_lux_sa.html"
+]
+],
+"rozet": "sontarih"
+},
+{
+"id": "curiosity",
+"bolum": "teknoloji",
+"mix": "en",
+"tr": [
+"NASA'nın Curiosity aracı, Mars yüzeyinde en uzun süre çalışan görev oldu.",
+"2012'de inen araç 5.112 Mars gününü geride bıraktı ve eski rekorun sahibi Opportunity'yi bir gün geçti. Hâlâ Sharp Dağı'nın eteklerine tırmanıp kaya örneği alıyor."
+],
+"de": [
+"Der NASA-Rover Curiosity ist nun die am längsten arbeitende Mission auf der Marsoberfläche.",
+"Er landete 2012, hat 5.112 Marstage hinter sich und liegt damit einen Tag vor Opportunity. Weiterhin klettert er am Mount Sharp und bohrt Gestein an."
+],
+"en": [
+"NASA's Curiosity rover has become the longest-running mission on the surface of Mars.",
+"It landed in 2012 and has now worked for 5,112 Martian days, one more than Opportunity. It is still climbing Mount Sharp and drilling rock samples."
+],
+"kaynak": [
+[
+"NASA",
+"https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+]
+],
+"rozet": "uzay"
 }
 ],
 "lab": [
@@ -2227,6 +2839,48 @@
 "tr": "Antalya'da dereye düştüğü için aranan 10 yaşındaki Murat'ın cansız bedenine ulaşıldı.",
 "de": "In Antalya wurde der zehnjährige Murat, der in einen Bach gefallen war, tot gefunden.",
 "en": "Ten-year-old Murat, who fell into a stream in Antalya, has been found dead."
+},
+{
+"url": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
+"tr": "Lübnan'da Hizbullah, silahsızlandırılmasına karşı haftalardır süren protestoları Noel için iki gün durdurdu, 26 Aralık'ta yeniden başlayacak.",
+"de": "Die Hisbollah setzt ihre Proteste gegen die geplante Entwaffnung im Libanon über Weihnachten aus und will am 26. Dezember weitermachen.",
+"en": "Hezbollah is pausing its protests against disarmament in Lebanon for Christmas and plans to resume on December 26."
+},
+{
+"url": "https://www.sozcu.com.tr/bu-yil-kentsel-donusum-kaynagi-8-katina-cikti-p393278",
+"tr": "Türkiye'de kentsel dönüşüme ayrılan kaynak bu yıl 112 milyar liradan 887 milyar liraya çıktı; çalışmaların yaklaşık yarısı deprem beklenen İstanbul'da.",
+"de": "Die Türkei hat ihr Budget für erdbebensicheren Stadtumbau von 112 auf 887 Milliarden Lira erhöht, rund die Hälfte der Arbeiten läuft in Istanbul.",
+"en": "Turkey raised funding for earthquake-safe urban renewal from 112 billion to 887 billion lira this year, with about half the work in Istanbul."
+},
+{
+"url": "https://www.evrensel.net/haber/6015333/abd-li-demokrat-vekil-al-green-den-filistin-in-taninmasi-icin-tasari-girisimi",
+"tr": "ABD'li Demokrat vekil Al Green, Filistin'in egemen devlet olarak tanınması ve BM'ye tam üye olması için Kongre'ye tasarı sunacak.",
+"de": "Der US-Demokrat Al Green will im Kongress einen Antrag auf Anerkennung Palästinas als Staat und volle UN-Mitgliedschaft einbringen.",
+"en": "US Democrat Al Green will submit a resolution to Congress calling for recognition of Palestine as a state and full UN membership."
+},
+{
+"url": "https://www.cumhuriyet.com.tr/siyaset/darp-iddialarinin-ardindan-yrp-li-suat-kilic-istifa-ettigini-duyurdu-2567866",
+"tr": "Yeniden Refah Partisi'nin siyasi işler başkanı Suat Kılıç, üç buçuk yıldır yürüttüğü görevinden ve parti üyeliğinden ayrıldı.",
+"de": "Suat Kılıç, Leiter für politische Angelegenheiten der türkischen Yeniden-Refah-Partei, gibt nach dreieinhalb Jahren Amt und Parteibuch ab.",
+"en": "Suat Kılıç, head of political affairs in Turkey's New Welfare Party, has quit his post and the party after three and a half years."
+},
+{
+"url": "https://www.deutschlandfunk.de/praesidentin-von-katholischem-laiengremium-warnt-vor-anbiederung-an-rechten-zeitgeist-kritik-an-jd-v-100.html",
+"tr": "Almanya'daki Katoliklerin en üst temsilcisi Irme Stetter-Karp, kiliseyi inancı aşırı sağcı amaçlarla yorumlayanlara karşı çıkmaya çağırdı.",
+"de": "Die oberste Laienvertreterin der Katholiken, Irme Stetter-Karp, fordert von der Kirche klaren Widerspruch gegen eine rechte Umdeutung des Glaubens.",
+"en": "Irme Stetter-Karp, who heads Germany's main lay Catholic body, urged the church to oppose attempts to bend the faith to far-right aims."
+},
+{
+"url": "https://www.welt.de/sport/fussball/article6b2cd2d04af26b8b80eeb77b/investor-carsten-maschmeyer-rettet-drittliga-klub-vor-der-insolvenz.html",
+"tr": "Yatırımcı Carsten Maschmeyer, iflasın eşiğindeki Almanya üçüncü lig kulübü TSV Havelse'yi verdiği maddi destekle kurtardı.",
+"de": "Investor Carsten Maschmeyer bewahrt den Drittligisten TSV Havelse mit einer Finanzhilfe vor der Insolvenz.",
+"en": "Investor Carsten Maschmeyer has saved third-tier German football club TSV Havelse from insolvency with financial support."
+},
+{
+"url": "https://www.zdfheute.de/sport/handball-gummersbach-fuechse-mathis-haeseler-verletzung-wm-aus-100.html",
+"tr": "Alman hentbolcu Mathis Häseler ayak bileği kırığı yüzünden 13 Ocak'ta Almanya'da başlayan Dünya Şampiyonası'nı kaçıracak.",
+"de": "Handballer Mathis Häseler verpasst wegen einer Sprunggelenksfraktur die Heim-WM, die am 13. Januar beginnt.",
+"en": "German handball player Mathis Häseler will miss the home World Championship starting January 13 after fracturing his ankle."
 }
 ],
 "disarida": [
@@ -2245,6 +2899,18 @@
 {
 "olay": "Cumhurbaşkanı Erdoğan, Aliyev'le telefonda görüştü",
 "neden": "Rutin görüşme, yeni karar yok."
+},
+{
+"olay": "Ukraine-Krieg: 48 Stunden schweigen die Waffen zwischen Moskau und Kiew",
+"neden": "ateskes maddesinde var."
+},
+{
+"olay": "Bakan Kacır'dan Kalkınma Yolu mesajı: Türkiye'nin üretim gücü artırılacak",
+"neden": "kalkinma maddesinde var."
+},
+{
+"olay": "Almanya’da AfD’nin tartışmalı atamaları: Hüküm giymiş isme Adalet Bakanlığı’nda üst düzey görev",
+"neden": "sachsen-anhalt maddesinde var."
 }
 ]
 }
