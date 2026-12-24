@@ -351,10 +351,20 @@ def uret(I, P, saat=None, sablon=None):
     M.ekle("baslik", [f"The Daily Briefing · {tarih(gun, d, yil=True)}" for d in DILLER])
     hg = lambda d: f"{GUN[d][gunler(gun).weekday()]}{',' if d != 'tr' else ''} {tarih(gun, d)}"
     w('<div class="sayfa">\n<div class="serit">' + M.ic("gun", (f"{tarih(gun, 'tr')} {GUN['tr'][gunler(gun).weekday()]}", hg("de"), hg("en"))) + '<div class="sag"><span class="saat"><i aria-hidden="true">●</i> ' +
-      M.ic("saat", (f"Yayın {saat}", f"Stand {saat} Uhr", f"Published {saat}")) + '</span><div class="diller" role="group" aria-label="Dil">' +
-      "".join(f'<button type="button" data-dil="{d}" aria-pressed="{"true" if d == "mix" else "false"}">{d.upper()}</button>' for d in ("mix", *DILLER)) + "</div></div></div>\n")
-    w('<header class="kunye">' + M.ic("slogan", ("Dünya yansa haberin olur, korkma.", "Selbst wenn die Welt brennt – du erfährst es.", "Even if the world burns, you’ll know."), "h1") +
-      M.ic("imza", (f"Mehmet Akif Ulutaş · {X} kaynaktan {Y} veriyle hazırlanmıştır.", f"Mehmet Akif Ulutaş · erstellt aus {X} Quellen und {Y} Datenpunkten.", f"Mehmet Akif Ulutaş · prepared from {X} sources and {Y} data points."), "p") + "</header>\n<main>\n")
+      M.ic("saat", (f"Yayın {saat}", f"Stand {saat} Uhr", f"Published {saat}")) + '</span><div class="kontroller"><div class="diller" role="group" aria-label="Dil">' +
+      "".join(f'<button type="button" data-dil="{d}" aria-pressed="{"true" if d == "mix" else "false"}">{d.upper()}</button>' for d in ("mix", *DILLER)) +
+      '</div><button type="button" class="bilgi-btn" id="bilgi-ac" aria-haspopup="dialog" aria-controls="hakkinda" aria-label="Bu site neden var?" title="Bu site neden var?">' +
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><line x1="12" y1="11" x2="12" y2="16.5"/><circle cx="12" cy="7.5" r="0.6" fill="currentColor" stroke="none"/></svg></button></div></div></div>\n')
+    M.ekle("hk-baslik", ("Neden “Dünya yansa haberin olur, korkma”?", "Warum „Selbst wenn die Welt brennt, erfährst du es – keine Sorge“?", "Why “Even if the world burns, you’ll know. Don’t worry.”?"))
+    M.ekle("hk-1", ("Haber sitelerini tek tek gezmeyi ve gündemi yakalamak için YouTube izlemeyi bıraktığında ilk başta şu his gelebiliyor: “Ya dünyada gerçekten önemli bir şey olursa ve ben kaçırırsam?”",
+                    "Wenn man aufhört, Nachrichtenportale einzeln abzuklappern oder YouTube für das Tagesgeschehen zu schauen, schleicht sich leicht ein Gedanke ein: „Was, wenn etwas wirklich Wichtiges passiert und ich es verpasse?“",
+                    "When you stop checking news sites one by one or watching YouTube just to keep up, a quiet worry can creep in: “What if something truly important happens and I miss it?”"))
+    M.ekle("hk-2", ("Bu site tam olarak o endişeyi ortadan kaldırmak için var. Sürekli akış kovalaman, bildirimlere bakman veya hiçbir şeyi takip etmiyorsun diye eksik kalacağını düşünmen gerekmiyor. Önemli olan her şey günde iki kez, doğrulanmış ve sade bir şekilde burada toplanıyor.",
+                    "Genau diese Sorge will diese Seite nehmen. Du musst keinem endlosen Feed folgen und nicht befürchten, etwas zu verpassen, nur weil du nicht ständig zuschaust. Alles Wichtige wird hier zweimal täglich, geprüft und ruhig zusammengefasst.",
+                    "This site exists to take that worry away. You don’t need to chase an endless feed or feel like you’re falling behind by stepping back. Everything that genuinely matters is gathered here twice a day—verified, calm, and easy to read."))
+    M.ekle("hk-3", ("Yayın saatleri: Her gün 08:00 ve 20:00 (Europe/Berlin).", "Ausgaben: Täglich um 08:00 und 20:00 Uhr (Europe/Berlin).", "Editions: Daily at 08:00 and 20:00 (Europe/Berlin)."))
+    w('<header class="kunye">' + M.ic("slogan", ("Dünya yansa haberin olur, korkma.", "Selbst wenn die Welt brennt, erfährst du es – keine Sorge.", "Even if the world burns, you’ll know. Don’t worry."), "h1") +
+      '<p class="sonraki" id="sonraki"><i aria-hidden="true"></i><span id="sonraki-yazi"></span></p></header>\n<main>\n')
     # manset: ilk haber + iki yonlendirme; Turkce arayuz dilinde
     b = L[0]; w(f'<section class="manset"><div class="ana"><h2><a href="#haber-1" data-t="m0">{esc(b["tr"][0])}</a></h2>'); M.ekle("m0", [b[d][0] for d in DILLER])
     w(M.ic("m1", [b[d][1] for d in DILLER], "p") + '</div><div class="iki">')
@@ -414,7 +424,11 @@ def uret(I, P, saat=None, sablon=None):
         else:
             w(f"{ust}<p>{bas}{par}</p>{gor}{kay}")
         w("</article>\n")
-    w("</div></section>\n</main>\n</div>")
+    w('</div></section>\n</main>\n<footer class="altbilgi">' +
+      M.ic("imza", (f"Mehmet Akif Ulutaş · {X} kaynaktan {Y} veriyle hazırlanmıştır.", f"Mehmet Akif Ulutaş · erstellt aus {X} Quellen und {Y} Datenpunkten.", f"Mehmet Akif Ulutaş · prepared from {X} sources and {Y} data points."), "p") +
+      '</footer>\n</div>\n<dialog class="hakkinda" id="hakkinda" aria-labelledby="hakkinda-baslik"><div class="hk-ust"><h2 id="hakkinda-baslik" data-t="hk-baslik">' +
+      esc(M.t["tr"]["hk-baslik"]) + '</h2><button type="button" class="hk-kapat" id="bilgi-kapat" aria-label="Kapat">×</button></div>' +
+      '<p data-t="hk-1">' + esc(M.t["tr"]["hk-1"]) + '</p><p data-t="hk-2">' + esc(M.t["tr"]["hk-2"]) + '</p><p class="hk-not" data-t="hk-3">' + esc(M.t["tr"]["hk-3"]) + '</p></dialog>')
     s = open(sablon or os.path.join(KOK, "sablon", "sablon.html"), encoding="utf8").read()
     veri = json.dumps(dict(t=M.t, mix=M.mix), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     for a, c in (("{{BASLIK}}", esc(M.t["tr"]["baslik"])), ("{{ICERIK}}", "".join(h_)), ("{{VERI}}", veri)): s = s.replace(a, c)
