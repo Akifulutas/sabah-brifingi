@@ -1978,6 +1978,103 @@
 "11.104",
 "11,104"
 ]
+},
+{
+"id": "casusluk",
+"bolum": "turkiye",
+"mix": "tr",
+"tr": [
+"Ekrem İmamoğlu'nun da yargılandığı 'casusluk' davasında gazeteci Merdan Yanardağ ev hapsiyle tahliye edildi.",
+"Mahkeme İmamoğlu, Necati Özkan ve Hüseyin Gün'ün tutukluluğunun sürmesine karar verdi. Yanardağ, kayyum atanan TELE1'in eski yayın yönetmeni ve Ekim 2025'ten beri cezaevindeydi. Sonraki duruşma 16 Mart 2027'de."
+],
+"de": [
+"Im Spionageprozess gegen Ekrem İmamoğlu und drei weitere Angeklagte kommt der Journalist Merdan Yanardağ in den Hausarrest.",
+"İmamoğlu, Necati Özkan und Hüseyin Gün bleiben in Haft. Yanardağ leitete den Sender TELE1, der unter Zwangsverwaltung steht, und saß seit Oktober 2025 im Gefängnis. Weiter geht es am 16. März 2027."
+],
+"en": [
+"Journalist Merdan Yanardağ has been moved to house arrest in the espionage trial that also targets Ekrem İmamoğlu.",
+"The court kept İmamoğlu, Necati Özkan and Hüseyin Gün in detention. Yanardağ used to run TELE1, a channel now under a state trustee, and had been jailed since October 2025. The next hearing is on March 16, 2027."
+],
+"kaynak": [
+[
+"BBC Türkçe",
+"https://www.bbc.com/turkce/articles/c8r44xdk09eqo"
+]
+],
+"rozet": "hukuk"
+},
+{
+"id": "krankengeld",
+"bolum": "hayat",
+"mix": "de",
+"tr": [
+"Almanya'da aile hekimleri, bazı sağlık sigortalarının Krankengeld alan hastaları telefonla arayıp baskı yaptığını söylüyor.",
+"Hekimler birliğine göre kasalar gelecek yıl sigortalıları onay almadan da arayabilecek ve aramalar artacak. Telefonda acele karar verme; soruların yazılı gönderilmesini isteyebilir, doktoruna danışabilirsin."
+],
+"de": [
+"Hausärzte werfen manchen Krankenkassen vor, Menschen im Krankengeld am Telefon unter Druck zu setzen.",
+"Laut Verband dürfen die Kassen Versicherte im nächsten Jahr auch ohne Zustimmung kontaktieren, die Anrufe dürften zunehmen. Entscheide am Telefon nichts übereilt, bitte um schriftliche Fragen und sprich mit deiner Praxis."
+],
+"en": [
+"German family doctors say some health insurers phone patients on sick pay and put them under pressure.",
+"Their association says insurers may contact members without consent next year and expects many more calls. Do not decide anything in a hurry on the phone; ask for questions in writing and talk to your doctor."
+],
+"kaynak": [
+[
+"ZDFheute",
+"https://www.zdfheute.de/politik/deutschland/hausaerzte-krankengeld-versicherte-druck-krankenkassen-100.html"
+]
+],
+"rozet": "saglik"
+},
+{
+"id": "helium",
+"bolum": "ai",
+"mix": "en",
+"tr": [
+"Google, hızlı ve ucuz günlük işler için Gemini Helium modelini çıkardı; Gemini uygulamasında ve Arama'da denenebiliyor.",
+"Google'a göre model, öncülü Hydrogen'e kıyasla yüzde 40'tan fazla daha az çıktı tokenı kullanıyor. Bu, geliştiriciler için daha düşük fatura demek. Rakam şirketin kendi ölçümü."
+],
+"de": [
+"Google hat das Modell Gemini Helium für schnelle, günstige Alltagsaufgaben veröffentlicht, nutzbar in der Gemini-App und der Suche.",
+"Es soll über 40 Prozent weniger Ausgabetoken brauchen als Hydrogen. Für Entwickler sinken damit die Kosten. Der Wert stammt aus Googles eigener Messung."
+],
+"en": [
+"Google released Gemini Helium, a model for quick, low-cost everyday tasks, available in the Gemini app and Search.",
+"The company says it uses over 40 percent fewer output tokens than its Hydrogen model, which lowers bills for developers. The figure is Google's own measurement."
+],
+"kaynak": [
+[
+"Google",
+"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+]
+],
+"rozet": "platform"
+},
+{
+"id": "belcika",
+"bolum": "ay",
+"mix": "en",
+"tr": [
+"Aachen'ın komşusu Belçika'da Başbakan Bart De Wever bütçe anlaşmazlığı yüzünden istifa etti.",
+"Kral Philippe istifayı 12 Aralık'ta kabul etti. Hükümet, yeni bir başbakan bulunana kadar yalnız günlük işleri yürütüyor. De Wever bir ay kadar önce de istifasını sunmuştu."
+],
+"de": [
+"In Belgien, gleich hinter Aachen, ist Premierminister Bart De Wever im Streit um den Haushalt zurückgetreten.",
+"König Philippe nahm den Rücktritt am 12. Dezember an. Die Regierung führt nur noch die laufenden Geschäfte. Schon gut einen Monat zuvor hatte De Wever seinen Rücktritt angeboten."
+],
+"en": [
+"In Belgium, just across the border from Aachen, Prime Minister Bart De Wever has resigned over a budget dispute.",
+"King Philippe accepted the resignation on December 12, leaving a caretaker government in charge of daily business. De Wever had already offered to quit about a month earlier."
+],
+"kaynak": [
+[
+"Al Jazeera",
+"https://www.aljazeera.com/amp/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+]
+],
+"rozet": "siyaset",
+"tarih": "2026-12-12"
 }
 ],
 "lab": [
