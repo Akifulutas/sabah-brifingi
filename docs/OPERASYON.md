@@ -105,7 +105,7 @@ Hesabın: B. Repo: https://github.com/Akifulutas/the-daily-briefing
 | `GitHub kaynaklari aciyor` sonrası sonuç yok | `Kaynaklari dogrula` işi çalışmamış. Actions iznini ve `taslak` dalında `.github/workflows/dogrula.yml` olduğunu kontrol et. Yayın durmaz ama UYARI kalır. |
 | `HATA ... kanit ifadesi sayfada yok` | Alıntı uydurma, yanlış sayfa veya sayfa değişmiş. Sayfa yeniden açılıp haber düzeltilir. |
 | `HATA ... yalniz baslik gibi` | Madde 10 sözcükten kısa. Olay araştırılıp bir iki cümleyle anlatılır veya çıkarılır. |
-| `HATA KAPSAMA` | En az 6 bağımsız yayının yazdığı olay sayıda yok. Eklenir veya `disarida` alanında gerekçelenir. |
+| `UYARI KAPSAMA` | Birçok yayının yazdığı olay sayıda yok. Önemliyse eklenir, değilse `disarida` alanında gerekçelenir. Yayını durdurmaz. |
 | Çok sayıda `otomatik acilamadi` | Bazı siteler GitHub'ı engeller. Ajanın sayfayı kendi aracıyla açmış olması gerekir. |
 | Zamanlanmış işler durdu | GitHub, 60 gün commit görmeyen herkese açık repolarda cron'u kapatabilir. Actions sekmesinden yeniden aç. |
 | `ERKEN` | Yayına 2 saatten çok var. Gündüz denemesi akşam sayısının yerini kapmasın diye durur. |

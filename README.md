@@ -34,10 +34,10 @@ Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi 
 1. **Geniş tarama.** Saatte bir yaklaşık 150 akış, 110'dan fazla bağımsız yayın grubu, 18 yapay zekâ lab'i ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar tek olayda birleşir.
 2. **Önce kanıt.** Haberden önce kaynak sayfa açılır ve dayanak ifade kaydedilir.
 3. **Bağımsız kontrol.** GitHub Actions her kaynağı yeniden açar; ifadeyi ve sayıları sayfada arar.
-4. **Kapsama kontrolü.** Birçok yayının yazdığı bir olay sayıda yoksa yayın durur.
+4. **Kapsama kontrolü.** Birçok yayının yazdığı bir olay sayıda yoksa denetim uyarır.
 5. **İki kaynak kuralı.** Kriz, savaş, siyasi iddia ve hak haberlerinde birbirinden bağımsız iki kaynak gerekir.
 6. **Başlık haber değildir.** AI lab duyuruları ve Hacker News konuları dahil her satır, bağlantıya tıklamadan anlaşılan en az bir iki cümledir. Yalnız başlığı bilinen olay ya araştırılıp yazılır ya da sayfaya girmez. Alman ve Türk basınının öne çıkardığı olaylar da tek cümleyle “Kısa kısa” listesinde yer alır.
-7. **Film, dizi ve GitHub her sayıda bulunur.** Beş film, beş dizi ve en az altı depo; adları ve sayıları hazır gelir, eksikse denetim yayını durdurur.
+7. **Film, dizi ve GitHub her sayıda bulunur.** Beş film, beş dizi ve en az altı depo; adları ve sayıları hazır gelir. Eksik bölüm yayını durdurmaz, uydurma içerikle de doldurulmaz.
 
 Yazılar yapay zekâ ile hazırlanır ve hata içerebilir. Önemli bir karardan önce haberin altındaki kaynağı aç.
 

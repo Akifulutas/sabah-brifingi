@@ -284,7 +284,7 @@ def yayinla():
     if y: print("YAYIN VAR:", y, "- ikinci kez yayinlanmadi."); sys.exit(10)
     if kalan() > 90:
         saat = f"{hedef():%H:%M}"; ad, _ = uret(saat); shutil.copy(ad, "hazir.html"); yaz_durum(h, "hazir", saat=saat)
-        if gonder(f"Hazir: {dilim()} {saat}"): print(f"HAZIR: sayi sirada. GitHub {saat}'de yayina alacak. Bekleme, raporu yaz ve bitir." + (f"\nAMA {kalan() / 60:.0f} dk var: yukarida 'olagan en az' uyarisi alan bolum varsa simdi tamamla ve 'yayinla' komutunu yeniden calistir; siradaki sayinin yerine gecer." if kalan() > 480 else "")); return
+        if gonder(f"Hazir: {dilim()} {saat}"): print(f"HAZIR: sayi sirada. GitHub {saat}'de yayina alacak. Bekleme, raporu yaz ve bitir." + (f"\nAMA {kalan() / 60:.0f} dk var: yukarida eksik gorunen bolum varsa simdi tamamla ve 'yayinla' komutunu yeniden calistir; siradaki sayinin yerine gecer." if kalan() > 480 else "")); return
         print("SIRAYA KONAMADI, hemen yayinlaniyor.")
     ad, saat = uret()
     if not _bas(ad, saat): sys.exit(10)

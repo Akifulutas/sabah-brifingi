@@ -201,9 +201,9 @@ def denetle(I, P, K, D=None, olaylar=None):
         if say[b] < az: e(f"UYARI '{b}' icin {say[b]} madde var, olagan en az {az}; o gun gercekten azsa sorun degil")
     ek = [h.get("rozet") for h in L if h["bolum"] == "ekran"]; son = (P or {}).get("ekran_son") or {}
     if not ek and son.get("tarih", "") >= str(gun - timedelta(days=2)): e(f"BILGI ekran: {son['tarih']} listesi yeniden gosterilecek; vakit varsa 'iskelet ekran' ile yenile")
-    elif min(ek.count("film"), ek.count("dizi")) < 5: e(f"HATA ekran: {ek.count('film')} film ve {ek.count('dizi')} dizi var, her sayida en az 5 film ve 5 dizi olur: python3 araclar/brifing.py iskelet ekran")
-    if say["github"] < 6 and len((P or {}).get("github", [])) >= 6: e(f"HATA github: {say['github']} proje var, en az 6 olur: python3 araclar/brifing.py iskelet github")
-    if say["radar"] < 5: e(f"{'HATA' if say['radar'] < 3 else 'UYARI'} 'radar' icin {say['radar']} madde var, en az 3, olagan 5: basliklar.txt'den beklenmedik ve ise yarar olani sec")
+    elif min(ek.count("film"), ek.count("dizi")) < 5: e(f"UYARI ekran: {ek.count('film')} film ve {ek.count('dizi')} dizi var, hedef 5 film ve 5 dizi: python3 araclar/brifing.py iskelet ekran")
+    if say["github"] < 6 and len((P or {}).get("github", [])) >= 6: e(f"UYARI github: {say['github']} proje var, hedef en az 6: python3 araclar/brifing.py iskelet github")
+    if say["radar"] < 5: e(f"UYARI 'radar' icin {say['radar']} madde var, olagan en az 5: basliklar.txt'den beklenmedik ve ise yarar olani sec")
     if ek.count("film") != ek.count("dizi"): e(f"UYARI ekran: {ek.count('film')} film ve {ek.count('dizi')} dizi var; yan yana durduklari icin sayilari esit olsun")
     for k, n in alan.items():
         if len(n) > 5 and k not in ("github.com", "justwatch.com"): e(f"UYARI {k} {len(n)} haberde kullanilmis, cesitlendir")
@@ -245,7 +245,7 @@ def denetle(I, P, K, D=None, olaylar=None):
         if ge: e("UYARI son iki gunun lab duyurulari yazilmadi ('ai' haberi veya bir iki cumlelik 'lab' satiri): " + "; ".join(f"{x['lab']}: {x['baslik'][:60]}" for x in ge[:10]))
         for l in S.BES:
             son = [x for x in P["lablar"] if x["lab"] == l and x["tarih"] >= str(gun - timedelta(days=7))]
-            if son and not any(x["url"] in dolu for x in son) and l not in {x.get("lab") for x in I.get("lab", [])}: e(f"HATA {l}: son 7 gunde {len(son)} resmi duyurusu var, sayida hicbiri yok: {son[0]['baslik'][:80]} {son[0]['url']}")
+            if son and not any(x["url"] in dolu for x in son) and l not in {x.get("lab") for x in I.get("lab", [])}: e(f"UYARI {l}: son 7 gunde {len(son)} resmi duyurusu var, sayida hicbiri yok: {son[0]['baslik'][:80]} {son[0]['url']}")
         am = " ".join(" ".join(h["en"]) for h in L if h["bolum"] == "ai").lower(); eks = [x for x, r in (("OpenAI", "openai|chatgpt|gpt-"), ("Anthropic", "anthropic|claude"), ("Google", "google|gemini|deepmind"), ("Meta", r"\bmeta\b|muse|llama"), ("xAI", "xai|grok")) if not re.search(r, am)]
         if len(eks) > 2: e(f"UYARI 'ai' bolumunde {', '.join(eks)} yok; ai_lablar.txt ve arama ile son duyurularina bak")
         for x in S.BES:
@@ -261,10 +261,10 @@ def denetle(I, P, K, D=None, olaylar=None):
         for o in olaylar:
             if o["yayin"] < 4: continue
             ok = ok_(o)
-            if not ok: e(f"{'HATA' if o['yayin'] >= 6 else 'UYARI'} KAPSAMA [{o['yayin']} yayin] sayida yok: {o['baslik'][:110]}")
+            if not ok: e(f"UYARI KAPSAMA [{o['yayin']} yayin] sayida yok: {o['baslik'][:110]}")
     if P and P.get("olaylar"):
         ek = [o for _, R in S.mansetler(I, P) for o in R]; kn = say["kisa"] + len(S.manset_haber(I, P))
-        if ek: e(f"{'HATA' if kn < 12 and len(ek) >= 12 - kn else 'UYARI'} kisa: {kn} kisa haber var, en az uc yayinin yazdigi {len(ek)} olay islenmedi. Sayfasini ac, ne oldugunu 'manset' alanina bir cumleyle yaz (toplu liste: iskelet kisa):" + "".join(f"\n    {o['baslik'][:90]} [{o['yayin']} yayin] {o['adres']}" for o in ek[:16]))
+        if ek: e(f"UYARI kisa: {kn} kisa haber var, en az uc yayinin yazdigi {len(ek)} olay islenmedi. Sayfasini ac, ne oldugunu 'manset' alanina bir cumleyle yaz (toplu liste: iskelet kisa):" + "".join(f"\n    {o['baslik'][:90]} [{o['yayin']} yayin] {o['adres']}" for o in ek[:16]))
     # dogrulama sonuclari
     if D is None: e("UYARI kaynak dogrulamasi yok: 'kaydet' yapip GitHub sonucunu bekle")
     else:

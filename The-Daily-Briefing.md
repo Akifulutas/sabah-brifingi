@@ -16,7 +16,7 @@ Sayı **tam 08:00 ve 20:00'de** yayına girer. Bunu GitHub yapar; sen sayıyı e
    Kotan biterse bir şey yapman gerekmez: diğer hesap 20 dakika kayıt görmezse kaldığın yerden sürdürür. Saat gelir de sayı bitmemişse GitHub yalnız doğrulanmış maddelerle kısa sayı yayımlar, tam sayı bitince onun yerine geçer.
 4. `python3 araclar/brifing.py denetle`. GitHub, yazdığın her kaynağı ayrıca açar ve kanıt ifadesini, metindeki ve grafikteki sayıları sayfada arar. Bütün HATA satırlarını düzelt ve yeniden çalıştır. UYARI satırlarını tek tek değerlendir. Denetimi geçmek için kaynağı değil haberi düzelt.
 5. `python3 araclar/brifing.py yayinla`. Saat gelmediyse `HAZIR` yazar: sayı sıradadır, yayın saatini bekleme, raporu yaz ve bitir. Saat geçtiyse hemen yayımlar.
-   Yayına 8 dakikadan çok varken bir bölüm “olağan en az” uyarısı aldıysa önce onu tamamla, sonra `yayinla` komutunu yeniden çalıştır. Bir kaynak açılmadıysa bölümü atlama: aynı bilgi hazır dosyalarda veya `iskelet` çıktısında var mı bak, yoksa başka sayfadan bul. Raporda boş veya kısa kalan her bölümü gerçek nedeniyle yaz.
+   Yayına 8 dakikadan çok varken bir bölüm eksik veya kısa uyarısı aldıysa önce onu tamamla, sonra `yayinla` komutunu yeniden çalıştır. Bir kaynak açılmadıysa bölümü atlama: aynı bilgi hazır dosyalarda veya `iskelet` çıktısında var mı bak, yoksa başka sayfadan bul. Eksik bölüm yayını durdurmaz, yalnız uyarı verir: adet tutturmak için haber, sayı, proje veya film uydurma; doğrulanmış içerik azsa az yaz. HATA yalnız yanlış veya kanıtsız içerik ve bozuk biçim içindir; düzeltemediğin maddeyi çıkar, sayıyı yine yayımla. Raporda kısa kalan her bölümü gerçek nedeniyle yaz.
 
 Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldekini denetle ve yayınla.
 
@@ -60,7 +60,7 @@ NRW'de yaşayan, evli, Almanya ve Türkiye çifte vatandaşı üniversite öğre
 `basla` şu dosyaları getirir. Bu sırayla ve belirtilen kapsamda oku:
 
 1. `topla_out.txt`: sorunlu akışlar ve masa tablosu. “BU MASAYI ELLE TAMAMLA” yazan masayı arama aracıyla doldur. KESIK, akışın 24 saati kapsamadığı anlamına gelir; o yayının sessizliği haber yok demek değildir.
-2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim bunu arar.
+2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim hatırlatır.
 3. `ai_lablar.txt`: 18 yapay zekâ şirketinin kendi sayfalarındaki son duyurular (OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, Mistral, Microsoft, NVIDIA, Qwen, Kimi ve diğerleri). “elle bak” yazan lab için arama yap.
 4. `hn.txt`: Hacker News'in son 36 saatte en çok konuşulan 40 başlığı, puan ve yorum sayısıyla. En az üçünü haber yap, birkaçını da `hn` satırında bir iki cümleyle anlat.
 5. `basliklar.txt`: tek yayında kalan başlıklar. Resmî kurum, NRW, tüketici, mühendislik, mimarlık, bilim ve güvenlik haberlerinin çoğu buradadır. Tamamını oku.
@@ -116,10 +116,10 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 | `ay` | Bu ay: son 30 günün en önemli haberleri ve dönüm noktaları. `tarih` zorunlu. | 8–12 |
 | `ai` | AI: benchmarks ve resmî duyurular. Yeni model, ürün, uygulama, fiyat, erişim, sınır, benchmark farkı. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) yeni duyuruları önce gelir. | 6–10 |
 | `teknoloji` | Teknoloji ve bilim: Apple, Hacker News gündemi, mühendislik, mimarlık, bilim | 8–12 |
-| `radar` | Gözden kaçanlar (en az 3, denetim arar): beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
+| `radar` | Gözden kaçanlar: beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
 | `takvim` | Önümüzdeki 7 günün resmî tarihleri. `tarih`, gerekirse `bitis`. | 5–10 |
-| `github` | GitHub'da yükselenler (Trending, Today). **Her sayıda bulunur**, en az 6. | 6–10 |
-| `ekran` | Ne izlesem? 5 film ve 5 dizi, IMDb puanıyla. **Her sayıda bulunur**; dünküyle aynı yapım yine önerilebilir. | 10 |
+| `github` | GitHub'da yükselenler (Trending, Today). **Her sayıda bulunması hedeflenir**, en az 6. | 6–10 |
+| `ekran` | Ne izlesem? 5 film ve 5 dizi, IMDb puanıyla. **Her sayıda bulunması hedeflenir**; dünküyle aynı yapım yine önerilebilir. | 10 |
 
 **Bölümler her gün aynı olmak zorunda değil.** Yer, günün haber yoğunluğuna ve önemine göre dağılır: adetler olağan gün içindir, sessiz bölümü kısa tut veya boş bırak (boş bölüm sayfada görünmez; `github` ve `ekran` hiç boş kalmaz), yoğun olanı büyüt. Bir konu günlerce gündemi belirliyorsa (seçim, deprem, savaş, büyük fuar, yılbaşı, yasa paketi) `dosya` ile ona kendi bölümünü aç: en az 3 haber, en çok iki dosya; konu soğuyunca açma. Doğrulanmış ve işe yarar içerik varsa daha çok yaz, yoksa doldurma. Bir bölümde 7'den çok madde olursa kalanı sayfada kendiliğinden “daha göster” düğmesinin altına girer (`kisa` hariç); bu yüzden en önemliler başta olsun.
 
