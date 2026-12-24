@@ -239,6 +239,10 @@
 [
 "AA",
 "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi/4170340"
+],
+[
+"Al Jazeera",
+"https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
 ]
 ],
 "rozet": "gelisiyor",
@@ -519,20 +523,24 @@
 "mix": "de",
 "tr": [
 "Aachen yakınındaki Jülich'te bir ev patlamayla yıkıldı, bir kişi aranıyor.",
-"Patlama bugün saat 15 civarında oldu ve nedeni henüz bilinmiyor. İtfaiye, polis, THW ve bir helikopter olay yerinde çalıştı. Kurtarma çalışması akşam da sürüyordu."
+"Yaralı bir kadın hastaneye kaldırıldı, önce kayıp sanılan ikinci kişi bulundu. Patlama bugün saat 15 civarında oldu ve nedeni henüz bilinmiyor. Ev çökme tehlikesi yüzünden akşam saatlerinde girilemez durumdaydı."
 ],
 "de": [
 "In Jülich bei Aachen ist ein Wohnhaus explodiert, eine Person wird vermisst.",
-"Der Knall war heute gegen 15 Uhr zu hören, die Ursache ist unklar. Feuerwehr, Polizei, THW und ein Hubschrauber waren im Einsatz. Am Abend dauerten die Arbeiten noch an."
+"Eine verletzte Frau kam ins Krankenhaus, eine zweite zunächst vermisste Person wurde gefunden. Der Knall war heute gegen 15 Uhr zu hören, die Ursache ist unklar. Wegen Einsturzgefahr konnte das Haus am Abend nicht betreten werden."
 ],
 "en": [
 "A house has exploded in Jülich, near Aachen, and one person is missing.",
-"The blast was heard at about 3 p.m. today and its cause is unknown. Firefighters, police, civil protection teams and a helicopter were deployed. Work was still going on in the evening."
+"An injured woman was taken to hospital, and a second person first reported missing was found. The blast was heard at about 3 p.m. today and its cause is unknown. In the evening, crews could not enter because the house may collapse."
 ],
 "kaynak": [
 [
 "WDR",
 "https://www1.wdr.de/nrw/aachen-eifel/kreis-dueren/explosion-wohnhaus-juelich-100.html"
+],
+[
+"n-tv",
+"https://www.n-tv.de/panorama/Explosion-zerstoert-Einfamilienhaus-an-Heiligabend-id31678081.html"
 ]
 ],
 "rozet": "gelisiyor"
@@ -566,8 +574,8 @@
 "bolum": "almanya",
 "mix": "de",
 "tr": [
-"Ekim sonuna kadar demiryolu çalışanlarına 3100'den fazla saldırı bildirildi; geçen yıl aynı dönemde 2650 idi.",
-"Federal Polis'e göre bunların 1200'den fazlası bedensel yaralama, 1100'den fazlası tehdit. 2025'in tamamında 3202 olay kaydedilmişti."
+"Almanya'da demiryolu çalışanlarına yapılan saldırılar artıyor: Ekime kadar 3100'den fazla olay bildirildi, geçen yıl aynı dönemde sayı 2650 idi.",
+"Federal polise göre bunların 1200'den fazlası bedensel yaralama, 1100'den fazlası ise tehdit. Geçen yılın tamamında 3202 olay kayda geçmişti."
 ],
 "de": [
 "Bis Oktober wurden mehr als 3100 Angriffe auf Beschäftigte im Bahnverkehr gemeldet, im Vorjahreszeitraum waren es 2650.",
@@ -1573,6 +1581,403 @@
 "7,02",
 "7.02"
 ]
+},
+{
+"id": "neu2027",
+"bolum": "hayat",
+"mix": "de",
+"tr": [
+"Deutschlandticket ve reçeteli ilaçlar 1 Ocak'ta pahalanıyor.",
+"Bilet ayda 63 avrodan 66,80 avroya çıkıyor. İlaçta katkı payı en az 7,50, en çok 15 avro olacak; hastanede günlük pay da 10'dan 15 avroya yükseliyor. Tekrar reçeten varsa eczaneye bu yıl gitmek ucuza gelir."
+],
+"de": [
+"Deutschlandticket und Medikamente auf Rezept werden zum 1. Januar teurer.",
+"Das Ticket steigt von 63 auf 66,80 Euro im Monat. Bei Arznei zahlst du künftig 7,50 bis 15 Euro zu, im Krankenhaus 15 statt 10 Euro pro Tag. Wer ein Rezept hat, löst es besser noch in diesem Jahr ein."
+],
+"en": [
+"Germany's Deutschlandticket and prescription medicines get dearer on January 1.",
+"The ticket rises from 63 to 66.80 euros a month. The co-payment for medicines will be 7.50 to 15 euros, and hospital stays cost 15 euros a day instead of 10. If you hold a prescription, fill it this year."
+],
+"kaynak": [
+[
+"Verbraucherzentrale NRW",
+"https://www.verbraucherzentrale.nrw/2027"
+]
+],
+"rozet": "odeme",
+"gorsel": {
+"tip": "degisim",
+"baslik": [
+"1 Ocak'ta ne değişiyor",
+"Was sich zum 1. Januar ändert",
+"What changes on January 1"
+],
+"birim": "€",
+"sutun": [
+[
+"2026",
+"2026",
+"2026"
+],
+[
+"2027",
+"2027",
+"2027"
+]
+],
+"satir": [
+{
+"ad": [
+"Deutschlandticket, ay",
+"Deutschlandticket, Monat",
+"Deutschlandticket, month"
+],
+"once": 63,
+"simdi": 66.8
+},
+{
+"ad": [
+"İlaç, en az",
+"Arznei, mindestens",
+"Medicine, minimum"
+],
+"once": 5,
+"simdi": 7.5
+},
+{
+"ad": [
+"İlaç, en çok",
+"Arznei, höchstens",
+"Medicine, maximum"
+],
+"once": 10,
+"simdi": 15
+},
+{
+"ad": [
+"Hastane, gün",
+"Krankenhaus, Tag",
+"Hospital, day"
+],
+"once": 10,
+"simdi": 15
+}
+]
+}
+},
+{
+"id": "hasina",
+"bolum": "kisa",
+"mix": "en",
+"tr": [
+"Bangladeş'in devrik başbakanı Şeyh Hasina, danışmanına göre cumartesi Hindistan'dan karayoluyla ülkesine dönecek. Hakkında gıyabında verilmiş idam cezası var."
+],
+"de": [
+"Bangladeschs gestürzte Regierungschefin Sheikh Hasina will laut ihrem Berater am Samstag aus Indien zurückkehren. Gegen sie liegt ein in Abwesenheit verhängtes Todesurteil vor."
+],
+"en": [
+"Ousted Bangladeshi leader Sheikh Hasina plans to return by land from India on Saturday, her aide says. She faces a death sentence handed down in absentia."
+],
+"kaynak": [
+[
+"The Guardian",
+"https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+]
+]
+},
+{
+"id": "saglik-vadisi",
+"bolum": "kisa",
+"mix": "tr",
+"tr": [
+"Ankara'nın Kızılcahamam ilçesinde 65 milyon metrekarelik alan, sağlık sanayisi için \"Türkiye Sağlık Vadisi Endüstri Bölgesi\" ilan edildi."
+],
+"de": [
+"Im Bezirk Kızılcahamam bei Ankara wurde eine Fläche von 65 Millionen Quadratmetern zum Industriegebiet für Medizin und Gesundheit erklärt."
+],
+"en": [
+"Turkey designated 65 million square metres in Ankara's Kızılcahamam district as an industrial zone for the health sector."
+],
+"kaynak": [
+[
+"AA",
+"https://www.aa.com.tr/tr/gundem/bakan-memisoglu-kizilcahamamda-65-milyon-metrekarelik-alan-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4170162"
+]
+]
+},
+{
+"id": "benzin",
+"bolum": "kisa",
+"mix": "tr",
+"tr": [
+"Türkiye'de benzin litrede ortalama 2,40 lira zamlandı. İstanbul'un Avrupa Yakası'nda litre 77,40, Ankara'da 78,40 lira oldu."
+],
+"de": [
+"Benzin ist in der Türkei im Schnitt 2,40 Lira pro Liter teurer. Auf der europäischen Seite Istanbuls kostet er 77,40 Lira, in Ankara 78,40 Lira."
+],
+"en": [
+"Petrol in Turkey rose by an average of 2.40 lira a litre. It now costs 77.40 lira on Istanbul's European side and 78.40 lira in Ankara."
+],
+"kaynak": [
+[
+"Bloomberg HT",
+"https://www.bloomberght.com/benzine-zam-yapildi-3798695"
+]
+],
+"hesap": [
+"2,40",
+"2.40"
+]
+},
+{
+"id": "ice-kupplung",
+"bolum": "kisa",
+"mix": "de",
+"tr": [
+"17 yaşındaki bir genç, Hamburg'dan Hannover'e 150 kilometreyi bir ICE'nin dışında, vagon bağlantısının üzerinde gitti. Federal polis onu Hannover garında yakaladı."
+],
+"de": [
+"Ein 17-Jähriger ist 150 Kilometer von Hamburg nach Hannover außen auf der Kupplung eines ICE mitgefahren. Die Bundespolizei stellte ihn am Hauptbahnhof Hannover."
+],
+"en": [
+"A 17-year-old rode 150 kilometres from Hamburg to Hanover on the outside coupling of an ICE train. Federal police caught him at Hanover's main station."
+],
+"kaynak": [
+[
+"Spiegel",
+"https://www.spiegel.de/panorama/17-jaehriger-faehrt-150-kilometer-auf-ice-kupplung-mit-a-84b0c1b1-c3d4-4a6d-b93a-2ab4f3b63c2f"
+]
+]
+},
+{
+"id": "imperial",
+"bolum": "kisa",
+"mix": "en",
+"tr": [
+"Davidoff sigaralarının üreticisi Imperial Brands, Altria ve Japan Tobacco'nun 30,2 milyar sterlinlik beşinci teklifini hissedarlarına önermeye hazırlanıyor."
+],
+"de": [
+"Davidoff-Hersteller Imperial Brands will das fünfte Übernahmeangebot von Altria und Japan Tobacco über 30,2 Milliarden Pfund wohl empfehlen."
+],
+"en": [
+"Imperial Brands, maker of Davidoff cigarettes, is likely to recommend a fifth takeover offer from Altria and Japan Tobacco worth £30.2 billion."
+],
+"kaynak": [
+[
+"The Guardian",
+"https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
+]
+]
+},
+{
+"id": "rusya-yasak",
+"bolum": "kisa",
+"mix": "tr",
+"tr": [
+"Rusya, son AB yaptırım paketine karşılık 146 Avrupalı yetkiliye daha giriş yasağı koydu. Listede milletvekilleri ve AB kurumlarının temsilcileri var."
+],
+"de": [
+"Russland reagiert auf das jüngste EU-Sanktionspaket mit Einreiseverboten für 146 weitere Personen, darunter Abgeordnete und Vertreter von EU-Institutionen."
+],
+"en": [
+"Russia answered the latest EU sanctions package by banning entry for another 146 people, including lawmakers and representatives of EU institutions."
+],
+"kaynak": [
+[
+"AA",
+"https://www.aa.com.tr/tr/dunya/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi/4170104"
+]
+]
+},
+{
+"id": "tarim",
+"bolum": "kisa",
+"mix": "tr",
+"tr": [
+"ABD Başkanı Trump, tarım ve gıda yardımı programlarını kapsayan 1,4 trilyon dolarlık beş yıllık yasayı imzaladı. Kongre metni bu ay büyük çoğunlukla onaylamıştı."
+],
+"de": [
+"US-Präsident Trump hat das Agrargesetz über 1,4 Billionen Dollar für fünf Jahre unterzeichnet. Es umfasst auch Ernährungshilfen und fand im Kongress eine breite Mehrheit."
+],
+"en": [
+"President Trump signed a five-year, $1.4 trillion US farm bill that also covers food aid. Congress passed it this month by wide margins."
+],
+"kaynak": [
+[
+"Bloomberg HT",
+"https://www.bloomberght.com/trump-tan-1-4-trilyon-dolarlik-tarim-yasasina-imza-3798699"
+]
+]
+},
+{
+"id": "demokratie",
+"bolum": "kisa",
+"mix": "de",
+"tr": [
+"Almanya'nın \"Demokratie leben\" destek programı yenileniyor: Yaklaşık 200 projenin desteği yıl sonunda bitiyor, gelecek yılın bütçesi 190'dan 170 milyon avroya iniyor."
+],
+"de": [
+"Das Förderprogramm \"Demokratie leben\" wird umgebaut: Rund 200 Projekte verlieren zum Jahresende ihre Förderung, der Etat sinkt im kommenden Jahr von rund 190 auf 170 Millionen Euro."
+],
+"en": [
+"Germany is overhauling its \"Demokratie leben\" civic funding scheme: about 200 projects lose support at year's end, and next year's budget falls from about 190 to 170 million euros."
+],
+"kaynak": [
+[
+"Deutschlandfunk",
+"https://www.deutschlandfunk.de/bundesfamilienministerin-prien-bezeichnet-umbau-bei-demokratie-leben-als-weiterentwicklung-100.html"
+]
+]
+},
+{
+"id": "kenya",
+"bolum": "hafta",
+"mix": "en",
+"tr": [
+"Kenya, 42 gün boyunca yeni vaka görülmeyince Ebola salgınından arındığını ilan etti.",
+"Ülkede ilk vaka 6 Ekim'de saptanmıştı ve virüsün Bundibugyo türündendi. Dünya Sağlık Örgütü tebrik etti, ama bölgede bulaşma sürdüğü için tedbirin bırakılmamasını istedi."
+],
+"de": [
+"Kenia ist nach 42 Tagen ohne neuen Fall frei von Ebola.",
+"Der erste Fall war am 6. Oktober mit dem Virustyp Bundibugyo aufgetreten. Die Weltgesundheitsorganisation gratuliert, mahnt aber zur Vorsicht, weil sich das Virus in der Region weiter ausbreitet."
+],
+"en": [
+"Kenya is free of Ebola after 42 days without a new case.",
+"The first infection was recorded on October 6 and involved the Bundibugyo type of the virus. The World Health Organization congratulated the country but urged vigilance, since transmission continues in the region."
+],
+"kaynak": [
+[
+"UN News",
+"https://news.un.org/feed/view/en/story/2026/12/1169060"
+]
+],
+"rozet": "saglik",
+"tarih": "2026-12-23"
+},
+{
+"id": "eastwood",
+"bolum": "hafta",
+"mix": "de",
+"tr": [
+"Oyuncu ve yönetmen Clint Eastwood 96 yaşında öldü.",
+"Kariyeri 1959'da başlayan \"Rawhide\" dizisindeki kovboy rolüyle açıldı. taz, eserlerinin dünyayı iyi ve kötü diye ikiye bölmediğini, son döneme kadar bunu gösterdiğini yazıyor. \"Gran Torino\" en bilinen geç dönem filmlerinden."
+],
+"de": [
+"Der Schauspieler und Regisseur Clint Eastwood ist mit 96 Jahren gestorben.",
+"Bekannt wurde er ab 1959 als Cowboy in der Serie \"Rawhide\". Die taz würdigt, dass sein Werk die Welt nie bloß in Gut und Böse teilte. Zu den späten Filmen gehört \"Gran Torino\"."
+],
+"en": [
+"Actor and director Clint Eastwood has died at the age of 96.",
+"He made his name from 1959 as a cowboy in the series \"Rawhide\". The German daily taz notes that his work never split the world simply into good and evil. \"Gran Torino\" is among his best-known late films."
+],
+"kaynak": [
+[
+"taz",
+"https://taz.de/Zum-Tod-von-Clint-Eastwood/!6240847/"
+]
+],
+"rozet": "kultur",
+"tarih": "2026-12-23"
+},
+{
+"id": "t-uzay",
+"bolum": "takvim",
+"mix": "tr",
+"tr": [
+"ISS'te arızalı soğutma pompasını değiştirmek için ikinci uzay yürüyüşü yapılacak.",
+"NASA canlı yayımlayacak; mürettebat güvende."
+],
+"de": [
+"Zweiter Außeneinsatz an der ISS zum Tausch der defekten Kühlpumpe.",
+"Die NASA überträgt live, die Besatzung ist sicher."
+],
+"en": [
+"Second spacewalk at the ISS to swap the failed cooling pump.",
+"NASA will stream it live; the crew is safe."
+],
+"kaynak": [
+[
+"NASA",
+"https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+]
+],
+"tarih": "2026-12-26"
+},
+{
+"id": "powerbank",
+"bolum": "hayat",
+"mix": "tr",
+"tr": [
+"100 Wh'yi aşan powerbank'ler 1 Ocak'tan itibaren yolcu uçaklarına alınmayacak.",
+"Bu sınır yaklaşık 27.000 mAh demek. Şimdiye kadar 160 Wh'ye kadar olanlar havayolu izniyle taşınabiliyordu; IATA bu istisnayı kaldırıyor. Kişi başına en çok iki cihaz serbest. Uçmadan önce cihazın üstündeki Wh değerine bak."
+],
+"de": [
+"Powerbanks über 100 Wh sind ab dem 1. Januar in Passagierflugzeugen verboten.",
+"Das entspricht etwa 27.000 mAh. Bisher waren Geräte bis 160 Wh mit Erlaubnis der Airline möglich, diese Ausnahme streicht der Verband IATA. Erlaubt sind höchstens zwei pro Person. Vor dem Flug die Wh-Angabe prüfen."
+],
+"en": [
+"Power banks above 100 Wh will be banned from passenger flights from January 1.",
+"That equals roughly 27,000 mAh. Until now, devices up to 160 Wh could fly with airline approval, an exception the industry body IATA is ending. Each person may carry two at most. Check the Wh figure before you fly."
+],
+"kaynak": [
+[
+"Habertürk",
+"https://www.haberturk.com/ekonomi/1-ocak-2027-den-itibaren-gecerli-olacak-iata-dan-yeni-powerbank-karari-3937538"
+]
+],
+"rozet": "uyari"
+},
+{
+"id": "t-guterres",
+"bolum": "takvim",
+"mix": "tr",
+"tr": [
+"António Guterres'in Birleşmiş Milletler'deki görevi bugün sona eriyor.",
+"Eski Portekiz başbakanı, genel sekreterliği on yıl boyunca yürüttü."
+],
+"de": [
+"Die Amtszeit von UNO-Generalsekretär António Guterres endet.",
+"Der Portugiese führte die UNO zehn Jahre lang."
+],
+"en": [
+"António Guterres ends his term as UN secretary-general.",
+"The Portuguese politician led the UN for ten years."
+],
+"kaynak": [
+[
+"Euronews",
+"https://tr.euronews.com/2026/12/24/diplomasi-ve-gucun-sinirlari-antonio-guterres-10-yilin-ardindan-bmye-veda-ediyor"
+]
+],
+"tarih": "2026-12-31"
+},
+{
+"id": "t-cevre",
+"bolum": "takvim",
+"mix": "tr",
+"tr": [
+"Türkiye'de çevre cezaları artıyor.",
+"Yere çöp atmanın cezası 11.104 lira oluyor."
+],
+"de": [
+"In der Türkei steigen die Umweltstrafen.",
+"Müll auf die Straße zu werfen kostet künftig 11.104 Lira."
+],
+"en": [
+"Environmental fines go up in Turkey.",
+"Littering will cost 11,104 lira."
+],
+"kaynak": [
+[
+"Euronews",
+"https://tr.euronews.com/2026/12/24/egzozdan-gurultuye-cop-atmaktan-aniz-yakmaya-yeni-cevre-cezalari-aciklandi"
+]
+],
+"tarih": "2027-01-01",
+"hesap": [
+"11.104",
+"11,104"
+]
 }
 ],
 "lab": [
@@ -1643,6 +2048,12 @@
 "tr": "Amazon, Claude Fable 5.2 ve Mythos 5.2'yi Bedrock bulutunda işlemi Avrupa içinde tutarak sunuyor. Bu, verisini AB'de tutmak zorunda olan banka, hastane ve kamu kurumları için önemli.",
 "de": "Amazon bietet Claude Fable 5.2 und Mythos 5.2 in der Cloud Bedrock nun mit Verarbeitung innerhalb Europas an. Das hilft Banken, Kliniken und Behörden mit strengen Datenvorgaben.",
 "en": "Amazon now offers Claude Fable 5.2 and Mythos 5.2 on its Bedrock cloud with processing kept inside Europe. That matters to banks, hospitals and public bodies with strict data rules."
+},
+{
+"url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+"tr": "Google DeepMind yöneticisi Melvin Johnson, yeni Gemini modellerinin nasıl eğitildiğini anlattı. Sürümler yayımlanmadan önce şirketin 100.000 mühendisi tarafından deneniyor.",
+"de": "Google-DeepMind-Manager Melvin Johnson erklärt, wie die neuen Gemini-Modelle nachtrainiert werden. Vor dem Start testen 100.000 Google-Ingenieure die Versionen.",
+"en": "Google DeepMind's Melvin Johnson explains how the newest Gemini models are refined after training. Some 100,000 Google engineers test them."
 }
 ],
 "hn": [
@@ -1689,5 +2100,54 @@
 "en": "A game history blog uses the developers' own words to tell how Baldur's Gate II kept growing and was finished under punishing crunch."
 }
 ],
-"disarida": []
+"manset": [
+{
+"url": "https://www.haberturk.com/dunya/iran-her-turlu-saldiriya-karsilik-verecegiz-3937622",
+"tr": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yapılacak her saldırıya yer gözetmeden hemen karşılık vereceklerini söyledi.",
+"de": "Irans Sicherheitsratssekretär Mohsen Resai kündigt auf jeden Angriff eine sofortige Antwort ohne geografische Grenzen an.",
+"en": "Iran's top security official Mohsen Rezaei said any attack would draw an immediate response without geographic limits."
+},
+{
+"url": "https://www1.wdr.de/nrw/bergisches-land/oberbergischer-kreis/feuerwehr-gummersbach-rettet-pferd-aus-matsch-100.html",
+"tr": "Gummersbach'ta itfaiye, çamura saplanan 30 yaşındaki kaçak atı yangın hortumları ve bir tarım makinesiyle kurtardı.",
+"de": "In Gummersbach zog die Feuerwehr ein entlaufenes, 30 Jahre altes Pferd mit Löschschläuchen und einer Landmaschine aus dem Schlamm.",
+"en": "Firefighters in Gummersbach used fire hoses and a farm machine to free a runaway 30-year-old horse stuck in mud."
+},
+{
+"url": "https://www.evrensel.net/haber/6015446/mansur-yavas-yarin-ozgur-ozel-i-ziyaret-edecek",
+"tr": "CHP'den eylülde ayrılan Ankara Büyükşehir Belediye Başkanı Mansur Yavaş, yarın Yeni Parti Genel Başkanı Özgür Özel'i ziyaret edecek.",
+"de": "Ankaras Oberbürgermeister Mansur Yavaş, der die CHP im September verließ, besucht morgen Özgür Özel, den Chef der Yeni Parti.",
+"en": "Ankara mayor Mansur Yavaş, who left the CHP in September, will visit Yeni Parti leader Özgür Özel tomorrow."
+},
+{
+"url": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu-3937593",
+"tr": "Cumhurbaşkanı Erdoğan ile Azerbaycan Cumhurbaşkanı Aliyev telefonda ikili ilişkileri ve bölgedeki son gelişmeleri görüştü.",
+"de": "Präsident Erdoğan und Aserbaidschans Präsident Aliyev sprachen am Telefon über ihre Beziehungen und die Lage in der Region.",
+"en": "President Erdoğan and Azerbaijan's President Aliyev discussed bilateral ties and regional developments by phone."
+},
+{
+"url": "https://www.trthaber.com/haber/turkiye/antalyada-dereye-dusen-10-yasindaki-murattan-aci-haber-967795.html",
+"tr": "Antalya'da dereye düştüğü için aranan 10 yaşındaki Murat'ın cansız bedenine ulaşıldı.",
+"de": "In Antalya wurde der zehnjährige Murat, der in einen Bach gefallen war, tot gefunden.",
+"en": "Ten-year-old Murat, who fell into a stream in Antalya, has been found dead."
+}
+],
+"disarida": [
+{
+"olay": "OİB, OSD ve TAYSAD, Ticaret Bakanlığı ile \"Made in EU\" sürecini ve 2027 yol haritasını değerlendirdi",
+"neden": "Toplantı haberi, okuru etkileyen bir karar çıkmadı."
+},
+{
+"olay": "Mansur Yavaş yarın Özgür Özel'i ziyaret edecek",
+"neden": "Henüz gerçekleşmemiş bir ziyaret, sonucu yok."
+},
+{
+"olay": "Mann wirft drei Monate alte Zwillinge der Ex-Partnerin aus drittem Stock – ein Mädchen tot",
+"neden": "Tekil adli olay, okur için sonucu yok."
+},
+{
+"olay": "Cumhurbaşkanı Erdoğan, Aliyev'le telefonda görüştü",
+"neden": "Rutin görüşme, yeni karar yok."
+}
+]
 }
