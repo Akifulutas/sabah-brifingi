@@ -1598,7 +1598,8 @@
 "hesap": [
 "7,02",
 "7.02"
-]
+],
+"yer": "almanya"
 },
 {
 "id": "neu2027",
@@ -2643,7 +2644,8 @@
 "https://www.bloomberght.com/eurostar-yolcularina-sahte-rezervasyon-iptali-mesajlari-gonderildi-3798787"
 ]
 ],
-"rozet": "uyari"
+"rozet": "uyari",
+"yer": "avrupa"
 },
 {
 "id": "raclette",
@@ -2667,7 +2669,8 @@
 "https://www.n-tv.de/ratgeber/Vorsicht-vor-Chemie-Dampf-beim-Fest-Raclette-id31619284.html"
 ]
 ],
-"rozet": "saglik"
+"rozet": "saglik",
+"yer": "almanya"
 },
 {
 "id": "fwu",
@@ -2691,7 +2694,8 @@
 "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/weitere/2026/meldung_2026_12_22_liquidation_fwu_life_insurance_lux_sa.html"
 ]
 ],
-"rozet": "sontarih"
+"rozet": "sontarih",
+"yer": "almanya"
 },
 {
 "id": "curiosity",
