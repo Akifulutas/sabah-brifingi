@@ -257,7 +257,7 @@ def denetle(I, P, K, D=None, olaylar=None):
         if ol < 6: e(f"UYARI Hacker News'ten {ol} konu anlatilmis, olagan en az 6 ('teknoloji'/'ai' haberi veya bir iki cumlelik 'hn' satiri): " + "; ".join(f"{x['baslik'][:60]} ({x['puan']}, id {x['id']})" for x in ust if x not in ele and x["id"] not in yz)[:600])
     # kapsama: cok yayinin yazdigi olay ya sayida olmali ya da gerekceyle disarida birakilmali
     if olaylar:
-        ok_ = kapsama(L, " ".join(x["olay"] for x in I.get("disarida", [])))
+        ok_ = kapsama(L + S.manset_haber(I, P or {}), " ".join(x["olay"] for x in I.get("disarida", [])))
         for o in olaylar:
             if o["yayin"] < 4: continue
             ok = ok_(o)
