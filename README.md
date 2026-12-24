@@ -25,10 +25,9 @@
 | **Piyasalar ve ekonomi** | Altın, döviz, endeksler, CDS, ifo, enflasyon |
 | **Teknoloji ve AI** | En iyi üç model, AI haberleri ve lab duyuruları, sonra Apple, Hacker News, mühendislik, mimarlık, bilim |
 | **GitHub'da yükselenler** | Günün öne çıkan projeleri |
-| **Almanya, Türkiye, Avrupa, Dünya** | Belirleyici gelişmeler, günlük hayatı etkileyen kararlar ve gözden kaçanlar, ait olduğu ülkede |
-| **Kısa kısa** | Kalan olaylar birer iki cümleyle; Türkiye, Almanya, Avrupa, dünya sırasıyla |
+| **Almanya, Türkiye, Avrupa, Dünya** | Belirleyici gelişmeler, günlük hayatı etkileyen kararlar, gözden kaçanlar ve sonda kısa haberler, ait olduğu ülkede |
 | **Bu hafta, Bu ay** | Son 7 ve 30 günün en önemli haberleri |
-| **Önümüzdeki 7 gün** | Son tarihler, tatiller, etkinlikler |
+| **Önümüzdeki 7 gün** | En değerli olaylar: son tarihler, tatiller, spor, konser, teknoloji etkinlikleri |
 | **Ne izlesem?** | Beş film, beş dizi, IMDb puanı ve nerede izlendiği |
 
 Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi cümleden hızlı anlatıyorsa grafik, zaman çizelgesi, karşılaştırma tablosu veya harita eklenir.
@@ -40,7 +39,7 @@ Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi 
 3. **Bağımsız kontrol.** GitHub Actions her kaynağı yeniden açar; ifadeyi ve sayıları sayfada arar.
 4. **Kapsama kontrolü.** Birçok yayının yazdığı bir olay sayıda yoksa denetim uyarır.
 5. **İki kaynak kuralı.** Kriz, savaş, siyasi iddia ve hak haberlerinde birbirinden bağımsız iki kaynak gerekir.
-6. **Başlık haber değildir.** AI lab duyuruları ve Hacker News konuları dahil her satır, bağlantıya tıklamadan anlaşılan en az bir iki cümledir. Yalnız başlığı bilinen olay ya araştırılıp yazılır ya da sayfaya girmez. Alman ve Türk basınının öne çıkardığı olaylar da tek cümleyle “Kısa kısa” listesinde yer alır.
+6. **Başlık haber değildir.** AI lab duyuruları ve Hacker News konuları dahil her satır, bağlantıya tıklamadan anlaşılan en az bir iki cümledir. Yalnız başlığı bilinen olay ya araştırılıp yazılır ya da sayfaya girmez. Alman ve Türk basınının öne çıkardığı olaylar da tek cümleyle ilgili ülkenin sonunda yer alır.
 7. **Film, dizi ve GitHub her sayıda bulunur.** Beş film, beş dizi ve en az altı depo; adları ve sayıları hazır gelir. Eksik bölüm yayını durdurmaz, uydurma içerikle de doldurulmaz.
 
 Yazılar yapay zekâ ile hazırlanır ve hata içerebilir. Önemli bir karardan önce haberin altındaki kaynağı aç.

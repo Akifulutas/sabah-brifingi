@@ -199,7 +199,7 @@ def denetle(I, P, K, D=None, olaylar=None):
     say = defaultdict(int)
     for h in L: say[h["bolum"]] += 1
     say["dunya ve avrupa"] = say["dunya"] + say["avrupa"]      # bolumlerin buyuklugu gunun yogunluguna gore degisir; yalniz belirgin bosluk uyarilir
-    for b, az in (("kriz", 3), ("hayat", 5), ("almanya", 3), ("turkiye", 3), ("dunya ve avrupa", 7), ("hafta", 6), ("ay", 7), ("ai", 5), ("teknoloji", 6), ("takvim", 3)):
+    for b, az in (("kriz", 3), ("hayat", 5), ("almanya", 3), ("turkiye", 3), ("dunya ve avrupa", 7), ("hafta", 6), ("ay", 7), ("ai", 5), ("teknoloji", 6), ("takvim", 6)):
         if say[b] < az: e(f"UYARI '{b}' icin {say[b]} madde var, olagan en az {az}; o gun gercekten azsa sorun degil")
     ek = [h.get("rozet") for h in L if h["bolum"] == "ekran"]; son = (P or {}).get("ekran_son") or {}
     if not ek and son.get("tarih", "") >= str(gun - timedelta(days=2)): e(f"BILGI ekran: {son['tarih']} listesi yeniden gosterilecek; vakit varsa 'iskelet ekran' ile yenile")

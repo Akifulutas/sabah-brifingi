@@ -182,7 +182,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 .ai .olcum { grid-column: 2 / -1; color: var(--ikincil); font-size: .9375rem; font-variant-numeric: tabular-nums; }
 
 /* Kisa kisa */
-.b-kisa .haber { padding-block: 13px; }
+.haber.kucuk { padding-block: 13px; }
 .haber .tek p { font-size: 1.0625rem; } .haber .tek strong { font-weight: 500; }
 .tek a { font-size: .875rem; font-weight: 500; white-space: nowrap; }
 
@@ -294,20 +294,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 .harita path.u1 { fill: var(--s1); } .harita path.u2 { fill: var(--s2); } .harita path.u3 { fill: var(--s3); } i.u1 { --r: var(--s1); } i.u2 { --r: var(--s2); } i.u3 { --r: var(--s3); }
 
 
-/* Uzun listeler: ilk maddeler gorunur, kalani dugmeyle acilir. Betik yoksa hepsi aciktir. */
-.fazla > .ic { min-height: 0; } .fazla > .ic > .haber:first-child::before { content: ""; position: absolute; top: 0; left: var(--kenar); right: var(--kenar); border-top: 1px solid var(--cizgi); }
-.ai + .haber::before, .dahasi + .haber::before { content: ""; position: absolute; top: 0; left: var(--kenar); right: var(--kenar); border-top: 1px solid var(--cizgi); } .dahasi:not(:last-child) { border-radius: 0; }
-.filmler .fazla, .filmler .dahasi { grid-column: 1 / -1; } .filmler .fazla > .ic { display: grid; grid-template-columns: 1fr 1fr; } .filmler .fazla .haber { border-top: 1px solid var(--cizgi); }
-.dahasi { display: none; align-items: center; justify-content: center; gap: 7px; width: 100%; min-height: 52px; padding: 0 18px; border: 0; border-top: 1px solid var(--cizgi); border-radius: 0 0 20px 20px; background: none; color: var(--mavi); font: 560 .9375rem/1.2 var(--yazi); cursor: pointer; }
-.dahasi svg { transition: transform .5s cubic-bezier(.32, .72, 0, 1); } .dahasi .az, .dahasi[aria-expanded="true"] .ac { display: none; } .dahasi[aria-expanded="true"] .az { display: inline; } .dahasi[aria-expanded="true"] svg { transform: rotate(180deg); }
-.dahasi:active { opacity: .55; } .dahasi:focus-visible { outline: 3px solid var(--mavi); outline-offset: -3px; } @media (hover: hover) { .dahasi:hover { background: color-mix(in srgb, var(--mavi) 5%, transparent); } }
-.js .dahasi { display: flex; }
-.js .fazla { display: grid; grid-template-rows: 0fr; overflow-anchor: none; transition: grid-template-rows .52s cubic-bezier(.32, .72, 0, 1); } .js .fazla.acik { grid-template-rows: 1fr; }
-.js .fazla > .ic { overflow: hidden; visibility: hidden; transition: visibility 0s .52s; } .js .fazla.acik > .ic { visibility: visible; transition-delay: 0s; } .js .fazla > .ic[hidden] { visibility: visible; }
-.js .fazla .oge { opacity: 0; transform: translateY(-12px); transition: opacity 0s .52s, transform 0s .52s; } .js .fazla.acik .oge { opacity: 1; transform: none; transition: opacity .36s ease-out calc(var(--i) * 34ms), transform .52s cubic-bezier(.32, .72, 0, 1) calc(var(--i) * 34ms); }
-.js .fazla.hemen, .js .fazla.hemen * { transition: none !important; }
-@media (prefers-reduced-motion: reduce) { .js .fazla, .js .fazla > .ic, .js .fazla .oge, .js .fazla.acik .oge, .dahasi svg { transition: none; } }
-@media print { .js .fazla { display: block; } .js .fazla > .ic, .js .fazla .oge { visibility: visible; opacity: 1; transform: none; } .js .dahasi { display: none; } }
+.ai + .haber::before { content: ""; position: absolute; top: 0; left: var(--kenar); right: var(--kenar); border-top: 1px solid var(--cizgi); }
 
 .yigin { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; margin-top: 14px !important; }
 .yigin li { text-align: center; } .yigin .yg { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 146px; }
@@ -365,7 +352,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   .haber p { font-size: 1.0625rem; }
   .haber + .haber::before { left: 18px; right: 0; }
   .kaynak a { padding: 9px 0; }
-  .filmler, .filmler .fazla > .ic { grid-template-columns: minmax(0, 1fr); } .filmler .bos { display: none; }
+  .filmler { grid-template-columns: minmax(0, 1fr); } .filmler .bos { display: none; }
   .filmler .haber:nth-child(n+2) { border-top: 1px solid var(--cizgi); border-left: 0; }
   .takvim { display: block; }
   .takvim .gun small { display: inline; margin-left: 8px; }
@@ -373,7 +360,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   .ai { grid-template-columns: minmax(0, 1fr) 7.5rem; padding: 14px 0; margin: 0 18px; }
   .ai .rol { grid-column: 1 / -1; } .ai .olcum { grid-column: 1 / -1; }
   .ai .model { font-size: 1.125rem; }
-  .b-kisa .haber { padding-block: 11px; }
+  .haber.kucuk { padding-block: 11px; }
   .yorum { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 18px 18px 0; }
   .yorum dd { margin-bottom: 10px; }
   .dipnot { padding: 10px 18px 20px; }
@@ -525,40 +512,6 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   } catch (e) { guncelleSonraki(); }
   setInterval(guncelleSonraki, 15000);
 
-  // Uzun listeler: dugmeye basinca asagi uzar, yeniden basinca alttan yukari kapanir. Liste ekrandan uzunsa dugme ekranin ust yarisinda durur; sayfada arama ve #haber baglantisi kapali maddeyi de bulur
-  const kok = document.documentElement.style, sakin = matchMedia('(prefers-reduced-motion: reduce)');
-  function kutu(b) {
-    const f = document.getElementById(b.getAttribute('aria-controls')), ic = f.firstElementChild, bul = 'onbeforematch' in ic;
-    const oge = ic.children;
-    [...oge].forEach((x, i) => { x.classList.add('oge'); x.style.setProperty('--i', Math.min(i, 9)); });
-    if (bul) ic.hidden = 'until-found';
-    f.degis = (ac, hemen) => {
-      hemen = hemen || sakin.matches;
-      const y = b.getBoundingClientRect().top;
-      f.classList.toggle('hemen', hemen);
-      kok.overflowAnchor = 'none';      // tarayici sayfayi kendisi kaydirmasin
-      if (ac) ic.removeAttribute('hidden');
-      void f.offsetHeight;
-      f.classList.toggle('acik', ac); b.setAttribute('aria-expanded', String(ac));
-      if (ac) return;
-      const son = performance.now() + (hemen ? 0 : 620);
-      (function sabit() {
-        const fark = b.getBoundingClientRect().top - Math.min(y, innerHeight * .4);
-        if (fark < 0) window.scrollBy({ top: fark, behavior: 'instant' });
-        if (performance.now() < son && b.getAttribute('aria-expanded') === 'false') requestAnimationFrame(sabit);
-        else { kok.overflowAnchor = ''; if (bul && b.getAttribute('aria-expanded') === 'false') ic.hidden = 'until-found'; }
-      })();
-    };
-    b.addEventListener('click', () => f.degis(b.getAttribute('aria-expanded') !== 'true'));
-    ic.addEventListener('beforematch', () => f.degis(true, true));
-  }
-  document.querySelectorAll('.dahasi').forEach(kutu);
-  const hedefiAc = h => {
-    const e = /^#haber-\d+$/.test(h) && document.getElementById(h.slice(1)), f = e && e.closest('.fazla');
-    if (f && !f.classList.contains('acik')) { f.degis(true, true); e.scrollIntoView(); }
-  };
-  document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href^="#haber-"]'); if (a) hedefiAc(a.getAttribute('href')); });
-  addEventListener('hashchange', () => hedefiAc(location.hash)); hedefiAc(location.hash);
 
   // Cizgi grafikte dokunulan gunun degerleri; ayni sayilar tabloda da var
   document.querySelectorAll('.cizgi').forEach(g => {

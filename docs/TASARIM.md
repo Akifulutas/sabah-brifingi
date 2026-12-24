@@ -12,7 +12,7 @@ Bu dosya insan içindir. Günlük çalıştırma onu okumaz; görünüşün tek 
 | Piyasa tablosunun satırları | `araclar/uret.py`, `PIYASA` |
 | Yeni grafik türü | `araclar/uret.py` içinde `g_ad` işlevi, `GORSEL` listesi ve şablonda stili; `araclar/denetim.py` içinde değer sınırı; `sablon/ornekler.json` içinde örneği |
 | Lab duyuruları ve Hacker News listesi | `araclar/uret.py`, `lab_satirlari`, `hn_satirlari` |
-| Basından kısa haberler (`manset` cümleleri, `kisa` listesine karışır) | `araclar/uret.py`, `manset_haber` |
+| Basından kısa haberler (`manset` cümleleri, ülke bölümlerinin sonuna karışır) | `araclar/uret.py`, `manset_haber` |
 
 20 görsel türünün tamamı [galeri.html](galeri.html) sayfasında örnek veriyle durur; dosyayı indirip aç veya `python3 araclar/brifing.py galeri` ile yeniden üret.
 
@@ -27,8 +27,8 @@ Değişiklikten sonra son sayının verisiyle dene: `python3 araclar/brifing.py 
 - Telefonda piyasa tablosu hiçbir sütunu gizlemez: ad ve değer üstte, eğri ile gün, hafta ve ay altta durur.
 - Görsel yalnız haberi cümleden hızlı anlatıyorsa kullanılır; her habere görsel koyma hedefi yoktur.
 - Meclis dağılımı en çok yedi parti rengi ve gri kullanır; her partinin adı ve sandalye sayısı yanında yazar.
-- Yedi maddeden uzun bölümde kalanı “daha göster” düğmesiyle açılır: yükseklik 520 ms, maddeler 34 ms arayla belirir, yeniden basınca liste aynı hızla alttan yukarı kapanır, düğme ekranın üst yarısından yukarı çıkmaz. `kisa` bu kuralın dışındadır, hep açık durur. Hareketi azalt ayarında animasyon yoktur; sayfada arama ve `#haber-N` bağlantısı kapalı maddeyi de açar; betik yoksa hepsi açıktır.
-- Bölümler esnektir: boş bölüm görünmez, üçten az Avrupa haberi Dünya ile birleşir, dönemsel konu `dosya` alanıyla kendi bölümünü alır. Piyasaların hemen altında tek “Teknoloji ve AI” bölümü durur: en iyi üç model, AI haberleri, sonra teknoloji ve bilim; ardından GitHub gelir. “Günün gündemi”, “Günlük hayat” ve “Gözden kaçanlar” ayrı bölüm değildir: bu haberler `yer` alanına göre Almanya, Türkiye, Avrupa veya Dünya içine yerleşir, belirleyici olanlar bölümün başında durur. `kisa` Türkiye, Almanya, Avrupa, dünya sırasıyla başlıksız akar. Her bölüm tek bloktur: blok içinde alt başlık veya ikinci liste açılmaz. Lab duyuruları, Hacker News konuları ve basından kısa haberler ilgili bölümün sıradan maddesidir; kökeni etikette yazar (OpenAI, Anthropic, Hacker News).
+- Bütün maddeler her zaman açıktır; “daha göster” düğmesi yoktur.
+- Bölümler esnektir: boş bölüm görünmez, üçten az Avrupa haberi Dünya ile birleşir, dönemsel konu `dosya` alanıyla kendi bölümünü alır. Piyasaların hemen altında tek “Teknoloji ve AI” bölümü durur: en iyi üç model, AI haberleri, sonra teknoloji ve bilim; ardından GitHub gelir. “Günün gündemi”, “Günlük hayat” ve “Gözden kaçanlar” ayrı bölüm değildir: bu haberler `yer` alanına göre Almanya, Türkiye, Avrupa veya Dünya içine yerleşir, belirleyici olanlar bölümün başında durur. Kısa haberler de ayrı bölüm değildir: ait olduğu ülkenin sonunda küçük puntoyla durur. Her bölüm tek bloktur: blok içinde alt başlık veya ikinci liste açılmaz. Lab duyuruları, Hacker News konuları ve basından kısa haberler ilgili bölümün sıradan maddesidir; kökeni etikette yazar (OpenAI, Anthropic, Hacker News).
 - Hiçbir satır yalnız başlık değildir: açıklaması yazılmayan lab veya Hacker News başlığı sayfaya basılmaz. Metin düz yazıyla gelir, kaynak adı sonunda bağlantıdır.
 - Haber numarası ve harita başlığı yoktur. Aylık göstergeler (ifo, enflasyon) günlük değişimi olmadığı için ayrı tablodadır.
 - Harita verisi Natural Earth 1:50m (world-atlas, `sablon/dunya.json`). Sayfaya yalnız gereken bölge girer.
