@@ -13,6 +13,8 @@ DILLER = ("tr", "de", "en")
 
 # anahtar: (Turkce, Almanca, Ingilizce); sayfadaki sira bu siradir
 BOLUM = {
+    "teknoloji": ("Teknoloji ve AI", "Technik und KI", "Technology and AI"),       # en iyi modeller, AI haberleri, teknoloji ve bilim
+    "github": ("GitHub'da yükselenler", "Im Trend auf GitHub", "Trending on GitHub"),
     "kriz": ("Günün gündemi", "Das Wichtigste heute", "Top stories today"),
     "hayat": ("Günlük hayat", "Alltag", "Daily life"),
     "almanya": ("Almanya", "Deutschland", "Germany"),
@@ -23,10 +25,8 @@ BOLUM = {
     "hafta": ("Bu hafta", "Die Woche im Überblick", "The week in review"),
     "ay": ("Bu ay", "Wendepunkte des Monats", "Turning points this month"),
     "ai": ("AI: benchmarks ve resmî duyurular", "KI: Benchmarks und offizielle Neuigkeiten", "AI: benchmarks and official updates"),
-    "teknoloji": ("Teknoloji ve bilim", "Technik und Wissenschaft", "Technology and science"),
     "radar": ("Gözden kaçanlar", "Leicht zu übersehen", "Easy to miss"),
     "takvim": ("Önümüzdeki 7 gün", "Die nächsten 7 Tage", "The next 7 days"),
-    "github": ("GitHub'da yükselenler", "Im Trend auf GitHub", "Trending on GitHub"),
     "ekran": ("Ne izlesem?", "Was schauen?", "What to watch"),
 }
 # anahtar: (renk, Turkce, Almanca, Ingilizce)
@@ -464,9 +464,9 @@ def egri(s):
 # ---------------------------------------------------------------- sayfa
 BOLGE = ("turkiye", "almanya", "avrupa", "dunya")       # 'kisa' bolumundeki sira
 def yeri(h):
-    """Haberin sayfada durdugu bolum. 'kriz' ve 'hayat' yalniz yazim turudur, sayfada ayri kategori degildir: haber 'yer' alanindaki ulkeye gider."""
-    if h["bolum"] not in ("kriz", "hayat"): return h["bolum"]
-    y = h.get("yer"); return y if y in (*BOLGE, "ai", "teknoloji", "radar") else bolge(h)
+    """Haberin sayfada durdugu bolum. 'kriz', 'hayat' ve 'radar' yalniz yazim turudur, sayfada ayri kategori degildir: haber 'yer' alanindaki ulkeye gider."""
+    if h["bolum"] not in ("kriz", "hayat", "radar"): return h["bolum"]
+    y = h.get("yer"); return y if y in (*BOLGE, "ai", "teknoloji") else bolge(h)
 
 
 def bolge(h): y = h.get("yer"); return y if y in BOLGE else {"tr": "turkiye", "de": "almanya"}.get(h.get("mix"), "dunya")
@@ -476,7 +476,7 @@ def ilk_haber(I): return next((h for h in I["haberler"] if h["bolum"] == "kriz")
 def bolumler(I):
     """O gunun bolumleri. Bos bolum gorunmez; I['dosya'] = [{id, ad, sonra}] donemsel bolum acar (secim, deprem, fuar);
     Avrupa'da ucten az haber varsa Dunya ile birlesir. Donen: ad sozlugu (sirali) ve tasima haritasi."""
-    B = dict(BOLUM); tasi = {}; say = lambda b: sum(yeri(h) == b for h in I["haberler"])
+    B = dict(BOLUM); tasi = {"ai": "teknoloji"}; say = lambda b: sum(yeri(h) == b for h in I["haberler"])
     if 0 < say("avrupa") < 3 and say("dunya"): tasi["avrupa"] = "dunya"; B["dunya"] = ("Avrupa ve dünya", "Europa und Welt", "Europe and the world")
     for x in I.get("dosya", [])[:2]:
         o = []; yer = x.get("sonra", "kriz")
@@ -489,14 +489,16 @@ def bolumler(I):
 
 def sirala(I):
     """Bolum sirasina gore dizer ve numara verir; ajan numara yazmaz. Ulke bolumunde once belirleyici haberler ('kriz'),
-    sonra o ulkenin haberleri ile gunluk hayat haberleri donusumlu gelir. 'kisa' Turkiye, Almanya, Avrupa, dunya sirasiyla akar."""
+    sonra o ulkenin haberleri ile gunluk hayat ve kesif haberleri donusumlu gelir. 'teknoloji' icinde once AI, sonra digerleri. 'kisa' Turkiye, Almanya, Avrupa, dunya sirasiyla akar."""
     B, tasi = bolumler(I); S = list(B); say = {}
     def yer_(h):
         b = yeri(h); s = tasi.get(b, b); x = h["bolum"]
         if x in ("hafta", "ay", "takvim"): return S.index(s), 0, date.fromisoformat(h["tarih"]).toordinal() * (1 if x == "takvim" else -1), 0       # hafta ve ay yeniden eskiye
         if x == "kisa": return S.index(s), 0, BOLGE.index(bolge(h)), 0
         if x == "kriz": return S.index(s), 0, 0, 0
-        k = (s, x == "hayat"); say[k] = say.get(k, 0) + 1; return S.index(s), 1 if s in BOLGE else 0, say[k] if s in BOLGE else 0, x == "hayat" if s in BOLGE else x != "hayat"
+        ek = x in ("hayat", "radar")
+        if s not in BOLGE: return S.index(s), 1 if b != "ai" and s == "teknoloji" else 0, not ek, 0
+        k = (s, x if ek else ""); say[k] = say.get(k, 0) + 1; return S.index(s), 1, say[k], ("", "hayat", "radar").index(k[1])
     A = [(yer_(h), h) for h in I["haberler"]]; L = [h for _, h in sorted(A, key=lambda q: q[0])]
     return {h["id"]: i for i, h in enumerate(L, 1)}, L
 
@@ -661,22 +663,16 @@ def uret(I, P, saat=None, sablon=None, ara=False):
             w("</tr>\n")
         w("</tbody></table>")
     w("</div></section>\n")
-    # AI secimleri
-    if I.get("ai"):
-        en = max(x["puan"] for x in I["ai"]); w('<section class="bolum">' + M.ic("s-secim", ("En iyi AI modelleri", "Die besten KI-Modelle", "Best AI models"), "h2") + '<div class="yuzey">')
-        for i, x in enumerate(I["ai"]):
-            w(f'<div class="ai">{M.ic(f"ar{i}", x["rol"], "span", "rol")}<span class="model">{esc(x["model"])}</span><span class="olcek"><i style="--p:{x["puan"] / en:.3f}"></i><b>{x["puan"]}</b></span>{M.ic(f"am{i}", x["metin"], "span", "olcum")}</div>')
-        w("</div></section>\n")
     # haberler
     BOS = '<div class="haber bos" aria-hidden="true"></div>'
     ILK = 7                 # bir listede ilk gorunen madde sayisi; kalani dugmeyle acilir
-    def uzun(ad, R, ilk=ILK):
+    def uzun(ad, R, ilk=ILK, ne=None):
         """Yazilmis satirlari basar; ilk sayisini asarsa kalani kapali kutuya koyar ve dugme ekler"""
         sar = "".join
         if len(R) <= ilk: w(sar(R)); return
         w(sar(R[:ilk]) + f'<div class="fazla" id="fazla-{ad}"><div class="ic">' + sar(R[ilk:]) + '</div></div>')
         k = sum(x != BOS for x in R[ilk:]); M.ekle("dk", ("Daha az göster", "Weniger anzeigen", "Show less"))
-        w(f'<button type="button" class="dahasi" aria-expanded="false" aria-controls="fazla-{ad}">{M.ic(f"da-{ad}", (f"{k} tane daha göster", f"{k} weitere anzeigen", f"Show {k} more"), "span", "ac")}<span class="az" data-t="dk">{esc(M.t["tr"]["dk"])}</span>'
+        w(f'<button type="button" class="dahasi" aria-expanded="false" aria-controls="fazla-{ad}">{M.ic(f"da-{ad}", (f"{k} {ne[0]} haberi daha göster", f"{k} weitere {ne[1]} anzeigen", f"Show {k} more {ne[2]}") if ne else (f"{k} tane daha göster", f"{k} weitere anzeigen", f"Show {k} more"), "span", "ac")}<span class="az" data-t="dk">{esc(M.t["tr"]["dk"])}</span>'
           '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button>\n')
 
     def madde(h):
@@ -708,12 +704,17 @@ def uret(I, P, saat=None, sablon=None, ara=False):
     BL, tasi = bolumler(I)
     for bo in BL:
         LB = [h for h in L if tasi.get(yeri(h), yeri(h)) == bo]
-        if not LB: continue
+        if not LB and not (bo == "teknoloji" and I.get("ai")): continue
         w(f'<section class="bolum b-{bo}">' + M.ic("s-" + bo, BL[bo], "h2") + f'<div class="yuzey{" filmler" if bo == "ekran" else ""}">\n')
         if bo == "ekran":           # solda hep film, sagda hep dizi; sayilar esit degilse karsi hucre bos kalir
             F, D_ = [h for h in LB if h.get("rozet") != "dizi"], [h for h in LB if h.get("rozet") == "dizi"]; O = []
             for i in range(max(len(F), len(D_))): O += [madde(X_[i]) if i < len(X_) else BOS for X_ in (F, D_)]
             uzun(bo, O, 6)
+        elif bo == "teknoloji":     # tek blok: en iyi uc model, AI haberleri, sonra teknoloji ve bilim; iki liste ayri acilir
+            en = max((x["puan"] for x in I.get("ai", [])), default=1)
+            for i, x in enumerate(I.get("ai", [])):
+                w(f'<div class="ai">{M.ic(f"ar{i}", x["rol"], "span", "rol")}<span class="model">{esc(x["model"])}</span><span class="olcek"><i style="--p:{x["puan"] / en:.3f}"></i><b>{x["puan"]}</b></span>{M.ic(f"am{i}", x["metin"], "span", "olcum")}</div>')
+            uzun("ai", [madde(h) for h in LB if yeri(h) == "ai"], ILK, ("AI", "KI-Meldungen", "AI stories")); uzun(bo, [madde(h) for h in LB if yeri(h) != "ai"], ILK, ("teknoloji", "Technikmeldungen", "tech stories"))
         else: uzun(bo, [madde(h) for h in LB], len(LB) if bo == "kisa" else ILK)      # kisa haberler hep acik
         w("</div></section>\n")
     w('</main>\n<footer class="altbilgi">' +

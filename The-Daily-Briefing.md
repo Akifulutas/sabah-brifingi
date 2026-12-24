@@ -1,4 +1,4 @@
-# The Daily Briefing · 6.4
+# The Daily Briefing · 6.5
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
@@ -114,20 +114,20 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 | `kisa` | Kısa kısa: kalan büyük olaylar, Alman ve Türk basınının öne çıkardıkları dahil, her biri bir iki cümle. Okur hiçbir büyük olayı kaçırmasın. Liste hep açık durur. | 15–30 |
 | `hafta` | Bu hafta: son 7 günün en önemli haberleri, bugünkü sonucuyla. `tarih` zorunlu. | 7–10 |
 | `ay` | Bu ay: son 30 günün en önemli haberleri ve dönüm noktaları. `tarih` zorunlu. | 8–12 |
-| `ai` | AI: benchmarks ve resmî duyurular. Yeni model, ürün, uygulama, fiyat, erişim, sınır, benchmark farkı. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) yeni duyuruları önce gelir. | 6–10 |
-| `teknoloji` | Teknoloji ve bilim: Apple, Hacker News gündemi, mühendislik, mimarlık, bilim | 8–12 |
-| `radar` | Gözden kaçanlar: beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
+| `ai` | Sayfanın ilk haber bölümü “Teknoloji ve AI”nin birinci yarısı, en iyi üç modelin altında: benchmarks ve resmî duyurular. Yeni model, ürün, uygulama, fiyat, erişim, sınır, benchmark farkı. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) yeni duyuruları önce gelir. | 6–10 |
+| `teknoloji` | Aynı bölümün ikinci yarısı, AI haberlerinden sonra: Apple, Hacker News gündemi, mühendislik, mimarlık, bilim | 8–12 |
+| `radar` | Gözden kaçanlar. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin içine karışır. Beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
 | `takvim` | Önümüzdeki 7 günün resmî tarihleri. `tarih`, gerekirse `bitis`. | 5–10 |
 | `github` | GitHub'da yükselenler (Trending, Today). **Her sayıda bulunması hedeflenir**, en az 6. | 6–10 |
 | `ekran` | Ne izlesem? 5 film ve 5 dizi, IMDb puanıyla. **Her sayıda bulunması hedeflenir**; dünküyle aynı yapım yine önerilebilir. | 10 |
 
 **Bölümler her gün aynı olmak zorunda değil.** Yer, günün haber yoğunluğuna ve önemine göre dağılır: adetler olağan gün içindir, sessiz bölümü kısa tut veya boş bırak (boş bölüm sayfada görünmez; `github` ve `ekran` hiç boş kalmaz), yoğun olanı büyüt. Bir konu günlerce gündemi belirliyorsa (seçim, deprem, savaş, büyük fuar, yılbaşı, yasa paketi) `dosya` ile ona kendi bölümünü aç: en az 3 haber, en çok iki dosya; konu soğuyunca açma. Doğrulanmış ve işe yarar içerik varsa daha çok yaz, yoksa doldurma. Bir bölümde 7'den çok madde olursa kalanı sayfada kendiliğinden “daha göster” düğmesinin altına girer (`kisa` hariç); bu yüzden en önemliler başta olsun.
 
-**`yer` alanı:** `kriz`, `hayat`, `kisa` haberlerine ve `manset` satırlarına olayın geçtiği yeri yaz: `turkiye`, `almanya`, `avrupa` veya `dunya`. Kaynağın diline değil olayın yerine bak: Anadolu Ajansı'nın Yunanistan haberi `avrupa`, Alman basınının Lübnan haberi `dunya` olur. Amsterdam'daki mahkeme kararı `avrupa`; Rusya ile Ukrayna, ABD ile Çin ve Hürmüz Boğazı `dunya`; Alman sağlık sigortası `almanya`. Ülkeye bağlı olmayan uygulama haberi `teknoloji` olabilir. `kisa` listesi başlıksız akar ve kendiliğinden Türkiye, Almanya, Avrupa, dünya sırasına girer.
+**`yer` alanı:** `kriz`, `hayat`, `radar`, `kisa` haberlerine ve `manset` satırlarına olayın geçtiği yeri yaz: `turkiye`, `almanya`, `avrupa` veya `dunya`. Kaynağın diline değil olayın yerine bak: Anadolu Ajansı'nın Yunanistan haberi `avrupa`, Alman basınının Lübnan haberi `dunya` olur. Amsterdam'daki mahkeme kararı `avrupa`; Rusya ile Ukrayna, ABD ile Çin ve Hürmüz Boğazı `dunya`; Alman sağlık sigortası `almanya`. Ülkeye bağlı olmayan uygulama haberi `teknoloji` olabilir. `kisa` listesi başlıksız akar ve kendiliğinden Türkiye, Almanya, Avrupa, dünya sırasına girer.
 
 Bu hafta ve bu ay için ölçüt: kaç yayın yazdı (`hafta_ay.txt` içindeki `[n yayin]`), kaç kişiyi etkiledi, etkisi bugün sürüyor mu? Almanya, Türkiye, dünya, ekonomi ve AI'dan en az birer madde olsun.
 
-Her bölüm tek bloktur, içinde alt başlık açılmaz. Ayrı haber yapmadığın lab duyurularını `lab`, Hacker News konularını `hn` alanına yaz: bunlar `ai` ve `teknoloji` bölümlerine sıradan madde olarak girer, etiketlerinde şirketin adı (OpenAI, Anthropic, Google) veya “Hacker News” yazar. Her satır, sayfası açılıp okunmuş bir iki cümlelik haberdir; açıklaması yazılmayan başlık sayfada hiç görünmez. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) son iki gündeki bütün duyurularını, diğer lab'lerin önemli olanlarını yaz; HN'den 6–10 konu yeter. Duyuru sayfalarını tek tek değil toplu aç: `python3 araclar/brifing.py sayfa ADRES1 ADRES2 …`.
+Her bölüm tek bloktur, içinde alt başlık açılmaz. Ayrı haber yapmadığın lab duyurularını `lab`, Hacker News konularını `hn` alanına yaz: bunlar AI ve teknoloji haberlerinin arasına sıradan madde olarak girer, etiketlerinde şirketin adı (OpenAI, Anthropic, Google) veya “Hacker News” yazar. Her satır, sayfası açılıp okunmuş bir iki cümlelik haberdir; açıklaması yazılmayan başlık sayfada hiç görünmez. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) son iki gündeki bütün duyurularını, diğer lab'lerin önemli olanlarını yaz; HN'den 6–10 konu yeter. Duyuru sayfalarını tek tek değil toplu aç: `python3 araclar/brifing.py sayfa ADRES1 ADRES2 …`.
 
 En az üç yayında çıkan ama işlemediğin olayları `iskelet kisa` ve `denetle` adresiyle listeler. Amaç manşeti okutmak değil, konuyu anlatmak: sayfayı aç, içeriği oku ve ne olduğunu `manset` alanına **tek cümleyle** yaz. Cümle `kisa` listesine öbür kısa haberlerle aynı görünümde karışır; ayrı başlık, basın adı veya “kaç yayında” notu yazma. Başlığı çevirmek veya kopyalamak yetmez, cümlesi yazılmayan başlık sayfaya hiç girmez. Magazin veya yerel asayişse `disarida` alanına yaz.
 
@@ -247,7 +247,7 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
 }
 ```
 
-- `yer`: `kriz`, `hayat`, `kisa` ve `manset` için zorunlu; öbür bölümlerde yazılmaz (`ekran` hariç, orada nerede izlendiğidir).
+- `yer`: `kriz`, `hayat`, `radar`, `kisa` ve `manset` için zorunlu; öbür bölümlerde yazılmaz (`ekran` hariç, orada nerede izlendiğidir).
 - `kisa`: `tr`, `de`, `en` dizilerinde tek öğe olur ve içinde bir iki cümle, 12–40 sözcük bulunur; rozet yoktur.
 - `takvim`, `hafta`, `ay`: ek olarak `"tarih"` ve çok günlükse `"bitis"`.
 - `github`: ek olarak `"repo"`, `"dil"`, `"yildiz"`, `"bugun"`; ilk cümle ne yaptığını, ikincisi okurun işine nasıl yarayacağını söyler.

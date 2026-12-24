@@ -346,7 +346,7 @@ def _kisa_sayi(I, K, P):
     if len(kim) < ARA_EN_AZ or not any(h["bolum"] == "kriz" for h in iyi): return None
     oz = [o for o in I.get("ozet", []) if isinstance(o, dict) and o.get("haber") in kim and len(o.get("metin", [])) == 3 and len(o.get("etiket", [])) == 3][:2]
     J0 = dict(haberler=iyi, dosya=I.get("dosya", [])); bas = S.ilk_haber(J0)["id"]
-    for h in S.sirala(J0)[1]:
+    for h in sorted(S.sirala(J0)[1], key=lambda h: h["bolum"] not in ("kriz", "hayat")):
         if len(oz) < 2 and h["id"] not in {bas, *(o["haber"] for o in oz)}: oz.append(dict(haber=h["id"], etiket=S.BOLUM.get(S.yeri(h), S.BOLUM["dunya"]), metin=[h[d][0] for d in S.DILLER]))
     J = dict(tarih=I["tarih"], ozet=oz, haberler=iyi, dosya=I.get("dosya", []))
     ek = {a: [x for x in L if N.ek_haber({a: [x]})[0]["id"] not in kotu] for a, L in ek.items()}

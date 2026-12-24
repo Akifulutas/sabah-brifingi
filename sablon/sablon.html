@@ -296,6 +296,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 
 /* Uzun listeler: ilk maddeler gorunur, kalani dugmeyle acilir. Betik yoksa hepsi aciktir. */
 .fazla > .ic { min-height: 0; } .fazla > .ic > .haber:first-child::before { content: ""; position: absolute; top: 0; left: var(--kenar); right: var(--kenar); border-top: 1px solid var(--cizgi); }
+.ai + .haber::before, .dahasi + .haber::before { content: ""; position: absolute; top: 0; left: var(--kenar); right: var(--kenar); border-top: 1px solid var(--cizgi); } .dahasi:not(:last-child) { border-radius: 0; }
 .filmler .fazla, .filmler .dahasi { grid-column: 1 / -1; } .filmler .fazla > .ic { display: grid; grid-template-columns: 1fr 1fr; } .filmler .fazla .haber { border-top: 1px solid var(--cizgi); }
 .dahasi { display: none; align-items: center; justify-content: center; gap: 7px; width: 100%; min-height: 52px; padding: 0 18px; border: 0; border-top: 1px solid var(--cizgi); border-radius: 0 0 20px 20px; background: none; color: var(--mavi); font: 560 .9375rem/1.2 var(--yazi); cursor: pointer; }
 .dahasi svg { transition: transform .5s cubic-bezier(.32, .72, 0, 1); } .dahasi .az, .dahasi[aria-expanded="true"] .ac { display: none; } .dahasi[aria-expanded="true"] .az { display: inline; } .dahasi[aria-expanded="true"] svg { transform: rotate(180deg); }
