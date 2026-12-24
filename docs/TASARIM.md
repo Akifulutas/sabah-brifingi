@@ -11,7 +11,7 @@ Bu dosya insan içindir. Günlük çalıştırma onu okumaz; görünüşün tek 
 | Bölüm adı, bölüm sırası, rozet | `araclar/uret.py`, `BOLUM` ve `ROZET` |
 | Piyasa tablosunun satırları | `araclar/uret.py`, `PIYASA` |
 | Yeni grafik türü | `araclar/uret.py` içinde `g_ad` işlevi, `GORSEL` listesi ve şablonda stili; `araclar/denetim.py` içinde değer sınırı; `sablon/ornekler.json` içinde örneği |
-| Otomatik listeler (AI lab'leri, Hacker News, Manşetlerde ayrıca) | `araclar/uret.py`, `lab_satirlari`, `hn_satirlari`, `mansetler` |
+| Lab duyuruları ve Hacker News listesi | `araclar/uret.py`, `lab_satirlari`, `hn_satirlari` |
 
 20 görsel türünün tamamı [galeri.html](galeri.html) sayfasında örnek veriyle durur; dosyayı indirip aç veya `python3 araclar/brifing.py galeri` ile yeniden üret.
 
@@ -27,7 +27,8 @@ Değişiklikten sonra son sayının verisiyle dene: `python3 araclar/brifing.py 
 - Görsel yalnız haberi cümleden hızlı anlatıyorsa kullanılır; her habere görsel koyma hedefi yoktur.
 - Meclis dağılımı en çok yedi parti rengi ve gri kullanır; her partinin adı ve sandalye sayısı yanında yazar.
 - Yedi maddeden uzun bölümde kalanı “daha göster” düğmesiyle açılır: yükseklik 520 ms, maddeler 34 ms arayla belirir, kapanırken düğme yerinde kalır. Hareketi azalt ayarında animasyon yoktur; sayfada arama ve `#haber-N` bağlantısı kapalı maddeyi de açar; betik yoksa hepsi açıktır.
-- Bölümler esnektir: boş bölüm görünmez, üçten az Avrupa haberi Dünya ile birleşir, dönemsel konu `dosya` alanıyla kendi bölümünü alır. Otomatik listeler ayrı kategori değildir, ilgili bölümün sonunda durur.
+- Bölümler esnektir: boş bölüm görünmez, üçten az Avrupa haberi Dünya ile birleşir, dönemsel konu `dosya` alanıyla kendi bölümünü alır. Lab duyuruları ve Hacker News ayrı kategori değildir, ilgili bölümün sonunda durur.
+- Hiçbir satır yalnız başlık değildir: açıklaması yazılmayan lab veya Hacker News başlığı sayfaya basılmaz. Metin düz yazıyla gelir, kaynak adı sonunda bağlantıdır.
 - Haber numarası ve harita başlığı yoktur. Aylık göstergeler (ifo, enflasyon) günlük değişimi olmadığı için ayrı tablodadır.
 - Harita verisi Natural Earth 1:50m (world-atlas, `sablon/dunya.json`). Sayfaya yalnız gereken bölge girer.
 - MIX görünümünde başlık ve gövde aynı dilden gelir; grafik metni de haberin dilini izler.

@@ -1,4 +1,4 @@
-# The Daily Briefing · 6.0
+# The Daily Briefing · 6.1
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
@@ -48,7 +48,7 @@ NRW'de yaşayan, evli, Almanya ve Türkiye çifte vatandaşı üniversite öğre
 1. `topla_out.txt`: sorunlu akışlar ve masa tablosu. “BU MASAYI ELLE TAMAMLA” yazan masayı arama aracıyla doldur. KESIK, akışın 24 saati kapsamadığı anlamına gelir; o yayının sessizliği haber yok demek değildir.
 2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim bunu arar.
 3. `ai_lablar.txt`: 18 yapay zekâ şirketinin kendi sayfalarındaki son duyurular (OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, Mistral, Microsoft, NVIDIA, Qwen, Kimi ve diğerleri). “elle bak” yazan lab için arama yap.
-4. `hn.txt`: Hacker News'in son 36 saatte en çok konuşulan 40 başlığı, puan ve yorum sayısıyla. En az üçünü haber yap.
+4. `hn.txt`: Hacker News'in son 36 saatte en çok konuşulan 40 başlığı, puan ve yorum sayısıyla. En az üçünü haber yap, birkaçını da `hn` satırında bir iki cümleyle anlat.
 5. `basliklar.txt`: tek yayında kalan başlıklar. Resmî kurum, NRW, tüketici, mühendislik, mimarlık, bilim ve güvenlik haberlerinin çoğu buradadır. Tamamını oku.
 6. `hafta_ay.txt`: son 7 ve 35 günün olay listesi ve kurum kararları. Bu dosya yalnız keşif içindir; içindeki hiçbir satır kanıt sayılmaz.
 7. `adaylar.tsv`: yalnız seçtiğin numaraların adresi için ara, tamamını okuma.
@@ -96,7 +96,7 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 | `turkiye` | Türkiye | 5–8 |
 | `avrupa` | Avrupa: AB kararları ve Almanya dışındaki Avrupa ülkeleri. Üçten az haber varsa Dünya ile kendiliğinden birleşir. | 3–6 |
 | `dunya` | Dünya; en az üç kıta | 5–10 |
-| `kisa` | Kısa kısa: kalan büyük olaylar, tek cümle. Okur hiçbir büyük olayı kaçırmasın. | 15–30 |
+| `kisa` | Kısa kısa: kalan büyük olaylar, her biri bir iki cümle. Okur hiçbir büyük olayı kaçırmasın. | 15–30 |
 | `hafta` | Bu hafta: son 7 günün en önemli haberleri, bugünkü sonucuyla. `tarih` zorunlu. | 7–10 |
 | `ay` | Bu ay: son 30 günün en önemli haberleri ve dönüm noktaları. `tarih` zorunlu. | 8–12 |
 | `ai` | AI: benchmarks ve resmî duyurular. Yeni model, ürün, uygulama, fiyat, erişim, sınır, benchmark farkı. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) yeni duyuruları önce gelir. | 6–10 |
@@ -110,13 +110,24 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 
 Bu hafta ve bu ay için ölçüt: kaç yayın yazdı (`hafta_ay.txt` içindeki `[n yayin]`), kaç kişiyi etkiledi, etkisi bugün sürüyor mu? Almanya, Türkiye, dünya, ekonomi ve AI'dan en az birer madde olsun.
 
-Üç liste kota harcamadan ilgili bölümün sonuna eklenir; elle yazma: `ai` altında **Lab'lerden son duyurular**, `teknoloji` altında **Hacker News'te konuşulanlar**, `kisa` altında **Manşetlerde ayrıca** (en az üç yayında çıkan ama işlemediğin olaylar). Bir olayı haber yaparsan listeden kendiliğinden düşer. İlk ikisindeki başlıkları okur için çevirmek istersen `lab` ve `hn` alanlarını kullan.
+İki kısa liste bölümlerin sonunda durur ve sen yazarsın: `ai` altında **Lab'lerden son duyurular** (`lab` alanı), `teknoloji` altında **Hacker News'te konuşulanlar** (`hn` alanı). Ayrı haber yapmadığın duyuru ve konular buraya girer. Her satır, sayfası açılıp okunmuş bir iki cümlelik haberdir; açıklaması yazılmayan başlık sayfada hiç görünmez. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) son iki gündeki bütün duyurularını, diğer lab'lerin önemli olanlarını yaz; HN'den 6–10 konu yeter. Duyuru sayfalarını tek tek değil toplu aç: `python3 araclar/brifing.py sayfa ADRES1 ADRES2 …`. `denetle` ayrıca en az üç yayında olup yazmadığın olayları listeler; vakit varsa araştırıp `kisa` haber yap.
 
 Hafta ve ay maddeleri günün haberini tekrar etmez. Bir olay yalnız bir yerde anlatılır.
 
 ## Yaz
 
-- Her haber 25–55 sözcük: ilk cümle aktör, değişiklik ve en önemli sayı veya tarih; sonra önceki durum, kapsam, sonuç ya da sınırlama. Kısa haber tek cümle, en çok 26 sözcük.
+**Başlık haber değildir.** Sayfadaki hiçbir satır yalnız başlıktan oluşmaz. Okur hiçbir bağlantıya tıklamadan konuyu genel hatlarıyla öğrenmeli: kim, ne yaptı, neden önemli veya kime ne değişiyor. Bağlantı yalnız ayrıntı içindir. Önce başlık atıp altına açıklama ekleme; doğrudan haberin kendisini anlat. Uzunluğu haberin önemi belirler:
+
+| Boy | Nerede | Uzunluk |
+| --- | --- | --- |
+| Küçük | `kisa`, `lab`, `hn`, `takvim`, `github` | Bir iki cümle, 12–40 sözcük. 10 sözcükten kısasını denetim durdurur. |
+| Normal | Diğer bütün bölümler | Tek paragraf, 3–4 cümle, 30–60 sözcük: ne oldu, önceki durum, şimdi ne geçerli, sırada ne var veya okuru nasıl etkiler |
+
+- Günün en önemli haberleri de tek paragraf kalır, en çok 5 cümle ve 75 sözcük; yeri geçmişe, bugünkü duruma ve sıradaki tarihe ayır. Uzun paragraf veya birden çok paragraf yazma. Gelecek için yalnız açıklanmış takvimi ve kaynağın kendi öngörüsünü kullan, tahmin yürütme.
+- `tr`, `de`, `en` dizilerinde birinci öğe ilk cümledir (aktör, değişiklik ve en önemli sayı veya tarih), ikinci öğe paragrafın devamıdır.
+- Küçük haber örneği. Kötü: “OSS Scanner güncellendi”. İyi: “Anthropic'in açık kaynak projelerde güvenlik açığı arayan ücretsiz aracı OSS Scanner'a ekimden bu yana 594 proje katıldı. Geliştiriciler aracın bildirdiği 21.337 sorunu kapattı.”
+- Ürün, model, kişi, kurum veya kısaltma bilinmiyorsa ilk geçtiği yerde birkaç sözcükle tanıt.
+- Elinde yalnız başlık varsa (sayfa açılmadı, ücret duvarı, boş özet) aynı olayı başka yayınlarda ve arama aracında araştır, açabildiğin sayfadan yaz ve onu bağla. Başlıktan tahmin yürütme. Yine de ne olduğunu anlatamıyorsan maddeyi koyma.
 - Kendi cümleni kur. Kaynakla art arda 9 sözcük aynıysa denetim durdurur. Pazarlama dili, abartı, tahmin ve yatırım tavsiyesi yok.
 - Yapay zekâ yazısı gibi durmasın: cümle içinde uzun çizgi veya aralıklı tire (`—`, ` – `, ` - `) hiçbir dilde kullanma, denetim durdurur; nokta, virgül, iki nokta ya da ayrı cümle kur. Çizgi yalnız sayı aralığında (24–26) ve bileşik adda (Nasdaq-100) olur. “Yalnızca X değil, aynı zamanda Y”, “sonuç olarak”, “önemli bir adım” gibi kalıpları da kullanma.
 - Kesinleşmeyeni açıkça söyle: “öneri”, “taslak”, “Spiegel'e göre”.
@@ -172,19 +183,19 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
       "gorsel": {"tip": "zaman", "baslik": ["…", "…", "…"], "olay": [{"tarih": "YYYY-AA-GG", "metin": ["…", "…", "…"]}]}
     }
   ],
-  "lab": [{"url": "ai_lablar.txt'deki adres", "tr": "…", "de": "…", "en": "…"}],
-  "hn": [{"id": "hn.txt'deki id", "tr": "…", "de": "…", "en": "…"}],
+  "lab": [{"url": "ai_lablar.txt'deki adres", "tr": "Bir iki cümle.", "de": "…", "en": "…"}],
+  "hn": [{"id": "hn.txt'deki id", "url": "açtığın sayfa", "tr": "Bir iki cümle.", "de": "…", "en": "…"}],
   "dosya": [{"id": "secim-2027", "ad": ["Seçim 2027", "Wahl 2027", "Election 2027"], "sonra": "kriz"}],
   "disarida": [{"olay": "olaylar.txt'deki başlık", "neden": "tek cümle"}]
 }
 ```
 
-- `kisa`: `tr`, `de`, `en` dizilerinde yalnız bir cümle olur, rozet yoktur.
+- `kisa`: `tr`, `de`, `en` dizilerinde tek öğe olur ve içinde bir iki cümle, 12–40 sözcük bulunur; rozet yoktur.
 - `takvim`, `hafta`, `ay`: ek olarak `"tarih"` ve çok günlükse `"bitis"`.
 - `github`: ek olarak `"repo"`, `"dil"`, `"yildiz"`, `"bugun"`; ilk cümle ne yaptığını, ikincisi okurun işine nasıl yarayacağını söyler.
 - `ekran`: ek olarak `"ad"`, `"yil"`, `"yer"` (Almanya'da nerede), `"tur"`, `"puan"`; metin tek öğelidir ve sürprizi bozmaz. `rozet` `film` veya `dizi` olur: filmler solda, diziler sağda durur, bu yüzden sayıları eşit olsun.
 - `dosya` isteğe bağlıdır: `ad` en çok 32 harf, `sonra` hangi bölümden sonra geleceği. Haberler `"bolum": "secim-2027"` ile bağlanır.
-- `lab` ve `hn` isteğe bağlıdır: otomatik listedeki başlığın kısa çevirisi. Listede olmayan resmî bir lab duyurusunu eklemek için `"lab"` satırına `"lab": "xAI"` ve `"tarih"` da yaz.
+- `lab` ve `hn`: her satır üç dilde bir iki cümle, 12–40 sözcük. Adres ve sayılar haberlerdeki gibi GitHub'da kontrol edilir; hesapladığın sayıyı `hesap` alanına yaz. `ai_lablar.txt` içinde olmayan bir duyuruda `"lab": "xAI"` ve `"tarih"` da gerekir. Kaynak başka bir sayfaysa `url` alanına açtığın sayfayı yaz.
 - `rozet`: dogrulandi, gelisiyor, uyari, sontarih, guvenlik, afet, bilgi, iddia, tasarruf, odeme, saglik, ekonomi, mimarlik, otomotiv, uzay, bilim, siyaset, hukuk, aipolitika, aiguvenlik, aiolcum, platform, apple, gomulu, acikkaynak, enerji, yerel, kultur, film, dizi.
 
 ### Piyasa ve AI

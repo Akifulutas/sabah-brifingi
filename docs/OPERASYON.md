@@ -101,6 +101,7 @@ Hesabın: B. Repo: https://github.com/Akifulutas/the-daily-briefing
 | `VERI DALI ... << ESKI` | Zamanlanmış iş gecikmiş. GitHub yoğun saatlerde cron'u geciktirebilir; ajan son saatleri aramayla tamamlar. |
 | `GitHub kaynaklari aciyor` sonrası sonuç yok | `Kaynaklari dogrula` işi çalışmamış. Actions iznini ve `taslak` dalında `.github/workflows/dogrula.yml` olduğunu kontrol et. Yayın durmaz ama UYARI kalır. |
 | `HATA ... kanit ifadesi sayfada yok` | Alıntı uydurma, yanlış sayfa veya sayfa değişmiş. Sayfa yeniden açılıp haber düzeltilir. |
+| `HATA ... yalniz baslik gibi` | Madde 10 sözcükten kısa. Olay araştırılıp bir iki cümleyle anlatılır veya çıkarılır. |
 | `HATA KAPSAMA` | En az 6 bağımsız yayının yazdığı olay sayıda yok. Eklenir veya `disarida` alanında gerekçelenir. |
 | Çok sayıda `otomatik acilamadi` | Bazı siteler GitHub'ı engeller. Ajanın sayfayı kendi aracıyla açmış olması gerekir. |
 | Zamanlanmış işler durdu | GitHub, 60 gün commit görmeyen herkese açık repolarda cron'u kapatabilir. Actions sekmesinden yeniden aç. |

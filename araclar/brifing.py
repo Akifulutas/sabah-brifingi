@@ -300,7 +300,8 @@ def _kisa_sayi(I, K, P):
             t = dict(tarih=I["tarih"], ozet=[], haberler=[h], dosya=I.get("dosya", [])); E, _ = N.denetle(t, P, N.defaultdict(list, {h["id"]: K[h["id"]]}), [])
             if not any(x.startswith(f"HATA {h['id']}:") for x in E): S.uret(t, P, "00:00"); aday.append(h)
         except Exception as e: print("atlandi:", h.get("id") if isinstance(h, dict) else h, str(e)[:80])
-    D = N.dogrula(dict(haberler=aday), K); kotu = {n for n, _, x, _ in D if x in ("YOK", "OLU", "SAYI", "ILGISIZ")}; var = {n for n, _, x, _ in D if x == "VAR"}
+    ek = {a: [x for x in I.get(a, []) if isinstance(x, dict) and x.get("url") and S.aciklamali(x) and len(x["tr"].split()) >= N.EN_AZ] for a in ("lab", "hn")}
+    D = N.dogrula(dict(haberler=aday, **ek), K); kotu = {n for n, _, x, _ in D if x in ("YOK", "OLU", "SAYI", "ILGISIZ")}; var = {n for n, _, x, _ in D if x == "VAR"}
     iyi = [h for h in aday if h["id"] in var - kotu]
     kim = {h["id"] for h in iyi}; print(f"kisa sayi: {len(iyi)}/{len(I['haberler'])} madde dogrulandi")
     if len(kim) < ARA_EN_AZ or not any(h["bolum"] == "kriz" for h in iyi): return None
@@ -308,8 +309,9 @@ def _kisa_sayi(I, K, P):
     for h in S.sirala(dict(haberler=iyi, dosya=I.get("dosya", [])))[1][1:]:
         if len(oz) < 2 and h["id"] not in {o["haber"] for o in oz}: oz.append(dict(haber=h["id"], etiket=S.bolumler(I)[0].get(h["bolum"], S.BOLUM["kriz"]), metin=[h[d][0] for d in S.DILLER]))
     J = dict(tarih=I["tarih"], ozet=oz, haberler=iyi, dosya=I.get("dosya", []))
-    for a in ("piyasa_ek", "ai", "lab", "hn"):
-        try: S.uret(dict(J, **{a: I[a]}), P, "00:00"); J[a] = I[a]
+    ek = {a: [x for x in L if N.ek_haber({a: [x]})[0]["id"] not in kotu] for a, L in ek.items()}
+    for a, v in (("ai", I.get("ai")), ("lab", ek["lab"]), ("hn", ek["hn"])):
+        try: S.uret(dict(J, **{a: v}), P, "00:00"); J[a] = v
         except Exception: pass
     return J
 
