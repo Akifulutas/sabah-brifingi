@@ -529,7 +529,7 @@ def lab_satirlari(I, P):
     return [(l, sorted(G[l], key=lambda q: q[0], reverse=True)) for l in sorted(G, key=lambda l: sira.index(l) if l in sira else 99)]
 
 
-YAYIN = {"Haberturk": "Habertürk", "Sozcu": "Sözcü", "DLF": "Deutschlandfunk", "AlJazeera": "Al Jazeera"}
+YAYIN = {"TRT-Haber": "TRT Haber", "zdfheute.de": "ZDFheute", "deutschlandfunk.de": "Deutschlandfunk", "tagesschau.de": "tagesschau", "welt.de": "Welt", "ntv.com.tr": "NTV", "haberturk.com": "Habertürk", "aa.com.tr": "AA", "evrensel.net": "Evrensel", "Haberturk": "Habertürk", "Sozcu": "Sözcü", "DLF": "Deutschlandfunk", "AlJazeera": "Al Jazeera"}
 def hn_satirlari(I, P):
     """Hacker News'te konusulanlar: I['hn'] = [{id, url, tr, de, en}], her biri bir iki cumlelik haber. Aciklamasi yazilmayan baslik sayfaya girmez."""
     var = {x["id"]: x for x in P.get("hn", [])}; dolu = {u for h in I["haberler"] for _, u in h["kaynak"]}
@@ -558,7 +558,7 @@ def manset_haber(I, P):
     for i, x in enumerate(I.get("manset") or []):
         if not (isinstance(x, dict) and x.get("url") and aciklamali(x)) or x["url"] in dolu: continue
         dolu.add(x["url"]); o = O.get(x["url"], {}); al = urlsplit(x["url"]).netloc.removeprefix("www."); ad = o.get("ad") if o.get("adres") == x["url"] else None
-        ad = x.get("ad") or (YAYIN.get(ad, ad.replace("-TR", " Türkçe")) if ad else al); g = MASA.get(o.get("masa"), 1 if al.endswith(".de") else 2 if al.endswith(".tr") else 0)
+        ad = x.get("ad") or (YAYIN.get(ad, ad.replace("-TR", " Türkçe")) if ad else YAYIN.get(al, al)); g = MASA.get(o.get("masa"), 1 if al.endswith(".de") else 2 if al.endswith(".tr") else 0)
         R.append(dict(id=f"manset-{i}", bolum="kisa", mix={1: "de", 2: "tr"}.get(g, "en"), tr=[x["tr"]], de=[x["de"]], en=[x["en"]], kaynak=[[ad, x["url"]]]))
     return R
 
