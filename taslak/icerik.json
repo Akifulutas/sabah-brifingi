@@ -477,23 +477,24 @@
 ]
 ],
 "rozet": "guvenlik",
-"yer": "teknoloji"
+"yer": "teknoloji",
+"onem": 1
 },
 {
 "id": "regen",
 "bolum": "hayat",
 "mix": "de",
 "tr": [
-"NRW'de Noel arifesi yağmurlu ve rüzgârlı; yarın hava düzeliyor.",
-"Alman Meteoroloji Servisi özellikle Sauerland ve Bergisches Land'da metrekareye 40 ila 50 litre yağış bekliyor. İki Noel gününde hava çoğunlukla kuru ve ılık. Bu gece yolculukta su birikintilerine dikkat et."
+"NRW'de yağmur diniyor; iki Noel günü çoğunlukla kuru ve ılık geçecek.",
+"Sıcaklık 10 ile 14 derece arasında, Hochsauerland'da 8 derece civarında. Beyaz Noel yok. Yılbaşına doğru hava soğuyor; ovada sulu kar, yükseklerde kar yağabilir."
 ],
 "de": [
-"Heiligabend ist in NRW nass und windig, ab morgen wird es ruhiger.",
-"Der Deutsche Wetterdienst erwartet vor allem im Sauerland und im Bergischen Land 40 bis 50 Liter Regen pro Quadratmeter. Die Feiertage bleiben meist trocken und mild. Heute Nacht auf Wasser auf der Straße achten."
+"Der Dauerregen in NRW lässt nach, beide Weihnachtstage werden meist trocken und mild.",
+"Es werden 10 bis 14 Grad, im Hochsauerland rund 8 Grad. Weiße Weihnachten fallen aus. Zum Jahreswechsel kommt kühlere Luft, dann ist Schneeregen im Flachland und Schnee in höheren Lagen möglich."
 ],
 "en": [
-"Christmas Eve is wet and windy in NRW, with calmer weather from tomorrow.",
-"The German weather service expects 40 to 50 litres of rain per square metre, mainly in the Sauerland and Bergisches Land. The two holidays should be mostly dry and mild. Watch for standing water tonight."
+"The steady rain in NRW is easing, and both Christmas holidays will be mostly dry and mild.",
+"Expect 10 to 14 degrees, or about 8 in the Hochsauerland. There will be no white Christmas. Cooler air arrives towards New Year, with sleet possible in the lowlands and snow higher up."
 ],
 "kaynak": [
 [
@@ -634,15 +635,15 @@
 "mix": "tr",
 "tr": [
 "Türkiye, Rusya'dan aldığı S-400 hava savunma sistemlerini elinden çıkarma sürecini başlattı.",
-"Milli Savunma Bakanlığı'na göre devir bitince ABD'nin CAATSA yaptırımlarının kalkması ve F-35 alımı için süreç eş zamanlı yürüyecek. İlk parçalar 2019'da gelmişti. Sistemlerin kime gideceği bu açıklamada belirtilmedi."
+"Reuters'a konuşan iki kaynağa göre sistemler saatler içinde Endonezya'ya sevk edilmeye başlayabilir; Ankara alıcıyı açıklamadı. Milli Savunma Bakanlığı, devir bitince ABD yaptırımlarının kalkması ve F-35 alımı için sürecin eş zamanlı yürüyeceğini söylüyor."
 ],
 "de": [
 "Die Türkei hat begonnen, sich von ihren russischen Flugabwehrsystemen S-400 zu trennen.",
-"Laut Verteidigungsministerium sollen nach der Übergabe parallel das Ende der US-Sanktionen nach CAATSA und der Kauf von F-35 vorangetrieben werden. Die ersten Teile kamen 2019 ins Land. Wer die Systeme erhält, wurde nicht gesagt."
+"Zwei Quellen sagten Reuters, die Lieferung nach Indonesien könne binnen Stunden beginnen; Ankara nannte keinen Empfänger. Laut Verteidigungsministerium sollen nach der Übergabe das Ende der US-Sanktionen und der Kauf von F-35 parallel vorangehen."
 ],
 "en": [
 "Turkey has started the process of giving up its Russian S-400 air defence systems.",
-"The defence ministry says that once the transfer is done, lifting US CAATSA sanctions and buying F-35 jets can proceed in parallel. The first parts arrived in 2019. It did not say who will receive them."
+"Two sources told Reuters that shipment to Indonesia could begin within hours; Ankara has not named a recipient. The defence ministry says that after the transfer, lifting US sanctions and buying F-35 jets would proceed in parallel."
 ],
 "kaynak": [
 [
@@ -807,7 +808,8 @@
 "https://www.wiwo.de/politik/ausland/fluessigerdgas-usa-planen-lng-lieferungen-fuer-45-milliarden-dollar-nach-europa/100280123.html"
 ]
 ],
-"rozet": "enerji"
+"rozet": "enerji",
+"onem": 1
 },
 {
 "id": "finlandiya",
@@ -831,7 +833,8 @@
 "https://yle.fi/a/74-20263893"
 ]
 ],
-"rozet": "gelisiyor"
+"rozet": "gelisiyor",
+"onem": 1
 },
 {
 "id": "dias",
@@ -1127,7 +1130,8 @@
 ]
 ],
 "rozet": "ekonomi",
-"tarih": "2026-12-17"
+"tarih": "2026-12-17",
+"onem": 1
 },
 {
 "id": "asgari",
@@ -1190,7 +1194,8 @@
 "simdi": 36521
 }
 ]
-}
+},
+"onem": 1
 },
 {
 "id": "ice",
@@ -1413,7 +1418,8 @@
 "y": 44
 }
 ]
-}
+},
+"onem": 1
 },
 {
 "id": "hizsiniri",
@@ -1465,7 +1471,8 @@
 "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html"
 ]
 ],
-"rozet": "guvenlik"
+"rozet": "guvenlik",
+"onem": 1
 },
 {
 "id": "intel-mac",
@@ -1683,7 +1690,8 @@
 }
 ]
 },
-"yer": "almanya"
+"yer": "almanya",
+"onem": 1
 },
 {
 "id": "hasina",
@@ -1905,7 +1913,8 @@
 ]
 ],
 "rozet": "kultur",
-"tarih": "2026-12-23"
+"tarih": "2026-12-23",
+"onem": 1
 },
 {
 "id": "t-uzay",
@@ -2744,7 +2753,8 @@
 "https://www1.wdr.de/wirtschaft/ratgeber/weihnachten-silvester-einkaufen-supermarkt-oeffnungszeiten-nrw-3-100.html"
 ]
 ],
-"bitis": "2026-12-27"
+"bitis": "2026-12-27",
+"onem": 1
 },
 {
 "id": "t-40c3",
@@ -2769,7 +2779,8 @@
 "https://edri.org/take-action/events/40th-chaos-communication-congress-40c3/"
 ]
 ],
-"bitis": "2026-12-30"
+"bitis": "2026-12-30",
+"onem": 1
 },
 {
 "id": "t-kayak",
@@ -2849,7 +2860,8 @@
 "ZDF",
 "https://www.zdf.de/konzerte/neujahrskonzert-der-wiener-philharmoniker-2027-movie-100"
 ]
-]
+],
+"onem": 1
 }
 ],
 "lab": [
