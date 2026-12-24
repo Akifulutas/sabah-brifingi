@@ -421,7 +421,7 @@ def git_trend():
     R=[];n=lambda s:int(re.sub(r"\D","",s) or 0)
     for a in re.findall(r"<article.*?</article>",b,re.S):
         m=re.search(r'<h2.*?href="/([^"/]+/[^"/]+)"',a,re.S);s=re.search(r"([\d,]+) stars today",a);p=re.search(r"<p[^>]*>(.*?)</p>",a,re.S);l=re.search(r'programmingLanguage">([^<]+)',a);y=re.search(r'href="/[^"]+/stargazers"[^>]*>(.*?)</a>',a,re.S)
-        if m and s and y:R.append(dict(repo=m[1],dil=l[1] if l else "",yildiz=n(duz(y[1])),bugun=n(s[1]),konu=duz(p[1]) if p else "",url="https://github.com/"+m[1]))
+        if m and s and y:R.append(dict(repo=m[1],dil=l[1] if l else "",yildiz=n(duz(y[1])),bugun=n(s[1]),konu=re.sub(r"^(?:Sponsor )?(?:Star )?\S+ / \S+ ","",duz(p[1])) if p else "",url="https://github.com/"+m[1]))
     if len(R)<5:print("GitHub Trending bicimi degismis olabilir:",len(R),"depo");return
     json.dump(R,open("github.json","w",encoding="utf8"),ensure_ascii=False,indent=0);print(f"GITHUB github.json: {len(R)} depo")
 # JustWatch Almanya: en cok izlenen film ve diziler, IMDb puani ve nerede izlendigi

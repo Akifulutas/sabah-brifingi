@@ -4,7 +4,7 @@
 
 | Parça | Nerede | Kota |
 | --- | --- | --- |
-| Toplama, saatte bir: yaklaşık 150 akış, 18 AI lab'i, Hacker News, piyasa, son 7 ve 35 günün olayları | GitHub Actions, `Haber verisi topla` | Antigravity kotası harcanmaz |
+| Toplama, saatte bir ve ajan her başladığında: yaklaşık 150 akış, 18 AI lab'i, Hacker News, GitHub Trending, JustWatch film ve dizi listesi, piyasa, son 7 ve 35 günün olayları | GitHub Actions, `Haber verisi topla` | Antigravity kotası harcanmaz |
 | Araştırma, seçim, sentez, yazı | Antigravity, hesap A veya B | Kotanın neredeyse tamamı |
 | Kaynak doğrulaması: alıntı ve sayılar sayfada var mı? | GitHub Actions, `Kaynaklari dogrula` | Harcanmaz |
 | Sayfa, grafik, dört dil, mobil | `araclar/uret.py` ve `sablon/sablon.html` | Harcanmaz |
@@ -21,7 +21,7 @@ Repo herkese açık olduğu için `taslak` dalındaki taslak da herkese açıkt�
 
 ## Saatinde yayın nasıl çalışır?
 
-1. Ajan `basla` dediği anda `taslak` dalına bir kayıt düşer. Bu kayıt `Saatinde yayinla` işini başlatır; iş saati bekler. Böylece GitHub'ın zamanlanmış işlerinin gecikmesi yayını etkilemez.
+1. Ajan `basla` dediği anda `taslak` dalına bir kayıt düşer. Bu kayıt iki iş başlatır: `Haber verisi topla` son haberleri getirir, `Saatinde yayinla` saati bekler. Böylece GitHub'ın zamanlanmış işlerinin gecikmesi yayını etkilemez.
 2. Ajan bitirince `yayinla` sayıyı sıraya koyar (`HAZIR`). Ajan orada durur, kota beklemeye gitmez.
 3. Yayından 5 dakika önce GitHub piyasa verisini yeniden çeker ve sayfayı yeniden kurar. Kapalı borsada değerin altında kapanış günü yazar. Bir değer aniden %8'den çok oynarsa eskisi kalır.
 4. Saatten 45 saniye önce `gh-pages` dalına yazar; GitHub Pages'in kurulumu yaklaşık bu kadar sürer.
@@ -45,7 +45,7 @@ Repo herkese açık olduğu için `taslak` dalındaki taslak da herkese açıkt�
 3. Settings > Pages kaynağı `gh-pages` ve `/ (root)` olsun.
 4. Antigravity'deki eski görevleri aşağıdaki iki görevle değiştir. Aynı hesapta ikinci bir haber görevi kalmasın.
 
-`.github/workflows/` içindeki bir dosyayı ileride değiştirirsen `taslak` dalını sil; sonraki çalıştırma yeni sürümle yeniden açar.
+`.github/workflows/` içindeki bir dosyayı ileride değiştirirsen aynı değişikliği `taslak` dalına da işle; `taslak` üzerindeki kayıtlar o daldaki sürümü çalıştırır.
 
 ## Zamanlama
 
@@ -87,6 +87,8 @@ Hesabın: B. Repo: https://github.com/Akifulutas/the-daily-briefing
 | `basla A` | Sırayı alır, veriyi getirir, otomatik yedeklemeyi açar. Çıkış kodu 0: çalış, 10: yayın var veya sırada, 11: başka oturum çalışıyor, 12: yayına 2 saatten çok var, 3: veri yok |
 | `basla A erken` | 2 saat kuralını aşar; elle deneme içindir |
 | `kaydet` | Taslağı hemen `taslak` dalına yazar (iki dakikada bir kendiliğinden de olur) |
+| `iskelet github`, `iskelet ekran`, `iskelet kisa` | Adı, sayıları, adresi ve kanıt satırı dolu kalıp yazar; ajan yalnız cümleleri ekler |
+| `guncelle` | Yayındaki sayıyı aynı saatle yeniden yazar: hata düzeltmek veya eksik bölüm eklemek için |
 | `ornek zaman harita` | Seçilen görsel türlerinin kopyalanacak JSON'unu yazar; `ornek` listeyi verir |
 | `galeri` | Bütün görsel türlerini `docs/galeri.html` sayfasında gösterir |
 | `denetle` | Yapı, kapsama, kaynak dengesi, tarih, grafik ve kanıt denetimi. HATA varsa yayın olmaz |
@@ -98,7 +100,8 @@ Hesabın: B. Repo: https://github.com/Akifulutas/the-daily-briefing
 | Belirti | Anlamı ve çözüm |
 | --- | --- |
 | `VERI YOK` | `veri` dalı oluşmamış. Actions'ta toplama işini elle çalıştır. |
-| `VERI DALI ... << ESKI` | Zamanlanmış iş gecikmiş. GitHub yoğun saatlerde cron'u geciktirebilir; ajan son saatleri aramayla tamamlar. |
+| `VERI DALI ... << ESKI` | Zamanlanmış iş gecikmiş ve `basla` ile açılan toplama 5 dakikada bitmemiş. Actions'ta `Haber verisi topla` işine bak; ajan son saatleri aramayla tamamlar. |
+| Film ve dizi listesi öncekiyle aynı | Ajan yeni liste yazamadığında son yayımlanan liste gösterilir; bölüm boş kalmaz. |
 | `GitHub kaynaklari aciyor` sonrası sonuç yok | `Kaynaklari dogrula` işi çalışmamış. Actions iznini ve `taslak` dalında `.github/workflows/dogrula.yml` olduğunu kontrol et. Yayın durmaz ama UYARI kalır. |
 | `HATA ... kanit ifadesi sayfada yok` | Alıntı uydurma, yanlış sayfa veya sayfa değişmiş. Sayfa yeniden açılıp haber düzeltilir. |
 | `HATA ... yalniz baslik gibi` | Madde 10 sözcükten kısa. Olay araştırılıp bir iki cümleyle anlatılır veya çıkarılır. |
