@@ -125,7 +125,8 @@
 ]
 }
 ]
-}
+},
+"yer": "dunya"
 },
 {
 "id": "meta-gozluk",
@@ -153,7 +154,8 @@
 "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html"
 ]
 ],
-"rozet": "hukuk"
+"rozet": "hukuk",
+"yer": "avrupa"
 },
 {
 "id": "ticaret",
@@ -185,7 +187,8 @@
 "https://tr.euronews.com/2026/12/24/abd-ile-cin-ticaret-ateskesini-10-temmuz-2027ye-kadar-uzatti"
 ]
 ],
-"rozet": "ekonomi"
+"rozet": "ekonomi",
+"yer": "dunya"
 },
 {
 "id": "pakistan",
@@ -217,7 +220,8 @@
 "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan"
 ]
 ],
-"rozet": "gelisiyor"
+"rozet": "gelisiyor",
+"yer": "dunya"
 },
 {
 "id": "hurmuz",
@@ -280,7 +284,8 @@
 "yazi": true
 }
 ]
-}
+},
+"yer": "dunya"
 },
 {
 "id": "kasse",
@@ -338,7 +343,8 @@
 "deger": 9
 }
 ]
-}
+},
+"yer": "almanya"
 },
 {
 "id": "mindestlohn",
@@ -395,7 +401,8 @@
 "simdi": 14.6
 }
 ]
-}
+},
+"yer": "almanya"
 },
 {
 "id": "backfisch",
@@ -419,7 +426,8 @@
 "https://www.produktwarnung.eu/2026/12/23/rueckruf-wegen-fremdkoerpern-hersteller-ruft-ja-backfisch-staebchen-via-rewe-zurueck/10106944"
 ]
 ],
-"rozet": "uyari"
+"rozet": "uyari",
+"yer": "almanya"
 },
 {
 "id": "pflege-eltern",
@@ -443,7 +451,8 @@
 "https://www1.wdr.de/nrw/pflegeheim-kosten-elternunterhalt-einkommensgrenze-100.html"
 ]
 ],
-"rozet": "hukuk"
+"rozet": "hukuk",
+"yer": "almanya"
 },
 {
 "id": "whatsapp",
@@ -467,7 +476,8 @@
 "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/"
 ]
 ],
-"rozet": "guvenlik"
+"rozet": "guvenlik",
+"yer": "teknoloji"
 },
 {
 "id": "regen",
@@ -491,7 +501,8 @@
 "https://www1.wdr.de/nrw/wetter-dauerregen-heiligabend-100.html"
 ]
 ],
-"rozet": "uyari"
+"rozet": "uyari",
+"yer": "almanya"
 },
 {
 "id": "ford",
@@ -964,7 +975,8 @@
 "The Guardian",
 "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage"
 ]
-]
+],
+"yer": "dunya"
 },
 {
 "id": "limpopo",
@@ -984,7 +996,8 @@
 "Cumhuriyet",
 "https://www.cumhuriyet.com.tr/dunya/futbol-sahasinda-yildirim-dehseti-6-can-kaybi-16-yarali-2567863"
 ]
-]
+],
+"yer": "dunya"
 },
 {
 "id": "prim",
@@ -1004,7 +1017,8 @@
 "AA",
 "https://www.aa.com.tr/tr/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-5-puanlik-prim-indiriminin-suresi-uzatildi/4169797"
 ]
-]
+],
+"yer": "turkiye"
 },
 {
 "id": "grip",
@@ -1024,7 +1038,8 @@
 "Diken",
 "https://www.diken.com.tr/saglik-bakanligi-su-an-icin-bir-salgin-yok/"
 ]
-]
+],
+"yer": "turkiye"
 },
 {
 "id": "steinmeier",
@@ -1044,7 +1059,8 @@
 "Deutschlandfunk",
 "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-100.html"
 ]
-]
+],
+"yer": "almanya"
 },
 {
 "id": "roblox",
@@ -1064,7 +1080,8 @@
 "TechCrunch",
 "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
 ]
-]
+],
+"yer": "dunya"
 },
 {
 "id": "sachsen-anhalt",
@@ -1084,7 +1101,8 @@
 "Spiegel",
 "https://www.spiegel.de/politik/rechtsextremer-gewalttaeter-als-bueroleiter-richterbund-fordert-erklaerung-von-afd-justizminister-bennet-braemer-a-9484bb03-2c8f-4b25-a5e2-cc18b33c1b67"
 ]
-]
+],
+"yer": "almanya"
 },
 {
 "id": "ezb",
@@ -1663,7 +1681,8 @@
 "simdi": 15
 }
 ]
-}
+},
+"yer": "almanya"
 },
 {
 "id": "hasina",
@@ -1683,7 +1702,8 @@
 "The Guardian",
 "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
 ]
-]
+],
+"yer": "dunya"
 },
 {
 "id": "saglik-vadisi",
@@ -1703,7 +1723,8 @@
 "AA",
 "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-kizilcahamamda-65-milyon-metrekarelik-alan-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4170162"
 ]
-]
+],
+"yer": "turkiye"
 },
 {
 "id": "benzin",
@@ -1727,7 +1748,8 @@
 "hesap": [
 "2,40",
 "2.40"
-]
+],
+"yer": "turkiye"
 },
 {
 "id": "ice-kupplung",
@@ -1747,7 +1769,8 @@
 "Spiegel",
 "https://www.spiegel.de/panorama/17-jaehriger-faehrt-150-kilometer-auf-ice-kupplung-mit-a-84b0c1b1-c3d4-4a6d-b93a-2ab4f3b63c2f"
 ]
-]
+],
+"yer": "almanya"
 },
 {
 "id": "imperial",
@@ -1767,7 +1790,8 @@
 "The Guardian",
 "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse"
 ]
-]
+],
+"yer": "avrupa"
 },
 {
 "id": "rusya-yasak",
@@ -1787,7 +1811,8 @@
 "AA",
 "https://www.aa.com.tr/tr/dunya/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi/4170104"
 ]
-]
+],
+"yer": "dunya"
 },
 {
 "id": "tarim",
@@ -1807,7 +1832,8 @@
 "Bloomberg HT",
 "https://www.bloomberght.com/trump-tan-1-4-trilyon-dolarlik-tarim-yasasina-imza-3798699"
 ]
-]
+],
+"yer": "dunya"
 },
 {
 "id": "demokratie",
@@ -1827,7 +1853,8 @@
 "Deutschlandfunk",
 "https://www.deutschlandfunk.de/bundesfamilienministerin-prien-bezeichnet-umbau-bei-demokratie-leben-als-weiterentwicklung-100.html"
 ]
-]
+],
+"yer": "almanya"
 },
 {
 "id": "kenya",
@@ -1925,7 +1952,8 @@
 "https://www.haberturk.com/ekonomi/1-ocak-2027-den-itibaren-gecerli-olacak-iata-dan-yeni-powerbank-karari-3937538"
 ]
 ],
-"rozet": "uyari"
+"rozet": "uyari",
+"yer": "dunya"
 },
 {
 "id": "t-guterres",
@@ -2025,7 +2053,8 @@
 "https://www.zdfheute.de/politik/deutschland/hausaerzte-krankengeld-versicherte-druck-krankenkassen-100.html"
 ]
 ],
-"rozet": "saglik"
+"rozet": "saglik",
+"yer": "almanya"
 },
 {
 "id": "helium",
@@ -2814,73 +2843,85 @@
 "url": "https://www.haberturk.com/dunya/iran-her-turlu-saldiriya-karsilik-verecegiz-3937622",
 "tr": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri Muhsin Rızai, ülkesine yapılacak her saldırıya yer gözetmeden hemen karşılık vereceklerini söyledi.",
 "de": "Irans Sicherheitsratssekretär Mohsen Resai kündigt auf jeden Angriff eine sofortige Antwort ohne geografische Grenzen an.",
-"en": "Iran's top security official Mohsen Rezaei said any attack would draw an immediate response without geographic limits."
+"en": "Iran's top security official Mohsen Rezaei said any attack would draw an immediate response without geographic limits.",
+"yer": "dunya"
 },
 {
 "url": "https://www1.wdr.de/nrw/bergisches-land/oberbergischer-kreis/feuerwehr-gummersbach-rettet-pferd-aus-matsch-100.html",
 "tr": "Gummersbach'ta itfaiye, çamura saplanan 30 yaşındaki kaçak atı yangın hortumları ve bir tarım makinesiyle kurtardı.",
 "de": "In Gummersbach zog die Feuerwehr ein entlaufenes, 30 Jahre altes Pferd mit Löschschläuchen und einer Landmaschine aus dem Schlamm.",
-"en": "Firefighters in Gummersbach used fire hoses and a farm machine to free a runaway 30-year-old horse stuck in mud."
+"en": "Firefighters in Gummersbach used fire hoses and a farm machine to free a runaway 30-year-old horse stuck in mud.",
+"yer": "almanya"
 },
 {
 "url": "https://www.evrensel.net/haber/6015446/mansur-yavas-yarin-ozgur-ozel-i-ziyaret-edecek",
 "tr": "CHP'den eylülde ayrılan Ankara Büyükşehir Belediye Başkanı Mansur Yavaş, yarın Yeni Parti Genel Başkanı Özgür Özel'i ziyaret edecek.",
 "de": "Ankaras Oberbürgermeister Mansur Yavaş, der die CHP im September verließ, besucht morgen Özgür Özel, den Chef der Yeni Parti.",
-"en": "Ankara mayor Mansur Yavaş, who left the CHP in September, will visit Yeni Parti leader Özgür Özel tomorrow."
+"en": "Ankara mayor Mansur Yavaş, who left the CHP in September, will visit Yeni Parti leader Özgür Özel tomorrow.",
+"yer": "turkiye"
 },
 {
 "url": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu-3937593",
 "tr": "Cumhurbaşkanı Erdoğan ile Azerbaycan Cumhurbaşkanı Aliyev telefonda ikili ilişkileri ve bölgedeki son gelişmeleri görüştü.",
 "de": "Präsident Erdoğan und Aserbaidschans Präsident Aliyev sprachen am Telefon über ihre Beziehungen und die Lage in der Region.",
-"en": "President Erdoğan and Azerbaijan's President Aliyev discussed bilateral ties and regional developments by phone."
+"en": "President Erdoğan and Azerbaijan's President Aliyev discussed bilateral ties and regional developments by phone.",
+"yer": "turkiye"
 },
 {
 "url": "https://www.trthaber.com/haber/turkiye/antalyada-dereye-dusen-10-yasindaki-murattan-aci-haber-967795.html",
 "tr": "Antalya'da dereye düştüğü için aranan 10 yaşındaki Murat'ın cansız bedenine ulaşıldı.",
 "de": "In Antalya wurde der zehnjährige Murat, der in einen Bach gefallen war, tot gefunden.",
-"en": "Ten-year-old Murat, who fell into a stream in Antalya, has been found dead."
+"en": "Ten-year-old Murat, who fell into a stream in Antalya, has been found dead.",
+"yer": "turkiye"
 },
 {
 "url": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
 "tr": "Lübnan'da Hizbullah, silahsızlandırılmasına karşı haftalardır süren protestoları Noel için iki gün durdurdu, 26 Aralık'ta yeniden başlayacak.",
 "de": "Die Hisbollah setzt ihre Proteste gegen die geplante Entwaffnung im Libanon über Weihnachten aus und will am 26. Dezember weitermachen.",
-"en": "Hezbollah is pausing its protests against disarmament in Lebanon for Christmas and plans to resume on December 26."
+"en": "Hezbollah is pausing its protests against disarmament in Lebanon for Christmas and plans to resume on December 26.",
+"yer": "dunya"
 },
 {
 "url": "https://www.sozcu.com.tr/bu-yil-kentsel-donusum-kaynagi-8-katina-cikti-p393278",
 "tr": "Türkiye'de kentsel dönüşüme ayrılan kaynak bu yıl 112 milyar liradan 887 milyar liraya çıktı; çalışmaların yaklaşık yarısı deprem beklenen İstanbul'da.",
 "de": "Die Türkei hat ihr Budget für erdbebensicheren Stadtumbau von 112 auf 887 Milliarden Lira erhöht, rund die Hälfte der Arbeiten läuft in Istanbul.",
-"en": "Turkey raised funding for earthquake-safe urban renewal from 112 billion to 887 billion lira this year, with about half the work in Istanbul."
+"en": "Turkey raised funding for earthquake-safe urban renewal from 112 billion to 887 billion lira this year, with about half the work in Istanbul.",
+"yer": "turkiye"
 },
 {
 "url": "https://www.evrensel.net/haber/6015333/abd-li-demokrat-vekil-al-green-den-filistin-in-taninmasi-icin-tasari-girisimi",
 "tr": "ABD'li Demokrat vekil Al Green, Filistin'in egemen devlet olarak tanınması ve BM'ye tam üye olması için Kongre'ye tasarı sunacak.",
 "de": "Der US-Demokrat Al Green will im Kongress einen Antrag auf Anerkennung Palästinas als Staat und volle UN-Mitgliedschaft einbringen.",
-"en": "US Democrat Al Green will submit a resolution to Congress calling for recognition of Palestine as a state and full UN membership."
+"en": "US Democrat Al Green will submit a resolution to Congress calling for recognition of Palestine as a state and full UN membership.",
+"yer": "dunya"
 },
 {
 "url": "https://www.cumhuriyet.com.tr/siyaset/darp-iddialarinin-ardindan-yrp-li-suat-kilic-istifa-ettigini-duyurdu-2567866",
 "tr": "Yeniden Refah Partisi'nin siyasi işler başkanı Suat Kılıç, üç buçuk yıldır yürüttüğü görevinden ve parti üyeliğinden ayrıldı.",
 "de": "Suat Kılıç, Leiter für politische Angelegenheiten der türkischen Yeniden-Refah-Partei, gibt nach dreieinhalb Jahren Amt und Parteibuch ab.",
-"en": "Suat Kılıç, head of political affairs in Turkey's New Welfare Party, has quit his post and the party after three and a half years."
+"en": "Suat Kılıç, head of political affairs in Turkey's New Welfare Party, has quit his post and the party after three and a half years.",
+"yer": "turkiye"
 },
 {
 "url": "https://www.deutschlandfunk.de/praesidentin-von-katholischem-laiengremium-warnt-vor-anbiederung-an-rechten-zeitgeist-kritik-an-jd-v-100.html",
 "tr": "Almanya'daki Katoliklerin en üst temsilcisi Irme Stetter-Karp, kiliseyi inancı aşırı sağcı amaçlarla yorumlayanlara karşı çıkmaya çağırdı.",
 "de": "Die oberste Laienvertreterin der Katholiken, Irme Stetter-Karp, fordert von der Kirche klaren Widerspruch gegen eine rechte Umdeutung des Glaubens.",
-"en": "Irme Stetter-Karp, who heads Germany's main lay Catholic body, urged the church to oppose attempts to bend the faith to far-right aims."
+"en": "Irme Stetter-Karp, who heads Germany's main lay Catholic body, urged the church to oppose attempts to bend the faith to far-right aims.",
+"yer": "almanya"
 },
 {
 "url": "https://www.welt.de/sport/fussball/article6b2cd2d04af26b8b80eeb77b/investor-carsten-maschmeyer-rettet-drittliga-klub-vor-der-insolvenz.html",
 "tr": "Yatırımcı Carsten Maschmeyer, iflasın eşiğindeki Almanya üçüncü lig kulübü TSV Havelse'yi verdiği maddi destekle kurtardı.",
 "de": "Investor Carsten Maschmeyer bewahrt den Drittligisten TSV Havelse mit einer Finanzhilfe vor der Insolvenz.",
-"en": "Investor Carsten Maschmeyer has saved third-tier German football club TSV Havelse from insolvency with financial support."
+"en": "Investor Carsten Maschmeyer has saved third-tier German football club TSV Havelse from insolvency with financial support.",
+"yer": "almanya"
 },
 {
 "url": "https://www.zdfheute.de/sport/handball-gummersbach-fuechse-mathis-haeseler-verletzung-wm-aus-100.html",
 "tr": "Alman hentbolcu Mathis Häseler ayak bileği kırığı yüzünden 13 Ocak'ta Almanya'da başlayan Dünya Şampiyonası'nı kaçıracak.",
 "de": "Handballer Mathis Häseler verpasst wegen einer Sprunggelenksfraktur die Heim-WM, die am 13. Januar beginnt.",
-"en": "German handball player Mathis Häseler will miss the home World Championship starting January 13 after fracturing his ankle."
+"en": "German handball player Mathis Häseler will miss the home World Championship starting January 13 after fracturing his ankle.",
+"yer": "almanya"
 }
 ],
 "disarida": [
