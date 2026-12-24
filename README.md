@@ -19,13 +19,17 @@
 
 ## Bir sayıda ne var?
 
-| Ufuk | İçerik |
+| Sırayla | İçerik |
 | --- | --- |
-| **Bugün** | Belirleyici gelişmeler, hayatı etkileyen kararlar, Almanya, Türkiye, Avrupa ve dünya, kısa haberler, piyasalar |
-| **Bu hafta** | Son 7 günün en önemli haberleri ve bugünkü sonucu |
-| **Bu ay** | Son 30 günün en önemli haberleri |
+| **Günün haberi** | En önemli gelişme ve iki kısa yönlendirme |
+| **Piyasalar ve ekonomi** | Altın, döviz, endeksler, CDS, ifo, enflasyon |
+| **Teknoloji ve AI** | En iyi üç model, AI haberleri ve lab duyuruları, sonra Apple, Hacker News, mühendislik, mimarlık, bilim |
+| **GitHub'da yükselenler** | Günün öne çıkan projeleri |
+| **Almanya, Türkiye, Avrupa, Dünya** | Belirleyici gelişmeler, günlük hayatı etkileyen kararlar ve gözden kaçanlar, ait olduğu ülkede |
+| **Kısa kısa** | Kalan olaylar birer iki cümleyle; Türkiye, Almanya, Avrupa, dünya sırasıyla |
+| **Bu hafta, Bu ay** | Son 7 ve 30 günün en önemli haberleri |
 | **Önümüzdeki 7 gün** | Son tarihler, tatiller, etkinlikler |
-| **İlgi alanları** | AI benchmarks ve lab duyuruları, Hacker News, Apple, mühendislik, mimarlık, bilim, GitHub, film ve dizi |
+| **Ne izlesem?** | Beş film, beş dizi, IMDb puanı ve nerede izlendiği |
 
 Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi cümleden hızlı anlatıyorsa grafik, zaman çizelgesi, karşılaştırma tablosu veya harita eklenir.
 

@@ -462,14 +462,14 @@ def egri(s):
 
 
 # ---------------------------------------------------------------- sayfa
-BOLGE = ("turkiye", "almanya", "avrupa", "dunya")       # 'kisa' bolumundeki sira
+SIRA_ULKE = ("turkiye", "almanya", "avrupa", "dunya")       # 'kisa' bolumundeki sira
 def yeri(h):
     """Haberin sayfada durdugu bolum. 'kriz', 'hayat' ve 'radar' yalniz yazim turudur, sayfada ayri kategori degildir: haber 'yer' alanindaki ulkeye gider."""
     if h["bolum"] not in ("kriz", "hayat", "radar"): return h["bolum"]
-    y = h.get("yer"); return y if y in (*BOLGE, "ai", "teknoloji") else bolge(h)
+    y = h.get("yer"); return y if y in (*SIRA_ULKE, "ai", "teknoloji") else bolge(h)
 
 
-def bolge(h): y = h.get("yer"); return y if y in BOLGE else {"tr": "turkiye", "de": "almanya"}.get(h.get("mix"), "dunya")
+def bolge(h): y = h.get("yer"); return y if y in SIRA_ULKE else {"tr": "turkiye", "de": "almanya"}.get(h.get("mix"), "dunya")
 def ilk_haber(I): return next((h for h in I["haberler"] if h["bolum"] == "kriz"), None) or sirala(I)[1][0]      # ustteki buyuk haber
 
 
@@ -494,10 +494,10 @@ def sirala(I):
     def yer_(h):
         b = yeri(h); s = tasi.get(b, b); x = h["bolum"]
         if x in ("hafta", "ay", "takvim"): return S.index(s), 0, date.fromisoformat(h["tarih"]).toordinal() * (1 if x == "takvim" else -1), 0       # hafta ve ay yeniden eskiye
-        if x == "kisa": return S.index(s), 0, BOLGE.index(bolge(h)), 0
+        if x == "kisa": return S.index(s), 0, SIRA_ULKE.index(bolge(h)), 0
         if x == "kriz": return S.index(s), 0, 0, 0
         ek = x in ("hayat", "radar")
-        if s not in BOLGE: return S.index(s), 1 if b != "ai" and s == "teknoloji" else 0, not ek, 0
+        if s not in SIRA_ULKE: return S.index(s), 1 if b != "ai" and s == "teknoloji" else 0, not ek, 0
         k = (s, x if ek else ""); say[k] = say.get(k, 0) + 1; return S.index(s), 1, say[k], ("", "hayat", "radar").index(k[1])
     A = [(yer_(h), h) for h in I["haberler"]]; L = [h for _, h in sorted(A, key=lambda q: q[0])]
     return {h["id"]: i for i, h in enumerate(L, 1)}, L
