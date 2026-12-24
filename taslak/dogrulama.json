@@ -1,6 +1,6 @@
 {
-"imza": "6318e6b8ed8ade21",
-"zaman": "2026-12-24T20:55",
+"imza": "2383664bd277b3d4",
+"zaman": "2026-12-24T21:21",
 "sonuc": [
 [
 "ateskes",
@@ -365,8 +365,8 @@
 [
 "grip",
 "https://www.diken.com.tr/saglik-bakanligi-su-an-icin-bir-salgin-yok/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"VAR",
+"Avrupa’nın birçok ülkesinde grip ve Covid-19 vakaları hızla artıyor"
 ],
 [
 "steinmeier",
@@ -395,8 +395,8 @@
 [
 "asgari",
 "https://www.diken.com.tr/asgari-ucret-belli-oldu-36-bin-521-lira/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"VAR",
+"yüzde 30,08 artışla 28 bin 75 liradan 36 bin 521 liraya"
 ],
 [
 "ice",
@@ -593,8 +593,8 @@
 [
 "t-uzay",
 "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-"VAR",
-"On Saturday, Dec. 26, NASA will schedule a follow-on spacewalk"
+"ACILAMADI",
+"HTTP Error 429: Too Many Requests"
 ],
 [
 "powerbank",
@@ -785,14 +785,44 @@
 [
 "curiosity",
 "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-"VAR",
-"the rover has operated for 5,112 Martian days"
+"ACILAMADI",
+"HTTP Error 429: Too Many Requests"
 ],
 [
-"hn:51019482",
-"https://www.filfre.net/2026/12/baldurs-gate-ii/",
-"ACILAMADI",
-"<urlopen error [Errno 101] Network is unreachable>"
+"t-market",
+"https://www1.wdr.de/wirtschaft/ratgeber/weihnachten-silvester-einkaufen-supermarkt-oeffnungszeiten-nrw-3-100.html",
+"VAR",
+"drei Tage am Stück geschlossen"
+],
+[
+"t-40c3",
+"https://edri.org/take-action/events/40th-chaos-communication-congress-40c3/",
+"VAR",
+"annual Chaos Communication Congress, a Europe-wide renowned gathering"
+],
+[
+"t-kayak",
+"https://ran.joyn.de/sports/wintersport/skispringen/vierschanzentournee-in-oberstdorf-live-im-free-tv-und-stream-wer-uebertraegt-die-wettkaempfe-alle-sendezeiten-ab-der-qualifikation-233196",
+"VAR",
+"Erstmals tragen auch die Frauen eine vollständige Vierschanzentournee"
+],
+[
+"t-fisek",
+"https://www.inside-digital.de/news/nur-drei-tage-im-jahr-ab-dann-gibt-es-raketen-bei-aldi-co",
+"VAR",
+"2026 sind das Dienstag, 29. Dezember, bis Donnerstag, 31. Dezember"
+],
+[
+"t-konser",
+"https://wien.orf.at/stories/3377300/",
+"VAR",
+"dessen 200. Geburtstag 2027 gefeiert wird"
+],
+[
+"t-konser",
+"https://www.zdf.de/konzerte/neujahrskonzert-der-wiener-philharmoniker-2027-movie-100",
+"VAR",
+"Neujahrskonzert der Wiener Philharmoniker 2027"
 ]
 ]
 }
