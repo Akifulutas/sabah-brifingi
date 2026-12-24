@@ -1,18 +1,23 @@
-# The Daily Briefing · 5.0
+# The Daily Briefing · 6.0
 
-Görevin araştırmak, doğrulamak ve yazmak. Tasarım, numaralama, tarih biçimi, piyasa tablosu, dil düğmeleri ve grafik çizimi hazırdır; bunları script yapar. HTML veya CSS yazma, `sablon/` ve `araclar/` klasörlerini açma ve değiştirme.
+Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
 Kabul ölçütü sırasıyla: doğru mu, eksiksiz mi, çeşitli mi, kolay okunuyor mu. Doğrulanmamış bir haberi yayımlamak, bir haberi kaçırmaktan kötüdür.
 
 ## Akış
 
-Bütün komutlar depo kökünden çalışır. Çalışma dosyaları `calisma/` altındadır.
+Sayı **tam 08:00 ve 20:00'de** yayına girer. Bunu GitHub yapar; sen sayıyı en geç 10 dakika önce hazır edersin. Bütün komutlar depo kökünden çalışır, çalışma dosyaları `calisma/` altındadır.
 
-1. `python3 araclar/brifing.py basla HESAP` (HESAP görev metninde yazar: A veya B). Çıktıya uy: YAYIN VAR veya CALISIYOR derse dur, başka hiçbir şey yapma. DEVAM derse diğer hesabın taslağından sürdür, baştan başlama. BASLA derse yeni sayı hazırla.
+1. `python3 araclar/brifing.py basla HESAP` (HESAP görev metninde yazar: A veya B). Çıktının ilk sözcüğüne uy:
+   - `YAYIN VAR`, `HAZIR`, `CALISIYOR`, `ERKEN`: yapılacak iş yok. Hemen bitir, başka hiçbir şey okuma ve yazma.
+   - `BASLA`: yeni sayı hazırla. `DEVAM`: `calisma/` içindeki taslaktan sürdür, baştan başlama ve yazılmış maddeyi yeniden araştırma.
 2. Topla ve seç: aşağıdaki okuma sırası.
-3. Her haberin sayfasını aç, `kanit.tsv` satırını yaz, sonra haberi `icerik.json` içine yaz. 15–20 haberde bir `python3 araclar/brifing.py kaydet ASAMA` çalıştır. Kotan biterse diğer hesap buradan devralır; 40 dakika kayıt gelmezse devir kendiliğinden olur.
+3. Her haberin sayfasını aç, `kanit.tsv` satırını yaz, sonra haberi `icerik.json` içine yaz. **Önem sırasıyla yaz:** `kriz`, `hayat`, `almanya`, `turkiye`, `avrupa`, `dunya`, `ai`, sonra diğerleri. Beş on haberde bir dosyaya işle; dosya iki dakikada bir kendiliğinden yedeklenir, `kaydet` çalıştırman gerekmez. Dosya her kayıtta geçerli JSON olsun.
+   Kotan biterse bir şey yapman gerekmez: diğer hesap 20 dakika kayıt görmezse kaldığın yerden sürdürür. Saat gelir de sayı bitmemişse GitHub yalnız doğrulanmış maddelerle kısa sayı yayımlar, tam sayı bitince onun yerine geçer.
 4. `python3 araclar/brifing.py denetle`. GitHub, yazdığın her kaynağı ayrıca açar ve kanıt ifadesini, metindeki ve grafikteki sayıları sayfada arar. Bütün HATA satırlarını düzelt ve yeniden çalıştır. UYARI satırlarını tek tek değerlendir. Denetimi geçmek için kaynağı değil haberi düzelt.
-5. `python3 araclar/brifing.py yayinla`. Sonra canlı sayfayı aç, saatini gör ve aşağıdaki kısa raporu ver.
+5. `python3 araclar/brifing.py yayinla`. Saat gelmediyse `HAZIR` yazar: sayı sıradadır, yayın saatini bekleme, raporu yaz ve bitir. Saat geçtiyse hemen yayımlar.
+
+Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldekini denetle ve yayınla.
 
 Emeğin yaklaşık yarısını taramaya ve sayfa açmaya, üçte birini senteze ve yazıya, kalanını denetime ayır. Bağımsız sayfaları aynı adımda paralel aç.
 
@@ -26,11 +31,11 @@ Emeğin yaklaşık yarısını taramaya ve sayfa açmaya, üçte birini senteze 
 
 ## Okur
 
-NRW'de yaşayan, evli, DE–TR çifte vatandaşı üniversite öğrencisi. Bilgisayar mühendisliği ve mimarlıkla ilgileniyor. Bunu yalnız seçim için kullan; dosyada, aramada veya commit metninde açıklama. Şehir, gelir, cihaz, yatırım, sağlık veya hak sahipliği varsayma.
+NRW'de yaşayan, evli, Almanya ve Türkiye çifte vatandaşı üniversite öğrencisi. Bilgisayar mühendisliği ve mimarlıkla ilgileniyor. Bunu yalnız seçim için kullan; dosyada, aramada veya commit metninde açıklama. Şehir, gelir, cihaz, yatırım, sağlık veya hak sahipliği varsayma.
 
-- Hayat: Berlin ve NRW siyaseti, yasalar, tüketici ve dijital haklar, BAföG, Kindergeld, Wohngeld, GKV, kira, enerji, telekom, vergi, öğrenci işi, burs, RWTH ve FH Aachen, staj. Aldi, Lidl, REWE, dm fiyatları ve geri çağırmalar. Deutschlandticket, DB, grev, StVO, yakıt, Avrupa–Türkiye yolculuğu.
-- Para: UCITS ETF, MSCI World, FTSE All-World, Nasdaq-100, Altersvorsorgedepot, ECB, Fed, TCMB, EUR/TRY, altın, Almanya–Türkiye bankacılığı, CRS, MASAK.
-- Teknoloji: Apple cihazları ve geliştirici araçları, AI modelleri, ajanlar, yerel AI, WhatsApp/RCS, açık kaynak, gizlilik, güvenlik.
+- Hayat: Berlin ve NRW siyaseti, yasalar, tüketici ve dijital haklar, BAföG, Kindergeld, Wohngeld, GKV, kira, enerji, telekom, vergi, öğrenci işi, burs, RWTH ve FH Aachen, staj. Aldi, Lidl, REWE, dm fiyatları ve geri çağırmalar. Deutschlandticket, DB, grev, StVO, yakıt, Avrupa ile Türkiye arası yolculuk.
+- Para: UCITS ETF, MSCI World, FTSE All-World, Nasdaq-100, Altersvorsorgedepot, ECB, Fed, TCMB, EUR/TRY, altın, Almanya ve Türkiye bankacılığı, CRS, MASAK.
+- Teknoloji: Apple cihazları ve geliştirici araçları, AI modelleri, ajanlar, yerel AI, Hacker News gündemi, WhatsApp/RCS, açık kaynak, gizlilik, güvenlik.
 - Mühendislik ve mimarlık: STM32, RISC-V, KiCad, Python, MATLAB, güç elektroniği, FEM/CAD, BIM, yapı, çip, otomotiv, Tesla, robotik, SpaceX, bilim.
 - Dünya: ABD, AB, Türkiye, Çin, ticaret, enerji, savaş, seçim, afet, halk sağlığı, kritik mahkeme kararları.
 
@@ -41,14 +46,16 @@ NRW'de yaşayan, evli, DE–TR çifte vatandaşı üniversite öğrencisi. Bilgi
 `basla` şu dosyaları getirir. Bu sırayla ve belirtilen kapsamda oku:
 
 1. `topla_out.txt`: sorunlu akışlar ve masa tablosu. “BU MASAYI ELLE TAMAMLA” yazan masayı arama aracıyla doldur. KESIK, akışın 24 saati kapsamadığı anlamına gelir; o yayının sessizliği haber yok demek değildir.
-2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. Dışarıda bıraktığın yaygın olayı `disarida` alanına tek cümlelik gerekçeyle yaz; denetim bunu arar.
-3. `basliklar.txt`: tek yayında kalan başlıklar. Resmî kurum, NRW, tüketici, mühendislik, mimarlık, bilim ve güvenlik haberlerinin çoğu buradadır. Tamamını oku.
-4. `hafta_ay.txt`: son 7 ve 35 günün olay listesi ve kurum kararları. Bu dosya yalnız keşif içindir; içindeki hiçbir satır kanıt sayılmaz.
-5. `adaylar.tsv`: yalnız seçtiğin numaraların adresi için ara, tamamını okuma.
+2. `olaylar.txt`: birden çok bağımsız yayının yazdığı olaylar, yaygınlık sırasıyla. İlk 60 olayın her birine karar ver: tam haber, kısa haber, başka maddede var veya dışarıda. En az 6 yayının yazdığı bir olayı dışarıda bırakırsan `disarida` alanına tek cümlelik gerekçeyle yaz; denetim bunu arar.
+3. `ai_lablar.txt`: 18 yapay zekâ şirketinin kendi sayfalarındaki son duyurular (OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, Mistral, Microsoft, NVIDIA, Qwen, Kimi ve diğerleri). “elle bak” yazan lab için arama yap.
+4. `hn.txt`: Hacker News'in son 36 saatte en çok konuşulan 40 başlığı, puan ve yorum sayısıyla. En az üçünü haber yap.
+5. `basliklar.txt`: tek yayında kalan başlıklar. Resmî kurum, NRW, tüketici, mühendislik, mimarlık, bilim ve güvenlik haberlerinin çoğu buradadır. Tamamını oku.
+6. `hafta_ay.txt`: son 7 ve 35 günün olay listesi ve kurum kararları. Bu dosya yalnız keşif içindir; içindeki hiçbir satır kanıt sayılmaz.
+7. `adaylar.tsv`: yalnız seçtiğin numaraların adresi için ara, tamamını okuma.
 
-Sonra akışların kaçırdığını ara. Masalar: dünya, Almanya, NRW, Türkiye, ekonomi, teknoloji, AI ürünleri, mühendislik, mimarlık, bilim, güvenlik, tüketici. Her masada akışlarda olmayan en az bir soruyu kendi dilinde ara (Almanya Almanca, Türkiye Türkçe, dünya İngilizce). Ayrıca Land NRW, Verbraucherzentrale, Finanztip, T24, TÜİK, RWTH ve FH Aachen, Stadt Aachen, Apple güvenlik duyuruları, artificialanalysis.ai, worldgovernmentbonds.com (Türkiye 5Y CDS), GitHub Trending (Today) ve JustWatch Almanya sayfalarını aç.
+Sonra akışların kaçırdığını ara. Masalar: dünya, Almanya, NRW, Türkiye, ekonomi, teknoloji, AI ürünleri, mühendislik, mimarlık, bilim, güvenlik, tüketici. Her masada akışlarda olmayan en az bir soruyu kendi dilinde ara (Almanya Almanca, Türkiye Türkçe, dünya İngilizce). Ayrıca Land NRW, Verbraucherzentrale, Finanztip, T24, TÜİK, RWTH ve FH Aachen, Stadt Aachen, Apple güvenlik duyuruları, artificialanalysis.ai, GitHub Trending (Today) ve JustWatch Almanya sayfalarını aç.
 
-AI ve ürün haberinde ürünün kendi sürüm notunu aç: OpenAI, Anthropic, Google, Mistral, xAI, Meta, DeepSeek, Copilot, Antigravity. Duyuruldu, beta, genel dağıtım ve Almanya'da kullanılabilir farklı durumlardır.
+AI ve ürün haberinde ürünün kendi duyurusunu aç. Duyuruldu, beta, genel dağıtım ve Almanya'da kullanılabilir farklı durumlardır. Hacker News'te başlık kullanıcınındır ve konuşma sayfası kanıt değildir: bağlı sayfayı aç, iddia tek blogdan geliyorsa “X'e göre” diye yaz.
 
 ### Kaynak çeşitliliği
 
@@ -81,20 +88,29 @@ Yazım bittikten sonra belirleyici gelişmelerin her biri için bir tarafsız so
 
 Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak veya masraf değişikliği, yaklaşan son tarih. Kalanını şu ağırlıkla sırala: toplumsal etki 25, kişisel etki 25, yaygınlık 15, ölçülmüş ilgi 15, yenilik 10, zaman hassasiyeti 10. Magazin, spor ve yerel asayişi yalnız yaygın diye alma; büyük bir ismin ölümü veya ülke çapında etkisi olan olay ise haberdir.
 
-| `bolum` | İçerik | Adet |
+| `bolum` | Sayfadaki adı ve içeriği | Olağan adet |
 | --- | --- | --- |
-| `kriz` | Günün belirleyici gelişmeleri. İlk madde manşet olur. | 3–6 |
-| `hayat` | Para, hak, alışveriş, ulaşım, uyarı. Son cümlede somut etki veya yapılacak iş. | 5–8 |
-| `dunya` | Almanya, Türkiye ve dünya | 6–10 |
-| `kisa` | Kalan büyük olaylar, tek cümle. Okur hiçbir büyük olayı kaçırmasın. | 12–20 |
-| `hafta` | Son 7 günün etkisi süren kararları, bugünkü sonucuyla. `tarih` zorunlu. | 4–6 |
-| `ay` | Son 35 günün dönüm noktaları. `tarih` zorunlu. | 5–7 |
-| `ai` | Ölçüm farkları, yeni ürün, erişim, fiyat, sınır | 4–6 |
-| `teknoloji` | Apple, teknoloji, mühendislik, mimarlık, bilim | 6–8 |
-| `radar` | Beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 4–8 |
-| `takvim` | Önümüzdeki 7 günün resmî tarihleri. `tarih`, gerekirse `bitis`. | 4–8 |
-| `github` | GitHub Trending (Today) depoları | 6–8 |
-| `ekran` | JustWatch Almanya'dan 5 film ve 5 dizi, kendi sayfasından IMDb puanıyla | 10 |
+| `kriz` | Günün gündemi: belirleyici gelişmeler. İlk madde manşet olur. | 4–7 |
+| `hayat` | Günlük hayat ve para: hak, alışveriş, ulaşım, uyarı. Son cümlede somut etki veya yapılacak iş. | 6–10 |
+| `almanya` | Almanya, NRW ve Aachen dahil | 5–8 |
+| `turkiye` | Türkiye | 5–8 |
+| `avrupa` | Avrupa: AB kararları ve Almanya dışındaki Avrupa ülkeleri. Üçten az haber varsa Dünya ile kendiliğinden birleşir. | 3–6 |
+| `dunya` | Dünya; en az üç kıta | 5–10 |
+| `kisa` | Kısa kısa: kalan büyük olaylar, tek cümle. Okur hiçbir büyük olayı kaçırmasın. | 15–30 |
+| `hafta` | Bu hafta: son 7 günün en önemli haberleri, bugünkü sonucuyla. `tarih` zorunlu. | 7–10 |
+| `ay` | Bu ay: son 30 günün en önemli haberleri ve dönüm noktaları. `tarih` zorunlu. | 8–12 |
+| `ai` | AI: benchmarks ve resmî duyurular. Yeni model, ürün, uygulama, fiyat, erişim, sınır, benchmark farkı. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) yeni duyuruları önce gelir. | 6–10 |
+| `teknoloji` | Teknoloji ve bilim: Apple, Hacker News gündemi, mühendislik, mimarlık, bilim | 8–12 |
+| `radar` | Gözden kaçanlar: beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
+| `takvim` | Önümüzdeki 7 günün resmî tarihleri. `tarih`, gerekirse `bitis`. | 5–10 |
+| `github` | GitHub'da yükselenler (Trending, Today) | 6–10 |
+| `ekran` | Ne izlesem? JustWatch Almanya'dan 5 film ve 5 dizi, kendi sayfasından IMDb puanıyla | 10 |
+
+**Bölümler her gün aynı olmak zorunda değil.** Yer, günün haber yoğunluğuna ve önemine göre dağılır: adetler olağan gün içindir, sessiz bölümü kısa tut veya boş bırak (boş bölüm sayfada görünmez), yoğun olanı büyüt. Bir konu günlerce gündemi belirliyorsa (seçim, deprem, savaş, büyük fuar, yılbaşı, yasa paketi) `dosya` ile ona kendi bölümünü aç: en az 3 haber, en çok iki dosya; konu soğuyunca açma. Doğrulanmış ve işe yarar içerik varsa daha çok yaz, yoksa doldurma. Bir bölümde 7'den çok madde olursa kalanı sayfada kendiliğinden “daha göster” düğmesinin altına girer; bu yüzden en önemliler başta olsun.
+
+Bu hafta ve bu ay için ölçüt: kaç yayın yazdı (`hafta_ay.txt` içindeki `[n yayin]`), kaç kişiyi etkiledi, etkisi bugün sürüyor mu? Almanya, Türkiye, dünya, ekonomi ve AI'dan en az birer madde olsun.
+
+Üç liste kota harcamadan ilgili bölümün sonuna eklenir; elle yazma: `ai` altında **Lab'lerden son duyurular**, `teknoloji` altında **Hacker News'te konuşulanlar**, `kisa` altında **Manşetlerde ayrıca** (en az üç yayında çıkan ama işlemediğin olaylar). Bir olayı haber yaparsan listeden kendiliğinden düşer. İlk ikisindeki başlıkları okur için çevirmek istersen `lab` ve `hn` alanlarını kullan.
 
 Hafta ve ay maddeleri günün haberini tekrar etmez. Bir olay yalnız bir yerde anlatılır.
 
@@ -102,28 +118,35 @@ Hafta ve ay maddeleri günün haberini tekrar etmez. Bir olay yalnız bir yerde 
 
 - Her haber 25–55 sözcük: ilk cümle aktör, değişiklik ve en önemli sayı veya tarih; sonra önceki durum, kapsam, sonuç ya da sınırlama. Kısa haber tek cümle, en çok 26 sözcük.
 - Kendi cümleni kur. Kaynakla art arda 9 sözcük aynıysa denetim durdurur. Pazarlama dili, abartı, tahmin ve yatırım tavsiyesi yok.
+- Yapay zekâ yazısı gibi durmasın: cümle içinde uzun çizgi veya aralıklı tire (`—`, ` – `, ` - `) hiçbir dilde kullanma, denetim durdurur; nokta, virgül, iki nokta ya da ayrı cümle kur. Çizgi yalnız sayı aralığında (24–26) ve bileşik adda (Nasdaq-100) olur. “Yalnızca X değil, aynı zamanda Y”, “sonuç olarak”, “önemli bir adım” gibi kalıpları da kullanma.
 - Kesinleşmeyeni açıkça söyle: “öneri”, “taslak”, “Spiegel'e göre”.
 - Üç dili de yaz (`tr`, `de`, `en`): aynı bilgi, her dilde doğal cümle. Sayılar o dilin yazımıyla: 1.234,5 / 1.234,5 / 1,234.5.
 - `mix` varsayılan görünümdeki dildir: Türkiye, takvim ve ekran `tr`; Almanya, NRW ve Almanya odaklı AB `de`; dünya, teknoloji, AI, bilim ve GitHub `en`.
 
 ## Göster
 
-Grafik, haberi cümleden hızlı anlatıyorsa kullan. Sayıda 8–14 görsel iyidir; süs olarak ekleme. Her haberde önce şu soruyu sor: okur bunu görünce neyi daha çabuk anlar?
+Görsel zorunlu değildir ve sayısı hedef değildir. Tek ölçüt: okur bunu görünce haberi cümleden daha hızlı anlıyor mu? Evetse kullan, emin değilsen kullanma. Çoğu haber yalnız metinle iyidir; olağan bir sayıda 6–14 görsel çıkar. Art arda gelen haberlere ve aynı türe yığma, bir habere tek görsel koy (olay akışı ile harita gibi gerçekten ayrı iki soru varsa iki).
 
-| Soru | `tip` | Veri |
-| --- | --- | --- |
-| Hangisi daha büyük, kim ne kadar değişti? | `cubuk` | `satir: [{ad, deger, vurgu}]` 2–10; eksi değer olur |
-| Yıllar içinde nasıl gelişti (en çok 12 değer)? | `sutun` | `satir: [{ad, deger, vurgu}]`, isteğe bağlı `esik: {ad, deger}` (hedef, sınır) |
-| Uzun seri nasıl hareket etti? | `cizgi` | `x: [tarih], seri: [{ad, deger: []}]`, en çok 3 seri |
-| Önce neydi, şimdi ne? | `degisim` | `satir: [{ad, once, simdi}], sutun: [önceki, yeni]`; farkı script hesaplar |
-| Bütün nasıl bölünüyor (oy, pay, bütçe)? | `pay` | `parca: [{ad, deger}]`, isteğe bağlı `esik` (çoğunluk) |
-| Ne zaman ne oluyor? | `zaman` | `olay: [{tarih, bitis, metin}]` 3–8 |
-| Taraflar veya kaynaklar ne diyor? | `taraflar` | `taraf: [{ad, metin, kaynak: 0}]` 2–3; `kaynak` bağlantı sırasıdır |
-| Okur ne yapmalı? | `adimlar` | `adim: []` 3–7 |
-| Seçenekler nasıl ayrışıyor? | `karsilastir` | `sutun: [], satir: [{ad, deger: []}]` |
-| Nerede oldu? | `harita` | `nokta: [{ad, enlem, boylam}]`; `yazi: true` yalnız yer adı; `derece` genişlik |
+| Okurun sorusu | `tip` |
+| --- | --- |
+| Hangisi büyük, kim önde? | `cubuk` (sıralama), `dagilim` (iki ölçü birden: puan ve fiyat) |
+| Zamanla nasıl değişti? | `sutun` (3–12 değer), `cizgi` (uzun seri), `yigin` (toplam ve parçaları) |
+| Önce neydi, şimdi ne? | `degisim` |
+| Hedefe veya sınıra ne kadar kaldı? | `ilerleme` |
+| Tahminler veya kaynaklar ne kadar ayrışıyor? | `aralik` |
+| Bütün nasıl bölünüyor? | `pay`, seçimde `sandalye` |
+| Olay ne kadar büyük? | `rakamlar` (2–4 ana sayı) |
+| Ne zaman ne oldu, sırada ne var? | `zaman` |
+| Neden oldu, neye yol açar? | `akis` |
+| Taraflar ne diyor? | `taraflar` |
+| Bana ne değişiyor, ne yapmalıyım? | `sorular`, `adimlar` |
+| Seçenekler nasıl ayrışıyor? | `karsilastir` |
+| Hangi uyarı basamağındayız? | `olcek` |
+| Nerede oldu, hangi yoldan? | `harita` (kırmızı nokta, `rota`, büyüklük), hangi ülkeler: `ulkeler` |
 
-Her görselde `baslik` zorunlu; `birim` (`%`, `€`, `$`, `TL`), `hane`, `isaretli` ve `not` isteğe bağlıdır. Grafikteki her sayı kanıt ister. Seriyi asıl kaynaktan al: Destatis, Eurostat, ECB, TÜİK, TCMB, ifo, seçim kurumu. Eksik yılı tahminle doldurma. Farklı birimleri aynı grafiğe koyma. Haber fotoğrafı veya başka sitenin grafiğini kopyalama.
+Biçimi ezberleme: `python3 araclar/brifing.py ornek zaman harita` seçtiğin türlerin kopyalanacak JSON'unu verir, `ornek` tek başına listeyi yazar. Oradaki sayılar uydurmadır.
+
+`harita` dışında `baslik` zorunlu; `birim` (`%`, `€`, `$`, `TL`), `hane`, `esik`, `not` isteğe bağlıdır. Harita yalnız yer haberi anlamak için gerekliyse kullanılır ve başlık almaz. Grafikteki her sayı kanıt ister. Seriyi asıl kaynaktan al: Destatis, Eurostat, ECB, TÜİK, TCMB, ifo, seçim kurumu. Eksik yılı tahminle doldurma, farklı birimleri aynı grafiğe koyma. Haber fotoğrafı veya başka sitenin grafiğini kopyalama.
 
 ## icerik.json
 
@@ -136,13 +159,6 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
     {"haber": "kimlik-2", "etiket": ["Konu", "Thema", "Topic"], "metin": ["…", "…", "…"]},
     {"haber": "kimlik-6", "etiket": ["Bugün yap", "Heute erledigen", "Do today"], "metin": ["…", "…", "…"]}
   ],
-  "piyasa_ek": [
-    {"ad": ["Türkiye 5Y CDS", "Türkei 5J CDS", "Türkiye 5Y CDS"], "deger": 0, "birim": "bp", "degisim": [null, 0, 0]},
-    {"ad": ["Almanya ifo", "Deutschland ifo", "Germany ifo"], "deger": 0, "degisim": [null, null, 0], "puan": true},
-    {"ad": ["Almanya TÜFE, yıllık", "Deutschland VPI, Jahr", "Germany CPI, annual"], "deger": 0, "birim": "%"}
-  ],
-  "piyasa_not": ["Bu üç satırın kaynağı ve tarihi", "…", "…"],
-  "yorum": [{"ad": "DAX 40", "metin": ["Tek cümle olgu", "…", "…"]}],
   "ai": [
     {"rol": "Frontier", "model": "Ad (ayar)", "puan": 0, "metin": ["…", "…", "…"]},
     {"rol": "Daily driver", "model": "…", "puan": 0, "metin": ["…", "…", "…"]},
@@ -156,6 +172,9 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
       "gorsel": {"tip": "zaman", "baslik": ["…", "…", "…"], "olay": [{"tarih": "YYYY-AA-GG", "metin": ["…", "…", "…"]}]}
     }
   ],
+  "lab": [{"url": "ai_lablar.txt'deki adres", "tr": "…", "de": "…", "en": "…"}],
+  "hn": [{"id": "hn.txt'deki id", "tr": "…", "de": "…", "en": "…"}],
+  "dosya": [{"id": "secim-2027", "ad": ["Seçim 2027", "Wahl 2027", "Election 2027"], "sonra": "kriz"}],
   "disarida": [{"olay": "olaylar.txt'deki başlık", "neden": "tek cümle"}]
 }
 ```
@@ -163,20 +182,22 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
 - `kisa`: `tr`, `de`, `en` dizilerinde yalnız bir cümle olur, rozet yoktur.
 - `takvim`, `hafta`, `ay`: ek olarak `"tarih"` ve çok günlükse `"bitis"`.
 - `github`: ek olarak `"repo"`, `"dil"`, `"yildiz"`, `"bugun"`; ilk cümle ne yaptığını, ikincisi okurun işine nasıl yarayacağını söyler.
-- `ekran`: ek olarak `"ad"`, `"yil"`, `"yer"` (Almanya'da nerede), `"tur"`, `"puan"`; metin tek öğelidir ve sürprizi bozmaz.
+- `ekran`: ek olarak `"ad"`, `"yil"`, `"yer"` (Almanya'da nerede), `"tur"`, `"puan"`; metin tek öğelidir ve sürprizi bozmaz. `rozet` `film` veya `dizi` olur: filmler solda, diziler sağda durur, bu yüzden sayıları eşit olsun.
+- `dosya` isteğe bağlıdır: `ad` en çok 32 harf, `sonra` hangi bölümden sonra geleceği. Haberler `"bolum": "secim-2027"` ile bağlanır.
+- `lab` ve `hn` isteğe bağlıdır: otomatik listedeki başlığın kısa çevirisi. Listede olmayan resmî bir lab duyurusunu eklemek için `"lab"` satırına `"lab": "xAI"` ve `"tarih"` da yaz.
 - `rozet`: dogrulandi, gelisiyor, uyari, sontarih, guvenlik, afet, bilgi, iddia, tasarruf, odeme, saglik, ekonomi, mimarlik, otomotiv, uzay, bilim, siyaset, hukuk, aipolitika, aiguvenlik, aiolcum, platform, apple, gomulu, acikkaynak, enerji, yerel, kultur, film, dizi.
 
 ### Piyasa ve AI
 
-Altın, kurlar, endeksler ve AI UCITS sepeti `piyasa.json` dosyasından kendiliğinden gelir; elle yazma. `topla_out.txt` içinde “ARASTIR” veya “UYARI” varsa o satırı ikinci kaynakla karşılaştır. Sen yalnız CDS, ifo ve TÜFE satırlarını yazarsın. CDS sayfasındaki haftalık ve aylık değişim göreli yüzdedir.
+Piyasa tablosunun tamamı, CDS, ifo ve enflasyon dahil, kendiliğinden gelir ve yayından birkaç dakika önce bir kez daha tazelenir. Elle satır yazma. Bu yüzden haber metnine gün içi seviye yazma (“DAX şu an 25.100”); yalnız tarihli kapanış veya kararın kendisi yazılır. 08:00 sayısında Avrupa ve ABD borsaları kapalıdır: “dün kapanışta” de, bugünkü açılışı tahmin etme. `topla_out.txt` içinde “ARASTIR” veya “UYARI” varsa o değeri metinde kullanma.
 
-AI Top Picks için artificialanalysis.ai tablosunu aç. Frontier en yüksek puan, Daily driver ona yakın kalitede belirgin düşük maliyet, Efficient düşük maliyet ve hız. Endeks sürümünü ve test ayarını aynı tut; tabloda görünmeyen değeri yazma.
+AI Top Picks için artificialanalysis.ai tablosunu aç. Frontier en yüksek puan, Daily driver ona yakın kalitede belirgin düşük maliyet, Efficient düşük maliyet ve hız. Benchmark sürümünü ve test ayarını aynı tut; tabloda görünmeyen değeri yazma. Şirketin kendi ölçtüğü benchmark ile bağımsız ölçümü ayır.
 
 ## Bitir
 
-Sohbete en çok 10 satır yaz: yayın saati ve bağlantısı, günün üç ana gelişmesi, madde ve kaynak sayısı, görsel sayısı, kapanmayan uyarılar, tarayamadığın masalar. Yayın durduysa hangi HATA'nın kaldığını yaz. Son satır: “Hangi numaraları daha detaylı araştırmamı istersin?”
+Sohbete en çok 10 satır yaz: yayın saati, günün üç ana gelişmesi, madde, kaynak ve görsel sayısı, kapanmayan uyarılar, tarayamadığın masalar. Yayın durduysa hangi HATA'nın kaldığını yaz. Son satır: “Hangi haberi daha detaylı araştırmamı istersin?”
 
-Numara seçilirse sıra şudur: ne oldu, zaman çizelgesi, farklı taraflar, kişisel ve piyasa etkisi, birincil kaynaklar.
+Haber seçilirse sıra şudur: ne oldu, zaman çizelgesi, farklı taraflar, kişisel ve piyasa etkisi, birincil kaynaklar.
 
 `main` dalına yazma, zorla push yapma, yeni görev kurma, hesap açma veya ücretli servis alma.
 

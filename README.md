@@ -1,7 +1,7 @@
 <h1 align="center">Dünya yansa haberin olur, korkma.</h1>
 
 <p align="center">
-  Günde iki kez hazırlanan kişisel haber gazetesi.<br>
+  Her gün tam 08:00 ve 20:00'de çıkan kişisel haber gazetesi.<br>
   Kaynağı açılmış haberler, dört dil görünümü, sıfır reklam ve izleyici.
 </p>
 
@@ -21,21 +21,23 @@
 
 | Ufuk | İçerik |
 | --- | --- |
-| **Bugün** | Belirleyici gelişmeler, hayatı etkileyen kararlar, Almanya, Türkiye ve dünya, kısa haberler, piyasalar |
-| **Bu hafta** | Son 7 günün etkisi süren kararları ve bugünkü sonucu |
-| **Bu ay** | Son 35 günün dönüm noktaları |
+| **Bugün** | Belirleyici gelişmeler, hayatı etkileyen kararlar, Almanya, Türkiye, Avrupa ve dünya, kısa haberler, piyasalar |
+| **Bu hafta** | Son 7 günün en önemli haberleri ve bugünkü sonucu |
+| **Bu ay** | Son 30 günün en önemli haberleri |
 | **Önümüzdeki 7 gün** | Son tarihler, tatiller, etkinlikler |
-| **İlgi alanları** | AI ölçümleri, Apple, mühendislik, mimarlık, bilim, GitHub, film ve dizi |
+| **İlgi alanları** | AI benchmarks ve lab duyuruları, Hacker News, Apple, mühendislik, mimarlık, bilim, GitHub, film ve dizi |
 
 Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi cümleden hızlı anlatıyorsa grafik, zaman çizelgesi, karşılaştırma tablosu veya harita eklenir.
 
 ## Doğruluk nasıl korunuyor?
 
-1. **Geniş tarama.** Yaklaşık 140 akış ve 110'dan fazla bağımsız yayın grubu okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar tek olayda birleşir.
+1. **Geniş tarama.** Saatte bir yaklaşık 150 akış, 110'dan fazla bağımsız yayın grubu, 18 yapay zekâ lab'i ve Hacker News okunur. Aynı olayı anlatan Türkçe, Almanca ve İngilizce başlıklar tek olayda birleşir.
 2. **Önce kanıt.** Haberden önce kaynak sayfa açılır ve dayanak ifade kaydedilir.
 3. **Bağımsız kontrol.** GitHub Actions her kaynağı yeniden açar; ifadeyi ve sayıları sayfada arar.
 4. **Kapsama kontrolü.** Birçok yayının yazdığı bir olay sayıda yoksa yayın durur.
 5. **İki kaynak kuralı.** Kriz, savaş, siyasi iddia ve hak haberlerinde birbirinden bağımsız iki kaynak gerekir.
+
+“Lab'lerden son duyurular”, “Hacker News'te konuşulanlar” ve “Manşetlerde ayrıca” otomatik listelerdir: başlık ve bağlantı kaynağındaki gibidir, ayrıca doğrulanmaz.
 
 Yazılar yapay zekâ ile hazırlanır ve hata içerebilir. Önemli bir karardan önce haberin altındaki kaynağı aç.
 
@@ -48,20 +50,32 @@ flowchart LR
   C --> D[(taslak dalı)]
   D -->|GitHub Actions| E{Kaynak ve<br>sayı kontrolü}
   E -->|hata| C
-  E -->|temiz| F[Sabit şablon]
-  F --> G[Canlı sayfa<br>ve arşiv]
+  E -->|temiz| F[Sırada bekler]
+  F -->|GitHub Actions<br>son piyasa verisi| G[08:00 ve 20:00<br>canlı sayfa ve arşiv]
 ```
 
-Ajan yalnız araştırır ve yazar. Tasarım, dört dil, grafikler ve mobil görünüm sabit şablondan gelir. İki hesap birbirini yedekler: birinin kotası biterse diğeri son kayıttan sürdürür.
+Ajan yalnız araştırır ve yazar. Tasarım, dört dil, grafikler ve mobil görünüm sabit şablondan gelir. İki hesap birbirini yedekler: birinin kotası biterse diğeri son kayıttan sürdürür. Saat geldiğinde sayı bitmemişse yalnız doğrulanmış haberlerle kısa sayı çıkar, tam sayı bitince yerine geçer.
+
+## Gün içinde ne zaman ne olur?
+
+| Saat (Berlin) | Ne olur | Kim yapar |
+| --- | --- | --- |
+| Saatte bir | Akışlar, lab duyuruları, Hacker News ve piyasa toplanır | GitHub Actions |
+| 07:00 ve 19:00 | Yeni sayı araştırılır ve yazılır | Hesap A |
+| 07:10, 07:40, 08:10, 08:40 ve akşam aynısı | Kontrol; A başlamadıysa veya yarıda kaldıysa işi sürdürür | Hesap B |
+| 07:55 ve 19:55 | Piyasa verisi son kez yenilenir | GitHub Actions |
+| **08:00 ve 20:00** | **Sayı yayına girer** | GitHub Actions |
 
 ## Repo düzeni
 
 | Yol | Görev |
 | --- | --- |
 | [`The-Daily-Briefing.md`](The-Daily-Briefing.md) | Ajanın okuduğu yayın talimatı |
+| [`AGENTS.md`](AGENTS.md) | Repoyu açan her ajan için kısa kural |
 | [`araclar/`](araclar) | Toplama, denetim, sayfa üretimi, yayın komutları |
-| [`sablon/`](sablon) | Sabit tasarım ve harita verisi |
-| [`docs/`](docs) | [Kurulum ve işletim](docs/OPERASYON.md), [tasarım notları](docs/TASARIM.md) |
-| `gh-pages` dalı | Canlı sayfa ve arşiv |
+| [`sablon/`](sablon) | Sabit tasarım, 20 görsel türünün örnekleri, harita verisi |
+| [`docs/`](docs) | [Kurulum ve işletim](docs/OPERASYON.md), [tasarım notları](docs/TASARIM.md), [görsel galerisi](docs/galeri.html) |
+| [`.github/workflows/`](.github/workflows) | `topla` (saatte bir), `dogrula` (kaynak kontrolü), `yayin` (tam saatinde yayın) |
+| `veri`, `taslak`, `gh-pages` dalları | Toplanan veri, yazılmakta olan sayı, canlı sayfa ve arşiv |
 
 Harita verisi: [Natural Earth](https://www.naturalearthdata.com/), [world-atlas](https://github.com/topojson/world-atlas) üzerinden.

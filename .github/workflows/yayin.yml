@@ -1,0 +1,48 @@
+# 08:00 ve 20:00 yayini. Ajanin ilk kaydiyla baslar ve saati bekler; cron gecikmesinden etkilenmez.
+# Son 5 dakikada piyasa verisini tazeler. Ajan bitirdiyse tam sayi, yarida kaldiysa dogrulanmis
+# maddelerle kisa sayi yayinlanir; tam sayi hazir olunca onun yerine gecer. Ajan kotasi harcamaz.
+name: Saatinde yayinla
+
+on:
+  push:
+    branches: [taslak]
+    paths: ["taslak/durum.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: yayin
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      TZ: Europe/Berlin
+      GH_TOKEN: ${{ github.token }}
+      BRIFING_CALISMA: ${{ github.workspace }}/calisma
+      BRIFING_REPO: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+
+      - name: Saati bekle ve gh-pages'e yaz
+        id: yayin
+        run: python3 araclar/brifing.py saatinde
+
+      - name: Pages derlemesini baslat ve canliyi kontrol et
+        if: steps.yayin.outputs.sayi != ''
+        run: |
+          set -uo pipefail
+          # Actions'in kendi anahtariyla yazilan commit Pages'i kendiliginden baslatmaz
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::Pages derlemesi istenemedi"
+          URL="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+          for i in $(seq 1 60); do
+            curl -sf "$URL?s=$(date +%s)" | grep -q 'name="sayi" content="${{ steps.yayin.outputs.sayi }}"' && echo "CANLI $(date +%H:%M:%S)" && exit 0
+            sleep 5
+          done
+          echo "::error::Sayi gh-pages dalinda ama canli sayfada gorunmuyor: Settings > Pages"; exit 1

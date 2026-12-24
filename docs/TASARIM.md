@@ -10,7 +10,10 @@ Bu dosya insan içindir. Günlük çalıştırma onu okumaz; görünüşün tek 
 | Mobil düzen | `sablon/sablon.html`, `@media (max-width: 700px)` bloğu |
 | Bölüm adı, bölüm sırası, rozet | `araclar/uret.py`, `BOLUM` ve `ROZET` |
 | Piyasa tablosunun satırları | `araclar/uret.py`, `PIYASA` |
-| Yeni grafik türü | `araclar/uret.py` içinde `g_ad` işlevi, `GORSEL` listesi ve şablonda stili; `araclar/denetim.py` içinde değer sınırı |
+| Yeni grafik türü | `araclar/uret.py` içinde `g_ad` işlevi, `GORSEL` listesi ve şablonda stili; `araclar/denetim.py` içinde değer sınırı; `sablon/ornekler.json` içinde örneği |
+| Otomatik listeler (AI lab'leri, Hacker News, Manşetlerde ayrıca) | `araclar/uret.py`, `lab_satirlari`, `hn_satirlari`, `mansetler` |
+
+20 görsel türünün tamamı [galeri.html](galeri.html) sayfasında örnek veriyle durur; dosyayı indirip aç veya `python3 araclar/brifing.py galeri` ile yeniden üret.
 
 Değişiklikten sonra son sayının verisiyle dene: `python3 araclar/brifing.py uret`. Çıkan dosyayı 360, 390, 768, 1280 ve 1440 piksel genişlikte, açık ve koyu modda, dört dilde aç.
 
@@ -21,6 +24,11 @@ Değişiklikten sonra son sayının verisiyle dene: `python3 araclar/brifing.py 
 - Grafik renkleri sabit sırada: mavi, turuncu, yeşil, sonra gri. Üç renk renk körlüğü denetiminden geçti. Yalnız haberin anlattığı değer vurgu rengi alır, kalanı gridir.
 - Her grafikte değerler yazıyla da görünür; bilgi yalnız renkle veya fareyle verilmez. Çizgi grafiğin altında sayı tablosu vardır.
 - Telefonda piyasa tablosu hiçbir sütunu gizlemez: ad ve değer üstte, eğri ile gün, hafta ve ay altta durur.
+- Görsel yalnız haberi cümleden hızlı anlatıyorsa kullanılır; her habere görsel koyma hedefi yoktur.
+- Meclis dağılımı en çok yedi parti rengi ve gri kullanır; her partinin adı ve sandalye sayısı yanında yazar.
+- Yedi maddeden uzun bölümde kalanı “daha göster” düğmesiyle açılır: yükseklik 520 ms, maddeler 34 ms arayla belirir, kapanırken düğme yerinde kalır. Hareketi azalt ayarında animasyon yoktur; sayfada arama ve `#haber-N` bağlantısı kapalı maddeyi de açar; betik yoksa hepsi açıktır.
+- Bölümler esnektir: boş bölüm görünmez, üçten az Avrupa haberi Dünya ile birleşir, dönemsel konu `dosya` alanıyla kendi bölümünü alır. Otomatik listeler ayrı kategori değildir, ilgili bölümün sonunda durur.
+- Haber numarası ve harita başlığı yoktur. Aylık göstergeler (ifo, enflasyon) günlük değişimi olmadığı için ayrı tablodadır.
 - Harita verisi Natural Earth 1:50m (world-atlas, `sablon/dunya.json`). Sayfaya yalnız gereken bölge girer.
 - MIX görünümünde başlık ve gövde aynı dilden gelir; grafik metni de haberin dilini izler.
 

@@ -97,6 +97,16 @@ TEK 24 U heise heise https://www.heise.de/rss/heise-atom.xml
 TEK 24 U Golem Golem https://rss.golem.de/rss.php?feed=RSS2.0
 TEK 24 U CondeNast Ars https://feeds.arstechnica.com/arstechnica/index
 TEK 24 U Verge TheVerge https://www.theverge.com/rss/index.xml
+TEK 24 U CondeNast Wired https://www.wired.com/feed/rss
+TEK 24 U ZiffDavis CNET https://www.cnet.com/rss/news/
+TEK 24 U ZiffDavis ZDNET https://www.zdnet.com/news/rss.xml
+TEK 24 U Engadget Engadget https://www.engadget.com/rss.xml
+TEK 48 U MITTR MIT-TechReview https://www.technologyreview.com/feed/
+TEK 24 U Future TomsHardware https://www.tomshardware.com/feeds/all
+TEK 48 U BleepingComputer BleepingComputer https://www.bleepingcomputer.com/feed/
+TEK 48 U Phoronix Phoronix https://www.phoronix.com/rss.php
+TEK 48 U TNW TheNextWeb https://thenextweb.com/feed
+TEK 168 U selfhst Selfhst https://selfh.st/rss/
 TEK 24 U TechCrunch TechCrunch https://techcrunch.com/feed/
 TEK 48 U Register TheRegister https://www.theregister.com/headlines.atom
 TEK 48 U 404media 404media https://www.404media.co/rss/
@@ -147,6 +157,8 @@ FILM 96 U epdFilm epd-Film https://www.epd-film.de/rss.xml
 GIT 48 I GitHub GitHub-Trending @trend https://github.com/trending?since=daily
 GIT 48 I HuggingFace HF-Modeller @hfmodel https://huggingface.co/api/models?sort=trendingScore&limit=15
 ILGI 36 I HN HackerNews https://hnrss.org/frontpage?points=150
+ILGI 36 I Lobsters Lobsters https://lobste.rs/rss
+ILGI 24 I Reuters Reuters-Basliklari https://news.google.com/rss/search?q=site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en
 ILGI 24 I Trends TrendsDE https://trends.google.com/trending/rss?geo=DE
 ILGI 24 I Trends TrendsTR https://trends.google.com/trending/rss?geo=TR
 ILGI 24 I Trends TrendsUS https://trends.google.com/trending/rss?geo=US
@@ -206,6 +218,7 @@ def rss(b):
         if not isinstance(k,str):k=k[1] or k[2]
         t=tag(x,"title");s=tag(x,"description","summary");v=tag(x,"ht:approx_traffic")
         yield when(tag(x,"pubDate","published","updated","dc:date")),t+(f" [{v} arama]" if v else ""),k,"" if s==t else s
+COP=re.compile(r"Wordle|NYT (?:Mini|Connections|Strands|Pips)|\bdeals?\b|promo code|coupon|discount code|Save (?:up to )?\$?\d+|\d+% off|lowest price|Gutschein|Tagesangebot|Best .{0,40}(?:Gifts|Phone Plans|Mattress)",re.I)   # alisveris ve bulmaca
 def feed(l):
     p=l.split();desk,h,tur,sahip,n=p[:5];f=globals()[p[5][1:]] if p[5][0]=="@" else rss;u=p[-1]
     err="AKIS BOS";it=[]
@@ -216,7 +229,7 @@ def feed(l):
             if "HTTP Error 4" in str(e):break
             time.sleep(1)
         if it:break
-    o=[(d,desk,n,sahip,tur,t,temiz(k),s[:OZ]) for d,t,k,s in it if d and t and NOW-H(hours=int(h))<=d<=NOW+H(hours=1)]
+    o=[(d,desk,n,sahip,tur,t,temiz(k),s[:OZ]) for d,t,k,s in it if d and t and NOW-H(hours=int(h))<=d<=NOW+H(hours=1) and not(tur=="U" and COP.search(t))]
     ds=[d for d,*_ in it if d]
     uzun=[(d,desk,n,sahip,tur,t,temiz(k),"") for d,t,k,s in it if d and t and tur=="K" and desk in("EKO","DE") and NOW-H(days=35)<=d<NOW-H(hours=int(h))]
     return dict(uzun=uzun,n=n,desk=desk,h=int(h),tur=tur,err="" if it else err,top=len(it),nd=len(it)-len(ds),yeni=max(ds,default=None),dolu=bool(ds) and len(o)==len(it) and f is rss,o=o)
@@ -275,7 +288,7 @@ def topla():
         for g,y,i,k in G[:160]:
             bas=max(g,key=lambda r:(r[4] in"HD",r[0]))
             f.write(f"[{len(y)} yayin{', ilgi '+'+'.join(sorted(i)) if i else ''}{', kurum '+'+'.join(sorted(k)) if k else ''}] {ts(bas)} {bas[5][:150]}\n    {', '.join(f'{r[2]}:{no[id(r)]}' for r in sorted(g,key=lambda r:-r[0].timestamp())[:9])}\n")
-    json.dump([dict(yayin=len(y),kurum=len(k),ilgi=len(i),baslik=max(g,key=lambda r:(r[4] in"HD",r[0]))[5][:180],basliklar=[r[5][:140] for r in g[:12]],url=[r[6] for r in g if r[1]!="ILGI"]) for g,y,i,k in G[:160]],open("olaylar.json","w",encoding="utf8"),ensure_ascii=False)
+    json.dump([dict(masa=Counter(r[1] for r in g if r[1]!="ILGI").most_common(1)[0][0] if any(r[1]!="ILGI" for r in g) else "",ad=max(g,key=lambda r:(r[4] in"HD",r[0]))[2],adres=max(g,key=lambda r:(r[4] in"HD",r[0]))[6],zaman=str(max(r[0] for r in g).astimezone(B))[:16],yayin=len(y),kurum=len(k),ilgi=len(i),baslik=max(g,key=lambda r:(r[4] in"HD",r[0]))[5][:180],basliklar=[r[5][:140] for r in g[:12]],url=[r[6] for r in g if r[1]!="ILGI"]) for g,y,i,k in G[:160]],open("olaylar.json","w",encoding="utf8"),ensure_ascii=False)
     gunluk(G);ufuk(KUR)
     with open("basliklar.txt","w",encoding="utf8") as f:
         f.write("# olaylar.txt icinde olmayan tekil basliklar; sinir asilirsa kalani adaylar.tsv dosyasinda\n");grp=defaultdict(list)
@@ -294,6 +307,114 @@ def topla():
     print("MASA | saglam akis | sorunlu | bagimsiz yayin grubu")
     for d in dict.fromkeys(s["desk"] for s in S):print("  ",d,"|",iyi[d],"|",len(eks[d]),"|",len({r[3] for r in R if r[1]==d}),"" if iyi[d] else "  << BU MASAYI ELLE TAMAMLA")
     print(f"TOPLAM {len(R)} aday, {len(G)} coklu olay -> once olaylar.txt, sonra basliklar.txt, sonra hafta_ay.txt; URL ve ozet adaylar.tsv icinde")
+# AI lab panosu: her buyuk lab'in kendi sayfasindaki son duyurulari ve yeni model kayitlari
+LABLAR="""OpenAI rss https://openai.com/news/rss.xml
+Anthropic sitemap https://www.anthropic.com/sitemap.xml
+Google rss https://deepmind.google/blog/rss.xml
+Google rss https://blog.google/products/gemini/rss/
+Google rss https://blog.google/technology/ai/rss/
+Meta rss:AI|Llama|Muse|model https://about.fb.com/news/feed/
+Meta sayfa https://ai.meta.com/blog/
+xAI xai https://x.ai/news
+xAI xaisurum https://docs.x.ai/release-notes
+Mistral rss https://mistral.ai/rss.xml
+DeepSeek deepseek https://api-docs.deepseek.com/updates
+Microsoft rss:Copilot|MAI|Foundry|GPT|agent https://azure.microsoft.com/en-us/blog/feed/
+Microsoft rss https://blogs.microsoft.com/feed/
+Microsoft hf microsoft
+NVIDIA rss https://nvidianews.nvidia.com/releases.xml
+NVIDIA rss:Nemotron|Omniverse|Model|Agent|Open|AI https://blogs.nvidia.com/feed/
+NVIDIA hf nvidia
+Amazon rss:Nova|Bedrock|Kiro|Trainium|AgentCore https://aws.amazon.com/about-aws/whats-new/recent/feed/
+Amazon rss https://www.amazon.science/index.rss
+Apple rss https://machinelearning.apple.com/rss.xml
+DeepSeek hf deepseek-ai
+Qwen hf Qwen
+Kimi hf moonshotai
+Z.ai hf zai-org
+MiniMax hf MiniMaxAI
+Tencent hf tencent
+ByteDance hf ByteDance-Seed
+Mistral hf mistralai
+Cohere hf CohereLabs"""
+AYK3="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+def lab_oku(l):
+    ad,tur,u=l.split(" ",2);tur,_,suz=tur.partition(":");O=[]
+    try:
+        if tur=="hf":
+            for x in json.loads(get(f"https://huggingface.co/api/models?author={u}&sort=createdAt&direction=-1&limit=20&full=true")):
+                n=x["id"].split("/")[1]
+                if x["id"].startswith(u+"/") and not re.search(r"GGUF|FP8|INT\d|BF16|NVFP4|AWQ|GPTQ|\dbit|-PE$|DSpine|dspark|vllm|MLX",n,re.I) and x.get("likes",0)>=100:O.append((when(x["createdAt"]),"Yeni model: "+n,"https://huggingface.co/"+x["id"],"model"))
+        else:
+            b=get(u,25)
+            if tur=="sitemap":        # sitemap yalniz son degisikligi verir: gercek baslik ve yayin tarihi sayfadan okunur
+                def ac(q):
+                    try:
+                        y=get(q[2],15);t=re.search(r"(?s)<h1[^>]*>(.*?)</h1>",y);g=re.search(r'article:published_time" content="([^"]+)',y);return (when(g[1]) or q[0],duz(t[1]) if t else q[1],q[2],"duyuru") if g else None
+                    except Exception:return None
+                with T(6) as e:O=[x for x in e.map(ac,sorted(((z,t.split(" (tarih =")[0],k) for z,t,k,_ in sitemap(b) if z),reverse=True)[:24]) if x]
+            elif tur=="rss":O=[(z,t.split(" (tarih =")[0],k,"duyuru") for z,t,k,_ in rss(b) if z and (not suz or re.search(rf"\b(?:{suz})",t))]
+            elif tur=="xai":          # sayfada tarih, basliktan ve baglantidan once gelir
+                for m in re.finditer(r'(?s)href="(/news/[^"#?]+)"(.*?)</a>',b):
+                    t=duz(m[2]).replace("Read post : ","").lstrip("> ");ic=re.match(r"(?:\w+ )?([A-Z][a-z]{2})[a-z]* (\d{1,2}), (20\d\d) (.+)",t);t=ic[4] if ic else t
+                    z=[ic.groups()[:3]] if ic else re.findall(r"\b([A-Z][a-z]{2})[a-z]* (\d{1,2}), (20\d\d)",duz(b[max(0,m.start()-4000):m.start()]))
+                    if t and z and z[-1][0] in AYK3:O.append((D(int(z[-1][2]),AYK3.index(z[-1][0])+1,int(z[-1][1]),12,tzinfo=Z.utc),t[:120],Q.urljoin(u,m[1]),"duyuru"))
+            elif tur=="xaisurum":     # API surum notlari: "December 14" + baslik
+                z=None;yil=NOW.year;son=12          # yeniden eskiye; ay buyurse bir onceki yildir
+                for m in re.finditer(r'(?s)>((?:%s)[a-z]*) (\d{1,2})<|<h3 id="([^"]+)"[^>]*>(.*?)</h3>'%"|".join(AYK3),b):
+                    if m[1]:a=AYK3.index(m[1][:3])+1;yil-=a>son;son=a;z=D(yil,a,int(m[2]),12,tzinfo=Z.utc)
+                    elif z:O.append((z,"API: "+duz(m[4]),u+"#"+m[3],"duyuru"))
+            elif tur=="deepseek":
+                for m in re.finditer(r"Date: (20\d\d-\d\d-\d\d)[^A-Za-z]*(.{8,90}?)(?: \u200b| Change|$)",duz(b)):O.append((when(m[1]),m[2].strip(),u,"duyuru"))
+            else:
+                gor=set()
+                for m in re.finditer(r'href="((?:https://ai\.meta\.com/blog|https://x\.ai/news|/news)/([^"/?#]+))[^"]*"',b):
+                    if m[2] in gor or len(gor)>12:continue
+                    gor.add(m[2]);y=duz(b[max(0,m.start()-1500):m.start()+2600]);z=[(abs(q.start()-y.find(m[2])),q) for q in re.finditer(r"\b([A-Z][a-z]{2})[a-z]* (\d{1,2}), (20\d\d)",y)]
+                    ic=[duz(q) for q in re.findall(rf'(?s)<a [^>]*{re.escape(m[2])}[^>]*>(.*?)</a>',b)];t=max((q for q in ic if q!="FEATURED"),key=len,default="");t=re.sub(r"^Read post : ","",t) or m[2].replace("-"," ")
+                    if z and z[0][1][1] in AYK3:
+                        q=z[0][1];O.append((D(int(q[3]),AYK3.index(q[1])+1,int(q[2]),12,tzinfo=Z.utc),t[:120],Q.urljoin(u,m[1]),"duyuru"))
+        return ad,O,""
+    except Exception as e:return ad,[],str(e)[:50]
+def lablar():
+    G={};X={}
+    with T(8) as e:
+        for ad,O,h in e.map(lab_oku,LABLAR.splitlines()):
+            G.setdefault(ad,[]).extend(O)
+            if h:X.setdefault(ad,[]).append(h)
+    R=[]
+    for ad,O in G.items():
+        g=set();n=0
+        for z,t,k,tur in sorted(O,key=lambda x:x[0],reverse=True):
+            if k in g and tur!="duyuru" or t.lower() in g or n>=(8 if z>NOW-H7 else 3) or z<NOW-H(days=60) and n:continue
+            g|={k,t.lower()};n+=1;R.append(dict(lab=ad,tarih=str(z.astimezone(B).date()),baslik=temiz_b(t),url=k,tur=tur,yeni=z>NOW-H(hours=26)))
+    json.dump(R,open("ai_lablar.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
+    with open("ai_lablar.txt","w",encoding="utf8") as f:
+        print("# Her lab'in kendi sayfasindaki son duyurular. YENI = son 26 saat: hepsi sayida yer almali veya 'disarida' yazilmali.",file=f)
+        for ad in G:
+            L=[r for r in R if r["lab"]==ad];print("##",ad,"" if L and L[0]["tarih"]>=str((NOW-H(days=10)).date()) else "<< 10 gundur resmi kayit yok: arama araciyla elle bak",*(f"[erisim: {h}]" for h in X.get(ad,[])),file=f)
+            for r in L:print(r["tarih"],"YENI" if r["yeni"] else "    ",r["baslik"],"|",r["url"],file=f)
+    print(f"AI LABLAR ai_lablar.txt: {len(G)} lab, {sum(r['yeni'] for r in R)} yeni duyuru",("| erisilemeyen: "+", ".join(X)) if X else "")
+def hn():
+    """Hacker News: son 36 saatin en cok oy alan 40 basligi, puan ve yorum sayisiyla -> hn.json, hn.txt"""
+    try:
+        u="https://hn.algolia.com/api/v1/search";z=int((NOW-H(hours=36)).timestamp());X={}
+        for q in("?tags=front_page&hitsPerPage=60",f"?tags=story&hitsPerPage=60&numericFilters=points%3E100,created_at_i%3E{z}"):
+            for h in json.loads(get(u+q,25))["hits"]:
+                if h.get("title") and h["created_at_i"]>z-86400 and (h.get("points") or 0)>=60:X[h["objectID"]]=h
+        R=[];g=[]
+        for h in sorted(X.values(),key=lambda h:-(h["points"]+.5*(h.get("num_comments") or 0))):
+            k=kok(h["title"]);n=next((r for r,x in zip(R,g) if len(k&x)>=max(2,.5*min(len(k),len(x)))),None)       # ayni olayin ikinci basligi: tek satir
+            if n:n["benzer"].append(h.get("url") or "");continue
+            t="https://news.ycombinator.com/item?id="+h["objectID"];g.append(k);R.append(dict(id=h["objectID"],baslik=temiz_b(h["title"]),url=h.get("url") or t,konusma=t,puan=h["points"],yorum=h.get("num_comments") or 0,tarih=str(D.fromtimestamp(h["created_at_i"],B))[:16],benzer=[]))
+        R=R[:40];json.dump(R,open("hn.json","w",encoding="utf8"),ensure_ascii=False,indent=0)
+        with open("hn.txt","w",encoding="utf8") as f:
+            print("# Hacker News, son 36 saat. Baslik HN kullanicisinindir; haber yazacaksan bagli sayfayi ac ve dogrula, konusma sayfasi kanit degildir.",file=f)
+            for r in R:print(f"{r['puan']} puan {r['yorum']} yorum | {r['tarih'][5:]} | {r['baslik']} | {r['url']} | id {r['id']}",file=f)
+        print(f"HACKER NEWS hn.txt: {len(R)} baslik, en cok {R[0]['puan']} puan" if R else "HACKER NEWS: kayit yok")
+    except Exception as e:print("HACKER NEWS | VERI YOK |",str(e)[:60])
+H7=H(days=7)
+def temiz_b(t):return html.unescape(re.sub(r"\s+"," ",t)).strip()[:150]
 # Son 7 ve 35 gunun ufku: her sayi kendi basina tam olsun, onceki sayiya bakmak gerekmesin
 def gunluk(G):
     """olay_gunlugu.tsv: gun, yayin sayisi, baslik, adres. En az 4 bagimsiz yayinin yazdigi olaylar, 35 gun."""
@@ -391,6 +512,43 @@ PJ={}
 def yz(x):return "-" if x is None else f"{x:+.2f}%"
 def yaz(n,cur,c,s,tak=None,ek=""):
     L=max(c);p=getiri(c,tak);k=sorted(c)[-24:];PJ[n]=dict(tarih=str(L),saat=s,deger=c[L],birim=cur,gun=p[0],hafta=p[1],ay=p[2],seri=[round(c[x],5) for x in k],seri_bas=str(k[0]));print(f"{n} | {L} | {s} | {c[L]:,.{4 if c[L]<100 else 2}f} {cur} | "+" | ".join(map(yz,p))+(f" | {ek}" if ek else ""));return p
+def sepet_seri(C,A,tak,L):
+    """AI sepetinin son 24 islem gunu: fonlarin bugunku buyukluk agirligiyla, son gun = 100"""
+    G=[g for g in sorted(tak or C["XAIX"]["c"]) if g<=L][-24:];o=[]
+    for g in G:
+        v=[(A[n],max((x for x in C[n]["c"] if x<=g),default=None),n) for n in A]
+        if all(x for _,x,_ in v):o.append(round(100*sum(a*C[n]["c"][x]/C[n]["c"][max(k for k in C[n]["c"] if k<=L)] for a,x,n in v)/sum(A.values()),3))
+    return o
+ING="January February March April May June July August September October November December".split()
+def aylik(n,c,birim,kaynak):
+    """Aylik gosterge: son deger, onceki ay, bir yil once, son 13 ay"""
+    L=max(c);y,m=map(int,L.split("-"));on=f"{y-(m==1)}-{(m-2)%12+1:02d}";yil=f"{y-1}-{m:02d}"
+    PJ[n]=dict(aylik=1,donem=L,deger=c[L],onceki=c.get(on),yil_once=c.get(yil),seri=[c[k] for k in sorted(c)[-13:]],birim=birim,kaynak=kaynak)
+    print(f"{n} | {L} | {c[L]}{birim} | onceki ay {c.get(on)} | bir yil once {c.get(yil)} | {kaynak}")
+def makro():
+    try:   # Turkiye 5 yillik CDS: gunluk gecmis
+        u="https://www.worldgovernmentbonds.com/cds-historical-data/turkey/5-years/";v=json.loads(re.search(r"jsGlobalVars\s*=\s*(\{.*?\})\s*;?\s*(?:</script>|\n)",get(u),re.S)[1])
+        q=json.loads(get("https://www.worldgovernmentbonds.com/wp-json/common/v1/historical",25,json.dumps({"GLOBALVAR":v}).encode(),{"Content-Type":"application/json; charset=UTF-8","Referer":u,"Origin":"https://www.worldgovernmentbonds.com"}))["result"]["quote"]
+        c={date.fromisoformat(x["DATA_VAL"]):float(x["CLOSE_VAL"]) for x in list(q.values())[-60:]};yaz("CDS_TR","bp",c,list(q.values())[-1]["TIME_VAL"][11:16])
+    except Exception as e:print("CDS_TR | VERI YOK |",str(e)[:60])
+    try:   # ifo: son basin aciklamasindaki 13 aylik tablo
+        x=get("https://www.ifo.de/en/survey/ifo-business-climate-index-germany");u=max(re.findall(r'href="(/en/facts/20\d\d-\d\d-\d\d/ifo-business-climate-[^"]+)"',x))
+        t=duz(get("https://www.ifo.de"+u));m=re.search(r"((?:\d\d/\d\d ){12}\d\d/\d\d) Climate ((?:\d+\.\d ){12}\d+\.\d)",t)
+        c={f"20{a[3:]}-{a[:2]}":float(v) for a,v in zip(m[1].split(),m[2].split())}
+        aylik("ifo_DE",c,"","ifo")
+    except Exception as e:print("ifo_DE | VERI YOK |",str(e)[:60])
+    try:   # Almanya TUFE: Bundesbank'taki Destatis endeksinden yillik degisim
+        t=get(f"https://api.statistiken.bundesbank.de/rest/data/BBDP1/M.DE.N.VPI.C.A00000.I20.A?startPeriod={NOW.year-3}-01&detail=dataonly",25,None,{"Accept":"application/vnd.sdmx.data+csv;version=1.0.0"})
+        e={p[-2]:float(p[-1]) for p in (l.split(";") for l in t.split("\n")[1:]) if len(p)>5 and p[-1].strip()};c={}
+        for k,v in e.items():
+            o=f"{int(k[:4])-1}{k[4:]}"
+            if o in e:c[k]=round(100*(v/e[o]-1)+1e-9,1)
+        aylik("TUFE_DE",c,"%","Destatis, Bundesbank")
+    except Exception as e:print("TUFE_DE | VERI YOK |",str(e)[:60])
+    try:   # Turkiye: Eurostat uyumlu tuketici fiyatlari, yillik
+        j=json.loads(get(f"https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?format=JSON&coicop18=TOTAL&unit=RCH_A&geo=TR&sinceTimePeriod={NOW.year-2}-10",25));z=j["dimension"]["time"]["category"]["index"]
+        aylik("TUFE_TR",{k:j["value"][str(i)] for k,i in z.items() if str(i) in j["value"]},"%","Eurostat")
+    except Exception as e:print("TUFE_TR | VERI YOK |",str(e)[:60])
 def piyasa():
     print("PIYASA | tarih | saat (Berlin) | son | gun | hafta | ay | uyari");C={}
     S=dict(MSCI_World="^990100-USD-STRD",Nasdaq100="^NDX",DAX40="^GDAXI",BIST100="XU100.IS",USDTRY="USDTRY=X",EURTRY="EURTRY=X",EURUSD="EURUSD=X",Altin_vadeli_oz="GC=F",XAIX="XAIX.DE",AIAI="AIAI.MI",GOAI="GOAI.DE",WTAI="WTI2.DE")
@@ -408,7 +566,7 @@ def piyasa():
         for n,i in fon.items():A[n]=int(re.search(r"Fondsgröße EUR ([\d.]+) Mio",duz(get("https://www.justetf.com/de/etf-profile.html?isin="+i)))[1].replace(".",""))
         L=min(max(C[n]["c"]) for n in fon);g={n:getiri({d:v for d,v in C[n]["c"].items() if d<=L},tak) for n in fon};t=sum(A.values())
         o=[sum(A[n]*g[n][i] for n in fon)/t if all(g[n][i] is not None for n in fon) else None for i in range(3)]
-        PJ["AI_UCITS"]=dict(tarih=str(L),saat="",deger=t,birim="Mio EUR",gun=o[0],hafta=o[1],ay=o[2],seri=[],fon=A)
+        PJ["AI_UCITS"]=dict(tarih=str(L),saat="",deger=t,birim="Mio EUR",gun=o[0],hafta=o[1],ay=o[2],seri=sepet_seri(C,A,tak,L),fon=A)
         print("AI_UCITS_sepet_EUR |",L,"| kapanis | AuM",f"{t:,} Mio EUR |"," | ".join(map(yz,o)),"| AuM (justETF, Mio EUR):",A)
     except Exception as e:print("AI_UCITS_sepet_EUR | VERI YOK |",str(e)[:60])
     try:
@@ -436,10 +594,15 @@ def ag():
         try:get(u,8);return 1
         except Exception:return 0
     with T(4) as e:return sum(e.map(d,("https://www.tagesschau.de/index~rss2.xml","https://feeds.bbci.co.uk/news/world/rss.xml","https://www.ecb.europa.eu/rss/press.html","https://feeds.arstechnica.com/arstechnica/index")))
-DOSYA=("olaylar.txt","olaylar.json","basliklar.txt","hafta_ay.txt","adaylar.tsv","arsiv.tsv","olay_gunlugu.tsv","piyasa.json","topla_out.txt","zaman.txt")
+DOSYA=("olaylar.txt","olaylar.json","basliklar.txt","hafta_ay.txt","adaylar.tsv","arsiv.tsv","olay_gunlugu.tsv","piyasa.json","ai_lablar.json","ai_lablar.txt","hn.json","hn.txt","topla_out.txt","zaman.txt")
 def calistir():
     """Ag olan yerde (GitHub Actions veya kendi bilgisayarin) topla ve piyasayi hesapla."""
-    topla();piyasa();json.dump(dict(alindi=D.now(B).isoformat()[:16],satir=PJ),open("piyasa.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
+    try:E=json.load(open("piyasa.json",encoding="utf8"))["satir"]
+    except Exception:E={}
+    topla();lablar();hn();piyasa();makro()
+    for k,r in E.items():      # kaynak bir kosuda yanit vermezse kendi tarihiyle onceki deger kalir
+        if k not in PJ and (r.get("aylik") or str(r.get("tarih",""))[:10]>=str((NOW-H(days=5)).date())):PJ[k]=r
+    json.dump(dict(alindi=D.now(B).isoformat()[:16],satir=PJ),open("piyasa.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
     open("zaman.txt","w").write(D.now(Z.utc).isoformat()[:19]+"+00:00\n")
 # Makale metnini kanit olarak sakla
 def sf(u):return "sayfalar/"+hashlib.sha1(u.encode()).hexdigest()[:12]+".txt"
