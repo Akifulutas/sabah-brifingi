@@ -2720,6 +2720,136 @@
 ]
 ],
 "rozet": "uzay"
+},
+{
+"id": "t-market",
+"bolum": "takvim",
+"mix": "tr",
+"tarih": "2026-12-25",
+"tr": [
+"Almanya'da marketler üç gün kapalı, pazartesi yeniden açılıyor.",
+"NRW'de fırınlar yarın en çok beş saat açılabilir; garlar, havalimanları ve benzinlikler istisna."
+],
+"de": [
+"Supermärkte bleiben drei Tage geschlossen und öffnen am Montag wieder.",
+"Bäckereien in NRW dürfen morgen höchstens fünf Stunden öffnen; Bahnhöfe, Flughäfen und Tankstellen sind ausgenommen."
+],
+"en": [
+"German supermarkets stay closed for three days and reopen on Monday.",
+"Bakeries in NRW may open for up to five hours tomorrow; stations, airports and petrol stations are exempt."
+],
+"kaynak": [
+[
+"WDR",
+"https://www1.wdr.de/wirtschaft/ratgeber/weihnachten-silvester-einkaufen-supermarkt-oeffnungszeiten-nrw-3-100.html"
+]
+],
+"bitis": "2026-12-27"
+},
+{
+"id": "t-40c3",
+"bolum": "takvim",
+"mix": "tr",
+"tarih": "2026-12-27",
+"tr": [
+"Hamburg'da Avrupa'nın en büyük hacker buluşmalarından 40C3 yapılıyor.",
+"Güvenlik, gizlilik, donanım ve yapay zekâ konuşmalarının kayıtları media.ccc.de adresinde yayımlanıyor."
+],
+"de": [
+"In Hamburg läuft der Hackerkongress 40C3 des Chaos Computer Clubs.",
+"Vorträge zu Sicherheit, Datenschutz, Hardware und KI stehen später auf media.ccc.de."
+],
+"en": [
+"The Chaos Computer Club holds its hacker congress 40C3 in Hamburg.",
+"Talks on security, privacy, hardware and AI are published on media.ccc.de."
+],
+"kaynak": [
+[
+"EDRi",
+"https://edri.org/take-action/events/40th-chaos-communication-congress-40c3/"
+]
+],
+"bitis": "2026-12-30"
+},
+{
+"id": "t-kayak",
+"bolum": "takvim",
+"mix": "tr",
+"tarih": "2026-12-28",
+"tr": [
+"Oberstdorf'ta 75. Dört Tepe kayakla atlama turnuvası başlıyor.",
+"Kadınlar ilk kez dört durakta da yarışıyor; erkeklerin ilk yarışması 29 Aralık'ta, yayın ZDF'de."
+],
+"de": [
+"In Oberstdorf beginnt die 75. Vierschanzentournee.",
+"Erstmals springen auch die Frauen an allen vier Orten; das erste Männerspringen folgt am 29. Dezember, live im ZDF."
+],
+"en": [
+"The 75th Four Hills ski jumping tournament opens in Oberstdorf.",
+"Women compete at all four venues for the first time; the first men's event is on December 29, live on ZDF."
+],
+"kaynak": [
+[
+"ran",
+"https://ran.joyn.de/sports/wintersport/skispringen/vierschanzentournee-in-oberstdorf-live-im-free-tv-und-stream-wer-uebertraegt-die-wettkaempfe-alle-sendezeiten-ab-der-qualifikation-233196"
+]
+]
+},
+{
+"id": "t-fisek",
+"bolum": "takvim",
+"mix": "tr",
+"tarih": "2026-12-29",
+"tr": [
+"Almanya'da yılbaşı havai fişeği yalnız bu üç gün satılıyor.",
+"Satın almak için en az 18 yaşında olmak gerekiyor; ateşlemek yalnız yılbaşı gecesi ve yeni yılın ilk günü serbest."
+],
+"de": [
+"Silvesterfeuerwerk darf in Deutschland nur an diesen drei Tagen verkauft werden.",
+"Kaufen dürfen es nur Erwachsene, gezündet wird nur an Silvester und Neujahr."
+],
+"en": [
+"New Year fireworks may be sold in Germany on these three days only.",
+"Buyers must be adults, and fireworks may be lit only on New Year's Eve and New Year's Day."
+],
+"kaynak": [
+[
+"inside digital",
+"https://www.inside-digital.de/news/nur-drei-tage-im-jahr-ab-dann-gibt-es-raketen-bei-aldi-co"
+]
+],
+"hesap": [
+"18"
+],
+"bitis": "2026-12-31"
+},
+{
+"id": "t-konser",
+"bolum": "takvim",
+"mix": "tr",
+"tarih": "2027-01-01",
+"tr": [
+"Viyana Filarmoni'nin Yeni Yıl Konseri saat 11.15'te başlıyor.",
+"İlk kez Tugan Sokhiev yönetiyor; program doğumunun 200. yılında Josef Strauss'a ayrıldı, ZDF canlı veriyor."
+],
+"de": [
+"Das Neujahrskonzert der Wiener Philharmoniker beginnt um 11.15 Uhr.",
+"Erstmals dirigiert Tugan Sokhiev, im Mittelpunkt steht Josef Strauss zum 200. Geburtstag; das ZDF überträgt live."
+],
+"en": [
+"The Vienna Philharmonic's New Year's Concert starts at 11:15 a.m.",
+"Tugan Sokhiev conducts it for the first time, with a focus on Josef Strauss in his 200th anniversary year; ZDF shows it live."
+],
+"kaynak": [
+[
+"ORF",
+"https://wien.orf.at/stories/3377300/"
+],
+[
+"ZDF",
+"https://www.zdf.de/konzerte/neujahrskonzert-der-wiener-philharmoniker-2027-movie-100"
+]
+]
 }
 ],
 "lab": [
