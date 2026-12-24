@@ -1,6 +1,6 @@
 {
-"imza": "420e6dd568f3a608",
-"zaman": "2026-12-24T19:51",
+"imza": "fca5c9072c402b47",
+"zaman": "2026-12-24T20:22",
 "sonuc": [
 [
 "ateskes",
@@ -125,8 +125,8 @@
 [
 "backfisch",
 "https://www.produktwarnung.eu/2026/12/23/rueckruf-wegen-fremdkoerpern-hersteller-ruft-ja-backfisch-staebchen-via-rewe-zurueck/10106944",
-"ACILAMADI",
-"<urlopen error timed out>"
+"VAR",
+"405g Packung und dem Mindesthaltbarkeitsdatum 31.03.2028"
 ],
 [
 "pflege-eltern",
@@ -593,8 +593,8 @@
 [
 "t-uzay",
 "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-"ACILAMADI",
-"HTTP Error 429: Too Many Requests"
+"VAR",
+"On Saturday, Dec. 26, NASA will schedule a follow-on spacewalk"
 ],
 [
 "powerbank",
@@ -655,6 +655,138 @@
 "https://www.aljazeera.com/amp/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
 "VAR",
 "accepted the resignation of Prime Minister Bart De Wever"
+],
+[
+"gh-orca",
+"https://github.com/stablyai/orca",
+"VAR",
+"Orca lets you run a fleet of bots"
+],
+[
+"gh-noca",
+"https://github.com/NVIDIA/NOCA",
+"VAR",
+"NVIDIA Open Computer Agent (NOCA): a computer-use agent"
+],
+[
+"gh-reverse-api-engineer",
+"https://github.com/kalil0321/reverse-api-engineer",
+"VAR",
+"Reverse engineer any website into a typed API"
+],
+[
+"gh-anarlog",
+"https://github.com/fastrepl/anarlog",
+"VAR",
+"Open-source, local-first AI notepad for private meetings. Bot-free,"
+],
+[
+"gh-sandbox-runtime",
+"https://github.com/anthropics/sandbox-runtime",
+"VAR",
+"A lightweight sandboxing tool for enforcing filesystem and"
+],
+[
+"gh-monty",
+"https://github.com/pydantic/monty",
+"VAR",
+"A secure Python sandbox, written in Rust, for"
+],
+[
+"gh-open-code-review",
+"https://github.com/alibaba/open-code-review",
+"VAR",
+"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid"
+],
+[
+"gh-horizon",
+"https://github.com/Thysrael/Horizon",
+"VAR",
+"📡 Your own AI-powered news radar. Generates daily"
+],
+[
+"film-the-odyssey-2026",
+"https://www.justwatch.com/de/Film/the-odyssey-2026",
+"VAR",
+"Die Odyssee"
+],
+[
+"film-spider-man-4",
+"https://www.justwatch.com/de/Film/spider-man-4",
+"VAR",
+"Spider-Man: Brand New Day"
+],
+[
+"film-dune-part-two",
+"https://www.justwatch.com/de/Film/Dune-Part-Two",
+"VAR",
+"Dune: Part Two"
+],
+[
+"film-systemsprenger",
+"https://www.justwatch.com/de/Film/Systemsprenger",
+"VAR",
+"Systemsprenger"
+],
+[
+"film-kevin-allein-zu-haus",
+"https://www.justwatch.com/de/Film/Kevin-Allein-zu-Haus",
+"VAR",
+"Kevin - Allein zu Haus"
+],
+[
+"dizi-tulsa-king",
+"https://www.justwatch.com/de/Serie/Tulsa-King",
+"VAR",
+"Tulsa King"
+],
+[
+"dizi-only-murders-in-the",
+"https://www.justwatch.com/de/Serie/Only-Murders-in-the-Building",
+"VAR",
+"Only Murders in the Building"
+],
+[
+"dizi-mobland",
+"https://www.justwatch.com/de/Serie/mobland",
+"VAR",
+"MobLand: Familie bis aufs Blut"
+],
+[
+"dizi-lazarus",
+"https://www.justwatch.com/de/Serie/lazarus",
+"VAR",
+"Nocturne"
+],
+[
+"dizi-percy-jackson-and-th",
+"https://www.justwatch.com/de/Serie/Percy-Jackson-and-the-Olympians",
+"VAR",
+"Percy Jackson: Die Serie"
+],
+[
+"eurostar",
+"https://www.bloomberght.com/eurostar-yolcularina-sahte-rezervasyon-iptali-mesajlari-gonderildi-3798787",
+"VAR",
+"yaklaşık 1800 yolcusuna, rezervasyonlarının teknik"
+],
+[
+"raclette",
+"https://www.n-tv.de/ratgeber/Vorsicht-vor-Chemie-Dampf-beim-Fest-Raclette-id31619284.html",
+"VAR",
+"kann grippeähnliche Beschwerden entwickeln"
+],
+[
+"fwu",
+"https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/weitere/2026/meldung_2026_12_22_liquidation_fwu_life_insurance_lux_sa.html",
+"VAR",
+"müssen ihre Forderungen bis zum 31. Januar 2028 anmelden"
+],
+[
+"curiosity",
+"https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+"VAR",
+"the rover has operated for 5,112 Martian days"
 ]
 ]
 }
