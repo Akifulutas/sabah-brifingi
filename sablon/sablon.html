@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<script>document.documentElement.classList.add("js")</script>
+<script>(function (k) { k.add("js"); try { if (localStorage.getItem("brifing-mod") === "pro") k.add("promod"); } catch (e) {} })(document.documentElement.classList)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
@@ -12,7 +12,7 @@
 <style>
 :root {
   color-scheme: light dark;
-  --tuval: #F5F5F7; --yuzey: #FFFFFF; --metin: #1D1D1F; --ikincil: #636368; --mavi: #0066CC;
+  --tuval: #F5F5F7; --yuzey: #FFFFFF; --dugme: #FFFFFF; --metin: #1D1D1F; --ikincil: #636368; --mavi: #0066CC;
   --cizgi: rgba(0, 0, 0, .10); --artis: #00734C; --dusus: #C62828;
   --s1: #0071E3; --s2: #F47230; --s3: #00B894; --s0: #A1A1A6; --sonuk: #B4B4BA; --kara: #E4E4E9; --kurgu: 12px;
   --yazi: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
@@ -20,7 +20,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --tuval: #000000; --yuzey: #1C1C1E; --metin: #F5F5F7; --ikincil: #AEAEB2; --mavi: #64B5FF;
+    --tuval: #000000; --yuzey: #1C1C1E; --dugme: #3A3A3D; --metin: #F5F5F7; --ikincil: #AEAEB2; --mavi: #64B5FF;
     --cizgi: rgba(255, 255, 255, .14); --artis: #4ADE9C; --dusus: #FF8A80;
     --s1: #338CED; --s2: #E76624; --s3: #00A888; --s0: #7C7C82; --sonuk: #5E5E64; --kara: #2C2C30;
   }
@@ -51,14 +51,35 @@ a:hover { text-decoration: underline; text-underline-offset: .18em; }
 .serit .sag { display: flex; align-items: center; gap: 18px; }
 .serit .kalan { font-variant-numeric: tabular-nums; }
 .serit i { color: var(--mavi); font-style: normal; }
+.serit .kontroller { text-transform: none; }
 .kontroller { display: flex; align-items: center; gap: 4px; }
-.diller { display: flex; }
-.diller button {
-  min-width: 44px; min-height: 44px; padding: 0 10px; border: 0; background: none; color: inherit;
-  font: inherit; letter-spacing: .03em; cursor: pointer;
+/* Basic: her bolumun en onemlileri; Pro: tam akis */
+.js:not(.promod) .pro { display: none !important; }
+.js:not(.promod) .haber.ilkb:not(.ai + .haber)::before { display: none; }
+.js:not(.promod) .piyasa tr.sonb, .js:not(.promod) .piyasa tr.sonb td { border-bottom: 0; }
+.mod { position: relative; display: none; grid-template-columns: 1fr 1fr; padding: 3px; border-radius: 999px; background: color-mix(in srgb, var(--metin) 9%, transparent); }
+.js .mod { display: grid; }
+.mod::before { content: ""; position: absolute; inset: 3px 50% 3px 3px; border-radius: 999px; background: var(--dugme); box-shadow: 0 1px 4px rgba(0, 0, 0, .16); transition: transform .28s cubic-bezier(.32, .72, 0, 1); }
+.promod .mod::before { transform: translateX(100%); }
+.mod button {
+  position: relative; min-width: 62px; min-height: 32px; padding: 0 14px; border: 0; border-radius: 999px; background: none; color: inherit;
+  font: 600 .875rem/1 var(--yazi); letter-spacing: 0; cursor: pointer;
 }
-.diller button[aria-pressed="true"] { color: var(--mavi); box-shadow: inset 0 -2px var(--mavi); }
-.diller button:active { opacity: .55; }
+.mod button::after { content: ""; position: absolute; inset: -6px 0; }
+.mod button[aria-pressed="true"] { color: var(--metin); }
+.dilkap { position: relative; }
+.diller {
+  position: absolute; z-index: 20; top: calc(100% + 4px); right: 0; min-width: 172px; padding: 6px; border-radius: 16px;
+  background: var(--dugme); color: var(--metin); box-shadow: 0 0 0 1px var(--cizgi), 0 16px 44px rgba(0, 0, 0, .22);
+}
+.diller button {
+  display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 44px; padding: 0 12px; border: 0; border-radius: 11px;
+  background: none; color: inherit; font: 500 1rem/1 var(--yazi); letter-spacing: 0; text-align: left; cursor: pointer;
+}
+.diller button[aria-pressed="true"] { color: var(--mavi); font-weight: 620; }
+.diller button[aria-pressed="true"]::after { content: ""; width: 12px; height: 6px; margin: -4px 2px 0 0; border: solid; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+@media (hover: hover) { .diller button:hover { background: color-mix(in srgb, var(--metin) 7%, transparent); } }
+@media (prefers-reduced-motion: reduce) { .mod::before { transition: none; } }
 .bilgi-btn {
   display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0;
   border: 0; border-radius: 999px; background: none; color: inherit; cursor: pointer;
@@ -324,7 +345,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
 .olcek2 { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; } .olcek2 li { padding-top: 18px; position: relative; color: var(--ikincil); font-size: .875rem; line-height: 1.3; } .olcek2 li::before { content: ""; position: absolute; inset: 0 0 auto; height: 10px; background: var(--kara); } .olcek2 li.alt::before { background: color-mix(in srgb, var(--s2) 45%, var(--kara)); } .olcek2 li.sec::before { background: var(--s2); } .olcek2 li.sec { color: var(--metin); font-weight: 640; } .olcek2 li:first-child::before { border-radius: 5px 0 0 5px; } .olcek2 li:last-child::before { border-radius: 0 5px 5px 0; }
 
 @media (max-width: 940px) {
-  .serit { flex-wrap: wrap; }
+  .serit { flex-wrap: wrap; } .serit .sag { width: 100%; justify-content: space-between; }
   .bolum { grid-template-columns: minmax(0, 1fr); padding-top: 40px; }
   .bolum > h2 { position: static; padding: 0; }
 }
@@ -335,9 +356,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   .serit .sol { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 12px; padding-top: 10px; }
   .serit .sag { display: contents; }
   .serit .kalan { padding-top: 10px; }
-  .kontroller { display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: center; width: 100%; gap: 0; }
-  .diller { display: grid; grid-template-columns: repeat(4, 1fr); width: 100%; font-size: .8125rem; }
-  .diller button { padding: 0 2px; }
+  .kontroller { width: 100%; margin-top: 6px; } .kontroller .mod { margin-right: auto; } .kontroller > .bilgi-btn { margin-right: -10px; }
   .kunye { padding: 20px 0 20px; }
   .altbilgi { margin-top: 40px; padding-top: 18px; }
   .manset { border-radius: 18px; }
@@ -402,6 +421,7 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   const v = JSON.parse(document.getElementById('metin').textContent);
   const dugmeler = [...document.querySelectorAll('.diller button')];
   const dillerKutusu = document.querySelector('.diller');
+  const dilAc = document.getElementById('dil-ac'), modKutusu = document.querySelector('.mod'), kok = document.documentElement;
   const bilgiAc = document.getElementById('bilgi-ac');
   const bilgiKapat = document.getElementById('bilgi-kapat');
   const hakkinda = document.getElementById('hakkinda');
@@ -409,9 +429,9 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   const arayuz = d => d === 'mix' ? 'tr' : d;
   const asil = (d, no) => d === 'mix' ? (v.mix[no] || 'tr') : d;
   const ETIKET = {
-    tr: { dil: 'Dil', bilgi: 'Bu site neden var?', kapat: 'Kapat' },
-    de: { dil: 'Sprache', bilgi: 'Warum gibt es diese Seite?', kapat: 'Schließen' },
-    en: { dil: 'Language', bilgi: 'Why does this site exist?', kapat: 'Close' }
+    tr: { dil: 'Dil', mod: 'Görünüm', bilgi: 'Bu site neden var?', kapat: 'Kapat' },
+    de: { dil: 'Sprache', mod: 'Ansicht', bilgi: 'Warum gibt es diese Seite?', kapat: 'Schließen' },
+    en: { dil: 'Language', mod: 'View', bilgi: 'Why does this site exist?', kapat: 'Close' }
   };
   let aktifDil = 'mix';
 
@@ -484,6 +504,8 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
     document.querySelectorAll('[data-ad]').forEach(e => { e.dataset.ad = v.t[a][e.dataset.k]; });
     dugmeler.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.dil === d)));
     if (dillerKutusu) dillerKutusu.setAttribute('aria-label', et.dil);
+    if (dilAc) { dilAc.setAttribute('aria-label', et.dil); dilAc.title = et.dil; }
+    if (modKutusu) modKutusu.setAttribute('aria-label', et.mod);
     if (bilgiAc) { bilgiAc.setAttribute('aria-label', et.bilgi); bilgiAc.title = et.bilgi; }
     if (bilgiKapat) bilgiKapat.setAttribute('aria-label', et.kapat);
     guncelleSonraki();
@@ -491,7 +513,24 @@ table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nu
   dugmeler.forEach(b => b.addEventListener('click', () => {
     dil(b.dataset.dil);
     try { localStorage.setItem('brifing-dil', b.dataset.dil); } catch (e) {}
+    menu(false); dilAc.focus();
   }));
+
+  // Dil penceresi: dunya simgesi acar; disari dokunmak, Escape veya secim kapatir
+  function menu(ac) { dillerKutusu.hidden = !ac; dilAc.setAttribute('aria-expanded', String(ac)); }
+  dilAc.addEventListener('click', () => menu(dillerKutusu.hidden));
+  document.addEventListener('pointerdown', e => { if (!dillerKutusu.hidden && !e.target.closest('.dilkap')) menu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !dillerKutusu.hidden) { menu(false); dilAc.focus(); } });
+  dilAc.parentElement.addEventListener('focusout', e => { if (e.relatedTarget && !e.relatedTarget.closest('.dilkap')) menu(false); });
+
+  // Basic ve Pro: ilk acilista Basic; secim bu cihazda hatirlanir
+  const modlar = [...document.querySelectorAll('.mod button')];
+  function mod(m) { kok.classList.toggle('promod', m === 'pro'); modlar.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mod === m))); }
+  mod(kok.classList.contains('promod') ? 'pro' : 'basic');
+  modlar.forEach(b => b.addEventListener('click', () => { mod(b.dataset.mod); try { localStorage.setItem('brifing-mod', b.dataset.mod); } catch (e) {} }));
+  // Basic'te gizli bir habere baglanti gelirse Pro acilir
+  const hedef = h => { const e = /^#haber-\d+$/.test(h) && document.getElementById(h.slice(1)); if (e && e.classList.contains('pro') && !kok.classList.contains('promod')) { mod('pro'); e.scrollIntoView(); } };
+  addEventListener('hashchange', () => hedef(location.hash)); hedef(location.hash);
   if (bilgiAc && hakkinda) {
     bilgiAc.addEventListener('click', () => {
       if (hakkinda.showModal) hakkinda.showModal();

@@ -195,6 +195,9 @@ def denetle(I, P, K, D=None, olaylar=None):
             if g["tip"] == "cizgi" and (len(g["seri"]) > 3 or any(len(x["deger"]) != m for x in g["seri"])): e(f"HATA {n}: cizgi en cok 3 seri ve esit uzunlukta olmali")
     ys = [h["id"] for h in L if h["bolum"] in ("kriz", "hayat", "radar", "kisa") and h.get("yer") not in (*S.SIRA_ULKE, *(("ai", "teknoloji") if h["bolum"] != "kisa" else ()))]
     if ys: e(f"UYARI 'yer' yazilmamis veya taninmiyor (turkiye, almanya, avrupa, dunya), dilden tahmin edildi: {', '.join(ys[:12])}")
+    kotu = [h["id"] for h in L if h.get("onem") not in (None, 1)]
+    if kotu: e(f"UYARI 'onem' yalniz 1 olabilir, yok sayildi: {', '.join(kotu[:8])}")
+    if sum(h["bolum"] == "takvim" for h in L) > 3 and not any(h.get("onem") == 1 for h in L if h["bolum"] == "takvim"): e("UYARI takvim: Basic gorunumde kalacak en degerli 3 olaya 'onem': 1 yaz; yoksa ilk yazdigin 3 olay secilir")
     # denge
     say = defaultdict(int)
     for h in L: say[h["bolum"]] += 1

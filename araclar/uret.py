@@ -488,20 +488,48 @@ def bolumler(I):
     return B, tasi
 
 
+def yayin_say(L, P):
+    """Her haberi kac yayinin yazdigi: once adresinden, yoksa olaylar.json basliklariyla kelime eslesmesinden. Ajan icin ek is yoktur."""
+    import denetim
+    O = P.get("olaylar", []); U = {}
+    for o in O:
+        for u in (o.get("adres"), *o["url"]): U[u] = max(U.get(u, 0), o["yayin"])
+    R = {}
+    for h in L:
+        n = max((U.get(u, 0) for _, u in h["kaynak"]), default=0)
+        if not n and O and h["bolum"] not in ("github", "ekran", "takvim", "hafta", "ay") and not h.get("etiket"):
+            ok = denetim.kapsama([h]); n = max((o["yayin"] for o in O if ok(o)), default=0)
+        R[h["id"]] = n
+    return R
+
+
+def onem(h, n, I):
+    """Onem puani. Ajanin 'onem': 1 isareti ve ustteki uc haber en onde; sonra kriz, sonra haberi yazan yayin sayisi. Esitlikte ajanin yazdigi sira kalir."""
+    b = h["bolum"]; ust = {o["haber"] for o in I.get("ozet", [])} | {x["id"] for x in I["haberler"] if x["bolum"] == "kriz"} & {next((x["id"] for x in I["haberler"] if x["bolum"] == "kriz"), "")}
+    p = 1e6 if h["id"] in ust else 5e5 if h.get("onem") == 1 else 0
+    if b == "github": return p + h.get("bugun", 0)
+    if b == "ekran": return p + h.get("puan", 0)
+    return p + n + (100 if b == "kriz" else 2 if b == "hayat" else 0) - (1 if h.get("etiket") else 0)      # hayat: okuru dogrudan etkiler
+
+
 def sirala(I):
-    """Bolum sirasina gore dizer ve numara verir; ajan numara yazmaz. Ulke bolumunde once belirleyici haberler ('kriz'),
-    sonra o ulkenin haberleri ile gunluk hayat ve kesif haberleri donusumlu, en sonda o ulkenin kisa haberleri gelir. 'teknoloji' icinde once AI, sonra digerleri."""
-    B, tasi = bolumler(I); S = list(B); say = {}
+    """Bolum sirasina, bolum icinde onem puanina gore dizer ve numara verir; ajan numara yazmaz. Kisa haberler ulkenin sonunda,
+    'teknoloji' icinde once AI, 'takvim' tarih sirasinda."""
+    B, tasi = bolumler(I); S = list(B)
     def yer_(h):
-        b = yeri(h); s = tasi.get(b, b); x = h["bolum"]
-        if x in ("hafta", "ay", "takvim"): return S.index(s), 0, date.fromisoformat(h["tarih"]).toordinal() * (1 if x == "takvim" else -1), 0       # hafta ve ay yeniden eskiye
-        if x == "kisa": return S.index(s), 2, 0, 0
-        if x == "kriz": return S.index(s), 0, 0, 0
-        ek = x in ("hayat", "radar")
-        if s not in SIRA_ULKE: return S.index(s), 1 if b != "ai" and s == "teknoloji" else 0, not ek, 0
-        k = (s, x if ek else ""); say[k] = say.get(k, 0) + 1; return S.index(s), 1, say[k], ("", "hayat", "radar").index(k[1])
-    A = [(yer_(h), h) for h in I["haberler"]]; L = [h for _, h in sorted(A, key=lambda q: q[0])]
+        b = yeri(h); s = tasi.get(b, b)
+        if h["bolum"] == "takvim": return S.index(s), 0, False, date.fromisoformat(h["tarih"]).toordinal()
+        return S.index(s), int(s == "teknoloji" and b != "ai"), h["bolum"] == "kisa", -h.get("_onem", onem(h, 0, I))
+    L = sorted(I["haberler"], key=yer_)
     return {h["id"]: i for i, h in enumerate(L, 1)}, L
+
+
+BASIC, BASIC_PIYASA = 3, ("Altin_vadeli_1g", "EURUSD", "EURTRY", "USDTRY")       # Basic gorunum: bolum basina uc haber, bir film ve bir dizi
+def basic(I, L):
+    """Basic gorunumde kalan haberler: her bolumun (teknolojide AI ve teknoloji ayri ayri) en onemli ucu"""
+    _, tasi = bolumler(I); G = {}
+    for h in L: b = yeri(h); G.setdefault((tasi.get(b, b), b == "ai", h.get("rozet") if b == "ekran" else ""), []).append(h)
+    return {h["id"] for (s, _, _), X in G.items() for h in (sorted(X, key=lambda h: -h.get("_onem", 0)) if s == "takvim" else X)[:1 if s == "ekran" else BASIC]}
 
 
 def piyasa_notu(P):
@@ -603,21 +631,25 @@ def tamamla(I, P):
     """Sayfaya giden son liste: manset cumleleri 'kisa'ya karisir. Film veya dizi listesi eksikse son yayinlanan liste gosterilir; bu bolum hic bos kalmaz."""
     L = I["haberler"] + manset_haber(I, P) + lab_hn_haber(I, P); E = [h for h in L if h["bolum"] == "ekran"]; son = (P.get("ekran_son") or {}).get("haberler", [])
     if son and min(sum(h.get("rozet") == r for h in E) for r in ("film", "dizi")) < 3: L = [h for h in L if h["bolum"] != "ekran"] + son
-    return dict(I, haberler=L)
+    Y = yayin_say(L, P); return dict(I, haberler=[dict(h, _onem=onem(h, Y[h["id"]], I)) for h in L])
 
 
 def alanlar(L): return {urlsplit(u).netloc.removeprefix("www.") for h in L for _, u in h["kaynak"]}
 
 
 def uret(I, P, saat=None, sablon=None, ara=False):
-    I = tamamla(I, P); no, L = sirala(I); M = Metin(); M.mix = {str(no[h["id"]]): h.get("mix", "tr") for h in L}; gun = I["tarih"]; saat = saat or I["saat"]; h_ = []; w = h_.append
+    I = tamamla(I, P); no, L = sirala(I); TEMEL = basic(I, L); M = Metin(); M.mix = {str(no[h["id"]]): h.get("mix", "tr") for h in L}; gun = I["tarih"]; saat = saat or I["saat"]; h_ = []; w = h_.append
     X, Y = len(alanlar(L)), len(L) + sum(1 for k, *_ in PIYASA if k in P.get("satir", {})) + len(I.get("piyasa_ek", [])) + len(I.get("ai", []))
     M.ekle("baslik", [f"The Daily Briefing · {tarih(gun, d, yil=True)}" for d in DILLER])
     hg = lambda d: f"{GUN[d][gunler(gun).weekday()]}{',' if d != 'tr' else ''} {tarih(gun, d)}"
     w(f'<div class="sayfa"{" data-kisa" if ara else ""}>\n<div class="serit"><div class="sol">' + M.ic("gun", (f"{tarih(gun, 'tr')} {GUN['tr'][gunler(gun).weekday()]}", hg("de"), hg("en"))) + '<span class="saat"><i aria-hidden="true">●</i> ' +
-      M.ic("saat", (f"Yayın {saat}" + ara * " · kısa sayı", f"Stand {saat} Uhr" + ara * " · Kurzausgabe", f"Published {saat}" + ara * " · short edition")) + '</span></div><div class="sag"><span class="kalan" id="sonraki-yazi"></span><div class="kontroller"><div class="diller" role="group" aria-label="Dil">' +
-      "".join(f'<button type="button" data-dil="{d}" aria-pressed="{"true" if d == "mix" else "false"}">{d.upper()}</button>' for d in ("mix", *DILLER)) +
-      '</div><button type="button" class="bilgi-btn" id="bilgi-ac" aria-haspopup="dialog" aria-controls="hakkinda" aria-label="Bu site neden var?" title="Bu site neden var?">' +
+      M.ic("saat", (f"Yayın {saat}" + ara * " · kısa sayı", f"Stand {saat} Uhr" + ara * " · Kurzausgabe", f"Published {saat}" + ara * " · short edition")) + '</span></div><div class="sag"><span class="kalan" id="sonraki-yazi"></span><div class="kontroller"><div class="mod" role="group" aria-label="Görünüm">' +
+      '<button type="button" data-mod="basic" aria-pressed="true">Basic</button><button type="button" data-mod="pro" aria-pressed="false">Pro</button></div>' +
+      '<div class="dilkap"><button type="button" class="bilgi-btn" id="dil-ac" aria-haspopup="true" aria-expanded="false" aria-controls="diller" aria-label="Dil" title="Dil">' +
+      '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.7 2.6 4 5.8 4 9.5s-1.3 6.900-4 9.500c-2.700-2.600-4-5.800-4-9.500s1.300-6.900 4-9.500z"/></svg></button>' +
+      '<div class="diller" id="diller" role="group" aria-label="Dil" hidden>' +
+      "".join(f'<button type="button" data-dil="{d}" aria-pressed="{"true" if d == "mix" else "false"}">{a}</button>' for d, a in (("mix", "Mix"), ("tr", "Türkçe"), ("de", "Deutsch"), ("en", "English"))) +
+      '</div></div><button type="button" class="bilgi-btn" id="bilgi-ac" aria-haspopup="dialog" aria-controls="hakkinda" aria-label="Bu site neden var?" title="Bu site neden var?">' +
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><line x1="12" y1="11" x2="12" y2="16.5"/><circle cx="12" cy="7.5" r="0.6" fill="currentColor" stroke="none"/></svg></button></div></div></div>\n')
     M.ekle("hk-baslik", ("Neden “Dünya yansa haberin olur, korkma”?", "Warum „Selbst wenn die Welt brennt, erfährst du es. Keine Sorge.“?", "Why “Even if the world burns, you’ll know. Don’t worry.”?"))
     M.ekle("hk-1", ("Haber sitelerini tek tek gezmeyi ve gündemi yakalamak için YouTube izlemeyi bıraktığında ilk başta şu his gelebiliyor: “Ya dünyada gerçekten önemli bir şey olursa ve ben kaçırırsam?”",
@@ -640,11 +672,11 @@ def uret(I, P, saat=None, sablon=None, ara=False):
     w("</tr></thead><tbody>\n"); sat = []
     for k, ad, hane, bi in PIYASA:
         r = P.get("satir", {}).get(k)
-        sat.append((ad, egri(r["seri"]) if r else "", [sayi(r["deger"], d, hane) + (" " + bi if bi else "") for d in DILLER] if r else ("Veri yok", "Keine Daten", "No data"), [r[x] if r else None for x in ("gun", "hafta", "ay")], False, kapanis(k, r, P.get("alindi")) if r else None))
+        sat.append((ad, egri(r["seri"]) if r else "", [sayi(r["deger"], d, hane) + (" " + bi if bi else "") for d in DILLER] if r else ("Veri yok", "Keine Daten", "No data"), [r[x] if r else None for x in ("gun", "hafta", "ay")], False, kapanis(k, r, P.get("alindi")) if r else None, k in BASIC_PIYASA))
     for r in I.get("piyasa_ek", []) if "CDS_TR" not in P.get("satir", {}) else []:
-        sat.append((uc(r["ad"]), egri(r.get("seri", [])), [birimli(r["deger"], r.get("birim"), d, r.get("hane")) for d in DILLER], r.get("degisim", [None] * 3), r.get("puan", False), r.get("donem")))
-    for i, (ad, eg, dg, ch, pu, dn) in enumerate(sat):
-        w(f"<tr>{M.ic(f'pa{i}', ad, 'td')}<td>{eg}</td><td>{M.ic(f'pd{i}', dg)}{M.ic(f'ps{i}', dn, 'small') if dn else ''}</td>")
+        sat.append((uc(r["ad"]), egri(r.get("seri", [])), [birimli(r["deger"], r.get("birim"), d, r.get("hane")) for d in DILLER], r.get("degisim", [None] * 3), r.get("puan", False), r.get("donem"), False))
+    for i, (ad, eg, dg, ch, pu, dn, te) in enumerate(sat):
+        w(f"<tr{'' if not te else ' class=\"sonb\"' if not any(x[-1] for x in sat[i + 1:]) else ''}>" if te else '<tr class="pro">'); w(f"{M.ic(f'pa{i}', ad, 'td')}<td>{eg}</td><td>{M.ic(f'pd{i}', dg)}{M.ic(f'ps{i}', dn, 'small') if dn else ''}</td>")
         for j, v in enumerate(ch):
             ters = -1 if "CDS" in ad[0] else 1          # CDS yukselirse risk artar: kirmizi
             if v is not None and not pu and abs(v) < .005: v = 0         # "+0,00%" yesil gorunmesin
@@ -655,7 +687,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
     mk = [(k, ad, P["satir"][k]) for k, ad in MAKRO if k in P.get("satir", {})]
     if mk:          # aylik gostergelerin gun ve haftasi olmaz: kendi sutunlariyla ayri tablo
         TM = (("Aylık gösterge", "Monatswert", "Monthly indicator"), ("Son bir yıl", "Letztes Jahr", "Past year"), ("Değer", "Wert", "Value"), ("Önceki ay", "Vormonat", "Previous"), ("Fark", "Differenz", "Change"), ("Bir yıl önce", "Vorjahr", "Year ago"))
-        w('<table class="piyasa makro"><thead><tr>' + "".join(M.ic(f"tm{i}", x, "th") for i, x in enumerate(TM)) + "</tr></thead><tbody>\n")
+        w('<table class="piyasa makro pro"><thead><tr>' + "".join(M.ic(f"tm{i}", x, "th") for i, x in enumerate(TM)) + "</tr></thead><tbody>\n")
         for i, (k, ad, r) in enumerate(mk):
             y, m = map(int, r["donem"].split("-")); b = lambda v: ["–"] * 3 if v is None else [birimli(v, r["birim"], d, 1) for d in DILLER]
             f = ["–"] * 3 if r["onceki"] is None else [degisim(round(r["deger"] - r["onceki"], 2), d, True) if r["deger"] != r["onceki"] else "0" for d in DILLER]
@@ -665,7 +697,8 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         w("</tbody></table>")
     w("</div></section>\n")
     # haberler
-    BOS = '<div class="haber bos" aria-hidden="true"></div>'
+    tasi_ = bolumler(I)[1]
+    BOS = '<div class="haber bos pro" aria-hidden="true"></div>'; gor_ = {tasi_.get(yeri(h), yeri(h)): h["id"] for h in reversed(L) if h["id"] in TEMEL}      # bolumde Basic'in ilk maddesi
 
     def madde(h):
         n = no[h["id"]]; bo = h["bolum"]; tk = f'{n}-h'; K = h["kaynak"]
@@ -678,7 +711,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         bas = f'<strong data-t="{tk}">{esc(h[dil][0])}</strong>'; par = f' <span data-t="{n}-p">{esc(h[dil][1])}</span>' if gov else ""
         gor = "".join(gorsel(g, n, M, K, gun, j) for j, g in enumerate(gorseller(h)))
         o_ = []; w = o_.append
-        w(f'<article class="haber{" kucuk" if bo == "kisa" else ""}" id="haber-{n}" lang="{dil}">')
+        w(f'<article class="haber{" kucuk" if bo == "kisa" else ""}{"" if h["id"] in TEMEL else " pro"}{" ilkb" if h["id"] in gor_.values() else ""}" id="haber-{n}" lang="{dil}">')
         if bo == "kisa":
             w(f'<div class="tek"><p>{bas} ' + " ".join(f'<a href="{nit(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in K) + "</p></div>")
         elif bo in ("takvim", "hafta", "ay"):

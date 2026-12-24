@@ -30,6 +30,8 @@
 | **Önümüzdeki 7 gün** | En değerli olaylar: son tarihler, tatiller, spor, konser, teknoloji etkinlikleri |
 | **Ne izlesem?** | Beş film, beş dizi, IMDb puanı ve nerede izlendiği |
 
+Sayfa **Basic** görünümle açılır: her bölümün en önemli üç maddesi. **Pro** bütün akışı gösterir. Dil (Mix, Türkçe, Deutsch, English) dünya simgesinden seçilir.
+
 Her sayı tek başına tamdır; önceki sayıyı okumuş olmak gerekmez. Haberi cümleden hızlı anlatıyorsa grafik, zaman çizelgesi, karşılaştırma tablosu veya harita eklenir.
 
 ## Doğruluk nasıl korunuyor?

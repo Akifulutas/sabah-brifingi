@@ -1,4 +1,4 @@
-# The Daily Briefing · 6.6
+# The Daily Briefing · 6.7
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
@@ -125,6 +125,10 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 
 **`yer` alanı:** `kriz`, `hayat`, `radar`, `kisa` haberlerine ve `manset` satırlarına olayın geçtiği yeri yaz: `turkiye`, `almanya`, `avrupa` veya `dunya`. Kaynağın diline değil olayın yerine bak: Anadolu Ajansı'nın Yunanistan haberi `avrupa`, Alman basınının Lübnan haberi `dunya` olur. Amsterdam'daki mahkeme kararı `avrupa`; Rusya ile Ukrayna, ABD ile Çin ve Hürmüz Boğazı `dunya`; Alman sağlık sigortası `almanya`. Ülkeye bağlı olmayan uygulama haberi `teknoloji` olabilir.
 
+**Önem sırası ve Basic görünümü:** Sayfa Basic ile açılır; okur her ülkeden, haftadan, aydan ve takvimden en önemli 3 maddeyi, 3 AI ve 3 teknoloji haberini, 3 GitHub projesini, 1 film ve 1 diziyi görür. Pro her şeyi gösterir. Sıralamayı script yapar, ek iş gerekmez: üstteki büyük haber ve iki `ozet` haberi, sonra `kriz`, sonra haberi yazan yayın sayısı; GitHub'da bugünkü yıldız, filmde IMDb puanı. Eşitlikte senin yazdığın sıra geçerlidir, bu yüzden her bölümde en önemliyi başa yaz.
+
+Yayın sayısı yanıltabilir: ücret, son tarih veya güvenlik açığı az yayında çıkar ama okuru doğrudan etkiler. Böyle bir haber ilk üçe girmeliyse maddeye `"onem": 1` ekle; bölüm başına en çok 3. `hafta`, `ay` ve `takvim` için yayın sayısı çoğu zaman bilinmez, oradaki en önemli üçü hep işaretle. Karar için iki soru yeter: kaç kişiyi etkiliyor, okurun bugün bilmesi veya yapması gereken bir şey var mı? Basic'te kalan maddeler tek başına günü anlatmalı; kısa ve net yaz.
+
 **`takvim` nasıl seçilir:** Soru “önümüzdeki 7 günde bilmeye, izlemeye veya hazırlanmaya değer ne var?” Haberlerden bekleme, ayrıca ara. En az dört farklı türden seç: son tarih ve yürürlük günü, tatil ve market saatleri, büyük spor olayı, konser, yayın veya vizyon, teknoloji etkinliği ve ürün çıkışı (Apple, CES, 40C3), uzay ve gökyüzü olayı, seçim, zirve ve merkez bankası kararı, büyük veri açıklaması, yerel etkinlik (NRW, Aachen). Birinci cümle ne olduğunu, ikincisi neden değerli olduğunu, saatini veya nerede izleneceğini söyler. Tarihi düzenleyenin sayfasından veya güncel bir haberden bu yıl için doğrula; geçen yılın tarihini alma.
 
 Bu hafta ve bu ay için ölçüt: kaç yayın yazdı (`hafta_ay.txt` içindeki `[n yayin]`), kaç kişiyi etkiledi, etkisi bugün sürüyor mu? Almanya, Türkiye, dünya, ekonomi ve AI'dan en az birer madde olsun.
@@ -250,6 +254,7 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
 ```
 
 - `yer`: `kriz`, `hayat`, `radar`, `kisa` ve `manset` için zorunlu; öbür bölümlerde yazılmaz (`ekran` hariç, orada nerede izlendiğidir).
+- `onem`: isteğe bağlı, yalnız `1`; madde bölümünün ilk üçüne girer ve Basic'te görünür.
 - `kisa`: `tr`, `de`, `en` dizilerinde tek öğe olur ve içinde bir iki cümle, 12–40 sözcük bulunur; rozet yoktur.
 - `takvim`, `hafta`, `ay`: ek olarak `"tarih"` ve çok günlükse `"bitis"`.
 - `github`: ek olarak `"repo"`, `"dil"`, `"yildiz"`, `"bugun"`; ilk cümle ne yaptığını, ikincisi okurun işine nasıl yarayacağını söyler.
