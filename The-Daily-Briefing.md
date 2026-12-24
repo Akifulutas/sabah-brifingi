@@ -105,8 +105,8 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 
 | `bolum` | Sayfadaki adı ve içeriği | Olağan adet |
 | --- | --- | --- |
-| `kriz` | Günün gündemi: belirleyici gelişmeler. İlk madde manşet olur. | 4–7 |
-| `hayat` | Günlük hayat: hak, alışveriş, ulaşım, uyarı. Son cümlede somut etki veya yapılacak iş. | 6–10 |
+| `kriz` | Günün belirleyici gelişmeleri; ilki sayfanın en üstünde büyük durur. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin başına yerleşir. | 4–7 |
+| `hayat` | Günlük hayat haberleri. Sayfada ayrı kategori değildir: `yer` alanındaki ülkenin içine karışır (çoğu `almanya`). Hak, alışveriş, ulaşım, uyarı. Son cümlede somut etki veya yapılacak iş. | 6–10 |
 | `almanya` | Almanya, NRW ve Aachen dahil | 5–8 |
 | `turkiye` | Türkiye | 5–8 |
 | `avrupa` | Avrupa: AB kararları ve Almanya dışındaki Avrupa ülkeleri. Üçten az haber varsa Dünya ile kendiliğinden birleşir. | 3–6 |
@@ -122,6 +122,8 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 | `ekran` | Ne izlesem? 5 film ve 5 dizi, IMDb puanıyla. **Her sayıda bulunması hedeflenir**; dünküyle aynı yapım yine önerilebilir. | 10 |
 
 **Bölümler her gün aynı olmak zorunda değil.** Yer, günün haber yoğunluğuna ve önemine göre dağılır: adetler olağan gün içindir, sessiz bölümü kısa tut veya boş bırak (boş bölüm sayfada görünmez; `github` ve `ekran` hiç boş kalmaz), yoğun olanı büyüt. Bir konu günlerce gündemi belirliyorsa (seçim, deprem, savaş, büyük fuar, yılbaşı, yasa paketi) `dosya` ile ona kendi bölümünü aç: en az 3 haber, en çok iki dosya; konu soğuyunca açma. Doğrulanmış ve işe yarar içerik varsa daha çok yaz, yoksa doldurma. Bir bölümde 7'den çok madde olursa kalanı sayfada kendiliğinden “daha göster” düğmesinin altına girer (`kisa` hariç); bu yüzden en önemliler başta olsun.
+
+**`yer` alanı:** `kriz`, `hayat`, `kisa` haberlerine ve `manset` satırlarına olayın geçtiği yeri yaz: `turkiye`, `almanya`, `avrupa` veya `dunya`. Kaynağın diline değil olayın yerine bak: Anadolu Ajansı'nın Yunanistan haberi `avrupa`, Alman basınının Lübnan haberi `dunya` olur. Amsterdam'daki mahkeme kararı `avrupa`; Rusya ile Ukrayna, ABD ile Çin ve Hürmüz Boğazı `dunya`; Alman sağlık sigortası `almanya`. Ülkeye bağlı olmayan uygulama haberi `teknoloji` olabilir. `kisa` listesi başlıksız akar ve kendiliğinden Türkiye, Almanya, Avrupa, dünya sırasına girer.
 
 Bu hafta ve bu ay için ölçüt: kaç yayın yazdı (`hafta_ay.txt` içindeki `[n yayin]`), kaç kişiyi etkiledi, etkisi bugün sürüyor mu? Almanya, Türkiye, dünya, ekonomi ve AI'dan en az birer madde olsun.
 
@@ -231,7 +233,7 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
   ],
   "haberler": [
     {
-      "id": "kisa-kimlik", "bolum": "hayat", "rozet": "sontarih", "mix": "de",
+      "id": "kisa-kimlik", "bolum": "hayat", "yer": "almanya", "rozet": "sontarih", "mix": "de",
       "tr": ["İlk cümle.", "Devamı."], "de": ["…", "…"], "en": ["…", "…"],
       "kaynak": [["Kaynak adı", "https://…"]],
       "gorsel": {"tip": "zaman", "baslik": ["…", "…", "…"], "olay": [{"tarih": "YYYY-AA-GG", "metin": ["…", "…", "…"]}]}
@@ -239,12 +241,13 @@ Dil gerektiren her alan `[tr, de, en]` dizisidir; üç dilde aynıysa tek metin 
   ],
   "lab": [{"url": "ai_lablar.txt'deki adres", "tr": "Bir iki cümle.", "de": "…", "en": "…"}],
   "hn": [{"id": "hn.txt'deki id", "url": "açtığın sayfa", "tr": "Bir iki cümle.", "de": "…", "en": "…"}],
-  "manset": [{"url": "denetle listesindeki adres", "tr": "Tek cümle.", "de": "…", "en": "…"}],
+  "manset": [{"url": "denetle listesindeki adres", "yer": "turkiye", "tr": "Tek cümle.", "de": "…", "en": "…"}],
   "dosya": [{"id": "secim-2027", "ad": ["Seçim 2027", "Wahl 2027", "Election 2027"], "sonra": "kriz"}],
   "disarida": [{"olay": "olaylar.txt'deki başlık", "neden": "tek cümle"}]
 }
 ```
 
+- `yer`: `kriz`, `hayat`, `kisa` ve `manset` için zorunlu; öbür bölümlerde yazılmaz (`ekran` hariç, orada nerede izlendiğidir).
 - `kisa`: `tr`, `de`, `en` dizilerinde tek öğe olur ve içinde bir iki cümle, 12–40 sözcük bulunur; rozet yoktur.
 - `takvim`, `hafta`, `ay`: ek olarak `"tarih"` ve çok günlükse `"bitis"`.
 - `github`: ek olarak `"repo"`, `"dil"`, `"yildiz"`, `"bugun"`; ilk cümle ne yaptığını, ikincisi okurun işine nasıl yarayacağını söyler.

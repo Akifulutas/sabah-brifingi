@@ -462,10 +462,21 @@ def egri(s):
 
 
 # ---------------------------------------------------------------- sayfa
+BOLGE = ("turkiye", "almanya", "avrupa", "dunya")       # 'kisa' bolumundeki sira
+def yeri(h):
+    """Haberin sayfada durdugu bolum. 'kriz' ve 'hayat' yalniz yazim turudur, sayfada ayri kategori degildir: haber 'yer' alanindaki ulkeye gider."""
+    if h["bolum"] not in ("kriz", "hayat"): return h["bolum"]
+    y = h.get("yer"); return y if y in (*BOLGE, "ai", "teknoloji", "radar") else bolge(h)
+
+
+def bolge(h): y = h.get("yer"); return y if y in BOLGE else {"tr": "turkiye", "de": "almanya"}.get(h.get("mix"), "dunya")
+def ilk_haber(I): return next((h for h in I["haberler"] if h["bolum"] == "kriz"), None) or sirala(I)[1][0]      # ustteki buyuk haber
+
+
 def bolumler(I):
     """O gunun bolumleri. Bos bolum gorunmez; I['dosya'] = [{id, ad, sonra}] donemsel bolum acar (secim, deprem, fuar);
     Avrupa'da ucten az haber varsa Dunya ile birlesir. Donen: ad sozlugu (sirali) ve tasima haritasi."""
-    B = dict(BOLUM); tasi = {}; say = lambda b: sum(h["bolum"] == b for h in I["haberler"])
+    B = dict(BOLUM); tasi = {}; say = lambda b: sum(yeri(h) == b for h in I["haberler"])
     if 0 < say("avrupa") < 3 and say("dunya"): tasi["avrupa"] = "dunya"; B["dunya"] = ("Avrupa ve dünya", "Europa und Welt", "Europe and the world")
     for x in I.get("dosya", [])[:2]:
         o = []; yer = x.get("sonra", "kriz")
@@ -477,10 +488,16 @@ def bolumler(I):
 
 
 def sirala(I):
-    """Bolum sirasina gore dizer ve numara verir; ajan numara yazmaz"""
-    # hafta ve ay yeniden eskiye, takvim eskiden yeniye; digerlerinde ajanin onem sirasi korunur
-    B, tasi = bolumler(I); S = list(B); g = lambda h: date.fromisoformat(h["tarih"]).toordinal() * (1 if h["bolum"] == "takvim" else -1) if h["bolum"] in ("hafta", "ay", "takvim") else 0
-    L = sorted(I["haberler"], key=lambda h: (S.index(tasi.get(h["bolum"], h["bolum"])), S.index(h["bolum"]) if h["bolum"] in tasi else -1, g(h)))
+    """Bolum sirasina gore dizer ve numara verir; ajan numara yazmaz. Ulke bolumunde once belirleyici haberler ('kriz'),
+    sonra o ulkenin haberleri ile gunluk hayat haberleri donusumlu gelir. 'kisa' Turkiye, Almanya, Avrupa, dunya sirasiyla akar."""
+    B, tasi = bolumler(I); S = list(B); say = {}
+    def yer_(h):
+        b = yeri(h); s = tasi.get(b, b); x = h["bolum"]
+        if x in ("hafta", "ay", "takvim"): return S.index(s), 0, date.fromisoformat(h["tarih"]).toordinal() * (1 if x == "takvim" else -1), 0       # hafta ve ay yeniden eskiye
+        if x == "kisa": return S.index(s), 0, BOLGE.index(bolge(h)), 0
+        if x == "kriz": return S.index(s), 0, 0, 0
+        k = (s, x == "hayat"); say[k] = say.get(k, 0) + 1; return S.index(s), 1 if s in BOLGE else 0, say[k] if s in BOLGE else 0, x == "hayat" if s in BOLGE else x != "hayat"
+    A = [(yer_(h), h) for h in I["haberler"]]; L = [h for _, h in sorted(A, key=lambda q: q[0])]
     return {h["id"]: i for i, h in enumerate(L, 1)}, L
 
 
@@ -560,7 +577,7 @@ def manset_haber(I, P):
         if not (isinstance(x, dict) and x.get("url") and aciklamali(x)) or x["url"] in dolu: continue
         dolu.add(x["url"]); o = O.get(x["url"], {}); al = urlsplit(x["url"]).netloc.removeprefix("www."); ad = o.get("ad") if o.get("adres") == x["url"] else None
         ad = x.get("ad") or (YAYIN.get(ad, ad.replace("-TR", " Türkçe")) if ad else YAYIN.get(al, al)); g = MASA.get(o.get("masa"), 1 if al.endswith(".de") else 2 if al.endswith(".tr") else 0)
-        R.append(dict(id=f"manset-{i}", bolum="kisa", mix={1: "de", 2: "tr"}.get(g, "en"), tr=[x["tr"]], de=[x["de"]], en=[x["en"]], kaynak=[[ad, x["url"]]]))
+        R.append(dict(id=f"manset-{i}", bolum="kisa", mix={1: "de", 2: "tr"}.get(g, "en"), yer=x.get("yer") or {1: "almanya", 2: "turkiye"}.get(g, "dunya"), tr=[x["tr"]], de=[x["de"]], en=[x["en"]], kaynak=[[ad, x["url"]]]))
     return R
 
 
@@ -609,7 +626,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
     M.ekle("hk-3", ("Yayın saatleri: Her gün 08:00 ve 20:00 (Europe/Berlin).", "Ausgaben: Täglich um 08:00 und 20:00 Uhr (Europe/Berlin).", "Editions: Daily at 08:00 and 20:00 (Europe/Berlin)."))
     w('<header class="kunye">' + M.ic("slogan", ("Dünya yansa haberin olur, korkma.", "Selbst wenn die Welt brennt, erfährst du es. Keine Sorge.", "Even if the world burns, you’ll know. Don’t worry."), "h1") + "</header>\n<main>\n")
     # manset: ilk haber + iki yonlendirme; Turkce arayuz dilinde
-    b = L[0]; w(f'<section class="manset"><div class="ana"><h2><a href="#haber-1" data-t="m0">{esc(b["tr"][0])}</a></h2>'); M.ekle("m0", [b[d][0] for d in DILLER])
+    b = ilk_haber(I); w(f'<section class="manset"><div class="ana"><h2><a href="#haber-{no[b["id"]]}" data-t="m0">{esc(b["tr"][0])}</a></h2>'); M.ekle("m0", [b[d][0] for d in DILLER])
     w(M.ic("m1", [b[d][1] for d in DILLER], "p") + '</div><div class="iki">')
     for i, o in enumerate(I["ozet"], 1): w(f'<a href="#haber-{no[o["haber"]]}">{M.ic(f"oe{i}", o["etiket"], "b")}{M.ic(f"om{i}", o["metin"])}</a>')
     w("</div></section>\n")
@@ -690,7 +707,7 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         w("</article>\n"); return "".join(o_)
     BL, tasi = bolumler(I)
     for bo in BL:
-        LB = [h for h in L if tasi.get(h["bolum"], h["bolum"]) == bo]
+        LB = [h for h in L if tasi.get(yeri(h), yeri(h)) == bo]
         if not LB: continue
         w(f'<section class="bolum b-{bo}">' + M.ic("s-" + bo, BL[bo], "h2") + f'<div class="yuzey{" filmler" if bo == "ekran" else ""}">\n')
         if bo == "ekran":           # solda hep film, sagda hep dizi; sayilar esit degilse karsi hucre bos kalir

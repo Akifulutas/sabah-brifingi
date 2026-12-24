@@ -345,8 +345,9 @@ def _kisa_sayi(I, K, P):
     kim = {h["id"] for h in iyi}; print(f"kisa sayi: {len(iyi)}/{len(I['haberler'])} madde dogrulandi")
     if len(kim) < ARA_EN_AZ or not any(h["bolum"] == "kriz" for h in iyi): return None
     oz = [o for o in I.get("ozet", []) if isinstance(o, dict) and o.get("haber") in kim and len(o.get("metin", [])) == 3 and len(o.get("etiket", [])) == 3][:2]
-    for h in S.sirala(dict(haberler=iyi, dosya=I.get("dosya", [])))[1][1:]:
-        if len(oz) < 2 and h["id"] not in {o["haber"] for o in oz}: oz.append(dict(haber=h["id"], etiket=S.bolumler(I)[0].get(h["bolum"], S.BOLUM["kriz"]), metin=[h[d][0] for d in S.DILLER]))
+    J0 = dict(haberler=iyi, dosya=I.get("dosya", [])); bas = S.ilk_haber(J0)["id"]
+    for h in S.sirala(J0)[1]:
+        if len(oz) < 2 and h["id"] not in {bas, *(o["haber"] for o in oz)}: oz.append(dict(haber=h["id"], etiket=S.BOLUM.get(S.yeri(h), S.BOLUM["dunya"]), metin=[h[d][0] for d in S.DILLER]))
     J = dict(tarih=I["tarih"], ozet=oz, haberler=iyi, dosya=I.get("dosya", []))
     ek = {a: [x for x in L if N.ek_haber({a: [x]})[0]["id"] not in kotu] for a, L in ek.items()}
     for a, v in (("ai", I.get("ai")), ("lab", ek["lab"]), ("hn", ek["hn"]), ("manset", ek["manset"])):
@@ -425,7 +426,7 @@ def iskelet(bolum="", adet="0"):
         I, P = N.oku("icerik.json", dict(haberler=[])), _otomatik({})
         print("# Asagidaki olaylari en az uc yayin yazdi ve sayida yok. Sayfayi ac, OLANI anlat (basligi cevirme), 'manset' alanina ekle. Magazin veya yerel asayisse 'disarida' yaz.")
         for _, R in S.mansetler(I, P):
-            for o in R: print(f"\n# [{o['yayin']} yayin] {o['baslik'][:120]}\n{json.dumps(dict(url=o['adres'], tr='YAZ', de='YAZ', en='YAZ'), ensure_ascii=False)}")
+            for o in R: print(f"\n# [{o['yayin']} yayin] {o['baslik'][:120]}\n{json.dumps(dict(url=o['adres'], yer='turkiye | almanya | avrupa | dunya', tr='YAZ', de='YAZ', en='YAZ'), ensure_ascii=False)}")
         return
     else: print("Kullanim: iskelet github | iskelet ekran | iskelet kisa"); return
     for konu, h, kn in L: print(f"\n# {konu[:260]}\n{json.dumps(h, ensure_ascii=False)}\nkanit.tsv: {h['id']}\t{h['kaynak'][0][1]}\t{kn}")
