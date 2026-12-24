@@ -16,6 +16,7 @@ Sayı **tam 08:00 ve 20:00'de** yayına girer. Bunu GitHub yapar; sen sayıyı e
    Kotan biterse bir şey yapman gerekmez: diğer hesap 20 dakika kayıt görmezse kaldığın yerden sürdürür. Saat gelir de sayı bitmemişse GitHub yalnız doğrulanmış maddelerle kısa sayı yayımlar, tam sayı bitince onun yerine geçer.
 4. `python3 araclar/brifing.py denetle`. GitHub, yazdığın her kaynağı ayrıca açar ve kanıt ifadesini, metindeki ve grafikteki sayıları sayfada arar. Bütün HATA satırlarını düzelt ve yeniden çalıştır. UYARI satırlarını tek tek değerlendir. Denetimi geçmek için kaynağı değil haberi düzelt.
 5. `python3 araclar/brifing.py yayinla`. Saat gelmediyse `HAZIR` yazar: sayı sıradadır, yayın saatini bekleme, raporu yaz ve bitir. Saat geçtiyse hemen yayımlar.
+   Yayına 8 dakikadan çok varken bir bölüm “olağan en az” uyarısı aldıysa önce onu tamamla, sonra `yayinla` komutunu yeniden çalıştır. Bir kaynak açılmadıysa bölümü atlama: aynı bilgi hazır dosyalarda veya `iskelet` çıktısında var mı bak, yoksa başka sayfadan bul. Raporda boş veya kısa kalan her bölümü gerçek nedeniyle yaz.
 
 Komutlar kalan dakikayı yazar. 15 dakikadan az kaldıysa yeni konu açma: eldekini denetle ve yayınla.
 
@@ -115,7 +116,7 @@ Zorunlu: acil güvenlik, büyük kriz, sistemik ekonomik şok, doğrudan hak vey
 | `ay` | Bu ay: son 30 günün en önemli haberleri ve dönüm noktaları. `tarih` zorunlu. | 8–12 |
 | `ai` | AI: benchmarks ve resmî duyurular. Yeni model, ürün, uygulama, fiyat, erişim, sınır, benchmark farkı. Büyük beşlinin (OpenAI, Anthropic, Google, Meta, xAI) yeni duyuruları önce gelir. | 6–10 |
 | `teknoloji` | Teknoloji ve bilim: Apple, Hacker News gündemi, mühendislik, mimarlık, bilim | 8–12 |
-| `radar` | Gözden kaçanlar: beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
+| `radar` | Gözden kaçanlar (en az 3, denetim arar): beklenmedik ve işe yarar keşifler, 2–4 yaygın iddia | 5–8 |
 | `takvim` | Önümüzdeki 7 günün resmî tarihleri. `tarih`, gerekirse `bitis`. | 5–10 |
 | `github` | GitHub'da yükselenler (Trending, Today). **Her sayıda bulunur**, en az 6. | 6–10 |
 | `ekran` | Ne izlesem? 5 film ve 5 dizi, IMDb puanıyla. **Her sayıda bulunur**; dünküyle aynı yapım yine önerilebilir. | 10 |
@@ -189,7 +190,7 @@ Sayfada: “Der Monatspreis steigt von 63 auf 66,80 Euro … Es gelten dann mind
 
 ## Göster
 
-Görsel zorunlu değildir ve sayısı hedef değildir. Tek ölçüt: okur bunu görünce haberi cümleden daha hızlı anlıyor mu? Evetse kullan, emin değilsen kullanma. Çoğu haber yalnız metinle iyidir; olağan bir sayıda 6–14 görsel çıkar. Art arda gelen haberlere ve aynı türe yığma, bir habere tek görsel koy (olay akışı ile harita gibi gerçekten ayrı iki soru varsa iki).
+Görsel zorunlu değildir ve sayısı hedef değildir. Tek ölçüt: okur bunu görünce haberi cümleden daha hızlı anlıyor mu? Evetse kullan, emin değilsen kullanma. Çoğu haber yalnız metinle iyidir; olağan bir sayıda 6–14 görsel çıkar. **Benchmark karşılaştırmasında grafik tercih edilir:** aynı testten en az üç modelin puanı varsa `cubuk`, puanın yanında fiyat veya hız da varsa `dagilim` kullan. Yalnız aynı test ve ayardaki değerleri yan yana koy. Art arda gelen haberlere ve aynı türe yığma, bir habere tek görsel koy (olay akışı ile harita gibi gerçekten ayrı iki soru varsa iki).
 
 | Okurun sorusu | `tip` |
 | --- | --- |

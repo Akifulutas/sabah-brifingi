@@ -203,7 +203,7 @@ def denetle(I, P, K, D=None, olaylar=None):
     if not ek and son.get("tarih", "") >= str(gun - timedelta(days=2)): e(f"BILGI ekran: {son['tarih']} listesi yeniden gosterilecek; vakit varsa 'iskelet ekran' ile yenile")
     elif min(ek.count("film"), ek.count("dizi")) < 5: e(f"HATA ekran: {ek.count('film')} film ve {ek.count('dizi')} dizi var, her sayida en az 5 film ve 5 dizi olur: python3 araclar/brifing.py iskelet ekran")
     if say["github"] < 6 and len((P or {}).get("github", [])) >= 6: e(f"HATA github: {say['github']} proje var, en az 6 olur: python3 araclar/brifing.py iskelet github")
-    if say["radar"] < 3: e(f"UYARI 'radar' icin {say['radar']} madde var, olagan en az 5: basliklar.txt'den beklenmedik ve ise yarar olani sec")
+    if say["radar"] < 5: e(f"{'HATA' if say['radar'] < 3 else 'UYARI'} 'radar' icin {say['radar']} madde var, en az 3, olagan 5: basliklar.txt'den beklenmedik ve ise yarar olani sec")
     if ek.count("film") != ek.count("dizi"): e(f"UYARI ekran: {ek.count('film')} film ve {ek.count('dizi')} dizi var; yan yana durduklari icin sayilari esit olsun")
     for k, n in alan.items():
         if len(n) > 5 and k not in ("github.com", "justwatch.com"): e(f"UYARI {k} {len(n)} haberde kullanilmis, cesitlendir")
