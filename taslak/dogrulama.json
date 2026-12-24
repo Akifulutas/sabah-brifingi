@@ -1,6 +1,6 @@
 {
-"imza": "f2a46f156b54c74b",
-"zaman": "2026-12-24T19:50",
+"imza": "420e6dd568f3a608",
+"zaman": "2026-12-24T19:51",
 "sonuc": [
 [
 "ateskes",
@@ -125,8 +125,8 @@
 [
 "backfisch",
 "https://www.produktwarnung.eu/2026/12/23/rueckruf-wegen-fremdkoerpern-hersteller-ruft-ja-backfisch-staebchen-via-rewe-zurueck/10106944",
-"VAR",
-"405g Packung und dem Mindesthaltbarkeitsdatum 31.03.2028"
+"ACILAMADI",
+"<urlopen error timed out>"
 ],
 [
 "pflege-eltern",
@@ -593,8 +593,8 @@
 [
 "t-uzay",
 "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-"VAR",
-"On Saturday, Dec. 26, NASA will schedule a follow-on spacewalk"
+"ACILAMADI",
+"HTTP Error 429: Too Many Requests"
 ],
 [
 "powerbank",
@@ -619,6 +619,42 @@
 "https://tr.euronews.com/2026/12/24/egzozdan-gurultuye-cop-atmaktan-aniz-yakmaya-yeni-cevre-cezalari-aciklandi",
 "VAR",
 "11 bin 104 lira"
+],
+[
+"casusluk",
+"https://www.bbc.com/turkce/articles/c8r44xdk09eqo",
+"VAR",
+"Merdan Yanardağ'a ev hapsiyle tahliye kararı verildi"
+],
+[
+"casusluk",
+"https://www.bbc.com/turkce/articles/c8r44xdk09eqo",
+"VAR",
+"Bir sonraki duruşma 16 Mart 2027'de görülecek"
+],
+[
+"krankengeld",
+"https://www.zdfheute.de/politik/deutschland/hausaerzte-krankengeld-versicherte-druck-krankenkassen-100.html",
+"VAR",
+"dabei teilweise unter Druck gesetzt werden"
+],
+[
+"krankengeld",
+"https://www.zdfheute.de/politik/deutschland/hausaerzte-krankengeld-versicherte-druck-krankenkassen-100.html",
+"VAR",
+"auch ohne deren Zustimmung kontaktieren"
+],
+[
+"helium",
+"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+"VAR",
+"using over 40% fewer output tokens than Gemini Hydrogen"
+],
+[
+"belcika",
+"https://www.aljazeera.com/amp/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+"VAR",
+"accepted the resignation of Prime Minister Bart De Wever"
 ]
 ]
 }
