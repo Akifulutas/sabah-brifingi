@@ -1,4 +1,4 @@
-# The Daily Briefing · 6.3
+# The Daily Briefing · 6.4
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
