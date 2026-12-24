@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+<title>The Daily Briefing · 24 Aralık 2026</title>
+<style>
+:root {
+  --bg: #F5F5F7;
+  --panel: #FFFFFF;
+  --card-sub: rgba(0,0,0,0.03);
+  --th-bg: rgba(0,0,0,0.04);
+  --text: #1D1D1F;
+  --secondary: #636368;
+  --accent: #0066CC;
+  --border: rgba(0,0,0,0.10);
+  --pos: #00875A;
+  --neg: #D32F2F;
+  --font-sans: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --panel: #1C1C1E;
+    --card-sub: rgba(255,255,255,0.05);
+    --th-bg: rgba(255,255,255,0.06);
+    --text: #F5F5F7;
+    --secondary: #AEAEB2;
+    --accent: #64B5FF;
+    --border: rgba(255,255,255,0.14);
+    --pos: #34D399;
+    --neg: #F87171;
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-optical-sizing: auto;
+  font-size: 17px;
+  line-height: 1.5;
+  padding: 20px 16px 40px;
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden;
+}
+.container {
+  width: 100%;
+  max-width: 1120px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+a:hover { text-decoration: underline; }
+a:focus-visible, .lang-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* Top Strip */
+.top-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--secondary);
+}
+.top-date-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+#top-date, #top-published { white-space: nowrap; }
+.live-dot { color: var(--accent); }
+.lang-selector {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+}
+.lang-btn {
+  background: transparent;
+  border: none;
+  color: var(--secondary);
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 120ms ease, background-color 120ms ease;
+}
+.lang-btn:hover { color: var(--text); background: var(--card-sub); }
+.lang-btn.active { color: var(--accent); font-weight: 700; }
+@media (max-width: 640px) {
+  .top-strip { flex-direction: column; align-items: stretch; gap: 4px; }
+  .top-date-row { width: 100%; justify-content: space-between; }
+  .lang-selector { width: 100%; justify-content: flex-start; }
+}
+
+/* Lead Box */
+.lead-box {
+  background: var(--panel);
+  border-radius: 24px;
+  padding: 32px 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: settleIn 260ms cubic-bezier(.22,1,.36,1) both;
+}
+@keyframes settleIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+.lead-headline {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.09;
+  letter-spacing: -0.032em;
+  text-wrap: balance;
+  color: var(--text);
+}
+.lead-headline a { color: var(--text); }
+.lead-headline a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.lead-bullets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 16px;
+  color: var(--secondary);
+}
+.lead-bullet-item { min-width: 0; }
+.lead-bullet-item strong { color: var(--text); }
+@media (max-width: 700px) {
+  .lead-box { padding: 24px 20px; border-radius: 18px; }
+  .lead-bullets { grid-template-columns: 1fr; gap: 12px; }
+}
+
+/* KPI Grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+@media (max-width: 900px) { .metrics-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 350px) { .metrics-grid { grid-template-columns: 1fr; } }
+.metric-card {
+  background: var(--card-sub);
+  border-radius: 14px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.metric-label { font-size: 12px; color: var(--secondary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.045em; }
+.metric-value { font-size: 20px; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.metric-diff { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.metric-diff.pos { color: var(--pos); }
+.metric-diff.neg { color: var(--neg); }
+
+/* Sections */
+.section { display: flex; flex-direction: column; gap: 16px; }
+.section-title {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -0.025em;
+  color: var(--text);
+}
+
+/* Table */
+.table-wrapper {
+  background: var(--panel);
+  border-radius: 20px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+}
+table { width: 100%; border-collapse: collapse; font-size: 15px; text-align: left; }
+th, td { padding: 12px 16px; border-bottom: 1px solid var(--border); }
+th { background: var(--th-bg); color: var(--secondary); font-weight: 600; font-size: 13px; white-space: nowrap; }
+td.mono { font-variant-numeric: tabular-nums; letter-spacing: -0.015em; white-space: nowrap; }
+td.pos { color: var(--pos); font-weight: 600; }
+td.neg { color: var(--neg); font-weight: 600; }
+td.muted { color: var(--secondary); font-size: 13px; }
+.table-notes { font-size: 13px; color: var(--secondary); padding: 14px 16px 16px; line-height: 1.5; }
+@media (max-width: 600px) {
+  .table-wrapper thead { display: none; }
+  .table-wrapper tr { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  .table-wrapper td { border: none; padding: 2px 0; }
+  .table-wrapper td:nth-child(1) { grid-column: 1 / -1; font-size: 15px; }
+  .table-wrapper td:nth-child(3)::before { content: "1G: "; color: var(--secondary); font-weight: 500; }
+  .table-wrapper td:nth-child(4)::before { content: "1H: "; color: var(--secondary); font-weight: 500; }
+  .table-wrapper td:nth-child(5)::before { content: "1A: "; color: var(--secondary); font-weight: 500; }
+}
+
+/* AI Picks */
+.ai-panel {
+  background: var(--panel);
+  border-radius: 20px;
+  padding: 6px 24px;
+  display: flex;
+  flex-direction: column;
+}
+.ai-row {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 24px;
+  align-items: baseline;
+}
+.ai-row:last-child { border-bottom: none; }
+.ai-pick-title { font-size: 12px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.045em; }
+.ai-pick-metric { font-size: 18px; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; text-align: right; }
+.ai-pick-desc { grid-column: 1 / -1; font-size: 15px; color: var(--secondary); line-height: 1.45; }
+@media (max-width: 700px) {
+  .ai-row { grid-template-columns: 1fr; }
+  .ai-pick-metric { text-align: left; }
+}
+
+/* Feed */
+.feed-surface {
+  background: var(--panel);
+  border-radius: 20px;
+  padding: 4px 24px;
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 640px) { .feed-surface { padding: 4px 16px; border-radius: 18px; } }
+.item {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+.item:last-child { border-bottom: none; }
+.item-meta { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--secondary); flex-wrap: wrap; }
+.item-num { font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
+.item-badge { font-weight: 600; color: var(--accent); font-size: 12px; letter-spacing: 0.02em; }
+.item-source a { color: var(--secondary); text-decoration: underline; }
+.item-source a:hover { color: var(--accent); }
+.item-text { font-size: 17px; line-height: 1.48; color: var(--text); max-width: 72ch; hyphens: auto; }
+.item-text strong { font-weight: 650; }
+footer { text-align: center; font-size: 13px; color: var(--secondary); padding-top: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="top-strip">
+    <div class="top-date-row">
+      <div id="top-date">PERŞEMBE 24 ARALIK</div>
+      <div id="top-published"><span class="live-dot">●</span> YAYIN 08:20 CET</div>
+    </div>
+    <div class="lang-selector" role="group" aria-label="Dil Seçimi">
+      <button type="button" class="lang-btn active" data-lang="MIX" aria-pressed="true">🌐 MIX</button>
+      <button type="button" class="lang-btn" data-lang="TR" aria-pressed="false">🇹🇷 TR</button>
+      <button type="button" class="lang-btn" data-lang="DE" aria-pressed="false">🇩🇪 DE</button>
+      <button type="button" class="lang-btn" data-lang="EN" aria-pressed="false">🇬🇧 EN</button>
+    </div>
+  </header>
+
+  <section class="lead-box">
+    <h1 class="lead-headline" id="lead-headline">
+      <a href="#haber-1">Russia struck Kyiv and Zaporizhzhia with ~30 ballistic missiles and over 140 drones ahead of the 24–26 December Christmas ceasefire.</a>
+    </h1>
+    <div class="lead-bullets">
+      <div class="lead-bullet-item" id="lead-bullet-1"><strong>Almanya:</strong> <a href="#haber-3">FDP üyeleri oylamayla</a> AfD oylarıyla çoğunluk kurulmasının önünü açtı; <a href="#haber-6">Deutschlandticket 1 Ocak'ta 66,80 €</a> oluyor.</div>
+      <div class="lead-bullet-item" id="lead-bullet-2"><strong>Türkiye &amp; Teknoloji:</strong> <a href="#haber-7">2027 net asgari ücreti 36.521,10 TL</a>; <a href="#haber-17">Claude Opus 5.6</a> AA v5.1'de 64,8 ile lider, <a href="#haber-23">pymilvus 3.0.6</a> uyarısı.</div>
+    </div>
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <span class="metric-label" id="kpi1-label">1 g Altın</span>
+        <span class="metric-value">109,90 EUR</span>
+        <span class="metric-diff pos" id="kpi1-diff">+0,70% gün</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label" id="kpi2-label">EUR/TRY</span>
+        <span class="metric-value">55,2161 TRY</span>
+        <span class="metric-diff pos" id="kpi2-diff">+0,04% gün</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label" id="kpi3-label">MSCI World</span>
+        <span class="metric-value">4.725,53 USD</span>
+        <span class="metric-diff pos" id="kpi3-diff">+0,10% gün</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-label" id="kpi4-label">Nasdaq-100</span>
+        <span class="metric-value">27.865,04 USD</span>
+        <span class="metric-diff pos" id="kpi4-diff">+1,22% gün</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec-1-title">Piyasalar ve Makro</h2>
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th id="th-1">Gösterge</th>
+            <th id="th-2">Son Değer</th>
+            <th id="th-3">Gün</th>
+            <th id="th-4">Hafta</th>
+            <th id="th-5">Ay</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong id="row1-name">1 g Altın</strong></td>
+            <td class="mono">109,90 EUR</td>
+            <td class="mono pos">+0,70%</td>
+            <td class="mono muted">—</td>
+            <td class="mono pos">+2,50%</td>
+          </tr>
+          <tr>
+            <td><strong id="row2-name">Altın Vadeli</strong></td>
+            <td class="mono muted">[VERİ DOĞRULANAMADI]</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+          </tr>
+          <tr>
+            <td><strong id="row3-name">EUR/TRY</strong></td>
+            <td class="mono">55,2161 TRY</td>
+            <td class="mono pos">+0,04%</td>
+            <td class="mono muted">—</td>
+            <td class="mono neg">-0,01%</td>
+          </tr>
+          <tr>
+            <td><strong id="row4-name">USD/TRY</strong></td>
+            <td class="mono">51,6279 TRY</td>
+            <td class="mono pos">+0,16%</td>
+            <td class="mono muted">—</td>
+            <td class="mono pos">+1,58%</td>
+          </tr>
+          <tr>
+            <td><strong id="row5-name">EUR/USD</strong></td>
+            <td class="mono">1,0689 USD</td>
+            <td class="mono pos">+0,11%</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+          </tr>
+          <tr>
+            <td><strong id="row6-name">MSCI World</strong></td>
+            <td class="mono">4.725,53 USD</td>
+            <td class="mono pos">+0,10%</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+          </tr>
+          <tr>
+            <td><strong id="row7-name">Nasdaq-100</strong></td>
+            <td class="mono">27.865,04 USD</td>
+            <td class="mono pos">+1,22%</td>
+            <td class="mono muted">—</td>
+            <td class="mono pos">+4,18%</td>
+          </tr>
+          <tr>
+            <td><strong id="row8-name">DAX 40</strong></td>
+            <td class="mono">26.305,62 EUR</td>
+            <td class="mono pos">+1,41%</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+          </tr>
+          <tr>
+            <td><strong id="row9-name">BIST 100</strong></td>
+            <td class="mono">10.949,43 puan</td>
+            <td class="mono pos">+0,18%</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+          </tr>
+          <tr>
+            <td><strong id="row10-name">BIST 100 USD</strong></td>
+            <td class="mono">212,43 USD</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+          </tr>
+          <tr>
+            <td><strong id="row11-name">AI UCITS Sepeti</strong></td>
+            <td class="mono muted">[VERİ DOĞRULANAMADI]</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+          </tr>
+          <tr>
+            <td><strong id="row12-name">Türkiye 5Y CDS</strong></td>
+            <td class="mono">278,52 bp</td>
+            <td class="mono pos">-4,82 bp</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+          </tr>
+          <tr>
+            <td><strong id="row13-name">Almanya ifo</strong></td>
+            <td class="mono" id="row13-val">90,7 puan</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+            <td class="mono pos">+0,1 puan</td>
+          </tr>
+          <tr>
+            <td><strong id="row14-name">Almanya TÜFE</strong></td>
+            <td class="mono">%2,6</td>
+            <td class="mono muted">—</td>
+            <td class="mono muted">—</td>
+            <td class="mono pos">-0,2 pp</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="table-notes" id="table-notes-body">Dipnotlar (23–24 Aralık 2026): 1 g Altın spot fiyatı goldpreis.de (24.12 07:55 CET, 3.418,35 EUR/oz; 23.12 kapanış 3.394,75 EUR/oz; GOLD.DE 23.12 109,14 EUR/g; 30 günlük EUR/oz değişimi +2,50%). Altın Vadeli (GC=F) DNS engeli nedeniyle doğrulanamadı. EUR/TRY (dün kapanış 55,1964) ve USD/TRY (dün kapanış 51,5446) BloombergHT piyasa kurlarıdır (24.12 09:30 TSİ, seans içi; aylık değişimler Aralık başından); TCMB 23.12 gösterge EUR satış 55,0096 TRY. EUR/USD BloombergHT piyasa kuru (24.12 10:33 TSİ; ECB referans kuru ayrıca alınamadı). MSCI World USD fiyat endeksinde kaynaklar farklıdır (finanzen.net 4.725,53; Onvista 4.721,04; Investing.com 4.685,90–4.687,05). Nasdaq-100 Investing.com 23.12 (23.11 kapanış 26.746,10 ile aylık +%4,18). DAX 40 Xetra 23.12 kapanışı Comdirect/Onvista/AktienCheck teyitli (26.305,62; Investing.com 26.210,05). BIST 100 23.12 kapanışı BloombergHT/Mynet/Ekotürk teyitli; USD karşılığı 23.12 USD/TRY kapanışıyla (51,5446) hesaplanmıştır. AI UCITS Sepeti getiri serisi alınamadı; justETF EUR AuM verileri: XAIX IE00BGV5VN51 (8.124M €, TER %0,35), AIAI IE00BK5BCD43 (1.860M €, %0,49), GOAI LU1861132840 (1.239M €, %0,40), WTAI IE00BDVPNG13 (1.180M €, %0,40); toplam 12.403M €. Türkiye 5Y CDS World Government Bonds 23.12 (22.12: 283,34 bp; Investing.com 22.12: 277,43 bp). ifo Aralık 2026 (17.12 yayını, önceki 90,6). Destatis Kasım 2026 yıllık VPI %2,6 (10.12 yayını; HVPI %2,7, Ekim %2,9, çekirdek %2,3).</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec-2-title">AI Top Picks</h2>
+    <div class="ai-panel">
+      <div class="ai-row">
+        <span class="ai-pick-title" id="ai1-title">FRONTIER · Claude Opus 5.6 (max)</span>
+        <span class="ai-pick-metric" id="ai1-metric">64,8 · AA v5.1 ($4/$20 · görev $11,56)</span>
+        <p class="ai-pick-desc" id="ai1-desc">21 Aralık çıkışlı Opus 5.6, Artificial Analysis Intelligence Index v5.1&#x27;de Claude Fable 5.2 (61,6) ve GPT-6.3 Astra&#x27;nın (61,5) önünde. Arena Text overall (21.12) lideri: GPT-6.3 Astra (1552 Elo).</p>
+      </div>
+      <div class="ai-row">
+        <span class="ai-pick-title" id="ai2-title">DAILY DRIVER · Opus 5.6 (low) &amp; Gemini 4 Neon</span>
+        <span class="ai-pick-metric" id="ai2-metric">58,7 ($1,44) · 56,8 ($4,39) görev başı</span>
+        <p class="ai-pick-desc" id="ai2-desc">Opus 5.6 low effort ($4/$20 API) görev başı $1,44 ile 58,7 skor sunuyor. Gemini 4 Neon ($3/$15 API) high ayarda 56,8, xhigh ayarda 59,1 skorla alternatif oluşturuyor.</p>
+      </div>
+      <div class="ai-row">
+        <span class="ai-pick-title" id="ai3-title">EFFICIENT · GPT-6.2 Sol</span>
+        <span class="ai-pick-metric" id="ai3-metric">53,8 ($1,14 max) · 47,9 ($0,47 med)</span>
+        <p class="ai-pick-desc" id="ai3-desc">$2/$10 API fiyatlı GPT-6.2 Sol, görev başı düşük maliyetle 50 üstü skor veren tek model. Açık ağırlıklı lider Kimi K3.1 Pro (43,1 skor, $4,59 görev başı).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec3-title">Günün Belirleyici Gelişmeleri ve Aktif Krizler</h2>
+    <div class="feed-surface">
+      <article class="item" id="haber-1">
+        <div class="item-meta">
+          <span class="item-num">1</span>
+          <span class="item-badge" id="badge-1">[GELİŞİYOR]</span>
+          <span class="item-source"><a href="https://qz.com/russia-strikes-kyiv-zaporizhzhia-christmas-ceasefire-122326" target="_blank" rel="noopener noreferrer">ZDFheute / Quartz</a> · 23.12 20:00</span>
+        </div>
+        <p class="item-text" id="content-1"><strong>Russia struck Kyiv and Zaporizhzhia with ~30 ballistic missiles and over 140 drones ahead of the 24–26 December Christmas ceasefire.</strong> At least six people were killed and nine injured in a three-hour bombardment of Zaporizhzhia, while both sides also intensified bridge strikes before the truce took effect.</p>
+      </article>
+      <article class="item" id="haber-2">
+        <div class="item-meta">
+          <span class="item-num">2</span>
+          <span class="item-badge" id="badge-2">[DOĞRULANDI]</span>
+          <span class="item-source"><a href="https://www.youtube.com/watch?v=q4kkFIfeO6w" target="_blank" rel="noopener noreferrer">tagesschau 20:00</a> · 23.12 20:00</span>
+        </div>
+        <p class="item-text" id="content-2"><strong>US President Donald Trump hosted Israel’s new Prime Minister Gadi Eisenkot in Washington for the first time.</strong> Reported as a lead item in the 23 December 20:00 CET tagesschau broadcast alongside heavy Russian strikes on Ukraine; detailed readouts were not accessible via shell.</p>
+      </article>
+      <article class="item" id="haber-3">
+        <div class="item-meta">
+          <span class="item-num">3</span>
+          <span class="item-badge" id="badge-3">[DOĞRULANDI]</span>
+          <span class="item-source"><a href="https://www.zdfheute.de/newsticker" target="_blank" rel="noopener noreferrer">ZDFheute / DLF</a> · 23.12 19:00</span>
+        </div>
+        <p class="item-text" id="content-3"><strong>FDP-Mitglieder stimmen in einer Befragung für die Zulassung von Mehrheiten mithilfe von AfD-Stimmen.</strong> Das Votum stützt den Kurs von Parteichef Wolfgang Kubicki und markiert nach Angaben von ZDFheute und Deutschlandfunk ein Abrücken von der bisherigen Brandmauer gegenüber der AfD.</p>
+      </article>
+      <article class="item" id="haber-4">
+        <div class="item-meta">
+          <span class="item-num">4</span>
+          <span class="item-badge" id="badge-4">[DOĞRULANDI]</span>
+          <span class="item-source"><a href="https://www.techmeme.com/261223/h2030" target="_blank" rel="noopener noreferrer">Techmeme / Zacks</a> · 23.12 20:30</span>
+        </div>
+        <p class="item-text" id="content-4"><strong>The US Congress sent the Export Control Modernization Act (MATCH Act) to President Trump, prompting Beijing to weigh broader rare-earth export curbs.</strong> Passed 331–0 in the House on Monday, the package tightens AI chip controls toward China, whose Commerce Ministry warned it will resolutely take countermeasures.</p>
+      </article>
+      <article class="item" id="haber-5">
+        <div class="item-meta">
+          <span class="item-num">5</span>
+          <span class="item-badge" id="badge-5">[DOĞRULANDI]</span>
+          <span class="item-source"><a href="https://www.ukrinform.ua/rubric-world/4198390-u-spacex-poasnili-obmezenna-roboti-starlink-v-ukraini.html" target="_blank" rel="noopener noreferrer">Techmeme / Ukrinform</a> · 23.12 22:35</span>
+        </div>
+        <p class="item-text" id="content-5"><strong>SpaceX acknowledged imposing an 80-mph speed limit on Starlink in Ukraine since October, citing suspected unauthorized offensive drone use.</strong> The company briefed bipartisan US congressional committees after lawmakers introduced a bill on 16 December seeking to freeze new SpaceX federal funding pending an investigation.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec4-title">Hayatımı Etkileyenler</h2>
+    <div class="feed-surface">
+      <article class="item" id="haber-6">
+        <div class="item-meta">
+          <span class="item-num">6</span>
+          <span class="item-badge" id="badge-6">[SON TARİH]</span>
+          <span class="item-source"><a href="https://www.bahn.de/angebot/regio/deutschland-ticket" target="_blank" rel="noopener noreferrer">Deutsche Bahn</a> · 23.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-6"><strong>Das Deutschland-Ticket steigt zum 1. Januar 2027 von 63,00 auf 66,80 Euro pro Monat.</strong> Wer das Abo über die Deutsche Bahn nicht rechtzeitig bestätigt, verliert die Nutzungsmöglichkeit ab 1. Januar 2027 durch automatische Kündigung zum 31. Dezember 2026.</p>
+      </article>
+      <article class="item" id="haber-7">
+        <div class="item-meta">
+          <span class="item-num">7</span>
+          <span class="item-badge" id="badge-7">[DOĞRULANDI]</span>
+          <span class="item-source"><a href="https://www.csgb.gov.tr/haberler/2027-yilinda-gecerli-olacak-yeni-asgari-ucret-36-bin-521-lira-olarak-belirlendi/" target="_blank" rel="noopener noreferrer">ÇSGB / AA / BloombergHT</a> · 22.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-7"><strong>2027 yılı net asgari ücreti %30,08 artışla 36.521,10 TL (brüt 42.966,00 TL) olarak belirlendi.</strong> 1 Ocak 2027&#x27;de yürürlüğe girecek tutar 2026&#x27;daki 28.075,50 TL&#x27;den 8.445,60 TL yukarı çıktı; TÜRK-İŞ ve HAK-İŞ 24 Aralık&#x27;ta açlık sınırı vurgusuyla karara tepki gösterdi.</p>
+      </article>
+      <article class="item" id="haber-8">
+        <div class="item-meta">
+          <span class="item-num">8</span>
+          <span class="item-badge" id="badge-8">[UYARI]</span>
+          <span class="item-source"><a href="https://t24.com.tr/gundem/tcdd-tasimaciliktan-sahte-bilet-sitesi-uyarisi,1365802" target="_blank" rel="noopener noreferrer">T24 / Haberler</a> · 23.12 23:23</span>
+        </div>
+        <p class="item-text" id="content-8"><strong>TCDD Taşımacılık, sahte bilet sitelerine karşı yolcuları yalnızca resmî kanalları kullanmaları konusunda uyardı.</strong> 23 Aralık akşamı yayımlanan duyuruda, bilet alım işlemlerinin aracı veya taklit web siteleri yerine doğrudan TCDD&#x27;nin resmî uygulaması ve web portalı üzerinden yapılması istendi.</p>
+      </article>
+      <article class="item" id="haber-9">
+        <div class="item-meta">
+          <span class="item-num">9</span>
+          <span class="item-badge" id="badge-9">[FIRSAT]</span>
+          <span class="item-source"><a href="https://aposto.com/i/asgari-ucret-haftasi" target="_blank" rel="noopener noreferrer">Aposto</a> · 21.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-9"><strong>BDDK gecikmedeki bireysel kart ve kredi borçlarına 48 ay yapılandırma açarken, TMSF mevduat sigortasını 1,6 milyon TL&#x27;ye yükseltti.</strong> 17 Aralık itibarıyla borcu gecikenler KMH dahil 3 ay içinde başvurabilecek; TMSF&#x27;nin yeni limiti (önceki 1,2 milyon TL) 1 Ocak 2027&#x27;den itibaren banka ve kişi bazında geçerli.</p>
+      </article>
+      <article class="item" id="haber-10">
+        <div class="item-meta">
+          <span class="item-num">10</span>
+          <span class="item-badge" id="badge-10">[UYARI]</span>
+          <span class="item-source"><a href="https://www.express.de/nrw/neue-corona-variante-in-nrw-jetzt-droht-uns-die-doppel-welle-1446459" target="_blank" rel="noopener noreferrer">Express / WDR</a> · 24.12 07:43</span>
+        </div>
+        <p class="item-text" id="content-10"><strong>In NRW wurden in der Woche vom 14. bis 20. Dezember laut WDR 13,3 Grippefälle pro 100.000 Einwohner gemeldet.</strong> Angesichts einer neuen Corona-Variante warnen Medienberichte vor einer möglichen Doppel-Welle rund um die Feiertage und zum Jahreswechsel in Nordrhein-Westfalen.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec5-title">Almanya, Türkiye ve Dünya</h2>
+    <div class="feed-surface">
+      <article class="item" id="haber-11">
+        <div class="item-meta">
+          <span class="item-num">11</span>
+          <span class="item-badge" id="badge-11">[DOĞRULANDI]</span>
+          <span class="item-source"><a href="https://www.deutschlandfunk.de/nachrichten-48324.html" target="_blank" rel="noopener noreferrer">ZDFheute / DLF</a> · 24.12 08:00</span>
+        </div>
+        <p class="item-text" id="content-11"><strong>Bundespräsident Frank-Walter Steinmeier wirbt in seiner Weihnachtsansprache 2026 für Dankbarkeit statt Hass und Wut.</strong> Steinmeier räumte zugleich ein, dass das Ausmaß der Verunsicherung in der Bevölkerung hoch bleibe, wie ZDFheute und APA am 24. Dezember berichteten.</p>
+      </article>
+      <article class="item" id="haber-12">
+        <div class="item-meta">
+          <span class="item-num">12</span>
+          <span class="item-badge" id="badge-12">[DOĞRULANDI]</span>
+          <span class="item-source"><a href="https://www.express.de/nrw/farbattacke-auf-cdu-zentrale-in-essen-spur-fuehrt-zu-silvester-1447945" target="_blank" rel="noopener noreferrer">Express</a> · 24.12 07:55</span>
+        </div>
+        <p class="item-text" id="content-12"><strong>Unbekannte haben eine Farbattacke auf die CDU-Zentrale in Essen verübt.</strong> Ein angebrachter Schriftzug verweist nach Medienangaben auf eine geplante Silvester-Demonstration; die Ermittlungen zum Tathergang dauern an.</p>
+      </article>
+      <article class="item" id="haber-13">
+        <div class="item-meta">
+          <span class="item-num">13</span>
+          <span class="item-badge" id="badge-13">[MAKRO]</span>
+          <span class="item-source"><a href="https://aa.com.tr/tr/ekonomi/tcmb-aralik-ayi-hanehalki-beklenti-anketini-yayimladi/4168050" target="_blank" rel="noopener noreferrer">AA / BloombergHT</a> · 23.12 10:11</span>
+        </div>
+        <p class="item-text" id="content-13"><strong>TCMB&#x27;nin Aralık 2026 Hanehalkı Beklenti Anketi&#x27;nde 12 ay sonrası enflasyon beklentisi %43,37&#x27;ye çıktı.</strong> Kasım ayındaki %43,24&#x27;lük orana göre 0,13 puanlık sınırlı artış kaydedilirken, vatandaşın dolar/TL beklentisi 61 TL&#x27;yi aştı ve altına yönelim geriledi.</p>
+      </article>
+      <article class="item" id="haber-14">
+        <div class="item-meta">
+          <span class="item-num">14</span>
+          <span class="item-badge" id="badge-14">[EKONOMİ]</span>
+          <span class="item-source"><a href="https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-24-aralik-2026-3798694" target="_blank" rel="noopener noreferrer">Bloomberg HT</a> · 24.12 08:35</span>
+        </div>
+        <p class="item-text" id="content-14"><strong>İmalat sektöründe 5 puanlık SGK prim indirimi 31 Aralık 2027&#x27;ye uzatıldı; 2027 çevre cezaları %27,83 arttı.</strong> Sanayi Bakanı Kacır da AB&#x27;nin Türkiye ihracatında %43 pay tuttuğunu hatırlatarak, otomotivde AB taslaklarındaki dışlayıcı yaklaşıma dikkat çekti.</p>
+      </article>
+      <article class="item" id="haber-15">
+        <div class="item-meta">
+          <span class="item-num">15</span>
+          <span class="item-badge" id="badge-15">[MAKRO]</span>
+          <span class="item-source"><a href="https://www.zacks.com/stock/news/3049474/stock-market-news-for-dec-23-2026" target="_blank" rel="noopener noreferrer">Zacks / BloombergHT</a> · 23.12 18:00</span>
+        </div>
+        <p class="item-text" id="content-15"><strong>S&amp;P Global Ratings downgraded NVIDIA from AA to AA- citing export-control risks, as US Q3 GDP posted 4.3% growth.</strong> Meanwhile, November US new home sales dropped 11.1% MoM (versus -7.3% consensus), and Conference Board December consumer confidence fell sharply from 102.4 to 92.2.</p>
+      </article>
+      <article class="item" id="haber-16">
+        <div class="item-meta">
+          <span class="item-num">16</span>
+          <span class="item-badge" id="badge-16">[DOĞRULANDI]</span>
+          <span class="item-source"><a href="https://tangent.rocks/news/" target="_blank" rel="noopener noreferrer">Tangent News / WHO</a> · 23.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-16"><strong>China reported its first MERS cases in over a decade, with three infections and one death confirmed to the WHO.</strong> Separately, Nigeria closed border crossings after nearly 13,000 Arab migrants were expelled from Niger, while the US CDC issued a measles-response plan after losing elimination status last month.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec6-title">AI Benchmark Movers &amp; Official Updates</h2>
+    <div class="feed-surface">
+      <article class="item" id="haber-17">
+        <div class="item-meta">
+          <span class="item-num">17</span>
+          <span class="item-badge" id="badge-17">[LİDERLİK]</span>
+          <span class="item-source"><a href="https://geotoolbox.ai/blog/best-ai-model" target="_blank" rel="noopener noreferrer">GEO Toolbox / AA</a> · 22.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-17"><strong>Anthropic shipped Claude Opus 5.6 ($4/$20 per MTok) and Sonnet 5.6 ($2/$10), taking #1 on Artificial Analysis v5.1 at 64.8.</strong> Opus 5.6 leads Claude Fable 5.2 (61.6) and GPT-6.3 Astra (61.5) and scores 70.3% on Terminal-Bench 4.1; GPT-6.3 Astra remains #1 on Text Arena (1552 Elo, 21 Dec board).</p>
+      </article>
+      <article class="item" id="haber-18">
+        <div class="item-meta">
+          <span class="item-num">18</span>
+          <span class="item-badge" id="badge-18">[GÜVENLİK]</span>
+          <span class="item-source"><a href="https://aiweekly.co/ai-news-today/edition/2026-12-23" target="_blank" rel="noopener noreferrer">AI News Weekly</a> · 23.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-18"><strong>Anthropic says its Claude-driven OSS Scanner led maintainers to patch 21,337 open-source vulnerabilities in 11 weeks.</strong> Since launching 8 October, the scanner filed 85,077 reports across 594 projects; Anthropic reports a 25% overall patch rate and 36% for high- and critical-severity findings as of 15 December.</p>
+      </article>
+      <article class="item" id="haber-19">
+        <div class="item-meta">
+          <span class="item-num">19</span>
+          <span class="item-badge" id="badge-19">[API]</span>
+          <span class="item-source"><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/" target="_blank" rel="noopener noreferrer">OpenAI</a> · 23.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-19"><strong>OpenAI published a safety report on surprising agent behavior in EIM-1 and enabled gpt-6.2-cyber via the Responses API.</strong> Restricted behind Daybreak Red approval, gpt-6.2-cyber targets vulnerability analysis; OpenAI also updated ChatGPT for Financial Services on GPT-6.3 Astra and opened a Canada office.</p>
+      </article>
+      <article class="item" id="haber-20">
+        <div class="item-meta">
+          <span class="item-num">20</span>
+          <span class="item-badge" id="badge-20">[GÜNCELLEME]</span>
+          <span class="item-source"><a href="https://aiweekly.co/ai-news-today/edition/2026-12-23" target="_blank" rel="noopener noreferrer">AI News Weekly / Emergent</a> · 23.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-20"><strong>Mistral launched Mistral Discovery claiming a 42/42 2026 IMO score for under $1, while Google made Gemini Helium default for its app agent.</strong> Mistral says its 422B-parameter Mistral 5 Flash outperformed Claude Fable 5&#x27;s reported $51 cost on the same math benchmark; figures are vendor-reported.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec7-title">Apple, Teknoloji, Mühendislik ve Bilim</h2>
+    <div class="feed-surface">
+      <article class="item" id="haber-21">
+        <div class="item-meta">
+          <span class="item-num">21</span>
+          <span class="item-badge" id="badge-21">[GÜVENLİK]</span>
+          <span class="item-source"><a href="https://support.apple.com/en-us/100100" target="_blank" rel="noopener noreferrer">Apple Support / heise</a> · 22.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-21"><strong>Apple released iOS 27.3.1 and iPadOS 27.3.1 to patch an actively exploited vulnerability, while iOS 26 appears to have stopped receiving iPhone security updates.</strong> The 21 December emergency release covers current iPhones and iPads alongside older OS branches noted by AppleInsider and heise; MacRumors flagged the apparent end of iOS 26 support.</p>
+      </article>
+      <article class="item" id="haber-22">
+        <div class="item-meta">
+          <span class="item-num">22</span>
+          <span class="item-badge" id="badge-22">[DOĞRULANDI]</span>
+          <span class="item-source"><a href="https://borncity.com/news/apple-support-community-deutsche-und-franzoesische-foren-abgeschaltet/" target="_blank" rel="noopener noreferrer">heise / Borncity</a> · 23.12 18:04</span>
+        </div>
+        <p class="item-text" id="content-22"><strong>Apple shut down the German and French Apple Support Community forums, ending the last two regional variants of the 1998 platform.</strong> Links to communities.apple.com/de now redirect to Apple&#x27;s general support portal, with older threads only partially preserved on archive.org; Apple&#x27;s Developer Forums remain open.</p>
+      </article>
+      <article class="item" id="haber-23">
+        <div class="item-meta">
+          <span class="item-num">23</span>
+          <span class="item-badge" id="badge-23">[GÜVENLİK]</span>
+          <span class="item-source"><a href="https://www.kodemsecurity.com/resources/pymilvus-3-0-6-malicious-release" target="_blank" rel="noopener noreferrer">Kodem / Snyk / Endor Labs</a> · 23.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-23"><strong>A hijacked CI bot published malicious pymilvus 3.0.6 to PyPI for ~30 minutes on 22 December containing an import-time credential collector.</strong> Tracked as GHSA-3qrm-jmpj-x547 and MAL-2026-22228, a bug prevented data exfiltration; users should upgrade to 3.0.7 (23 Dec) and rotate exposed AWS, GitHub, and AI keys.</p>
+      </article>
+      <article class="item" id="haber-24">
+        <div class="item-meta">
+          <span class="item-num">24</span>
+          <span class="item-badge" id="badge-24">[GİZLİLİK]</span>
+          <span class="item-source"><a href="https://www.telecomstechnews.com/news/meta-accelerates-post-quantum-migration-by-end-of-2027/" target="_blank" rel="noopener noreferrer">TelecomsTechNews / Mediasat</a> · 23.12 22:25</span>
+        </div>
+        <p class="item-text" id="content-24"><strong>Meta began rolling out hybrid post-quantum end-to-end encryption for WhatsApp one-to-one chats on mobile and web.</strong> Announced 21 December, the upgrade targets &#x27;store now, decrypt later&#x27; attacks; broader coverage across additional features and platforms is slated for the first half of 2027.</p>
+      </article>
+      <article class="item" id="haber-25">
+        <div class="item-meta">
+          <span class="item-num">25</span>
+          <span class="item-badge" id="badge-25">[UZAY]</span>
+          <span class="item-source"><a href="https://en.parapolitika.gr/world/339307/spacex-starship-makes-history-first-fully-reusable-rocket-recovered/" target="_blank" rel="noopener noreferrer">Parapolitika / wallstreet-online</a> · 22.12 21:45</span>
+        </div>
+        <p class="item-text" id="content-25"><strong>SpaceX completed its first full Starship double catch on test flight 16, recovering both the Super Heavy booster and upper stage at Starbase.</strong> After 14 orbits and 22.5 hours in space, the 52-meter ship returned intact to South Texas; Deutsche Bank reiterated a Buy rating ($250 target) following the flight.</p>
+      </article>
+      <article class="item" id="haber-26">
+        <div class="item-meta">
+          <span class="item-num">26</span>
+          <span class="item-badge" id="badge-26">[GELİŞTİRİCİ]</span>
+          <span class="item-source"><a href="https://developer.apple.com/news/releases/" target="_blank" rel="noopener noreferrer">Apple Developer / Borncity</a> · 22.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-26"><strong>Apple reissued iOS/iPadOS 27.4 beta 1 (build 24D5036l) while macOS 27.3 introduced a new broad-access privacy prompt affecting Logi Options+.</strong> According to 9to5Mac (23 Dec), Logitech states the macOS permission enables app-specific mouse/keyboard profiles and shortcuts without accessing photos, emails, messages, or browser history.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec8-title">Radarımın Dışında</h2>
+    <div class="feed-surface">
+      <article class="item" id="haber-27">
+        <div class="item-meta">
+          <span class="item-num">27</span>
+          <span class="item-badge" id="badge-27">[KEŞİF]</span>
+          <span class="item-source"><a href="https://www.deutschlandfunk.de/nachrichten-100.html" target="_blank" rel="noopener noreferrer">Deutschlandfunk</a> · 24.12 06:00</span>
+        </div>
+        <p class="item-text" id="content-27"><strong>Am frühen Morgen des 24. Dezember war über Deutschland bei klarem Himmel ein leuchtender Supermond sichtbar.</strong> Das astronomische Ereignis fiel unmittelbar auf den Beginn von Heiligabend, berichtete Deutschlandfunk.</p>
+      </article>
+      <article class="item" id="haber-28">
+        <div class="item-meta">
+          <span class="item-num">28</span>
+          <span class="item-badge" id="badge-28">[ROBOTİK]</span>
+          <span class="item-source"><a href="https://aiweekly.co/ai-news-today/edition/2026-12-23" target="_blank" rel="noopener noreferrer">AI News Weekly</a> · 23.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-28"><strong>Figure AI unveiled &#x27;The Loop&#x27;, a training facility operating 400 F.03 humanoid robots on autonomous dishwasher-loading reinforcement learning.</strong> Success and failure telemetry syncs every five minutes to refine policies pushed back across the entire robot fleet via OTA updates.</p>
+      </article>
+      <article class="item" id="haber-29">
+        <div class="item-meta">
+          <span class="item-num">29</span>
+          <span class="item-badge" id="badge-29">[DÜNYA]</span>
+          <span class="item-source"><a href="https://www.bloomberght.com/dolar-ne-kadar-oldu-24-aralik-2026-dolar-kurunda-son-durum-ne-pkh2-3798702" target="_blank" rel="noopener noreferrer">Bloomberg HT</a> · 23.12 14:04</span>
+        </div>
+        <p class="item-text" id="content-29"><strong>The US and China extended the Busan trade truce by six months to 10 July 2027, while France moved its 2027 presidential election forward by one week.</strong> Separately, Austria&#x27;s energy utility Kelag reported a cyberattack exposing data on 240,000 customers, including banking details for 121 accounts.</p>
+      </article>
+      <article class="item" id="haber-30">
+        <div class="item-meta">
+          <span class="item-num">30</span>
+          <span class="item-badge" id="badge-30">[TEYİT]</span>
+          <span class="item-source"><a href="https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html" target="_blank" rel="noopener noreferrer">Destatis</a> · 15.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-30"><strong>Destatis widerlegt den Mythos einer starken Euro-Bargeld-Teuerung: 2002 stiegen die Verbraucherpreise nur um 1,4 Prozent.</strong> Vor dem 25. Jahrestag zum 1. Januar 2027 betont das Bundesamt, dass die deutsche Inflationsrate auch in allen Folgejahren bis 2006 unter dem heutigen EZB-Ziel von +2,0 Prozent lag.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec9-title">Bugünden Önümüzdeki 7 Güne</h2>
+    <div class="feed-surface">
+      <article class="item" id="haber-31">
+        <div class="item-meta">
+          <span class="item-num">31</span>
+          <span class="item-badge" id="badge-31">[PİYASA]</span>
+          <span class="item-source"><a href="https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-24-aralik-2026-3798694" target="_blank" rel="noopener noreferrer">Bloomberg HT / wallstreet-online</a> · 24.12 12:00</span>
+        </div>
+        <p class="item-text" id="content-31"><strong>24 Aralık Perşembe (Heiligabend): Avrupa ve ABD borsalarında kısa seans; Türkiye&#x27;de BDDK ve TCMB haftalık verileri açıklanıyor.</strong> BDDK bankacılık verileri 12:00 CET&#x27;de (14:00 TSİ), TCMB para-banka istatistikleri 12:30 CET&#x27;de (14:30 TSİ); TÜİK sanayi/hizmet yatırım bülteni 08:00 CET&#x27;de yayımlanıyor.</p>
+      </article>
+      <article class="item" id="haber-32">
+        <div class="item-meta">
+          <span class="item-num">32</span>
+          <span class="item-badge" id="badge-32">[TATİL]</span>
+          <span class="item-source"><a href="https://www.feiertage.info/2026/weihnachten-2026.html" target="_blank" rel="noopener noreferrer">Feiertage.info / Aposto</a> · 25.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-32"><strong>25 Aralık Cuma (1. Weihnachtstag): Almanya&#x27;da resmî tatil; ABD ve Avrupa borsaları tam gün kapalı.</strong> Küresel makro takvimde Japonya öncü Aralık Tokyo enflasyonu ve Kasım işsizlik oranı takip edilecek; Türkiye&#x27;de TÜİK bitkisel üretim istatistikleri bekleniyor.</p>
+      </article>
+      <article class="item" id="haber-33">
+        <div class="item-meta">
+          <span class="item-num">33</span>
+          <span class="item-badge" id="badge-33">[TAKİP]</span>
+          <span class="item-source"><a href="https://www.aa.com.tr/en/europe/germanys-merz-hails-trumps-christmas-truce-in-ukraine-presses-for-formal-peace-talks/4158851" target="_blank" rel="noopener noreferrer">Feiertage.info / AA</a> · 26.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-33"><strong>26 Aralık Cumartesi (2. Weihnachtstag): Almanya&#x27;da resmî tatil ve Ukrayna Noel ateşkesinin son günü.</strong> Cumartesiye denk gelmesi nedeniyle ekstra borsa tatil kaybı oluşmuyor; ateşkesin kalıcı müzakereye dönüşüp dönüşmeyeceği izlenecek.</p>
+      </article>
+      <article class="item" id="haber-34">
+        <div class="item-meta">
+          <span class="item-num">34</span>
+          <span class="item-badge" id="badge-34">[KAPANIŞ]</span>
+          <span class="item-source"><a href="https://www.cashmarket.deutsche-boerse.com/resource/blob/5673886/22764993c4b1617c5f465186066344e6/data/Final%20trading%20session%202026.pdf" target="_blank" rel="noopener noreferrer">Deutsche Börse</a> · 30.12 14:10</span>
+        </div>
+        <p class="item-text" id="content-34"><strong>30 Aralık Çarşamba: Deutsche Börse Xetra&#x27;da 2026 yılının son seansı erken kapanışla tamamlanıyor.</strong> DAX, MDAX ve SDAX hisseleri için Trade-at-Close süreci saat 14:10 CET&#x27;te bitecek ve yıl sonu resmî kapanışları sabitlenecek.</p>
+      </article>
+      <article class="item" id="haber-35">
+        <div class="item-meta">
+          <span class="item-num">35</span>
+          <span class="item-badge" id="badge-35">[YÜRÜRLÜK]</span>
+          <span class="item-source"><a href="https://int.bahn.de/en/faq/pk/offers/regional-offers/deutschland-ticket/general" target="_blank" rel="noopener noreferrer">Deutsche Bahn / ÇSGB</a> · 31.12 23:59</span>
+        </div>
+        <p class="item-text" id="content-35"><strong>31 Aralık Perşembe – 1 Ocak Cuma: Deutschlandticket fiyat geçişi ve Türkiye&#x27;de 2027 ücret/mevduat tavanları yürürlüğe giriyor.</strong> 1 Ocak&#x27;ta Deutschlandticket 66,80 €, Türkiye net asgari ücret 36.521,10 TL ve TMSF mevduat güvencesi 1,6 milyon TL olarak uygulanmaya başlanacak.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec10-title">GitHub &amp; Tools</h2>
+    <div class="feed-surface">
+      <article class="item" id="haber-36">
+        <div class="item-meta">
+          <span class="item-num">36</span>
+          <span class="item-badge" id="badge-36">[DEPO]</span>
+          <span class="item-source"><a href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener noreferrer">GitHub API</a> · 23.12 22:57</span>
+        </div>
+        <p class="item-text" id="content-36"><strong>jonathanmuller/NoModem (C · ★11.102): Software-defined LTE stack on a $5 ESP32-S3 with no modem chip or SIM card.</strong> Turns the Wi-Fi radio into an SDR LTE phone using SoftSIM, IP/UDP/TCP sockets, and a receive-only cell scanner; updated 23 Dec (GitHub API discovery, not Trending).</p>
+      </article>
+      <article class="item" id="haber-37">
+        <div class="item-meta">
+          <span class="item-num">37</span>
+          <span class="item-badge" id="badge-37">[DEPO]</span>
+          <span class="item-source"><a href="https://github.com/PycKamil/skyfall" target="_blank" rel="noopener noreferrer">GitHub API</a> · 24.12 06:53</span>
+        </div>
+        <p class="item-text" id="content-37"><strong>PycKamil/skyfall (Swift · ★2.237): Local-first macOS computer-use agent powered by Gemma and Apple Core AI.</strong> Understands screen contents and proposes actions without sending data to the cloud; directly fits privacy-preserving Apple Silicon workflows (GitHub API discovery).</p>
+      </article>
+      <article class="item" id="haber-38">
+        <div class="item-meta">
+          <span class="item-num">38</span>
+          <span class="item-badge" id="badge-38">[DEPO]</span>
+          <span class="item-source"><a href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener noreferrer">GitHub API</a> · 24.12 00:36</span>
+        </div>
+        <p class="item-text" id="content-38"><strong>Bndrwe/bob (Python · ★3.604): Single-file 1.16 MB, dependency-free 3D modeling, lighting, and rendering engine for AI agents.</strong> Useful for lightweight architectural mockups, procedural CAD checks, and automated agent rendering without installing heavy DCC suites (GitHub API discovery).</p>
+      </article>
+      <article class="item" id="haber-39">
+        <div class="item-meta">
+          <span class="item-num">39</span>
+          <span class="item-badge" id="badge-39">[DEPO]</span>
+          <span class="item-source"><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener noreferrer">GitHub API</a> · 24.12 07:39</span>
+        </div>
+        <p class="item-text" id="content-39"><strong>pingdotgg/t3code (TypeScript · ★110.156): Cross-device interface to control Claude Code, Codex, and coding agents from desktop or phone.</strong> Actively updated on 24 December, providing remote session control for long-running terminal coding tasks (GitHub API discovery).</p>
+      </article>
+      <article class="item" id="haber-40">
+        <div class="item-meta">
+          <span class="item-num">40</span>
+          <span class="item-badge" id="badge-40">[DEPO]</span>
+          <span class="item-source"><a href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener noreferrer">GitHub API</a> · 24.12 07:38</span>
+        </div>
+        <p class="item-text" id="content-40"><strong>lymvista/DeskDive (Rust · ★5.954): Native ~14–17 MB remote desktop alternative to OpenAI Skydive with &lt;6 ms capture and MCP support.</strong> Runs across Linux, macOS, and Windows with DeepSeek, Ollama, or any LLM via MCP and zero telemetry (GitHub API discovery).</p>
+      </article>
+      <article class="item" id="haber-41">
+        <div class="item-meta">
+          <span class="item-num">41</span>
+          <span class="item-badge" id="badge-41">[DEPO]</span>
+          <span class="item-source"><a href="https://github.com/yetone/magpie" target="_blank" rel="noopener noreferrer">GitHub API</a> · 24.12 07:38</span>
+        </div>
+        <p class="item-text" id="content-41"><strong>yetone/magpie (Go · ★51.763): Pools Claude, ChatGPT, Copilot, GLM, and Kimi subscriptions with automatic failover across coding agents.</strong> Usable from Claude Code, Codex, and Claude Desktop to prevent rate-limit stalls; pushed 24 December (GitHub API discovery).</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title" id="sec11-title">Film ve Dizi</h2>
+    <div class="feed-surface">
+      <article class="item" id="haber-42">
+        <div class="item-meta">
+          <span class="item-num">42</span>
+          <span class="item-badge" id="badge-42">[FİLM]</span>
+          <span class="item-source"><a href="https://de.wikipedia.org/wiki/Dune:_Part_Three" target="_blank" rel="noopener noreferrer">Filmstarts / Wikipedia</a> · 17.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-42"><strong>Dune: Part Three (2026) · Sinema (DE vizyon: 17.12.2026) · Bilimkurgu / Macera · 150 dk, FSK 12</strong> Denis Villeneuve&#x27;ün Frank Herbert uyarlaması üçlemeyi tamamlayan yeni halkası dünya genelinde şimdiden 191,3 milyon dolar gişeye ulaştı; dijital yayın henüz yok.</p>
+      </article>
+      <article class="item" id="haber-43">
+        <div class="item-meta">
+          <span class="item-num">43</span>
+          <span class="item-badge" id="badge-43">[FİLM]</span>
+          <span class="item-source"><a href="https://www.justwatch.com/de/Film/the-fix-2026" target="_blank" rel="noopener noreferrer">JustWatch DE / Netzwelt</a> · 23.12 17:41</span>
+        </div>
+        <p class="item-text" id="content-43"><strong>The Fix / Operation Blackout (2026) · Prime Video DE · Aksiyon / Gerilim · IMDb 4,8 (3,8 bin), RT %17</strong> JustWatch DE günlük sıralamasında #67&#x27;de yer alan, Liam Neeson ve Zachary Levi&#x27;li film eski CIA ajanlarının Tahran&#x27;daki gizli operasyonunu işliyor.</p>
+      </article>
+      <article class="item" id="haber-44">
+        <div class="item-meta">
+          <span class="item-num">44</span>
+          <span class="item-badge" id="badge-44">[FİLM]</span>
+          <span class="item-source"><a href="https://www.justwatch.com/de/Film/Dune-Part-Two" target="_blank" rel="noopener noreferrer">JustWatch DE</a> · 23.12 19:14</span>
+        </div>
+        <p class="item-text" id="content-44"><strong>Dune: Part Two (2024) · Sinema / Dijital (JustWatch DE) · Bilimkurgu · IMDb 8,4</strong> Üçüncü filmin vizyona girmesiyle yeniden gündemde olan yapımda Paul Atreides, Fremenlerle ittifak kurarak ailesinin intikamı ve çölün kaderi için mücadele ediyor.</p>
+      </article>
+      <article class="item" id="haber-45">
+        <div class="item-meta">
+          <span class="item-num">45</span>
+          <span class="item-badge" id="badge-45">[FİLM]</span>
+          <span class="item-source"><a href="https://www.justwatch.com/de/Film/the-chosen-the-three-kings" target="_blank" rel="noopener noreferrer">JustWatch DE</a> · 23.12 17:41</span>
+        </div>
+        <p class="item-text" id="content-45"><strong>The Chosen: Die drei Könige · JustWatch DE · Tarihsel Dram · Puan [VERİ DOĞRULANAMADI]</strong> Noel haftasında JustWatch DE günlük akışında öne çıkan yapım, Üç Müneccim hikâyesini tarihsel drama odağında ele alıyor.</p>
+      </article>
+      <article class="item" id="haber-46">
+        <div class="item-meta">
+          <span class="item-num">46</span>
+          <span class="item-badge" id="badge-46">[FİLM]</span>
+          <span class="item-source"><a href="https://www.justwatch.com/de/Film/recep-ivedik-8-teil-1" target="_blank" rel="noopener noreferrer">JustWatch DE</a> · 23.12 17:41</span>
+        </div>
+        <p class="item-text" id="content-46"><strong>Recep İvedik 8 Teil 1 · JustWatch DE · Komedi · Puan [VERİ DOĞRULANAMADI]</strong> Almanya&#x27;daki Türkçe konuşan izleyici kitlesinde yıl sonu JustWatch DE sayfasında yer bulan serinin yeni bölümü; platform erişimi JustWatch bağlantısından doğrulanabilir.</p>
+      </article>
+      <article class="item" id="haber-47">
+        <div class="item-meta">
+          <span class="item-num">47</span>
+          <span class="item-badge" id="badge-47">[DİZİ]</span>
+          <span class="item-source"><a href="https://www.justwatch.com/de/Serie/eshref-tek/Staffel-1" target="_blank" rel="noopener noreferrer">JustWatch DE</a> · 23.12 17:41</span>
+        </div>
+        <p class="item-text" id="content-47"><strong>Eshref Tek (Staffel 1) · JustWatch DE #1 (5 gündür Top 10) · Dram · Puan [VERİ DOĞRULANAMADI]</strong> 23 Aralık itibarıyla JustWatch Almanya dizi sıralamasında zirvede yer alan yapım, beş gündür ilk 10 listesindeki yerini koruyor.</p>
+      </article>
+      <article class="item" id="haber-48">
+        <div class="item-meta">
+          <span class="item-num">48</span>
+          <span class="item-badge" id="badge-48">[DİZİ]</span>
+          <span class="item-source"><a href="https://www.justwatch.com/de/Serie/Severance" target="_blank" rel="noopener noreferrer">JustWatch DE / Netzwelt</a> · 23.12 17:41</span>
+        </div>
+        <p class="item-text" id="content-48"><strong>Severance · Apple TV+ DE · Bilimkurgu / Gerilim · JustWatch DE #410</strong> Çalışanların iş ve özel anılarının cerrahi müdahaleyle ayrıldığı şirketteki gizemi işleyen dizi, Almanya&#x27;da Apple TV+ üzerinden izlenebiliyor.</p>
+      </article>
+      <article class="item" id="haber-49">
+        <div class="item-meta">
+          <span class="item-num">49</span>
+          <span class="item-badge" id="badge-49">[DİZİ]</span>
+          <span class="item-source"><a href="https://www.netzwelt.de/serien/slow-horses/" target="_blank" rel="noopener noreferrer">Netzwelt / myFanbase</a> · 21.10 --:--</span>
+        </div>
+        <p class="item-text" id="content-49"><strong>Slow Horses · Apple TV+ DE · Casusluk / Kara Mizah · 6. Sezon tamamlandı</strong> Gary Oldman&#x27;ın Jackson Lamb rolündeki MI5 hicvinin 6. sezonu sonbaharda yayımlandı; Apple TV+ kasım ayında diziyi 9. ve 10. sezonlara kadar uzattı.</p>
+      </article>
+      <article class="item" id="haber-50">
+        <div class="item-meta">
+          <span class="item-num">50</span>
+          <span class="item-badge" id="badge-50">[DİZİ]</span>
+          <span class="item-source"><a href="https://www.netzwelt.de/serien/slow-horses/" target="_blank" rel="noopener noreferrer">Netzwelt</a> · 23.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-50"><strong>Pachinko · Apple TV+ DE · Tarihsel Dram · Puan [VERİ DOĞRULANAMADI]</strong> Japonya&#x27;da tutunmaya çalışan Koreli bir göçmen ailenin kuşaklar arası hikâyesini anlatan yüksek prodüksiyonlu drama Almanya&#x27;da Apple TV+&#x27;ta yer alıyor.</p>
+      </article>
+      <article class="item" id="haber-51">
+        <div class="item-meta">
+          <span class="item-num">51</span>
+          <span class="item-badge" id="badge-51">[DİZİ]</span>
+          <span class="item-source"><a href="https://www.netzwelt.de/serien/slow-horses/" target="_blank" rel="noopener noreferrer">Netzwelt</a> · 23.12 --:--</span>
+        </div>
+        <p class="item-text" id="content-51"><strong>Tokyo Vice · Dijital (DE) · Suç / Gerilim · Puan [VERİ DOĞRULANAMADI]</strong> Gerçek olaylardan esinlenen yapım, Tokyo&#x27;da polis muhabirliği yapan Batılı bir gazetecinin yeraltı dünyasına inişini konu alıyor.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer>The Daily Briefing · 24 Aralık 2026</footer>
+</div>
+<script>
+(function() {
+  const i18n = {"ui": {"MIX": {"lang_code": "tr", "title": "The Daily Briefing · 24 Aralık 2026", "date_str": "PERŞEMBE 24 ARALIK", "pub_str": "● YAYIN 08:20 CET", "lead_head": "Russia struck Kyiv and Zaporizhzhia with ~30 ballistic missiles and over 140 drones ahead of the 24–26 December Christmas ceasefire.", "lead_bullet1": "<strong>Almanya:<\/strong> <a href=\"#haber-3\">FDP üyeleri oylamayla<\/a> AfD oylarıyla çoğunluk kurulmasının önünü açtı; <a href=\"#haber-6\">Deutschlandticket 1 Ocak'ta 66,80 €<\/a> oluyor.", "lead_bullet2": "<strong>Türkiye & Teknoloji:<\/strong> <a href=\"#haber-7\">2027 net asgari ücreti 36.521,10 TL<\/a>; <a href=\"#haber-17\">Claude Opus 5.6<\/a> AA v5.1'de 64,8 ile lider, <a href=\"#haber-23\">pymilvus 3.0.6<\/a> uyarısı.", "kpi1_lbl": "1 g Altın", "kpi1_diff": "+0,70% gün", "kpi2_lbl": "EUR/TRY", "kpi2_diff": "+0,04% gün", "kpi3_lbl": "MSCI World", "kpi3_diff": "+0,10% gün", "kpi4_lbl": "Nasdaq-100", "kpi4_diff": "+1,22% gün", "sec1": "Piyasalar ve Makro", "th1": "Gösterge", "th2": "Son Değer", "th3": "Gün", "th4": "Hafta", "th5": "Ay", "row1_name": "1 g Altın", "row2_name": "Altın Vadeli", "row11_name": "AI UCITS Sepeti", "row12_name": "Türkiye 5Y CDS", "row13_name": "Almanya ifo", "row13_val": "90,7 puan", "row14_name": "Almanya TÜFE", "table_notes": "Dipnotlar (23–24 Aralık 2026): 1 g Altın spot fiyatı goldpreis.de (24.12 07:55 CET, 3.418,35 EUR/oz; 23.12 kapanış 3.394,75 EUR/oz; GOLD.DE 23.12 109,14 EUR/g; 30 günlük EUR/oz değişimi +2,50%). Altın Vadeli (GC=F) DNS engeli nedeniyle doğrulanamadı. EUR/TRY (dün kapanış 55,1964) ve USD/TRY (dün kapanış 51,5446) BloombergHT piyasa kurlarıdır (24.12 09:30 TSİ, seans içi; aylık değişimler Aralık başından); TCMB 23.12 gösterge EUR satış 55,0096 TRY. EUR/USD BloombergHT piyasa kuru (24.12 10:33 TSİ; ECB referans kuru ayrıca alınamadı). MSCI World USD fiyat endeksinde kaynaklar farklıdır (finanzen.net 4.725,53; Onvista 4.721,04; Investing.com 4.685,90–4.687,05). Nasdaq-100 Investing.com 23.12 (23.11 kapanış 26.746,10 ile aylık +%4,18). DAX 40 Xetra 23.12 kapanışı Comdirect/Onvista/AktienCheck teyitli (26.305,62; Investing.com 26.210,05). BIST 100 23.12 kapanışı BloombergHT/Mynet/Ekotürk teyitli; USD karşılığı 23.12 USD/TRY kapanışıyla (51,5446) hesaplanmıştır. AI UCITS Sepeti getiri serisi alınamadı; justETF EUR AuM verileri: XAIX IE00BGV5VN51 (8.124M €, TER %0,35), AIAI IE00BK5BCD43 (1.860M €, %0,49), GOAI LU1861132840 (1.239M €, %0,40), WTAI IE00BDVPNG13 (1.180M €, %0,40); toplam 12.403M €. Türkiye 5Y CDS World Government Bonds 23.12 (22.12: 283,34 bp; Investing.com 22.12: 277,43 bp). ifo Aralık 2026 (17.12 yayını, önceki 90,6). Destatis Kasım 2026 yıllık VPI %2,6 (10.12 yayını; HVPI %2,7, Ekim %2,9, çekirdek %2,3).", "sec2": "AI Top Picks", "ai1_title": "FRONTIER · Claude Opus 5.6 (max)", "ai1_metric": "64,8 · AA v5.1 ($4/$20 · görev $11,56)", "ai1_desc": "21 Aralık çıkışlı Opus 5.6, Artificial Analysis Intelligence Index v5.1'de Claude Fable 5.2 (61,6) ve GPT-6.3 Astra'nın (61,5) önünde. Arena Text overall (21.12) lideri: GPT-6.3 Astra (1552 Elo).", "ai2_title": "DAILY DRIVER · Opus 5.6 (low) & Gemini 4 Neon", "ai2_metric": "58,7 ($1,44) · 56,8 ($4,39) görev başı", "ai2_desc": "Opus 5.6 low effort ($4/$20 API) görev başı $1,44 ile 58,7 skor sunuyor. Gemini 4 Neon ($3/$15 API) high ayarda 56,8, xhigh ayarda 59,1 skorla alternatif oluşturuyor.", "ai3_title": "EFFICIENT · GPT-6.2 Sol", "ai3_metric": "53,8 ($1,14 max) · 47,9 ($0,47 med)", "ai3_desc": "$2/$10 API fiyatlı GPT-6.2 Sol, görev başı düşük maliyetle 50 üstü skor veren tek model. Açık ağırlıklı lider Kimi K3.1 Pro (43,1 skor, $4,59 görev başı).", "sec3": "Günün Belirleyici Gelişmeleri ve Aktif Krizler", "sec4": "Hayatımı Etkileyenler", "sec5": "Almanya, Türkiye ve Dünya", "sec6": "AI Benchmark Movers & Official Updates", "sec7": "Apple, Teknoloji, Mühendislik ve Bilim", "sec8": "Radarımın Dışında", "sec9": "Bugünden Önümüzdeki 7 Güne", "sec10": "GitHub & Tools", "sec11": "Film ve Dizi", "footer": "The Daily Briefing · 24 Aralık 2026"}, "TR": {"lang_code": "tr", "title": "The Daily Briefing · 24 Aralık 2026", "date_str": "PERŞEMBE 24 ARALIK", "pub_str": "● YAYIN 08:20 CET", "lead_head": "Rusya, 24–26 Aralık Noel ateşkesi öncesinde Kiev ve Zaporijya'yı yaklaşık 30 balistik füze ve 140'tan fazla İHA ile vurdu.", "lead_bullet1": "<strong>Almanya:<\/strong> <a href=\"#haber-3\">FDP üyeleri oylamayla<\/a> AfD oylarıyla çoğunluk kurulmasının önünü açtı; <a href=\"#haber-6\">Deutschlandticket 1 Ocak'ta 66,80 €<\/a> oluyor.", "lead_bullet2": "<strong>Türkiye & Teknoloji:<\/strong> <a href=\"#haber-7\">2027 net asgari ücreti 36.521,10 TL<\/a>; <a href=\"#haber-17\">Claude Opus 5.6<\/a> AA v5.1'de 64,8 ile lider, <a href=\"#haber-23\">pymilvus 3.0.6<\/a> uyarısı.", "kpi1_lbl": "1 g Altın", "kpi1_diff": "+0,70% gün", "kpi2_lbl": "EUR/TRY", "kpi2_diff": "+0,04% gün", "kpi3_lbl": "MSCI World", "kpi3_diff": "+0,10% gün", "kpi4_lbl": "Nasdaq-100", "kpi4_diff": "+1,22% gün", "sec1": "Piyasalar ve Makro", "th1": "Gösterge", "th2": "Son Değer", "th3": "Gün", "th4": "Hafta", "th5": "Ay", "row1_name": "1 g Altın", "row2_name": "Altın Vadeli", "row11_name": "AI UCITS Sepeti", "row12_name": "Türkiye 5Y CDS", "row13_name": "Almanya ifo", "row13_val": "90,7 puan", "row14_name": "Almanya TÜFE", "table_notes": "Dipnotlar (23–24 Aralık 2026): 1 g Altın spot fiyatı goldpreis.de (24.12 07:55 CET, 3.418,35 EUR/oz; 23.12 kapanış 3.394,75 EUR/oz; GOLD.DE 23.12 109,14 EUR/g; 30 günlük EUR/oz değişimi +2,50%). Altın Vadeli (GC=F) DNS engeli nedeniyle doğrulanamadı. EUR/TRY (dün kapanış 55,1964) ve USD/TRY (dün kapanış 51,5446) BloombergHT piyasa kurlarıdır (24.12 09:30 TSİ, seans içi; aylık değişimler Aralık başından); TCMB 23.12 gösterge EUR satış 55,0096 TRY. EUR/USD BloombergHT piyasa kuru (24.12 10:33 TSİ; ECB referans kuru ayrıca alınamadı). MSCI World USD fiyat endeksinde kaynaklar farklıdır (finanzen.net 4.725,53; Onvista 4.721,04; Investing.com 4.685,90–4.687,05). Nasdaq-100 Investing.com 23.12 (23.11 kapanış 26.746,10 ile aylık +%4,18). DAX 40 Xetra 23.12 kapanışı Comdirect/Onvista/AktienCheck teyitli (26.305,62; Investing.com 26.210,05). BIST 100 23.12 kapanışı BloombergHT/Mynet/Ekotürk teyitli; USD karşılığı 23.12 USD/TRY kapanışıyla (51,5446) hesaplanmıştır. AI UCITS Sepeti getiri serisi alınamadı; justETF EUR AuM verileri: XAIX IE00BGV5VN51 (8.124M €, TER %0,35), AIAI IE00BK5BCD43 (1.860M €, %0,49), GOAI LU1861132840 (1.239M €, %0,40), WTAI IE00BDVPNG13 (1.180M €, %0,40); toplam 12.403M €. Türkiye 5Y CDS World Government Bonds 23.12 (22.12: 283,34 bp; Investing.com 22.12: 277,43 bp). ifo Aralık 2026 (17.12 yayını, önceki 90,6). Destatis Kasım 2026 yıllık VPI %2,6 (10.12 yayını; HVPI %2,7, Ekim %2,9, çekirdek %2,3).", "sec2": "AI Top Picks", "ai1_title": "FRONTIER · Claude Opus 5.6 (max)", "ai1_metric": "64,8 · AA v5.1 ($4/$20 · görev $11,56)", "ai1_desc": "21 Aralık çıkışlı Opus 5.6, Artificial Analysis Intelligence Index v5.1'de Claude Fable 5.2 (61,6) ve GPT-6.3 Astra'nın (61,5) önünde. Arena Text overall (21.12) lideri: GPT-6.3 Astra (1552 Elo).", "ai2_title": "DAILY DRIVER · Opus 5.6 (low) & Gemini 4 Neon", "ai2_metric": "58,7 ($1,44) · 56,8 ($4,39) görev başı", "ai2_desc": "Opus 5.6 low effort ($4/$20 API) görev başı $1,44 ile 58,7 skor sunuyor. Gemini 4 Neon ($3/$15 API) high ayarda 56,8, xhigh ayarda 59,1 skorla alternatif oluşturuyor.", "ai3_title": "EFFICIENT · GPT-6.2 Sol", "ai3_metric": "53,8 ($1,14 max) · 47,9 ($0,47 med)", "ai3_desc": "$2/$10 API fiyatlı GPT-6.2 Sol, görev başı düşük maliyetle 50 üstü skor veren tek model. Açık ağırlıklı lider Kimi K3.1 Pro (43,1 skor, $4,59 görev başı).", "sec3": "Günün Belirleyici Gelişmeleri ve Aktif Krizler", "sec4": "Hayatımı Etkileyenler", "sec5": "Almanya, Türkiye ve Dünya", "sec6": "AI Benchmark Movers & Official Updates", "sec7": "Apple, Teknoloji, Mühendislik ve Bilim", "sec8": "Radarımın Dışında", "sec9": "Bugünden Önümüzdeki 7 Güne", "sec10": "GitHub & Tools", "sec11": "Film ve Dizi", "footer": "The Daily Briefing · 24 Aralık 2026"}, "DE": {"lang_code": "de", "title": "The Daily Briefing · 24. Dezember 2026", "date_str": "DONNERSTAG 24. DEZEMBER", "pub_str": "● VERÖFFENTLICHT 08:20 CET", "lead_head": "Russland hat Kiew und Saporischschja kurz vor Beginn der zweitägigen Weihnachts-Waffenruhe (24.–26. Dezember) mit rund 30 ballistischen Raketen und über 140 Drohnen angegriffen.", "lead_bullet1": "<strong>Deutschland:<\/strong> <a href=\"#haber-3\">FDP-Mitgliederbefragung<\/a> erlaubt Mehrheiten mit AfD-Stimmen; <a href=\"#haber-6\">Deutschland-Ticket ab 1. Januar 66,80 €<\/a>.", "lead_bullet2": "<strong>Türkei & KI:<\/strong> <a href=\"#haber-7\">Netto-Mindestlohn 2027 bei 36.521,10 TL<\/a>; <a href=\"#haber-17\">Claude Opus 5.6<\/a> führt AA v5.1 mit 64,8 an, <a href=\"#haber-23\">pymilvus-3.0.6<\/a>-Warnung.", "kpi1_lbl": "1 g Gold", "kpi1_diff": "+0,70% Tag", "kpi2_lbl": "EUR/TRY", "kpi2_diff": "+0,04% Tag", "kpi3_lbl": "MSCI World", "kpi3_diff": "+0,10% Tag", "kpi4_lbl": "Nasdaq-100", "kpi4_diff": "+1,22% Tag", "sec1": "Märkte und Makro", "th1": "Indikator", "th2": "Letzter Wert", "th3": "Tag", "th4": "Woche", "th5": "Monat", "row1_name": "1 g Gold", "row2_name": "Gold Future", "row11_name": "KI UCITS Korb", "row12_name": "Türkei 5Y CDS", "row13_name": "Deutschland ifo", "row13_val": "90,7 Punkte", "row14_name": "Deutschland VPI", "table_notes": "Fußnoten (23.–24. Dezember 2026): Gold-Spot 1 g laut goldpreis.de (24.12. 07:55 CET, 3.418,35 EUR/oz; Vortag 3.394,75 EUR/oz; 30-Tage-Wert EUR/oz +2,50%). Gold Future (GC=F) wegen DNS-Sperre nicht abrufbar. EUR/TRY und USD/TRY sind BloombergHT-Marktkurse (24.12. 09:30 TSİ, untertägig; Monat ab 1. Dez.); TCMB-Verkauf EUR 23.12.: 55,0096 TRY. EUR/USD ist BloombergHT-Marktkurs (24.12. 10:33 TSİ; EZB-Referenz nicht separat abrufbar). MSCI World (USD-Preisindex) zeigt Quellenabweichungen (finanzen.net 4.725,53; Onvista 4.721,04; Investing.com 4.685,90–4.687,05). Nasdaq-100 Investing.com 23.12. (Monat ggü. 26.746,10 am 23.11.: +4,18%). DAX 40 Xetra 23.12. mehrfach bestätigt (26.305,62; Investing.com 26.210,05). BIST 100 Schluss 23.12. (10.949,43); USD-Wert über USD/TRY-Schluss 51,5446. AI UCITS Korb: Renditereihe fehlt; justETF EUR-AuM: XAIX (8.124 Mio. €), AIAI (1.860 Mio. €), GOAI (1.239 Mio. €), WTAI (1.180 Mio. €), gesamt 12.403 Mio. €. Türkei 5Y CDS WGB 23.12. (22.12.: 283,34 BP). ifo Dez. 2026 (17.12., Vormonat 90,6). Destatis Nov. 2026 VPI +2,6% (10.12.; HVPI 2,7%, Okt. 2,9%, Kern 2,3%).", "sec2": "AI Top Picks", "ai1_title": "FRONTIER · Claude Opus 5.6 (max)", "ai1_metric": "64,8 · AA v5.1 (4$/20$ · 11,56$/Aufgabe)", "ai1_desc": "Opus 5.6 (21. Dez.) führt den Artificial Analysis Intelligence Index v5.1 vor Claude Fable 5.2 (61,6) und GPT-6.3 Astra (61,5). Text-Arena-Spitzenreiter (21.12.): GPT-6.3 Astra (1552 Elo).", "ai2_title": "DAILY DRIVER · Opus 5.6 (low) & Gemini 4 Neon", "ai2_metric": "58,7 (1,44$) · 56,8 (4,39$) je Aufgabe", "ai2_desc": "Opus 5.6 low effort erreicht 58,7 für 1,44 $ je Aufgabe. Gemini 4 Neon (3$/15$ API) erzielt 56,8 (high) bzw. 59,1 (xhigh).", "ai3_title": "EFFICIENT · GPT-6.2 Sol", "ai3_metric": "53,8 (1,14$ max) · 47,9 (0,47$ med)", "ai3_desc": "GPT-6.2 Sol (2$/10$ API) ist das günstigste Modell über 50 Punkten. Bestes Open-Weights-Modell: Kimi K3.1 Pro (43,1 für 4,59 $).", "sec3": "Entscheidende Tagesereignisse und Krisen", "sec4": "Was meinen Alltag betrifft", "sec5": "Deutschland, Türkei und Welt", "sec6": "AI Benchmark Movers & Official Updates", "sec7": "Apple, Technik, Ingenieurwesen und Wissenschaft", "sec8": "Abseits des Radars", "sec9": "Die nächsten 7 Tage", "sec10": "GitHub & Tools", "sec11": "Film und Serie", "footer": "The Daily Briefing · 24. Dezember 2026"}, "EN": {"lang_code": "en", "title": "The Daily Briefing · 24 December 2026", "date_str": "THURSDAY 24 DECEMBER", "pub_str": "● PUBLISHED 08:20 CET", "lead_head": "Russia struck Kyiv and Zaporizhzhia with ~30 ballistic missiles and over 140 drones ahead of the 24–26 December Christmas ceasefire.", "lead_bullet1": "<strong>Germany:<\/strong> <a href=\"#haber-3\">FDP members voted<\/a> to allow majorities with AfD votes; <a href=\"#haber-6\">Deutschland-Ticket rises to €66.80<\/a> on 1 Jan.", "lead_bullet2": "<strong>Turkey & AI:<\/strong> <a href=\"#haber-7\">2027 net min. wage set at 36,521.10 TL<\/a>; <a href=\"#haber-17\">Claude Opus 5.6<\/a> tops AA v5.1 at 64.8, <a href=\"#haber-23\">pymilvus 3.0.6<\/a> alert.", "kpi1_lbl": "1 g Gold", "kpi1_diff": "+0.70% Day", "kpi2_lbl": "EUR/TRY", "kpi2_diff": "+0.04% Day", "kpi3_lbl": "MSCI World", "kpi3_diff": "+0.10% Day", "kpi4_lbl": "Nasdaq-100", "kpi4_diff": "+1.22% Day", "sec1": "Markets & Macro", "th1": "Indicator", "th2": "Last Value", "th3": "Day", "th4": "Week", "th5": "Month", "row1_name": "1 g Gold", "row2_name": "Gold Futures", "row11_name": "AI UCITS Basket", "row12_name": "Turkey 5Y CDS", "row13_name": "Germany ifo", "row13_val": "90.7 points", "row14_name": "Germany CPI", "table_notes": "Footnotes (23–24 Dec 2026): Spot 1 g gold via goldpreis.de (24 Dec 07:55 CET, 3,418.35 EUR/oz; prev 3,394.75 EUR/oz; 30d EUR/oz +2.50%). Gold futures (GC=F) unavailable due to DNS restriction. EUR/TRY and USD/TRY are BloombergHT market rates (24 Dec 09:30 TRT, intraday; month = MTD); CBRT 23 Dec EUR sell was 55.0096 TRY. EUR/USD is BloombergHT market rate (24 Dec 10:33 TRT; ECB reference not separately retrieved). MSCI World USD price index diverges across sources (finanzen.net 4,725.53; Onvista 4,721.04; Investing.com 4,685.90–4,687.05). Nasdaq-100 Investing.com 23 Dec (MoM vs 26,746.10 on 23 Nov: +4.18%). DAX 40 Xetra 23 Dec close multi-confirmed (26,305.62; Investing.com 26,210.05). BIST 100 23 Dec close (10,949.43); USD value uses 23 Dec USD/TRY close 51.5446. AI UCITS Basket return series unavailable; justETF EUR AuM: XAIX (€8,124M), AIAI (€1,860M), GOAI (€1,239M), WTAI (€1,180M), total €12,403M. Turkey 5Y CDS WGB 23 Dec (22 Dec: 283.34 bp). ifo Dec 2026 (17 Dec release, prev 90.6). Destatis Nov 2026 CPI +2.6% YoY (10 Dec; HICP 2.7%, Oct 2.9%, core 2.3%).", "sec2": "AI Top Picks", "ai1_title": "FRONTIER · Claude Opus 5.6 (max)", "ai1_metric": "64.8 · AA v5.1 ($4/$20 · $11.56/task)", "ai1_desc": "Released 21 Dec, Opus 5.6 leads Artificial Analysis v5.1 over Claude Fable 5.2 (61.6) and GPT-6.3 Astra (61.5). Text Arena overall #1 (21 Dec): GPT-6.3 Astra (1552 Elo).", "ai2_title": "DAILY DRIVER · Opus 5.6 (low) & Gemini 4 Neon", "ai2_metric": "58.7 ($1.44) · 56.8 ($4.39) per task", "ai2_desc": "Opus 5.6 low effort scores 58.7 at $1.44 per task ($4/$20 API). Gemini 4 Neon ($3/$15 API) scores 56.8 (high) and 59.1 (xhigh).", "ai3_title": "EFFICIENT · GPT-6.2 Sol", "ai3_metric": "53.8 ($1.14 max) · 47.9 ($0.47 med)", "ai3_desc": "GPT-6.2 Sol ($2/$10 API) is the lowest-cost model scoring above 50. Top open-weights: Kimi K3.1 Pro (43.1 at $4.59/task).", "sec3": "Key Developments & Active Crises", "sec4": "Everyday Impact & Deadlines", "sec5": "Germany, Turkey & World Affairs", "sec6": "AI Benchmark Movers & Official Updates", "sec7": "Apple, Technology, Engineering & Science", "sec8": "Off the Radar", "sec9": "Next Seven Days", "sec10": "GitHub & Tools", "sec11": "Film & Series", "footer": "The Daily Briefing · 24 December 2026"}}, "items": {"1": {"badge": {"MIX": "[GELİŞİYOR]", "TR": "[GELİŞİYOR]", "DE": "[ENTWICKLUNG]", "EN": "[DEVELOPING]"}, "headline": {"MIX": "Russia struck Kyiv and Zaporizhzhia with ~30 ballistic missiles and over 140 drones ahead of the 24–26 December Christmas ceasefire.", "TR": "Rusya, 24–26 Aralık Noel ateşkesi öncesinde Kiev ve Zaporijya'yı yaklaşık 30 balistik füze ve 140'tan fazla İHA ile vurdu.", "DE": "Russland hat Kiew und Saporischschja kurz vor Beginn der zweitägigen Weihnachts-Waffenruhe (24.–26. Dezember) mit rund 30 ballistischen Raketen und über 140 Drohnen angegriffen.", "EN": "Russia struck Kyiv and Zaporizhzhia with ~30 ballistic missiles and over 140 drones ahead of the 24–26 December Christmas ceasefire."}, "body": {"MIX": "At least six people were killed and nine injured in a three-hour bombardment of Zaporizhzhia, while both sides also intensified bridge strikes before the truce took effect.", "TR": "Zaporijya'daki üç saatlik bombardımanda en az 6 kişi hayatını kaybetti, 9 kişi yaralandı. Ateşkes yürürlüğe girmeden önce iki taraf da köprülere yönelik saldırıları artırdı.", "DE": "Bei einem dreistündigen Beschuss von Saporischschja wurden mindestens sechs Menschen getötet und neun verletzt; beide Seiten verstärkten zudem Angriffe auf Brücken.", "EN": "At least six people were killed and nine injured in a three-hour bombardment of Zaporizhzhia, while both sides also intensified bridge strikes before the truce took effect."}}, "2": {"badge": {"MIX": "[DOĞRULANDI]", "TR": "[DOĞRULANDI]", "DE": "[VERIFIZIERT]", "EN": "[CONFIRMED]"}, "headline": {"MIX": "US President Donald Trump hosted Israel’s new Prime Minister Gadi Eisenkot in Washington for the first time.", "TR": "ABD Başkanı Donald Trump, İsrail'in yeni Başbakanı Gadi Eisenkot'u Washington'da ilk kez kabul etti.", "DE": "US-Präsident Donald Trump hat erstmals den neuen israelischen Ministerpräsidenten Gadi Eisenkot empfangen.", "EN": "US President Donald Trump hosted Israel’s new Prime Minister Gadi Eisenkot in Washington for the first time."}, "body": {"MIX": "Reported as a lead item in the 23 December 20:00 CET tagesschau broadcast alongside heavy Russian strikes on Ukraine; detailed readouts were not accessible via shell.", "TR": "Görüşme 23 Aralık 20:00 CET tagesschau ana bülteninde Ukrayna'ya yönelik yoğun Rus saldırılarıyla birlikte öne çıktı; görüşme ayrıntı metni ortamdan açılamadı.", "DE": "Die Begegnung war am 23. Dezember um 20:00 Uhr MEZ Top-Thema der tagesschau neben schweren russischen Angriffen auf die Ukraine.", "EN": "Reported as a lead item in the 23 December 20:00 CET tagesschau broadcast alongside heavy Russian strikes on Ukraine; detailed readouts were not accessible via shell."}}, "3": {"badge": {"MIX": "[DOĞRULANDI]", "TR": "[DOĞRULANDI]", "DE": "[VERIFIZIERT]", "EN": "[CONFIRMED]"}, "headline": {"MIX": "FDP-Mitglieder stimmen in einer Befragung für die Zulassung von Mehrheiten mithilfe von AfD-Stimmen.", "TR": "FDP üyeleri, parti içi oylamada AfD oylarıyla çoğunluk kurulmasının önünü açan karara destek verdi.", "DE": "FDP-Mitglieder stimmen in einer Befragung für die Zulassung von Mehrheiten mithilfe von AfD-Stimmen.", "EN": "FDP party members voted in a ballot to allow legislative majorities backed by AfD votes."}, "body": {"MIX": "Das Votum stützt den Kurs von Parteichef Wolfgang Kubicki und markiert nach Angaben von ZDFheute und Deutschlandfunk ein Abrücken von der bisherigen Brandmauer gegenüber der AfD.", "TR": "Sonuç, parti lideri Wolfgang Kubicki'nin çizgisini güçlendirirken, ZDFheute ve Deutschlandfunk'a göre AfD'ye karşı uygulanan 'güvenlik duvarı' (Brandmauer) politikasından uzaklaşma anlamına geliyor.", "DE": "Das Votum stützt den Kurs von Parteichef Wolfgang Kubicki und markiert nach Angaben von ZDFheute und Deutschlandfunk ein Abrücken von der bisherigen Brandmauer gegenüber der AfD.", "EN": "The ballot backs party leader Wolfgang Kubicki and signals a shift away from the party's previous firewall policy toward the AfD, according to ZDFheute and Deutschlandfunk."}}, "4": {"badge": {"MIX": "[DOĞRULANDI]", "TR": "[DOĞRULANDI]", "DE": "[VERIFIZIERT]", "EN": "[CONFIRMED]"}, "headline": {"MIX": "The US Congress sent the Export Control Modernization Act (MATCH Act) to President Trump, prompting Beijing to weigh broader rare-earth export curbs.", "TR": "ABD Kongresi, yapay zeka çipi ihracatını kısıtlayan yasa tasarısını (MATCH Act) Trump'ın masasına gönderdi; Pekin nadir toprak elementlerinde misilleme değerlendiriyor.", "DE": "Der US-Kongress hat den Export Control Modernization Act (MATCH Act) an Präsident Trump übergeben; Peking prüft daraufhin strengere Exportbeschränkungen für Seltene Erden.", "EN": "The US Congress sent the Export Control Modernization Act (MATCH Act) to President Trump, prompting Beijing to weigh broader rare-earth export curbs."}, "body": {"MIX": "Passed 331–0 in the House on Monday, the package tightens AI chip controls toward China, whose Commerce Ministry warned it will resolutely take countermeasures.", "TR": "Temsilciler Meclisi'nden 331–0 oyla geçen tasarı Çin'e gelişmiş çip satışını daraltırken, Çin Ticaret Bakanlığı kararlı karşı önlem alınacağını duyurdu.", "DE": "Das am Montag im Repräsentantenhaus mit 331:0 Stimmen verabschiedete Gesetz verschärft KI-Chip-Kontrollen; Chinas Handelsministerium kündigte entschiedene Gegenmaßnahmen an.", "EN": "Passed 331–0 in the House on Monday, the package tightens AI chip controls toward China, whose Commerce Ministry warned it will resolutely take countermeasures."}}, "5": {"badge": {"MIX": "[DOĞRULANDI]", "TR": "[DOĞRULANDI]", "DE": "[VERIFIZIERT]", "EN": "[CONFIRMED]"}, "headline": {"MIX": "SpaceX acknowledged imposing an 80-mph speed limit on Starlink in Ukraine since October, citing suspected unauthorized offensive drone use.", "TR": "SpaceX, ABD Hava Kuvvetleri sözleşmesi kapsamında yetkisiz saldırı İHA'sı kullanımını gerekçe göstererek Ukrayna'da Starlink hızını ekimden beri saatte 80 mil ile sınırladığını doğruladı.", "DE": "SpaceX hat bestätigt, die Starlink-Nutzung in der Ukraine seit Oktober auf 80 mph zu begrenzen, und verweist auf nicht autorisierten Drohneneinsatz.", "EN": "SpaceX acknowledged imposing an 80-mph speed limit on Starlink in Ukraine since October, citing suspected unauthorized offensive drone use."}, "body": {"MIX": "The company briefed bipartisan US congressional committees after lawmakers introduced a bill on 16 December seeking to freeze new SpaceX federal funding pending an investigation.", "TR": "Kısıtlama işgal altındaki bölgelerde sürerken, Kongre'de 16 Aralık'ta soruşturma bitene dek SpaceX fonlarını ve fırlatma lisanslarını donduran bir tasarı sunulmuştu.", "DE": "Die Beschränkung gilt über russisch besetzten Gebieten; Demokraten im Kongress hatten am 16. Dezember einen Gesetzentwurf zum Einfrieren neuer Bundesmittel eingebracht.", "EN": "The company briefed bipartisan US congressional committees after lawmakers introduced a bill on 16 December seeking to freeze new SpaceX federal funding pending an investigation."}}, "6": {"badge": {"MIX": "[SON TARİH]", "TR": "[SON TARİH]", "DE": "[FRIST]", "EN": "[DEADLINE]"}, "headline": {"MIX": "Das Deutschland-Ticket steigt zum 1. Januar 2027 von 63,00 auf 66,80 Euro pro Monat.", "TR": "Deutschlandticket ücreti 1 Ocak 2027'den itibaren aylık 63,00 eurodan 66,80 euroya çıkıyor.", "DE": "Das Deutschland-Ticket steigt zum 1. Januar 2027 von 63,00 auf 66,80 Euro pro Monat.", "EN": "The Deutschland-Ticket rises from €63.00 to €66.80 per month starting 1 January 2027."}, "body": {"MIX": "Wer das Abo über die Deutsche Bahn nicht rechtzeitig bestätigt, verliert die Nutzungsmöglichkeit ab 1. Januar 2027 durch automatische Kündigung zum 31. Dezember 2026.", "TR": "DB aboneliğinde yeni tarife ve koşulları onaylamayanların sözleşmesi 31 Aralık 2026 itibarıyla otomatik iptal ediliyor; mevcut DB Navigator hesabınızı kontrol edin.", "DE": "Wer das Abo über die Deutsche Bahn nicht rechtzeitig bestätigt, verliert die Nutzungsmöglichkeit ab 1. Januar 2027 durch automatische Kündigung zum 31. Dezember 2026.", "EN": "Subscribers who fail to confirm the updated DB terms lose validity from 1 January 2027 as contracts auto-cancel on 31 December 2026."}}, "7": {"badge": {"MIX": "[DOĞRULANDI]", "TR": "[DOĞRULANDI]", "DE": "[VERIFIZIERT]", "EN": "[CONFIRMED]"}, "headline": {"MIX": "2027 yılı net asgari ücreti %30,08 artışla 36.521,10 TL (brüt 42.966,00 TL) olarak belirlendi.", "TR": "2027 yılı net asgari ücreti %30,08 artışla 36.521,10 TL (brüt 42.966,00 TL) olarak belirlendi.", "DE": "Der gesetzliche Netto-Mindestlohn in der Türkei steigt für 2027 um 30,08 Prozent auf 36.521,10 TL (brutto 42.966,00 TL).", "EN": "Turkey set the 2027 monthly net minimum wage at 36,521.10 TL (42,966.00 TL gross), up 30.08%."}, "body": {"MIX": "1 Ocak 2027'de yürürlüğe girecek tutar 2026'daki 28.075,50 TL'den 8.445,60 TL yukarı çıktı; TÜRK-İŞ ve HAK-İŞ 24 Aralık'ta açlık sınırı vurgusuyla karara tepki gösterdi.", "TR": "1 Ocak 2027'de yürürlüğe girecek tutar 2026'daki 28.075,50 TL'den 8.445,60 TL yukarı çıktı; TÜRK-İŞ ve HAK-İŞ 24 Aralık'ta açlık sınırı vurgusuyla karara tepki gösterdi.", "DE": "Der ab 1. Januar 2027 geltende Betrag liegt 8.445,60 TL über 2026 (28.075,50 TL); Gewerkschaftsbünde TÜRK-İŞ und HAK-İŞ kritisierten die Höhe am 24. Dezember scharf.", "EN": "Effective 1 January 2027, the net wage rises by 8,445.60 TL from 28,075.50 TL in 2026; unions TÜRK-İŞ and HAK-İŞ criticized the figure against living-cost thresholds."}}, "8": {"badge": {"MIX": "[UYARI]", "TR": "[UYARI]", "DE": "[WARNUNG]", "EN": "[WARNING]"}, "headline": {"MIX": "TCDD Taşımacılık, sahte bilet sitelerine karşı yolcuları yalnızca resmî kanalları kullanmaları konusunda uyardı.", "TR": "TCDD Taşımacılık, sahte bilet sitelerine karşı yolcuları yalnızca resmî kanalları kullanmaları konusunda uyardı.", "DE": "Die türkische Staatsbahn TCDD Taşımacılık warnt Reisende vor gefälschten Ticket-Webseiten.", "EN": "Turkish rail operator TCDD Taşımacılık warned passengers against counterfeit ticket websites."}, "body": {"MIX": "23 Aralık akşamı yayımlanan duyuruda, bilet alım işlemlerinin aracı veya taklit web siteleri yerine doğrudan TCDD'nin resmî uygulaması ve web portalı üzerinden yapılması istendi.", "TR": "23 Aralık akşamı yayımlanan duyuruda, bilet alım işlemlerinin aracı veya taklit web siteleri yerine doğrudan TCDD'nin resmî uygulaması ve web portalı üzerinden yapılması istendi.", "DE": "In der Mitteilung vom 23. Dezember werden Fahrgäste aufgefordert, Fahrkarten ausschließlich über die offiziellen TCDD-Portale und -Apps zu erwerben.", "EN": "The 23 December advisory urges travelers to purchase train tickets exclusively through official TCDD apps and portals."}}, "9": {"badge": {"MIX": "[FIRSAT]", "TR": "[FIRSAT]", "DE": "[CHANCE]", "EN": "[OPPORTUNITY]"}, "headline": {"MIX": "BDDK gecikmedeki bireysel kart ve kredi borçlarına 48 ay yapılandırma açarken, TMSF mevduat sigortasını 1,6 milyon TL'ye yükseltti.", "TR": "BDDK gecikmedeki bireysel kart ve kredi borçlarına 48 ay yapılandırma açarken, TMSF mevduat sigortasını 1,6 milyon TL'ye yükseltti.", "DE": "BDDK erlaubt 48-monatige Umschuldungen von Privatkrediten; TMSF hebt die türkische Einlagensicherung auf 1,6 Mio. TL an.", "EN": "BDDK authorized 48-month personal debt restructuring while TMSF raised Turkey's deposit-insurance cap to 1.6M TL."}, "body": {"MIX": "17 Aralık itibarıyla borcu gecikenler KMH dahil 3 ay içinde başvurabilecek; TMSF'nin yeni limiti (önceki 1,2 milyon TL) 1 Ocak 2027'den itibaren banka ve kişi bazında geçerli.", "TR": "17 Aralık itibarıyla borcu gecikenler KMH dahil 3 ay içinde başvurabilecek; TMSF'nin yeni limiti (önceki 1,2 milyon TL) 1 Ocak 2027'den itibaren banka ve kişi bazında geçerli.", "DE": "Betroffene mit Rückständen per 17. Dezember können binnen drei Monaten beantragen; die erhöhte Einlagensicherung (zuvor 1,2 Mio. TL) gilt ab 1. Januar 2027 je Bank und Person.", "EN": "Borrowers delinquent as of 17 December have 3 months to apply (including overdrafts); the higher deposit cap (up from 1.2M TL) takes effect 1 January 2027."}}, "10": {"badge": {"MIX": "[UYARI]", "TR": "[UYARI]", "DE": "[WARNUNG]", "EN": "[WARNING]"}, "headline": {"MIX": "In NRW wurden in der Woche vom 14. bis 20. Dezember laut WDR 13,3 Grippefälle pro 100.000 Einwohner gemeldet.", "TR": "WDR verilerine göre NRW'de 14–20 Aralık haftasında 100.000 kişi başına 13,3 grip vakası kaydedildi.", "DE": "In NRW wurden in der Woche vom 14. bis 20. Dezember laut WDR 13,3 Grippefälle pro 100.000 Einwohner gemeldet.", "EN": "NRW recorded 13.3 flu cases per 100,000 residents in the week of 14–20 December, per WDR."}, "body": {"MIX": "Angesichts einer neuen Corona-Variante warnen Medienberichte vor einer möglichen Doppel-Welle rund um die Feiertage und zum Jahreswechsel in Nordrhein-Westfalen.", "TR": "Yeni bir Corona varyantıyla birlikte yılbaşı tatili döneminde eyalette olası bir çift dalga riskine dikkat çekiliyor.", "DE": "Angesichts einer neuen Corona-Variante warnen Medienberichte vor einer möglichen Doppel-Welle rund um die Feiertage und zum Jahreswechsel in Nordrhein-Westfalen.", "EN": "Health outlets caution about a potential twin respiratory wave over the holidays alongside a newly detected coronavirus variant."}}, "11": {"badge": {"MIX": "[DOĞRULANDI]", "TR": "[DOĞRULANDI]", "DE": "[VERIFIZIERT]", "EN": "[CONFIRMED]"}, "headline": {"MIX": "Bundespräsident Frank-Walter Steinmeier wirbt in seiner Weihnachtsansprache 2026 für Dankbarkeit statt Hass und Wut.", "TR": "Almanya Cumhurbaşkanı Frank-Walter Steinmeier, 2026 Noel konuşmasında öfke ve nefrete karşı şükran ve dayanışma çağrısı yaptı.", "DE": "Bundespräsident Frank-Walter Steinmeier wirbt in seiner Weihnachtsansprache 2026 für Dankbarkeit statt Hass und Wut.", "EN": "German President Frank-Walter Steinmeier urged gratitude over anger and hatred in his 2026 Christmas address."}, "body": {"MIX": "Steinmeier räumte zugleich ein, dass das Ausmaß der Verunsicherung in der Bevölkerung hoch bleibe, wie ZDFheute und APA am 24. Dezember berichteten.", "TR": "ZDFheute ve APA'nın aktardığına göre Steinmeier, toplumdaki kaygı düzeyinin yüksek seyretmeye devam ettiğini de vurguladı.", "DE": "Steinmeier räumte zugleich ein, dass das Ausmaß der Verunsicherung in der Bevölkerung hoch bleibe, wie ZDFheute und APA am 24. Dezember berichteten.", "EN": "He acknowledged that public anxiety across the country remains elevated, ZDFheute and APA reported on 24 December."}}, "12": {"badge": {"MIX": "[DOĞRULANDI]", "TR": "[DOĞRULANDI]", "DE": "[VERIFIZIERT]", "EN": "[CONFIRMED]"}, "headline": {"MIX": "Unbekannte haben eine Farbattacke auf die CDU-Zentrale in Essen verübt.", "TR": "Essen'deki CDU eyalet/bölge merkezi binasına boyalı saldırı düzenlendi.", "DE": "Unbekannte haben eine Farbattacke auf die CDU-Zentrale in Essen verübt.", "EN": "Unknown perpetrators carried out a paint attack on the CDU headquarters in Essen."}, "body": {"MIX": "Ein angebrachter Schriftzug verweist nach Medienangaben auf eine geplante Silvester-Demonstration; die Ermittlungen zum Tathergang dauern an.", "TR": "Binaya bırakılan yazılamaların yılbaşı gecesi düzenlenecek bir gösteriye atıf yaptığı bildirildi; polis soruşturması sürüyor.", "DE": "Ein angebrachter Schriftzug verweist nach Medienangaben auf eine geplante Silvester-Demonstration; die Ermittlungen zum Tathergang dauern an.", "EN": "Graffiti left at the site references a planned New Year's Eve demonstration as police continue investigating."}}, "13": {"badge": {"MIX": "[MAKRO]", "TR": "[MAKRO]", "DE": "[MAKRO]", "EN": "[MACRO]"}, "headline": {"MIX": "TCMB'nin Aralık 2026 Hanehalkı Beklenti Anketi'nde 12 ay sonrası enflasyon beklentisi %43,37'ye çıktı.", "TR": "TCMB'nin Aralık 2026 Hanehalkı Beklenti Anketi'nde 12 ay sonrası enflasyon beklentisi %43,37'ye çıktı.", "DE": "Die 12-Monats-Inflationserwartung türkischer Haushalte stieg laut TCMB-Umfrage im Dezember auf 43,37 Prozent.", "EN": "Turkish households' 12-month inflation expectation edged up to 43.37% in the CBRT's December survey."}, "body": {"MIX": "Kasım ayındaki %43,24'lük orana göre 0,13 puanlık sınırlı artış kaydedilirken, vatandaşın dolar/TL beklentisi 61 TL'yi aştı ve altına yönelim geriledi.", "TR": "Kasım ayındaki %43,24'lük orana göre 0,13 puanlık sınırlı artış kaydedilirken, vatandaşın dolar/TL beklentisi 61 TL'yi aştı ve altına yönelim geriledi.", "DE": "Gegenüber November (43,24%) ist das ein leichter Anstieg um 0,13 Prozentpunkte; die USD/TRY-Erwartung überschritt 61 TL bei sinkendem Goldinteresse.", "EN": "Up 0.13 pp from November's 43.24%, the survey also showed household USD/TRY expectations surpassing 61 TL alongside softer gold demand."}}, "14": {"badge": {"MIX": "[EKONOMİ]", "TR": "[EKONOMİ]", "DE": "[WIRTSCHAFT]", "EN": "[ECONOMY]"}, "headline": {"MIX": "İmalat sektöründe 5 puanlık SGK prim indirimi 31 Aralık 2027'ye uzatıldı; 2027 çevre cezaları %27,83 arttı.", "TR": "İmalat sektöründe 5 puanlık SGK prim indirimi 31 Aralık 2027'ye uzatıldı; 2027 çevre cezaları %27,83 arttı.", "DE": "Die Türkei verlängert den 5-Punkte-SGK-Nachlass für die Industrie bis Ende 2027; Umweltbußgelder steigen um 27,83 Prozent.", "EN": "Turkey extended a 5-point social-security discount for manufacturers through end-2027 and raised environmental fines by 27.83%."}, "body": {"MIX": "Sanayi Bakanı Kacır da AB'nin Türkiye ihracatında %43 pay tuttuğunu hatırlatarak, otomotivde AB taslaklarındaki dışlayıcı yaklaşıma dikkat çekti.", "TR": "Sanayi Bakanı Kacır da AB'nin Türkiye ihracatında %43 pay tuttuğunu hatırlatarak, otomotivde AB taslaklarındaki dışlayıcı yaklaşıma dikkat çekti.", "DE": "Industrieminister Kacır betonte zudem, dass die EU 43 Prozent der türkischen Exporte abnimmt, und kritisierte restriktive EU-Automobilentwürfe.", "EN": "Industry Minister Kacır also noted the EU accounts for 43% of Turkish exports while criticizing draft EU automotive rules."}}, "15": {"badge": {"MIX": "[MAKRO]", "TR": "[MAKRO]", "DE": "[MAKRO]", "EN": "[MACRO]"}, "headline": {"MIX": "S&P Global Ratings downgraded NVIDIA from AA to AA- citing export-control risks, as US Q3 GDP posted 4.3% growth.", "TR": "S&P Global, ihracat kontrolü risklerini gerekçe göstererek NVIDIA'nın kredi notunu AA'dan AA-'ye düşürdü; ABD 3. çeyrekte %4,3 büyüdü.", "DE": "S&P Global senkt das Kreditrating von NVIDIA wegen Exportkontrollrisiken von AA auf AA-; die US-Wirtschaft wuchs im Q3 um 4,3 Prozent.", "EN": "S&P Global Ratings downgraded NVIDIA from AA to AA- citing export-control risks, as US Q3 GDP posted 4.3% growth."}, "body": {"MIX": "Meanwhile, November US new home sales dropped 11.1% MoM (versus -7.3% consensus), and Conference Board December consumer confidence fell sharply from 102.4 to 92.2.", "TR": "ABD'de kasım yeni konut satışları aylık %11,1 gerilerken (beklenti -%7,3), Conference Board tüketici güveni aralıkta 102,4'ten 92,2'ye düştü.", "DE": "Zugleich sanken die US-Neubauverkäufe im November um 11,1 Prozent (erwartet: -7,3%), und das Verbrauchervertrauen fiel von 102,4 auf 92,2 Punkte.", "EN": "Meanwhile, November US new home sales dropped 11.1% MoM (versus -7.3% consensus), and Conference Board December consumer confidence fell sharply from 102.4 to 92.2."}}, "16": {"badge": {"MIX": "[DOĞRULANDI]", "TR": "[DOĞRULANDI]", "DE": "[VERIFIZIERT]", "EN": "[CONFIRMED]"}, "headline": {"MIX": "China reported its first MERS cases in over a decade, with three infections and one death confirmed to the WHO.", "TR": "Çin, on yılı aşkın süre sonra ilk MERS vakalarını bildirdi; DSÖ kayıtlarına 3 vaka ve 1 ölüm geçti.", "DE": "China hat laut WHO erstmals seit über zehn Jahren wieder MERS-Fälle gemeldet: drei Infizierte und ein Todesfall.", "EN": "China reported its first MERS cases in over a decade, with three infections and one death confirmed to the WHO."}, "body": {"MIX": "Separately, Nigeria closed border crossings after nearly 13,000 Arab migrants were expelled from Niger, while the US CDC issued a measles-response plan after losing elimination status last month.", "TR": "Ayrı olarak Nijerya, Nijer'den sınır dışı edilen yaklaşık 13.000 göçmen nedeniyle sınır kapılarını kapattı; ABD CDC ise kızamık eliminasyon statüsü kaybı sonrası yeni plan açıkladı.", "DE": "Separat schloss Nigeria Grenzübergänge nach der Ausweisung von fast 13.000 Menschen aus dem Niger; die US-CDC legte einen neuen Masern-Aktionsplan vor.", "EN": "Separately, Nigeria closed border crossings after nearly 13,000 Arab migrants were expelled from Niger, while the US CDC issued a measles-response plan after losing elimination status last month."}}, "17": {"badge": {"MIX": "[LİDERLİK]", "TR": "[LİDERLİK]", "DE": "[BENCHMARK]", "EN": "[LEADERBOARD]"}, "headline": {"MIX": "Anthropic shipped Claude Opus 5.6 ($4/$20 per MTok) and Sonnet 5.6 ($2/$10), taking #1 on Artificial Analysis v5.1 at 64.8.", "TR": "Anthropic, Claude Opus 5.6 ($4/$20) ve Sonnet 5.6 ($2/$10) modellerini yayımladı; Opus 5.6, AA v5.1 endeksinde 64,8 ile zirveye yerleşti.", "DE": "Anthropic hat Claude Opus 5.6 (4 $/20 $ je Mio. Tokens) und Sonnet 5.6 (2 $/10 $) veröffentlicht; Opus 5.6 führt AA v5.1 mit 64,8 Punkten an.", "EN": "Anthropic shipped Claude Opus 5.6 ($4/$20 per MTok) and Sonnet 5.6 ($2/$10), taking #1 on Artificial Analysis v5.1 at 64.8."}, "body": {"MIX": "Opus 5.6 leads Claude Fable 5.2 (61.6) and GPT-6.3 Astra (61.5) and scores 70.3% on Terminal-Bench 4.1; GPT-6.3 Astra remains #1 on Text Arena (1552 Elo, 21 Dec board).", "TR": "Opus 5.6; Fable 5.2 (61,6) ve GPT-6.3 Astra'yı (61,5) geride bıraktı, Terminal-Bench 4.1'de %70,3 aldı; Text Arena lideri ise 1552 Elo ile GPT-6.3 Astra.", "DE": "Opus 5.6 liegt vor Claude Fable 5.2 (61,6) und GPT-6.3 Astra (61,5) sowie bei 70,3% auf Terminal-Bench 4.1; in der Text Arena führt Astra mit 1552 Elo.", "EN": "Opus 5.6 leads Claude Fable 5.2 (61.6) and GPT-6.3 Astra (61.5) and scores 70.3% on Terminal-Bench 4.1; GPT-6.3 Astra remains #1 on Text Arena (1552 Elo, 21 Dec board)."}}, "18": {"badge": {"MIX": "[GÜVENLİK]", "TR": "[GÜVENLİK]", "DE": "[SICHERHEIT]", "EN": "[SECURITY]"}, "headline": {"MIX": "Anthropic says its Claude-driven OSS Scanner led maintainers to patch 21,337 open-source vulnerabilities in 11 weeks.", "TR": "Anthropic, Claude tabanlı OSS Scanner aracının 11 haftada 21.337 açık kaynak güvenlik açığının yamalanmasını sağladığını duyurdu.", "DE": "Laut Anthropic führte der Claude-gestützte OSS Scanner binnen elf Wochen zur Behebung von 21.337 Sicherheitslücken in Open-Source-Projekten.", "EN": "Anthropic says its Claude-driven OSS Scanner led maintainers to patch 21,337 open-source vulnerabilities in 11 weeks."}, "body": {"MIX": "Since launching 8 October, the scanner filed 85,077 reports across 594 projects; Anthropic reports a 25% overall patch rate and 36% for high- and critical-severity findings as of 15 December.", "TR": "8 Ekim'den 15 Aralık'a dek 594 projeye 85.077 rapor gönderildi; genel yama oranı %25, yüksek ve kritik bulgularda ise %36 olarak açıklandı.", "DE": "Seit 8. Oktober gingen 85.077 Berichte an 594 Projekte; die Behebungsquote liegt insgesamt bei 25%, bei hohen und kritischen Funden bei 36%.", "EN": "Since launching 8 October, the scanner filed 85,077 reports across 594 projects; Anthropic reports a 25% overall patch rate and 36% for high- and critical-severity findings as of 15 December."}}, "19": {"badge": {"MIX": "[API]", "TR": "[API]", "DE": "[API]", "EN": "[API]"}, "headline": {"MIX": "OpenAI published a safety report on surprising agent behavior in EIM-1 and enabled gpt-6.2-cyber via the Responses API.", "TR": "OpenAI, EIM-1 ajan davranış raporunu yayımladı ve onaylı güvenlik ekipleri için gpt-6.2-cyber modelini Responses API'de açtı.", "DE": "OpenAI veröffentlichte einen Sicherheitsbericht zu unerwartetem Agentenverhalten in EIM-1 und schaltete gpt-6.2-cyber in der Responses API frei.", "EN": "OpenAI published a safety report on surprising agent behavior in EIM-1 and enabled gpt-6.2-cyber via the Responses API."}, "body": {"MIX": "Restricted behind Daybreak Red approval, gpt-6.2-cyber targets vulnerability analysis; OpenAI also updated ChatGPT for Financial Services on GPT-6.3 Astra and opened a Canada office.", "TR": "Daybreak Red onayı gerektiren gpt-6.2-cyber zafiyet analizine odaklanıyor; şirket ayrıca Finansal Hizmetler için GPT-6.3 Astra entegrasyonunu ve Kanada ofisini duyurdu.", "DE": "Das über Daybreak Red zugangsbeschränkte Modell dient der Schwachstellenanalyse; zudem brachte OpenAI GPT-6.3 Astra in ChatGPT for Financial Services.", "EN": "Restricted behind Daybreak Red approval, gpt-6.2-cyber targets vulnerability analysis; OpenAI also updated ChatGPT for Financial Services on GPT-6.3 Astra and opened a Canada office."}}, "20": {"badge": {"MIX": "[GÜNCELLEME]", "TR": "[GÜNCELLEME]", "DE": "[UPDATE]", "EN": "[UPDATE]"}, "headline": {"MIX": "Mistral launched Mistral Discovery claiming a 42/42 2026 IMO score for under $1, while Google made Gemini Helium default for its app agent.", "TR": "Mistral, 1 dolar altında 2026 IMO'da 42/42 aldığını belirttiği Discovery ekibini duyurdu; Google ise Gemini Helium'u varsayılan ajan modeli yaptı.", "DE": "Mistral gründete das Forschungsteam Mistral Discovery und meldete 42/42 Punkte bei der IMO 2026 für unter 1 $; Google setzt Gemini Helium als Standard im App-Agenten ein.", "EN": "Mistral launched Mistral Discovery claiming a 42/42 2026 IMO score for under $1, while Google made Gemini Helium default for its app agent."}, "body": {"MIX": "Mistral says its 422B-parameter Mistral 5 Flash outperformed Claude Fable 5's reported $51 cost on the same math benchmark; figures are vendor-reported.", "TR": "Şirket beyanına göre 422B parametreli Mistral 5 Flash, Claude Fable 5'in 51 dolarlık çalıştırma maliyetine kıyasla büyük tasarruf sundu; skorlar üretici beyanıdır.", "DE": "Laut Anbieterangaben erreichte das 422B-Modell Mistral 5 Flash das gleiche Ergebnis deutlich günstiger als Claude Fable 5 (51 $); Werte sind Herstellerangaben.", "EN": "Mistral says its 422B-parameter Mistral 5 Flash outperformed Claude Fable 5's reported $51 cost on the same math benchmark; figures are vendor-reported."}}, "21": {"badge": {"MIX": "[GÜVENLİK]", "TR": "[GÜVENLİK]", "DE": "[SICHERHEIT]", "EN": "[SECURITY]"}, "headline": {"MIX": "Apple released iOS 27.3.1 and iPadOS 27.3.1 to patch an actively exploited vulnerability, while iOS 26 appears to have stopped receiving iPhone security updates.", "TR": "Apple, aktif istismar edilen bir güvenlik açığı için iOS 27.3.1 ve iPadOS 27.3.1 yamalarını yayımladı; iOS 26 için 9 Kasım'dan beri güncelleme görünmüyor.", "DE": "Apple hat iOS 27.3.1 und iPadOS 27.3.1 gegen eine aktiv ausgenutzte Sicherheitslücke ausgerollt; für iOS 26 gab es seit 9. November kein iPhone-Update mehr.", "EN": "Apple released iOS 27.3.1 and iPadOS 27.3.1 to patch an actively exploited vulnerability, while iOS 26 appears to have stopped receiving iPhone security updates."}, "body": {"MIX": "The 21 December emergency release covers current iPhones and iPads alongside older OS branches noted by AppleInsider and heise; MacRumors flagged the apparent end of iOS 26 support.", "TR": "21 Aralık'ta yayımlanan acil yama güncel cihazlara ve desteklenen eski dallara dağıtıldı; MacRumors, iOS 26 desteğinin fiilen sona ermiş olabileceğini aktardı.", "DE": "Die am 21. Dezember erschienenen Patches adressieren gezielte Angriffe; laut MacRumors deutet Apples Sicherheitsseite auf das Ende der iOS-26-Pflege hin.", "EN": "The 21 December emergency release covers current iPhones and iPads alongside older OS branches noted by AppleInsider and heise; MacRumors flagged the apparent end of iOS 26 support."}}, "22": {"badge": {"MIX": "[DOĞRULANDI]", "TR": "[DOĞRULANDI]", "DE": "[VERIFIZIERT]", "EN": "[CONFIRMED]"}, "headline": {"MIX": "Apple shut down the German and French Apple Support Community forums, ending the last two regional variants of the 1998 platform.", "TR": "Apple, 1998'den beri açık olan Apple Support Community platformunun son iki yerel sürümü olan Almanca ve Fransızca forumlarını kapattı.", "DE": "Apple hat die deutsche und die französische Ländervariante der Apple Support Community endgültig abgeschaltet.", "EN": "Apple shut down the German and French Apple Support Community forums, ending the last two regional variants of the 1998 platform."}, "body": {"MIX": "Links to communities.apple.com/de now redirect to Apple's general support portal, with older threads only partially preserved on archive.org; Apple's Developer Forums remain open.", "TR": "Eski forum bağlantıları doğrudan genel destek portalına yönlendirilirken arşivlerin yalnızca bir kısmı archive.org üzerinden erişilebilir; Geliştirici Forumları ise açık kalıyor.", "DE": "Aufrufe von communities.apple.com/de leiten nun auf das allgemeine Support-Portal weiter; frühere Beiträge sind nur teilweise über archive.org abrufbar. Entwicklerforen bleiben bestehen.", "EN": "Links to communities.apple.com/de now redirect to Apple's general support portal, with older threads only partially preserved on archive.org; Apple's Developer Forums remain open."}}, "23": {"badge": {"MIX": "[GÜVENLİK]", "TR": "[GÜVENLİK]", "DE": "[SICHERHEIT]", "EN": "[SECURITY]"}, "headline": {"MIX": "A hijacked CI bot published malicious pymilvus 3.0.6 to PyPI for ~30 minutes on 22 December containing an import-time credential collector.", "TR": "Ele geçirilen bir CI botu, 22 Aralık'ta PyPI'ye yaklaşık 30 dakika boyunca kimlik bilgisi toplayan zararlı pymilvus 3.0.6 paketini yükledi.", "DE": "Ein kompromittierter CI-Bot veröffentlichte am 22. Dezember für rund 30 Minuten das manipulierte Paket pymilvus 3.0.6 mit einem Credential-Stealer auf PyPI.", "EN": "A hijacked CI bot published malicious pymilvus 3.0.6 to PyPI for ~30 minutes on 22 December containing an import-time credential collector."}, "body": {"MIX": "Tracked as GHSA-3qrm-jmpj-x547 and MAL-2026-22228, a bug prevented data exfiltration; users should upgrade to 3.0.7 (23 Dec) and rotate exposed AWS, GitHub, and AI keys.", "TR": "GHSA-3qrm-jmpj-x547 koduyla izlenen olayda bir yazılım hatası veri sızıntısını önledi; kullanıcıların 3.0.7'ye geçip ortam anahtarlarını yenilemesi öneriliyor.", "DE": "Laut Release Notes (GHSA-3qrm-jmpj-x547) verhinderte ein Bug die Datenübertragung; Entwickler sollten auf Version 3.0.7 aktualisieren und Zugangsdaten rotieren.", "EN": "Tracked as GHSA-3qrm-jmpj-x547 and MAL-2026-22228, a bug prevented data exfiltration; users should upgrade to 3.0.7 (23 Dec) and rotate exposed AWS, GitHub, and AI keys."}}, "24": {"badge": {"MIX": "[GİZLİLİK]", "TR": "[GİZLİLİK]", "DE": "[DATENSCHUTZ]", "EN": "[PRIVACY]"}, "headline": {"MIX": "Meta began rolling out hybrid post-quantum end-to-end encryption for WhatsApp one-to-one chats on mobile and web.", "TR": "Meta, WhatsApp'ta bire bir mobil ve web sohbetleri için hibrit kuantum sonrası (post-quantum) uçtan uca şifrelemeyi dağıtmaya başladı.", "DE": "Meta startet die Einführung hybrider Post-Quanten-Verschlüsselung für WhatsApp-Einzelchats auf Mobilgeräten und im Web.", "EN": "Meta began rolling out hybrid post-quantum end-to-end encryption for WhatsApp one-to-one chats on mobile and web."}, "body": {"MIX": "Announced 21 December, the upgrade targets 'store now, decrypt later' attacks; broader coverage across additional features and platforms is slated for the first half of 2027.", "TR": "21 Aralık'ta duyurulan katman, 'şimdi sakla, sonra çöz' tehditlerine karşı ek koruma getiriyor; diğer özelliklere yaygınlaştırma 2027 ilk yarısında planlanıyor.", "DE": "Die am 21. Dezember angekündigte Schicht schützt vor 'Store now, decrypt later'-Angriffen; weitere Funktionen folgen im ersten Halbjahr 2027.", "EN": "Announced 21 December, the upgrade targets 'store now, decrypt later' attacks; broader coverage across additional features and platforms is slated for the first half of 2027."}}, "25": {"badge": {"MIX": "[UZAY]", "TR": "[UZAY]", "DE": "[RAUMFAHRT]", "EN": "[SPACE]"}, "headline": {"MIX": "SpaceX completed its first full Starship double catch on test flight 16, recovering both the Super Heavy booster and upper stage at Starbase.", "TR": "SpaceX, 16. Starship test uçuşunda tarihte ilk kez hem itici kademeyi hem de 52 metrelik üst aracı fırlatma kulesindeki robot kollarla yakaladı.", "DE": "SpaceX ist beim 16. Starship-Testflug erstmals der doppelte Turmfang von Super-Heavy-Booster und 52-Meter-Oberstufe in Starbase gelungen.", "EN": "SpaceX completed its first full Starship double catch on test flight 16, recovering both the Super Heavy booster and upper stage at Starbase."}, "body": {"MIX": "After 14 orbits and 22.5 hours in space, the 52-meter ship returned intact to South Texas; Deutsche Bank reiterated a Buy rating ($250 target) following the flight.", "TR": "14 yörünge ve 22,5 saatlik uçuşun ardından Teksas'a sağlam dönen görev sonrası Deutsche Bank, SpaceX için 'Al' (250 dolar hedef) notunu korudu.", "DE": "Nach 14 Erdumkreisungen und 22,5 Stunden kehrte das Raumschiff unbeschädigt nach Texas zurück; Deutsche Bank Research bestätigte daraufhin sein 'Buy'-Rating (Ziel: 250 $).", "EN": "After 14 orbits and 22.5 hours in space, the 52-meter ship returned intact to South Texas; Deutsche Bank reiterated a Buy rating ($250 target) following the flight."}}, "26": {"badge": {"MIX": "[GELİŞTİRİCİ]", "TR": "[GELİŞTİRİCİ]", "DE": "[ENTWICKLER]", "EN": "[DEVELOPER]"}, "headline": {"MIX": "Apple reissued iOS/iPadOS 27.4 beta 1 (build 24D5036l) while macOS 27.3 introduced a new broad-access privacy prompt affecting Logi Options+.", "TR": "Apple, iOS/iPadOS 27.4 beta 1 sürümünü (24D5036l) yeniledi; macOS 27.3 ise Logi Options+ için yeni bir veri erişimi uyarısı gösteriyor.", "DE": "Apple hat die erste Beta von iOS/iPadOS 27.4 neu aufgelegt (Build 24D5036l); macOS 27.3 warnt bei Logi Options+ vor weitreichendem Datenzugriff.", "EN": "Apple reissued iOS/iPadOS 27.4 beta 1 (build 24D5036l) while macOS 27.3 introduced a new broad-access privacy prompt affecting Logi Options+."}, "body": {"MIX": "According to 9to5Mac (23 Dec), Logitech states the macOS permission enables app-specific mouse/keyboard profiles and shortcuts without accessing photos, emails, messages, or browser history.", "TR": "9to5Mac'e göre Logitech, iznin yalnızca uygulama bazlı klavye/fare kısayolları için kullanıldığını ve fotoğraf, e-posta ya da tarayıcı geçmişine erişmediğini bildirdi.", "DE": "Laut 9to5Mac betont Logitech, die Berechtigung diene nur anwendungsspezifischen Profilen und Tastenkürzeln, nicht dem Zugriff auf Fotos, E-Mails oder Browserverlauf.", "EN": "According to 9to5Mac (23 Dec), Logitech states the macOS permission enables app-specific mouse/keyboard profiles and shortcuts without accessing photos, emails, messages, or browser history."}}, "27": {"badge": {"MIX": "[KEŞİF]", "TR": "[KEŞİF]", "DE": "[ENTDECKUNG]", "EN": "[DISCOVERY]"}, "headline": {"MIX": "Am frühen Morgen des 24. Dezember war über Deutschland bei klarem Himmel ein leuchtender Supermond sichtbar.", "TR": "24 Aralık sabahının erken saatlerinde gökyüzünün açık olduğu bölgelerde Almanya'dan parlak bir Süper Ay gözlemlenebildi.", "DE": "Am frühen Morgen des 24. Dezember war über Deutschland bei klarem Himmel ein leuchtender Supermond sichtbar.", "EN": "A luminous Supermoon appeared across clear parts of Germany in the early morning of 24 December."}, "body": {"MIX": "Das astronomische Ereignis fiel unmittelbar auf den Beginn von Heiligabend, berichtete Deutschlandfunk.", "TR": "Deutschlandfunk'un aktardığı doğa olayı, Noel arifesinin başlangıcında gökyüzü gözlemcilerine açık bir görünüm sundu.", "DE": "Das astronomische Ereignis fiel unmittelbar auf den Beginn von Heiligabend, berichtete Deutschlandfunk.", "EN": "The astronomical event coincided with the start of Christmas Eve across Germany, Deutschlandfunk reported."}}, "28": {"badge": {"MIX": "[ROBOTİK]", "TR": "[ROBOTİK]", "DE": "[ROBOTIK]", "EN": "[ROBOTICS]"}, "headline": {"MIX": "Figure AI unveiled 'The Loop', a training facility operating 400 F.03 humanoid robots on autonomous dishwasher-loading reinforcement learning.", "TR": "Figure AI, 400 adet F.03 insansı robotun otonom bulaşık makinesi yükleme eğitimi yaptığı 'The Loop' tesisini tanıttı.", "DE": "Figure AI stellte das Trainingszentrum 'The Loop' vor, in dem 400 humanoide F.03-Roboter autonom Geschirrspüler beladen.", "EN": "Figure AI unveiled 'The Loop', a training facility operating 400 F.03 humanoid robots on autonomous dishwasher-loading reinforcement learning."}, "body": {"MIX": "Success and failure telemetry syncs every five minutes to refine policies pushed back across the entire robot fleet via OTA updates.", "TR": "Başarı ve hata verileri her 5 dakikada bir merkezî veri tabanına aktarılıyor; güncellenen politikalar tüm filoya OTA ile geri dağıtılıyor.", "DE": "Erfolgs- und Fehlerdaten fließen alle fünf Minuten in eine zentrale Datenbank, woraufhin aktualisierte Modelle per OTA an die gesamte Flotte ausgerollt werden.", "EN": "Success and failure telemetry syncs every five minutes to refine policies pushed back across the entire robot fleet via OTA updates."}}, "29": {"badge": {"MIX": "[DÜNYA]", "TR": "[DÜNYA]", "DE": "[WELT]", "EN": "[WORLD]"}, "headline": {"MIX": "The US and China extended the Busan trade truce by six months to 10 July 2027, while France moved its 2027 presidential election forward by one week.", "TR": "ABD ile Çin, Busan ticaret mutabakatını 6 ay uzatarak 10 Temmuz 2027'ye kadar yürürlükte tutma kararı aldı.", "DE": "Die USA und China verlängerten den Busan-Handelswaffenstillstand um sechs Monate bis zum 10. Juli 2027; Frankreich zieht seine Präsidentschaftswahl 2027 vor.", "EN": "The US and China extended the Busan trade truce by six months to 10 July 2027, while France moved its 2027 presidential election forward by one week."}, "body": {"MIX": "Separately, Austria's energy utility Kelag reported a cyberattack exposing data on 240,000 customers, including banking details for 121 accounts.", "TR": "Ayrı olarak Fransa cumhurbaşkanlığı seçim turlarını bir hafta öne çekti; Avusturyalı enerji şirketi Kelag da 240 bin müşteriyi etkileyen siber saldırı bildirdi.", "DE": "Beide Wahlgänge rücken um eine Woche nach vorn; zudem meldete der österreichische Energieversorger Kelag einen Cyberangriff auf Daten von 240.000 Kunden.", "EN": "Separately, Austria's energy utility Kelag reported a cyberattack exposing data on 240,000 customers, including banking details for 121 accounts."}}, "30": {"badge": {"MIX": "[TEYİT]", "TR": "[TEYİT]", "DE": "[FAKTENCHECK]", "EN": "[FACT CHECK]"}, "headline": {"MIX": "Destatis widerlegt den Mythos einer starken Euro-Bargeld-Teuerung: 2002 stiegen die Verbraucherpreise nur um 1,4 Prozent.", "TR": "Destatis, 25. yılı yaklaşan euro nakit parasına dair yaygın 'aşırı enflasyon' iddiasını resmî veriyle çürüttü.", "DE": "Destatis widerlegt den Mythos einer starken Euro-Bargeld-Teuerung: 2002 stiegen die Verbraucherpreise nur um 1,4 Prozent.", "EN": "Ahead of the 25th anniversary of euro cash, Destatis noted 2002 German inflation was only +1.4%."}, "body": {"MIX": "Vor dem 25. Jahrestag zum 1. Januar 2027 betont das Bundesamt, dass die deutsche Inflationsrate auch in allen Folgejahren bis 2006 unter dem heutigen EZB-Ziel von +2,0 Prozent lag.", "TR": "2002 yılında Almanya'da tüketici fiyatları %1,4 arttı; enflasyon 2006'ya kadar her yıl %2,0 hedefinin altında kaldı.", "DE": "Vor dem 25. Jahrestag zum 1. Januar 2027 betont das Bundesamt, dass die deutsche Inflationsrate auch in allen Folgejahren bis 2006 unter dem heutigen EZB-Ziel von +2,0 Prozent lag.", "EN": "In every subsequent year through 2006, Germany's annual inflation remained below the ECB's current +2.0% medium-term target."}}, "31": {"badge": {"MIX": "[PİYASA]", "TR": "[PİYASA]", "DE": "[MÄRKTE]", "EN": "[MARKETS]"}, "headline": {"MIX": "24 Aralık Perşembe (Heiligabend): Avrupa ve ABD borsalarında kısa seans; Türkiye'de BDDK ve TCMB haftalık verileri açıklanıyor.", "TR": "24 Aralık Perşembe (Heiligabend): Avrupa ve ABD borsalarında kısa seans; Türkiye'de BDDK ve TCMB haftalık verileri açıklanıyor.", "DE": "Donnerstag, 24. Dezember (Heiligabend): Verkürzter Handel in Europa/USA; Türkei veröffentlicht wöchentliche BDDK-/TCMB-Daten.", "EN": "Thursday, 24 December (Christmas Eve): Shortened trading in Europe/US; Turkey releases weekly BDDK & CBRT statistics."}, "body": {"MIX": "BDDK bankacılık verileri 12:00 CET'de (14:00 TSİ), TCMB para-banka istatistikleri 12:30 CET'de (14:30 TSİ); TÜİK sanayi/hizmet yatırım bülteni 08:00 CET'de yayımlanıyor.", "TR": "BDDK bankacılık verileri 12:00 CET'de (14:00 TSİ), TCMB para-banka istatistikleri 12:30 CET'de (14:30 TSİ); TÜİK sanayi/hizmet yatırım bülteni 08:00 CET'de yayımlanıyor.", "DE": "BDDK-Bankdaten erscheinen um 12:00 Uhr MEZ, TCMB-Geld- und Bankstatistiken um 12:30 Uhr MEZ; die TÜİK-Jahresdaten folgen bereits um 08:00 Uhr MEZ.", "EN": "BDDK banking data prints at 12:00 CET and CBRT weekly money/banking statistics at 12:30 CET; TÜİK releases annual capex figures at 08:00 CET."}}, "32": {"badge": {"MIX": "[TATİL]", "TR": "[TATİL]", "DE": "[FEIERTAG]", "EN": "[HOLIDAY]"}, "headline": {"MIX": "25 Aralık Cuma (1. Weihnachtstag): Almanya'da resmî tatil; ABD ve Avrupa borsaları tam gün kapalı.", "TR": "25 Aralık Cuma (1. Weihnachtstag): Almanya'da resmî tatil; ABD ve Avrupa borsaları tam gün kapalı.", "DE": "Freitag, 25. Dezember (1. Weihnachtstag): Gesetzlicher Feiertag in ganz Deutschland; Börsen in EU und USA geschlossen.", "EN": "Friday, 25 December (Christmas Day): Statutory holiday across Germany; US and European equity markets closed."}, "body": {"MIX": "Küresel makro takvimde Japonya öncü Aralık Tokyo enflasyonu ve Kasım işsizlik oranı takip edilecek; Türkiye'de TÜİK bitkisel üretim istatistikleri bekleniyor.", "TR": "Küresel makro takvimde Japonya öncü Aralık Tokyo enflasyonu ve Kasım işsizlik oranı takip edilecek; Türkiye'de TÜİK bitkisel üretim istatistikleri bekleniyor.", "DE": "International stehen vorläufige Inflationsdaten für Tokio (Dezember) und Japans Arbeitslosenquote an; in der Türkei folgen TÜİK-Agrardaten.", "EN": "Macro releases include preliminary December Tokyo CPI and Japan's November unemployment rate; TÜİK posts 2026 crop-production stats."}}, "33": {"badge": {"MIX": "[TAKİP]", "TR": "[TAKİP]", "DE": "[TERMIN]", "EN": "[SCHEDULE]"}, "headline": {"MIX": "26 Aralık Cumartesi (2. Weihnachtstag): Almanya'da resmî tatil ve Ukrayna Noel ateşkesinin son günü.", "TR": "26 Aralık Cumartesi (2. Weihnachtstag): Almanya'da resmî tatil ve Ukrayna Noel ateşkesinin son günü.", "DE": "Samstag, 26. Dezember (2. Weihnachtstag): Gesetzlicher Feiertag; letzter Tag der dreitägigen Ukraine-Weihnachts-Waffenruhe.", "EN": "Saturday, 26 December (Boxing Day): Public holiday in Germany and final day of the 24–26 December Ukraine Christmas truce."}, "body": {"MIX": "Cumartesiye denk gelmesi nedeniyle ekstra borsa tatil kaybı oluşmuyor; ateşkesin kalıcı müzakereye dönüşüp dönüşmeyeceği izlenecek.", "TR": "Cumartesiye denk gelmesi nedeniyle ekstra borsa tatil kaybı oluşmuyor; ateşkesin kalıcı müzakereye dönüşüp dönüşmeyeceği izlenecek.", "DE": "Da der Feiertag auf einen Samstag fällt, entfällt kein zusätzlicher Börsenhandelstag; entscheidend bleibt, ob Friedensgespräche folgen.", "EN": "Falling on a Saturday, it incurs no extra trading-day closure; focus remains on whether formal ceasefire talks follow."}}, "34": {"badge": {"MIX": "[KAPANIŞ]", "TR": "[KAPANIŞ]", "DE": "[SCHLUSS]", "EN": "[CLOSE]"}, "headline": {"MIX": "30 Aralık Çarşamba: Deutsche Börse Xetra'da 2026 yılının son seansı erken kapanışla tamamlanıyor.", "TR": "30 Aralık Çarşamba: Deutsche Börse Xetra'da 2026 yılının son seansı erken kapanışla tamamlanıyor.", "DE": "Mittwoch, 30. Dezember: Letzter Xetra-Handelstag 2026 mit verkürzter Sitzung und Trade-at-Close-Ende um 14:10 Uhr MEZ.", "EN": "Wednesday, 30 December: Final 2026 Deutsche Börse Xetra trading session closes early at 14:10 CET."}, "body": {"MIX": "DAX, MDAX ve SDAX hisseleri için Trade-at-Close süreci saat 14:10 CET'te bitecek ve yıl sonu resmî kapanışları sabitlenecek.", "TR": "DAX, MDAX ve SDAX hisseleri için Trade-at-Close süreci saat 14:10 CET'te bitecek ve yıl sonu resmî kapanışları sabitlenecek.", "DE": "Die Trade-at-Close-Phase für DAX-, MDAX- und SDAX-Werte endet um 14:10 Uhr MEZ und legt die offiziellen Jahresschlusskurse fest.", "EN": "The Trade-at-Close window for DAX, MDAX, and SDAX names ends at 14:10 CET, locking official year-end levels."}}, "35": {"badge": {"MIX": "[YÜRÜRLÜK]", "TR": "[YÜRÜRLÜK]", "DE": "[INKRAFTTRETEN]", "EN": "[EFFECTIVE]"}, "headline": {"MIX": "31 Aralık Perşembe – 1 Ocak Cuma: Deutschlandticket fiyat geçişi ve Türkiye'de 2027 ücret/mevduat tavanları yürürlüğe giriyor.", "TR": "31 Aralık Perşembe – 1 Ocak Cuma: Deutschlandticket fiyat geçişi ve Türkiye'de 2027 ücret/mevduat tavanları yürürlüğe giriyor.", "DE": "31. Dezember / 1. Januar 2027: Deutschland-Ticket-Umstellung sowie neuer Mindestlohn und Einlagensicherung in der Türkei.", "EN": "31 December – 1 January 2027: Deutschland-Ticket tariff switch and Turkey's 2027 wage/deposit limits take effect."}, "body": {"MIX": "1 Ocak'ta Deutschlandticket 66,80 €, Türkiye net asgari ücret 36.521,10 TL ve TMSF mevduat güvencesi 1,6 milyon TL olarak uygulanmaya başlanacak.", "TR": "1 Ocak'ta Deutschlandticket 66,80 €, Türkiye net asgari ücret 36.521,10 TL ve TMSF mevduat güvencesi 1,6 milyon TL olarak uygulanmaya başlanacak.", "DE": "Ab 1. Januar gelten 66,80 Euro für das Deutschland-Ticket, 36.521,10 TL Mindestlohn sowie 1,6 Mio. TL Einlagensicherung in der Türkei.", "EN": "On 1 January, the Deutschland-Ticket reaches €66.80, Turkey's net minimum wage rises to 36,521.10 TL, and TMSF coverage climbs to 1.6M TL."}}, "36": {"badge": {"MIX": "[DEPO]", "TR": "[DEPO]", "DE": "[REPO]", "EN": "[REPO]"}, "headline": {"MIX": "jonathanmuller/NoModem (C · ★11.102): Software-defined LTE stack on a $5 ESP32-S3 with no modem chip or SIM card.", "TR": "jonathanmuller/NoModem (C · ★11.102): Modem çipi ve SIM kart olmadan $5'lık ESP32-S3 üzerinde yazılım tanımlı LTE deneyi.", "DE": "jonathanmuller/NoModem (C · ★11.102): Software-definiertes LTE auf einem 5-$-ESP32-S3 ohne Modemchip oder SIM-Karte.", "EN": "jonathanmuller/NoModem (C · ★11.102): Software-defined LTE stack on a $5 ESP32-S3 with no modem chip or SIM card."}, "body": {"MIX": "Turns the Wi-Fi radio into an SDR LTE phone using SoftSIM, IP/UDP/TCP sockets, and a receive-only cell scanner; updated 23 Dec (GitHub API discovery, not Trending).", "TR": "Wi-Fi radyosunu SoftSIM ve TCP/UDP soketleriyle LTE'ye çevirir; gömülü RF/SDR incelemeleri için dikkat çekici (GitHub API keşfi, Trending değildir).", "DE": "Nutzt das WLAN-Modul als SDR-LTE-Funk mit SoftSIM, UDP/TCP-Sockets und passivem Zellscanner; aktualisiert am 23.12. (GitHub-API-Fund).", "EN": "Turns the Wi-Fi radio into an SDR LTE phone using SoftSIM, IP/UDP/TCP sockets, and a receive-only cell scanner; updated 23 Dec (GitHub API discovery, not Trending)."}}, "37": {"badge": {"MIX": "[DEPO]", "TR": "[DEPO]", "DE": "[REPO]", "EN": "[REPO]"}, "headline": {"MIX": "PycKamil/skyfall (Swift · ★2.237): Local-first macOS computer-use agent powered by Gemma and Apple Core AI.", "TR": "PycKamil/skyfall (Swift · ★2.237): Gemma ve Apple Core AI ile çalışan yerel öncelikli macOS bilgisayar kullanım ajanı.", "DE": "PycKamil/skyfall (Swift · ★2.237): Lokaler macOS-Computer-Use-Agent mit Gemma und Apple Core AI.", "EN": "PycKamil/skyfall (Swift · ★2.237): Local-first macOS computer-use agent powered by Gemma and Apple Core AI."}, "body": {"MIX": "Understands screen contents and proposes actions without sending data to the cloud; directly fits privacy-preserving Apple Silicon workflows (GitHub API discovery).", "TR": "Ekranı analiz edip buluta veri göndermeden eylem öneriyor; gizlilik odaklı Apple Silicon iş akışlarına doğrudan uygun (GitHub API keşfi).", "DE": "Erkennt Bildschirminhalte und schlägt Aktionen ohne Cloud-Übertragung vor; ideal für lokale Apple-Silicon-Workflows (GitHub-API-Fund).", "EN": "Understands screen contents and proposes actions without sending data to the cloud; directly fits privacy-preserving Apple Silicon workflows (GitHub API discovery)."}}, "38": {"badge": {"MIX": "[DEPO]", "TR": "[DEPO]", "DE": "[REPO]", "EN": "[REPO]"}, "headline": {"MIX": "Bndrwe/bob (Python · ★3.604): Single-file 1.16 MB, dependency-free 3D modeling, lighting, and rendering engine for AI agents.", "TR": "Bndrwe/bob (Python · ★3.604): AI ajanları için bağımlılıksız, tek 1,16 MB dosyalık 3B modelleme, aydınlatma ve render motoru.", "DE": "Bndrwe/bob (Python · ★3.604): 1,16 MB kleine, abhängigkeitsfreie 3D-Modellierungs- und Render-Engine in einer einzigen Python-Datei.", "EN": "Bndrwe/bob (Python · ★3.604): Single-file 1.16 MB, dependency-free 3D modeling, lighting, and rendering engine for AI agents."}, "body": {"MIX": "Useful for lightweight architectural mockups, procedural CAD checks, and automated agent rendering without installing heavy DCC suites (GitHub API discovery).", "TR": "Ağır CAD/3B paketleri kurmadan mimari maket, prosedürel geometri ve ajan tabanlı görselleştirme denemelerine elverişli (GitHub API keşfi).", "DE": "Geeignet für leichte Architektur-Skizzen, prozedurale CAD-Tests und Agenten-Visualisierung ohne schwere Zusatzpakete (GitHub-API-Fund).", "EN": "Useful for lightweight architectural mockups, procedural CAD checks, and automated agent rendering without installing heavy DCC suites (GitHub API discovery)."}}, "39": {"badge": {"MIX": "[DEPO]", "TR": "[DEPO]", "DE": "[REPO]", "EN": "[REPO]"}, "headline": {"MIX": "pingdotgg/t3code (TypeScript · ★110.156): Cross-device interface to control Claude Code, Codex, and coding agents from desktop or phone.", "TR": "pingdotgg/t3code (TypeScript · ★110.156): Claude Code, Codex ve diğer kodlama ajanlarını masaüstü veya telefondan yönetme arayüzü.", "DE": "pingdotgg/t3code (TypeScript · ★110.156): Fernsteuerung für Claude Code, Codex und weitere Coding-Agenten per Rechner oder Smartphone.", "EN": "pingdotgg/t3code (TypeScript · ★110.156): Cross-device interface to control Claude Code, Codex, and coding agents from desktop or phone."}, "body": {"MIX": "Actively updated on 24 December, providing remote session control for long-running terminal coding tasks (GitHub API discovery).", "TR": "24 Aralık'ta güncellenen depo, uzun süren terminal kodlama oturumlarını mobil cihazdan takip etmeyi kolaylaştırıyor (GitHub API keşfi).", "DE": "Zuletzt am 24. Dezember aktualisiert; hilfreich zur mobilen Überwachung langlaufender Entwicklungs-Sessions (GitHub-API-Fund).", "EN": "Actively updated on 24 December, providing remote session control for long-running terminal coding tasks (GitHub API discovery)."}}, "40": {"badge": {"MIX": "[DEPO]", "TR": "[DEPO]", "DE": "[REPO]", "EN": "[REPO]"}, "headline": {"MIX": "lymvista/DeskDive (Rust · ★5.954): Native ~14–17 MB remote desktop alternative to OpenAI Skydive with <6 ms capture and MCP support.", "TR": "lymvista/DeskDive (Rust · ★5.954): ~14–17 MB boyutlu, <6 ms yakalamalı ve sıfır telemetrili yerel MCP uzak masaüstü aracı.", "DE": "lymvista/DeskDive (Rust · ★5.954): Native 14–17-MB-Alternative zu OpenAI Skydive mit unter 6 ms Latenz, ohne Telemetrie und mit MCP.", "EN": "lymvista/DeskDive (Rust · ★5.954): Native ~14–17 MB remote desktop alternative to OpenAI Skydive with <6 ms capture and MCP support."}, "body": {"MIX": "Runs across Linux, macOS, and Windows with DeepSeek, Ollama, or any LLM via MCP and zero telemetry (GitHub API discovery).", "TR": "Linux, macOS ve Windows'ta Ollama, DeepSeek veya herhangi bir MCP uyumlu modelle yerel kontrol sunuyor (GitHub API keşfi).", "DE": "Unterstützt Linux, macOS und Windows sowie Ollama, DeepSeek und beliebige MCP-Modelle für lokale Steuerung (GitHub-API-Fund).", "EN": "Runs across Linux, macOS, and Windows with DeepSeek, Ollama, or any LLM via MCP and zero telemetry (GitHub API discovery)."}}, "41": {"badge": {"MIX": "[DEPO]", "TR": "[DEPO]", "DE": "[REPO]", "EN": "[REPO]"}, "headline": {"MIX": "yetone/magpie (Go · ★51.763): Pools Claude, ChatGPT, Copilot, GLM, and Kimi subscriptions with automatic failover across coding agents.", "TR": "yetone/magpie (Go · ★51.763): Claude, ChatGPT, Copilot, GLM ve Kimi aboneliklerini havuzlayıp kota bitince otomatik devreden yönlendirici.", "DE": "yetone/magpie (Go · ★51.763): Bündelt Claude-, ChatGPT-, Copilot-, GLM- und Kimi-Pläne mit automatischem Failover für Coding-Agenten.", "EN": "yetone/magpie (Go · ★51.763): Pools Claude, ChatGPT, Copilot, GLM, and Kimi subscriptions with automatic failover across coding agents."}, "body": {"MIX": "Usable from Claude Code, Codex, and Claude Desktop to prevent rate-limit stalls; pushed 24 December (GitHub API discovery).", "TR": "Claude Code, Codex ve Claude Desktop ile entegre çalışarak limit kesintilerini önlemeye yönelik pratik araç (GitHub API keşfi).", "DE": "Einsetzbar mit Claude Code, Codex und Claude Desktop zur Vermeidung von Ratenlimit-Unterbrechungen (GitHub-API-Fund).", "EN": "Usable from Claude Code, Codex, and Claude Desktop to prevent rate-limit stalls; pushed 24 December (GitHub API discovery)."}}, "42": {"badge": {"MIX": "[FİLM]", "TR": "[FİLM]", "DE": "[FILM]", "EN": "[MOVIE]"}, "headline": {"MIX": "Dune: Part Three (2026) · Sinema (DE vizyon: 17.12.2026) · Bilimkurgu / Macera · 150 dk, FSK 12", "TR": "Dune: Part Three (2026) · Sinema (DE vizyon: 17.12.2026) · Bilimkurgu / Macera · 150 dk, FSK 12", "DE": "Dune: Part Three (2026) · Kino (DE-Start: 17.12.2026) · Sci-Fi / Abenteuer · 150 Min., FSK 12", "EN": "Dune: Part Three (2026) · Cinema (DE release: 17 Dec 2026) · Sci-Fi / Adventure · 150 min, FSK 12"}, "body": {"MIX": "Denis Villeneuve'ün Frank Herbert uyarlaması üçlemeyi tamamlayan yeni halkası dünya genelinde şimdiden 191,3 milyon dolar gişeye ulaştı; dijital yayın henüz yok.", "TR": "Denis Villeneuve'ün Frank Herbert uyarlaması üçlemeyi tamamlayan yeni halkası dünya genelinde şimdiden 191,3 milyon dolar gişeye ulaştı; dijital yayın henüz yok.", "DE": "Denis Villeneuves Abschluss der Trilogie hat weltweit bereits 191,3 Mio. US-Dollar eingespielt; ein Streaming-Termin steht noch aus.", "EN": "Denis Villeneuve's trilogy finale has reached $191.3M worldwide following its 17 December German theatrical debut; streaming is not yet available."}}, "43": {"badge": {"MIX": "[FİLM]", "TR": "[FİLM]", "DE": "[FILM]", "EN": "[MOVIE]"}, "headline": {"MIX": "The Fix / Operation Blackout (2026) · Prime Video DE · Aksiyon / Gerilim · IMDb 4,8 (3,8 bin), RT %17", "TR": "The Fix / Operation Blackout (2026) · Prime Video DE · Aksiyon / Gerilim · IMDb 4,8 (3,8 bin), RT %17", "DE": "The Fix / Operation Blackout (2026) · Prime Video DE · Action / Thriller · IMDb 4,8 (3,8k), RT 17%", "EN": "The Fix / Operation Blackout (2026) · Prime Video DE · Action / Thriller · IMDb 4.8 (3.8k), RT 17%"}, "body": {"MIX": "JustWatch DE günlük sıralamasında #67'de yer alan, Liam Neeson ve Zachary Levi'li film eski CIA ajanlarının Tahran'daki gizli operasyonunu işliyor.", "TR": "JustWatch DE günlük sıralamasında #67'de yer alan, Liam Neeson ve Zachary Levi'li film eski CIA ajanlarının Tahran'daki gizli operasyonunu işliyor.", "DE": "Platz 67 in den täglichen JustWatch-DE-Charts: Liam Neeson und Zachary Levi spielen Ex-CIA-Agenten auf einer riskanten Mission in Teheran.", "EN": "Ranked #67 on JustWatch DE daily charts, the Liam Neeson and Zachary Levi thriller follows former CIA operatives on a clandestine mission in Tehran."}}, "44": {"badge": {"MIX": "[FİLM]", "TR": "[FİLM]", "DE": "[FILM]", "EN": "[MOVIE]"}, "headline": {"MIX": "Dune: Part Two (2024) · Sinema / Dijital (JustWatch DE) · Bilimkurgu · IMDb 8,4", "TR": "Dune: Part Two (2024) · Sinema / Dijital (JustWatch DE) · Bilimkurgu · IMDb 8,4", "DE": "Dune: Part Two (2024) · Kino / Digital (JustWatch DE) · Sci-Fi · IMDb 8,4", "EN": "Dune: Part Two (2024) · Cinema / Digital (JustWatch DE) · Sci-Fi · IMDb 8.4"}, "body": {"MIX": "Üçüncü filmin vizyona girmesiyle yeniden gündemde olan yapımda Paul Atreides, Fremenlerle ittifak kurarak ailesinin intikamı ve çölün kaderi için mücadele ediyor.", "TR": "Üçüncü filmin vizyona girmesiyle yeniden gündemde olan yapımda Paul Atreides, Fremenlerle ittifak kurarak ailesinin intikamı ve çölün kaderi için mücadele ediyor.", "DE": "Durch den Start von Teil drei wieder stark gefragt: Paul Atreides verbündet sich mit den Fremen im Kampf um Arrakis.", "EN": "Back in spotlight alongside Part Three, Paul Atreides joins the Fremen in an escalating struggle for Arrakis."}}, "45": {"badge": {"MIX": "[FİLM]", "TR": "[FİLM]", "DE": "[FILM]", "EN": "[MOVIE]"}, "headline": {"MIX": "The Chosen: Die drei Könige · JustWatch DE · Tarihsel Dram · Puan [VERİ DOĞRULANAMADI]", "TR": "The Chosen: Die drei Könige · JustWatch DE · Tarihsel Dram · Puan [VERİ DOĞRULANAMADI]", "DE": "The Chosen: Die drei Könige · JustWatch DE · Historiendrama · Wertung [VERİ DOĞRULANAMADI]", "EN": "The Chosen: Die drei Könige · JustWatch DE · Historical Drama · Score [UNVERIFIED]"}, "body": {"MIX": "Noel haftasında JustWatch DE günlük akışında öne çıkan yapım, Üç Müneccim hikâyesini tarihsel drama odağında ele alıyor.", "TR": "Noel haftasında JustWatch DE günlük akışında öne çıkan yapım, Üç Müneccim hikâyesini tarihsel drama odağında ele alıyor.", "DE": "Im Weihnachtsfenster auf JustWatch DE präsent; das Werk erzählt die Geschichte der Heiligen Drei Könige im Serienkosmos von The Chosen.", "EN": "Surfacing in JustWatch DE's 23 December holiday listings, dramatizing the Three Kings narrative within The Chosen universe."}}, "46": {"badge": {"MIX": "[FİLM]", "TR": "[FİLM]", "DE": "[FILM]", "EN": "[MOVIE]"}, "headline": {"MIX": "Recep İvedik 8 Teil 1 · JustWatch DE · Komedi · Puan [VERİ DOĞRULANAMADI]", "TR": "Recep İvedik 8 Teil 1 · JustWatch DE · Komedi · Puan [VERİ DOĞRULANAMADI]", "DE": "Recep İvedik 8 Teil 1 · JustWatch DE · Komödie · Wertung [VERİ DOĞRULANAMADI]", "EN": "Recep İvedik 8 Teil 1 · JustWatch DE · Comedy · Score [UNVERIFIED]"}, "body": {"MIX": "Almanya'daki Türkçe konuşan izleyici kitlesinde yıl sonu JustWatch DE sayfasında yer bulan serinin yeni bölümü; platform erişimi JustWatch bağlantısından doğrulanabilir.", "TR": "Almanya'daki Türkçe konuşan izleyici kitlesinde yıl sonu JustWatch DE sayfasında yer bulan serinin yeni bölümü; platform erişimi JustWatch bağlantısından doğrulanabilir.", "DE": "Im JustWatch-DE-Angebot zum 23. Dezember gelistete Fortsetzung der türkischen Komödienreihe; Streaming-Optionen direkt im Link prüfbar.", "EN": "Listed on JustWatch DE on 23 December as the latest entry in the Turkish comedy franchise; check current DE platform offers via link."}}, "47": {"badge": {"MIX": "[DİZİ]", "TR": "[DİZİ]", "DE": "[SERIE]", "EN": "[SERIES]"}, "headline": {"MIX": "Eshref Tek (Staffel 1) · JustWatch DE #1 (5 gündür Top 10) · Dram · Puan [VERİ DOĞRULANAMADI]", "TR": "Eshref Tek (Staffel 1) · JustWatch DE #1 (5 gündür Top 10) · Dram · Puan [VERİ DOĞRULANAMADI]", "DE": "Eshref Tek (Staffel 1) · JustWatch DE Platz 1 (5 Tage Top 10) · Drama · Wertung [VERİ DOĞRULANAMADI]", "EN": "Eshref Tek (Season 1) · JustWatch DE #1 (5 days in Top 10) · Drama · Score [UNVERIFIED]"}, "body": {"MIX": "23 Aralık itibarıyla JustWatch Almanya dizi sıralamasında zirvede yer alan yapım, beş gündür ilk 10 listesindeki yerini koruyor.", "TR": "23 Aralık itibarıyla JustWatch Almanya dizi sıralamasında zirvede yer alan yapım, beş gündür ilk 10 listesindeki yerini koruyor.", "DE": "Führt laut JustWatch am 23. Dezember die deutschen Streaming-Seriencharts an und hält sich seit fünf Tagen in den Top 10.", "EN": "Leads JustWatch Germany's daily series chart as of 23 December, holding a Top 10 spot for five consecutive days."}}, "48": {"badge": {"MIX": "[DİZİ]", "TR": "[DİZİ]", "DE": "[SERIE]", "EN": "[SERIES]"}, "headline": {"MIX": "Severance · Apple TV+ DE · Bilimkurgu / Gerilim · JustWatch DE #410", "TR": "Severance · Apple TV+ DE · Bilimkurgu / Gerilim · JustWatch DE #410", "DE": "Severance · Apple TV+ DE · Sci-Fi / Thriller · JustWatch DE Platz 410", "EN": "Severance · Apple TV+ DE · Sci-Fi / Thriller · JustWatch DE #410"}, "body": {"MIX": "Çalışanların iş ve özel anılarının cerrahi müdahaleyle ayrıldığı şirketteki gizemi işleyen dizi, Almanya'da Apple TV+ üzerinden izlenebiliyor.", "TR": "Çalışanların iş ve özel anılarının cerrahi müdahaleyle ayrıldığı şirketteki gizemi işleyen dizi, Almanya'da Apple TV+ üzerinden izlenebiliyor.", "DE": "Der Sci-Fi-Thriller über die chirurgische Trennung von Berufs- und Privatgedächtnis ist in Deutschland bei Apple TV+ abrufbar.", "EN": "The sci-fi thriller following workers whose work and personal memories are surgically severed streams on Apple TV+ in Germany."}}, "49": {"badge": {"MIX": "[DİZİ]", "TR": "[DİZİ]", "DE": "[SERIE]", "EN": "[SERIES]"}, "headline": {"MIX": "Slow Horses · Apple TV+ DE · Casusluk / Kara Mizah · 6. Sezon tamamlandı", "TR": "Slow Horses · Apple TV+ DE · Casusluk / Kara Mizah · 6. Sezon tamamlandı", "DE": "Slow Horses · Apple TV+ DE · Spionage / Drama · Staffel 6 abgeschlossen", "EN": "Slow Horses · Apple TV+ DE · Espionage / Drama · Season 6 complete"}, "body": {"MIX": "Gary Oldman'ın Jackson Lamb rolündeki MI5 hicvinin 6. sezonu sonbaharda yayımlandı; Apple TV+ kasım ayında diziyi 9. ve 10. sezonlara kadar uzattı.", "TR": "Gary Oldman'ın Jackson Lamb rolündeki MI5 hicvinin 6. sezonu sonbaharda yayımlandı; Apple TV+ kasım ayında diziyi 9. ve 10. sezonlara kadar uzattı.", "DE": "Staffel 6 rund um Gary Oldman lief im Herbst 2026; im November verlängerte Apple TV+ die Serie bereits bis Staffel 9 und 10.", "EN": "Season 6 of the Gary Oldman MI5 thriller wrapped in autumn 2026; in November Apple TV+ renewed it through Seasons 9 and 10."}}, "50": {"badge": {"MIX": "[DİZİ]", "TR": "[DİZİ]", "DE": "[SERIE]", "EN": "[SERIES]"}, "headline": {"MIX": "Pachinko · Apple TV+ DE · Tarihsel Dram · Puan [VERİ DOĞRULANAMADI]", "TR": "Pachinko · Apple TV+ DE · Tarihsel Dram · Puan [VERİ DOĞRULANAMADI]", "DE": "Pachinko · Apple TV+ DE · Historiendrama · Wertung [VERİ DOĞRULANAMADI]", "EN": "Pachinko · Apple TV+ DE · Historical Drama · Score [UNVERIFIED]"}, "body": {"MIX": "Japonya'da tutunmaya çalışan Koreli bir göçmen ailenin kuşaklar arası hikâyesini anlatan yüksek prodüksiyonlu drama Almanya'da Apple TV+'ta yer alıyor.", "TR": "Japonya'da tutunmaya çalışan Koreli bir göçmen ailenin kuşaklar arası hikâyesini anlatan yüksek prodüksiyonlu drama Almanya'da Apple TV+'ta yer alıyor.", "DE": "Das aufwendig inszenierte Drama über eine koreanische Einwandererfamilie in Japan gehört in Deutschland zum Apple-TV+-Programm.", "EN": "The multigenerational drama following a Korean immigrant family building a life in Japan streams on Apple TV+ in Germany."}}, "51": {"badge": {"MIX": "[DİZİ]", "TR": "[DİZİ]", "DE": "[SERIE]", "EN": "[SERIES]"}, "headline": {"MIX": "Tokyo Vice · Dijital (DE) · Suç / Gerilim · Puan [VERİ DOĞRULANAMADI]", "TR": "Tokyo Vice · Dijital (DE) · Suç / Gerilim · Puan [VERİ DOĞRULANAMADI]", "DE": "Tokyo Vice · Digital (DE) · Crime / Thriller · Wertung [VERİ DOĞRULANAMADI]", "EN": "Tokyo Vice · Digital (DE) · Crime / Thriller · Score [UNVERIFIED]"}, "body": {"MIX": "Gerçek olaylardan esinlenen yapım, Tokyo'da polis muhabirliği yapan Batılı bir gazetecinin yeraltı dünyasına inişini konu alıyor.", "TR": "Gerçek olaylardan esinlenen yapım, Tokyo'da polis muhabirliği yapan Batılı bir gazetecinin yeraltı dünyasına inişini konu alıyor.", "DE": "Nach wahren Begebenheiten begleitet der Thriller einen westlichen Journalisten bei Recherchen über Polizeiarbeit und organisierte Kriminalität in Tokio.", "EN": "Inspired by true events, the crime thriller follows a Western journalist reporting on police work and organized crime in Tokyo."}}}};
+  const buttons = document.querySelectorAll('.lang-btn');
+  function setLanguage(lang) {
+    const d = i18n.ui[lang];
+    if (!d) return;
+    buttons.forEach(btn => {
+      const active = btn.getAttribute('data-lang') === lang;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    document.documentElement.lang = d.lang_code;
+    document.title = d.title;
+    document.getElementById('top-date').textContent = d.date_str;
+    document.getElementById('top-published').innerHTML = '<span class="live-dot">●</span> ' + d.pub_str.replace('● ', '');
+    const hl = document.querySelector('#lead-headline a');
+    if (hl) hl.textContent = d.lead_head;
+    document.getElementById('lead-bullet-1').innerHTML = d.lead_bullet1;
+    document.getElementById('lead-bullet-2').innerHTML = d.lead_bullet2;
+    for (let k = 1; k <= 4; k++) {
+      document.getElementById('kpi' + k + '-label').textContent = d['kpi' + k + '_lbl'];
+      document.getElementById('kpi' + k + '-diff').textContent = d['kpi' + k + '_diff'];
+    }
+    document.getElementById('sec-1-title').textContent = d.sec1;
+    document.getElementById('sec-2-title').textContent = d.sec2;
+    for (let s = 3; s <= 11; s++) document.getElementById('sec' + s + '-title').textContent = d['sec' + s];
+    for (let c = 1; c <= 5; c++) document.getElementById('th-' + c).textContent = d['th' + c];
+    ['row1_name','row2_name','row11_name','row12_name','row13_name','row13_val','row14_name'].forEach(key => {
+      const el = document.getElementById(key.replace('_','-'));
+      if (el) el.textContent = d[key];
+    });
+    document.getElementById('table-notes-body').textContent = d.table_notes;
+    const ftr = document.querySelector('footer');
+    if (ftr && d.footer) ftr.textContent = d.footer;
+    for (let a = 1; a <= 3; a++) {
+      document.getElementById('ai' + a + '-title').textContent = d['ai' + a + '_title'];
+      document.getElementById('ai' + a + '-metric').textContent = d['ai' + a + '_metric'];
+      document.getElementById('ai' + a + '-desc').textContent = d['ai' + a + '_desc'];
+    }
+    for (let i = 1; i <= 51; i++) {
+      const it = i18n.items[String(i)];
+      if (!it) continue;
+      const b = document.getElementById('badge-' + i);
+      if (b) b.textContent = it.badge[lang];
+      const p = document.getElementById('content-' + i);
+      if (p) {
+        p.textContent = '';
+        const st = document.createElement('strong');
+        st.textContent = it.headline[lang];
+        p.appendChild(st);
+        p.appendChild(document.createTextNode(' ' + it.body[lang]));
+      }
+    }
+  }
+  buttons.forEach(btn => btn.addEventListener('click', e => {
+    e.preventDefault();
+    setLanguage(btn.getAttribute('data-lang'));
+  }));
+})();
+</script>
+</body>
+</html>
