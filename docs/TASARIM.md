@@ -26,6 +26,7 @@ Değişiklikten sonra son sayının verisiyle dene: `python3 araclar/brifing.py 
 - Her grafikte değerler yazıyla da görünür; bilgi yalnız renkle veya fareyle verilmez. Çizgi grafiğin altında sayı tablosu vardır.
 - Telefonda piyasa tablosu hiçbir sütunu gizlemez: ad ve değer üstte, eğri ile gün, hafta ve ay altta durur.
 - Görsel yalnız haberi cümleden hızlı anlatıyorsa kullanılır; her habere görsel koyma hedefi yoktur.
+- Kaynak her haberde bir kez, en altta yazar. Grafik, zaman çizelgesi ve sayı kutusunun içinde kaynak gösterilmez.
 - Meclis dağılımı en çok yedi parti rengi ve gri kullanır; her partinin adı ve sandalye sayısı yanında yazar.
 - İki görünüm vardır, sağ üstteki anahtarla değişir: solda **Basic** (ilk açılış), sağda **Pro** (tam akış). Basic: ilk 4 piyasa satırı, en iyi 3 model, 3 AI ve 3 teknoloji haberi, 3 GitHub projesi, her ülke, hafta, ay ve takvimden 3 madde, 1 film ve 1 dizi. Büyük haber ve başlık değişmez. Seçim cihazda hatırlanır. Sayılar `araclar/uret.py` içindeki `BASIC` ve `BASIC_PIYASA`; önem puanı `onem`.
 - Dil seçimi dünya simgesinin açtığı küçük penceredir: Mix, Türkçe, Deutsch, English.

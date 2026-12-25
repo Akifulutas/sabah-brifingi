@@ -236,12 +236,11 @@ def g_zaman(g, M, a, bugun):
     return f'<ol class="zaman">{"".join(o)}</ol>'
 
 
-def g_taraflar(g, M, a, kay):
-    """Kim ne diyor: celisen iddialari yan yana, kaynagiyla koyar"""
+def g_taraflar(g, M, a):
+    """Kim ne diyor: celisen iddialari yan yana koyar"""
     o = []
     for t in g["taraf"]:
-        k = kay[t["kaynak"]] if isinstance(t.get("kaynak"), int) else None
-        o.append(f'<li>{M.ic(a(), t["ad"], "b")}{M.ic(a(), t["metin"])}' + (f'<a href="{nit(k[1])}" target="_blank" rel="noopener noreferrer">{esc(k[0])}</a>' if k else "") + "</li>")
+        o.append(f'<li>{M.ic(a(), t["ad"], "b")}{M.ic(a(), t["metin"])}</li>')
     return f'<ul class="taraflar n{min(len(o), 3)}">{"".join(o)}</ul>'
 
 
@@ -445,13 +444,12 @@ def g_ulkeler(g, M, a):
 def gorseller(h): g = h.get("gorsel"); return [] if not g else g if isinstance(g, list) else [g]
 
 
-def gorsel(g, n, M, kay, bugun, j=0):
+def gorsel(g, n, M, bugun, j=0):
     c = _sayac(); a = lambda: f"{n}-{j}x{next(c)}"
-    f = globals()["g_" + g["tip"]]; ek = {"zaman": (bugun,), "taraflar": (kay,)}.get(g["tip"], ())
+    f = globals()["g_" + g["tip"]]; ek = {"zaman": (bugun,)}.get(g["tip"], ())
     ic = f(g, M, a, *ek); bas = M.ic(f"{n}-gb{j}", g["baslik"], "figcaption") if g["tip"] != "harita" else ""      # harita kendini anlatir
     alt = []
     if g.get("not"): alt.append(M.ic(f"{n}-gn{j}", g["not"]))
-    if g.get("kaynak"): alt.append(f'<a href="{nit(g["kaynak"][1])}" target="_blank" rel="noopener noreferrer">{esc(g["kaynak"][0])}</a>')
     return f'<figure class="gorsel {g["tip"]}g">{bas}{ic}{"<p class=gk>" + " ".join(alt) + "</p>" if alt else ""}</figure>'
 
 
@@ -705,11 +703,12 @@ def uret(I, P, saat=None, sablon=None, ara=False):
         dil = M.mix[str(n)]; rz = ROZET[h["rozet"]] if h.get("rozet") else None
         M.ekle(tk, [h[d][0] for d in DILLER]); gov = len(h["tr"]) > 1 and h["tr"][1]
         if gov: M.ekle(f"{n}-p", [h[d][1] for d in DILLER])
+        K = [*K, *{g["kaynak"][1]: g["kaynak"] for g in gorseller(h) if isinstance(g.get("kaynak"), list) and g["kaynak"][1] not in {u for _, u in K}}.values()]      # her kaynak bir kez, haberin altinda; gorselin icinde kaynak yazmaz
         kay = "" if not K else '<div class="kaynak">' + "".join(f'<a href="{nit(u)}" target="_blank" rel="noopener noreferrer">{esc(t)}</a>' for t, u in K) + "</div>"
         ust = '<div class="ust">' + M.ic("r-" + h["rozet"], rz[1:], "span", "rozet", f' data-cat="{rz[0]}"') + "</div>" if rz else ""
         if h.get("etiket"): ust = f'<div class="ust"><span class="rozet" data-cat="{h["etiket"][1]}">{esc(h["etiket"][0])}</span></div>'
         bas = f'<strong data-t="{tk}">{esc(h[dil][0])}</strong>'; par = f' <span data-t="{n}-p">{esc(h[dil][1])}</span>' if gov else ""
-        gor = "".join(gorsel(g, n, M, K, gun, j) for j, g in enumerate(gorseller(h)))
+        gor = "".join(gorsel(g, n, M, gun, j) for j, g in enumerate(gorseller(h)))
         o_ = []; w = o_.append
         w(f'<article class="haber{" kucuk" if bo == "kisa" else ""}{"" if h["id"] in TEMEL else " pro"}{" ilkb" if h["id"] in gor_.values() else ""}" id="haber-{n}" lang="{dil}">')
         if bo == "kisa":

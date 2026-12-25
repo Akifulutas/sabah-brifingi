@@ -1,4 +1,4 @@
-# The Daily Briefing · 6.7
+# The Daily Briefing · 6.8
 
 Görevin araştırmak, doğrulamak ve yazmak. Tasarım, tarih biçimi, piyasa tablosu, dil düğmeleri, grafik çizimi ve saatinde yayın hazırdır; bunları script ve GitHub yapar. HTML veya CSS yazma, `sablon/`, `araclar/` ve `.github/` klasörlerini okuma ve değiştirme.
 
@@ -198,7 +198,7 @@ Sayfada: “Der Monatspreis steigt von 63 auf 66,80 Euro … Es gelten dann mind
 
 ## Göster
 
-Görsel zorunlu değildir ve sayısı hedef değildir. Tek ölçüt: okur bunu görünce haberi cümleden daha hızlı anlıyor mu? Evetse kullan, emin değilsen kullanma. Çoğu haber yalnız metinle iyidir; olağan bir sayıda 6–14 görsel çıkar. **Benchmark karşılaştırmasında grafik tercih edilir:** aynı testten en az üç modelin puanı varsa `cubuk`, puanın yanında fiyat veya hız da varsa `dagilim` kullan. Yalnız aynı test ve ayardaki değerleri yan yana koy. Art arda gelen haberlere ve aynı türe yığma, bir habere tek görsel koy (olay akışı ile harita gibi gerçekten ayrı iki soru varsa iki).
+Görsel zorunlu değildir ve sayısı hedef değildir. Tek ölçüt: okur bunu görünce haberi cümleden daha hızlı anlıyor mu? Evetse kullan, emin değilsen kullanma. Çoğu haber yalnız metinle iyidir; olağan bir sayıda 6–14 görsel çıkar. **Benchmark karşılaştırmasında grafik tercih edilir:** aynı testten en az üç modelin puanı varsa `cubuk`, puanın yanında fiyat veya hız da varsa `dagilim` kullan. Yalnız aynı test ve ayardaki değerleri yan yana koy. Art arda gelen haberlere ve aynı türe yığma, bir habere tek görsel koy (olay akışı ile harita gibi gerçekten ayrı iki soru varsa iki). **Kaynağı görselin içine yazma** (`gorsel` alanında `kaynak` kullanma): kaynak bir kez, haberin `kaynak` alanında durur ve en altta görünür. Görseldeki sayı başka sayfadan geliyorsa o sayfayı da haberin `kaynak` alanına ekle.
 
 | Okurun sorusu | `tip` |
 | --- | --- |
