@@ -1,6 +1,6 @@
 {
-"imza": "6c40a30374da2661",
-"zaman": "2026-12-25T07:14",
+"imza": "05d62aaa43386d92",
+"zaman": "2026-12-25T07:25",
 "sonuc": [
 [
 "hormuz-tanker-krizi",
@@ -359,26 +359,8 @@
 [
 "de-rewe-backfisch-rueckruf",
 "https://www.produktwarnung.eu/2026/12/23/rueckruf-wegen-fremdkoerpern-hersteller-ruft-ja-backfisch-staebchen-via-rewe-zurueck/10106944",
-"VAR",
-"ja! BACKFISCH STÄBCHEN in der 405g Packung"
-],
-[
-"de-rewe-backfisch-rueckruf",
-"https://www.produktwarnung.eu/2026/12/23/rueckruf-wegen-fremdkoerpern-hersteller-ruft-ja-backfisch-staebchen-via-rewe-zurueck/10106944",
-"VAR",
-"Mindesthaltbarkeitsdatum 31.03.2028, in Verbindung mit der Chargennummer L62821"
-],
-[
-"de-rewe-backfisch-rueckruf",
-"https://www.produktwarnung.eu/2026/12/23/rueckruf-wegen-fremdkoerpern-hersteller-ruft-ja-backfisch-staebchen-via-rewe-zurueck/10106944",
-"VAR",
-"Produktionsuhrzeit zwischen 10:05 und 10:25 Uhr"
-],
-[
-"de-rewe-backfisch-rueckruf",
-"https://www.produktwarnung.eu/2026/12/23/rueckruf-wegen-fremdkoerpern-hersteller-ruft-ja-backfisch-staebchen-via-rewe-zurueck/10106944",
-"VAR",
-"Kaufpreis wird erstattet auch ohne Kassenbon"
+"ACILAMADI",
+"<urlopen error timed out>"
 ],
 [
 "de-deutschlandticket-2027",
@@ -659,20 +641,8 @@
 [
 "eu-italya-agcm-google-ms",
 "https://ppc.land/google-and-microsoft-changed-the-deal-italy-wants-to-know-who-agreed/",
-"VAR",
-"December 21, 2026 opened two investigations into how Google and Microsoft"
-],
-[
-"eu-italya-agcm-google-ms",
-"https://ppc.land/google-and-microsoft-changed-the-deal-italy-wants-to-know-who-agreed/",
-"VAR",
-"Article 135-vicies semel of the Italian Consumer Code"
-],
-[
-"eu-italya-agcm-google-ms",
-"https://ppc.land/google-and-microsoft-changed-the-deal-italy-wants-to-know-who-agreed/",
-"VAR",
-"The top plan, Ultimate, now includes 15 hours a month"
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "pakistan-cenaze-saldirisi",
@@ -833,8 +803,20 @@
 [
 "banglades-hasina-donus",
 "https://indianexpress.com/article/world/sheikh-hasina-homecoming-playbook-1981-2007-bangladesh-return-11020096/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"VAR",
+"return to Bangladesh between December 25 and 27"
+],
+[
+"banglades-hasina-donus",
+"https://indianexpress.com/article/world/sheikh-hasina-homecoming-playbook-1981-2007-bangladesh-return-11020096/",
+"VAR",
+"sentenced her to death in absentia for crimes against humanity"
+],
+[
+"banglades-hasina-donus",
+"https://indianexpress.com/article/world/sheikh-hasina-homecoming-playbook-1981-2007-bangladesh-return-11020096/",
+"VAR",
+"at least 26 people had been killed in a spate of violence"
 ],
 [
 "singapur-nhg-veri-ihlali",
@@ -917,26 +899,50 @@
 [
 "ai-neutrino-2-yerel",
 "https://mlq.ai/news/fermion-research-neutrino-2-packs-26b-reasoning-into-48-gb-hits-100-toks/",
+"VAR",
+"compressing a 26.4-billion-parameter looped reasoning model"
+],
+[
+"ai-neutrino-2-yerel",
+"https://mlq.ai/news/fermion-research-neutrino-2-packs-26b-reasoning-into-48-gb-hits-100-toks/",
+"VAR",
+"82.2% accuracy compared with 84.1% for the 19.5 GB official release"
+],
+[
+"ai-neutrino-2-yerel",
+"https://mlq.ai/news/fermion-research-neutrino-2-packs-26b-reasoning-into-48-gb-hits-100-toks/",
+"VAR",
+"over 100 tokens per second on a fanless 16 GB MacBook Air"
+],
+[
+"ai-neutrino-2-yerel",
+"https://mlq.ai/news/fermion-research-neutrino-2-packs-26b-reasoning-into-48-gb-hits-100-toks/",
+"VAR",
+"Mistral-Large-3 (682 GB, 80.9%)"
+],
+[
+"ai-neutrino-2-yerel",
+"https://mlq.ai/news/fermion-research-neutrino-2-packs-26b-reasoning-into-48-gb-hits-100-toks/",
+"VAR",
+"Mistral-Small-4 (121 GB, 78.0%)"
+],
+[
+"ai-neutrino-2-yerel",
+"https://mlq.ai/news/fermion-research-neutrino-2-packs-26b-reasoning-into-48-gb-hits-100-toks/",
+"YOK",
+"Gemma 4 12B QAT (7.0 GB, 77.2%)"
+],
+[
+"ai-neutrino-2-yerel",
+"https://mlq.ai/news/fermion-research-neutrino-2-packs-26b-reasoning-into-48-gb-hits-100-toks/",
+"VAR",
+"Majorana-1 (5.6 GB, 82.0%)"
+],
+[
+"ai-anthropic-leanslop-boykot",
+"https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
 "ACILAMADI",
-"HTTP Error 403: Forbidden"
-],
-[
-"ai-anthropic-leanslop-boykot",
-"https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-"VAR",
-"drawn 547 signatures so far"
-],
-[
-"ai-anthropic-leanslop-boykot",
-"https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-"VAR",
-"roughly 14.58 million lines of Lean code spread across 15 projects"
-],
-[
-"ai-anthropic-leanslop-boykot",
-"https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-"VAR",
-"burned through about $4 million worth of computing power"
+"<urlopen error timed out>"
 ],
 [
 "ai-singapur-megaspeed",
@@ -1043,8 +1049,20 @@
 [
 "tek-debian-anacron-backdoor",
 "https://mlq.ai/news/google-security-uncovers-year-long-root-backdoor-in-upstream-debian-anacron/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"VAR",
+"affecting versions 2.3-46 through 2.3-53 since December 2025"
+],
+[
+"tek-debian-anacron-backdoor",
+"https://mlq.ai/news/google-security-uncovers-year-long-root-backdoor-in-upstream-debian-anacron/",
+"VAR",
+"execute a 4KB payload matching a hardcoded SHA-256 hash as root"
+],
+[
+"tek-debian-anacron-backdoor",
+"https://mlq.ai/news/google-security-uncovers-year-long-root-backdoor-in-upstream-debian-anacron/",
+"VAR",
+"reported it to Debian on Dec. 23"
 ],
 [
 "tek-whatsapp-post-kuantum",
@@ -1099,6 +1117,72 @@
 "https://www.ncronline.org/christmas-pope-leo-leans-pro-human-message",
 "VAR",
 "temptation to measure everything in terms of efficiency"
+],
+[
+"radar-shellvetica",
+"https://eieio.games/shellvetica/",
+"VAR",
+"Unix-like operating system that runs in a font using TrueType shaping"
+],
+[
+"radar-shellvetica",
+"https://eieio.games/shellvetica/",
+"VAR",
+"distributed entirely via a font file; there is no JavaScript"
+],
+[
+"radar-egzersiz-af",
+"https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+"VAR",
+"data from 858 male participants with no previous diagnosis of AF"
+],
+[
+"radar-egzersiz-af",
+"https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+"VAR",
+"one in four participants developed AF"
+],
+[
+"radar-egzersiz-af",
+"https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+"VAR",
+"half of the athletes who developed AF experienced symptoms"
+],
+[
+"radar-egzersiz-af",
+"https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+"VAR",
+"one in 20 of non-athletes experienced symptoms"
+],
+[
+"radar-arm-hackintosh",
+"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+"VAR",
+"Thelio Astra running an Ampere Altra Max 128-core CPU"
+],
+[
+"radar-arm-hackintosh",
+"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+"VAR",
+"126 cores achieved 1.6 Teraflops on the CPU"
+],
+[
+"radar-arm-hackintosh",
+"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+"VAR",
+"hardcoded limit of 64 cores"
+],
+[
+"radar-arm-hackintosh",
+"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+"VAR",
+"booting macOS 27 natively"
+],
+[
+"radar-tesla-cybercab",
+"https://www.ekonomim.com/sektorler/otomotiv/direksiyonu-ve-pedali-yok-teslanin-surucusuz-cybercabi-sahibine-kendi-kendine-gitti-haberi-939715",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "hafta-abd-cin-ticaret-ateskesi",
@@ -1325,20 +1409,8 @@
 [
 "ay-almanya-dijital-ehliyet",
 "https://germanpedia.com/digital-driving-license-germany/",
-"VAR",
-"launched on December 16, 2026, in the official i-Kfz app"
-],
-[
-"ay-almanya-dijital-ehliyet",
-"https://germanpedia.com/digital-driving-license-germany/",
-"VAR",
-"valid only inside Germany"
-],
-[
-"ay-almanya-dijital-ehliyet",
-"https://germanpedia.com/digital-driving-license-germany/",
-"VAR",
-"currently need a German Personalausweis with the online ID function"
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "takvim-iss-eva-103",
@@ -1533,8 +1605,8 @@
 "From"
 ],
 [
-"hn:51027595",
-"https://mlq.ai/news/open-source-ai-backers-organize-to-counter-frontier-labs-in-washington/",
+"manset:tusiad-baskani-diren-reel-kesime-nefes-s",
+"https://www.dunya.com/ekonomi/tusiad-baskani-diren-reel-kesime-nefes-sanayiye-15-yillik-strateji-gerekiyor-haberi-852148",
 "ACILAMADI",
 "HTTP Error 403: Forbidden"
 ]
