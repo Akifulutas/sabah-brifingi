@@ -209,7 +209,10 @@
             ]
           }
         ],
-        "kaynak": 1
+        "kaynak": [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        ]
       }
     },
     {
@@ -281,7 +284,10 @@
             ]
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "Medyascope",
+          "https://medyascope.tv/2026/12/25/s-400lere-veda-istikamet-endonezya/"
+        ]
       }
     },
     {
@@ -412,7 +418,10 @@
             ]
           }
         ],
-        "kaynak": 1
+        "kaynak": [
+          "Gazete Oksijen",
+          "https://gazeteoksijen.com/ekonomi/bddkdan-geri-adim-kullanilmayan-kredi-karti-limitleri-karari-kaldirildi-300760"
+        ]
       }
     },
     {
@@ -478,7 +487,10 @@
             "simdi": 4
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "Gazete Oksijen",
+          "https://gazeteoksijen.com/ekonomi/ikinci-el-arac-satisinda-yeni-donem-6-ay-ve-6-bin-kilometre-sarti-degisti-300778"
+        ]
       }
     },
     {
@@ -536,7 +548,10 @@
             "simdi": 237000
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "Sözcü",
+          "https://www.sozcu.com.tr/1-ocak-ta-degisiyor-237-bin-liraya-kadar-mahkeme-sarti-kalkti-p393491"
+        ]
       }
     },
     {
@@ -607,7 +622,10 @@
             "simdi": 42966
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "Habertürk",
+          "https://www.haberturk.com/ekonomi/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-3937676"
+        ]
       }
     },
     {
@@ -724,7 +742,10 @@
             "simdi": 2.9
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "Deutsche Bundesbank",
+          "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710"
+        ]
       }
     },
     {
@@ -809,7 +830,10 @@
             "simdi": 66.8
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "VitrinCar",
+          "https://www.vitrincar.com/news/deutschlandticket-2027-66-80-euro-abo-fristen-und-anschlussrisiko"
+        ]
       }
     },
     {
@@ -844,12 +868,20 @@
         ],
         "nokta": [
           {
-            "ad": "Jülich",
+            "ad": [
+              "Jülich",
+              "Jülich",
+              "Jülich"
+            ],
             "enlem": 50.92,
             "boylam": 6.36
           },
           {
-            "ad": "Aachen",
+            "ad": [
+              "Aachen",
+              "Aachen",
+              "Aachen"
+            ],
             "enlem": 50.78,
             "boylam": 6.08,
             "yazi": true
@@ -1031,7 +1063,10 @@
             "deger": 750
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "Ekonomim",
+          "https://www.ekonomim.com/sektorler/savunma-sanayi/kaan-savas-ucagi-prototip-ucagi-ilk-ucusunu-yapti-haberi-939668"
+        ]
       }
     },
     {
@@ -1180,7 +1215,10 @@
             "deger": 16.1
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "Medyascope",
+          "https://medyascope.tv/2026/12/24/ttbden-saglik-bakanligina-salgin-uyarisi-acil-servislerinde-doluluk-oranlari-alarm-verici-duzeyde/"
+        ]
       }
     },
     {
@@ -1360,7 +1398,10 @@
             "deger": 19
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "The Independent",
+          "https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html"
+        ]
       }
     },
     {
@@ -1427,7 +1468,10 @@
             "deger": 5600
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
+        ]
       }
     },
     {
@@ -1500,7 +1544,10 @@
             "deger": 34.7
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "Channel NewsAsia",
+          "https://www.channelnewsasia.com/east-asia/japan-cabinet-approves-record-937-billion-dollar-budget-6736641"
+        ]
       }
     },
     {
@@ -1777,7 +1824,10 @@
             "deger": 77.2
           }
         ],
-        "kaynak": 0
+        "kaynak": [
+          "MLQ.ai",
+          "https://mlq.ai/news/fermion-research-neutrino-2-packs-26b-reasoning-into-48-gb-hits-100-toks/"
+        ]
       }
     },
     {
