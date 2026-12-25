@@ -1,6 +1,6 @@
 {
-"imza": "48056fa939a47862",
-"zaman": "2026-12-25T19:12",
+"imza": "aa1f8504093789fd",
+"zaman": "2026-12-25T19:23",
 "sonuc": [
 [
 "kriz-ukrayna-ateskes",
@@ -40,21 +40,21 @@
 ],
 [
 "kriz-ukrayna-ateskes",
-"https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4170864",
+"https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
 "VAR",
-"violated the truce 3,210 times over the past"
+"accused each other Thursday of violating a two-day Christmas ceasefire"
 ],
 [
 "kriz-ukrayna-ateskes",
-"https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4170864",
+"https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
 "VAR",
-"scheduled to expire Friday evening"
+"Ukrainian drone strike had killed one person"
 ],
 [
 "kriz-ukrayna-ateskes",
-"https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4170864",
+"https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
 "VAR",
-"Two additional ceasefires are scheduled over the next"
+"from Dec. 31 to Jan. 2"
 ],
 [
 "kriz-finlandiya-fuze",
@@ -81,6 +81,30 @@
 "NATO stands in full solidarity with our ally"
 ],
 [
+"kriz-finlandiya-fuze",
+"https://sana.sy/en/international/2371612/",
+"VAR",
+"summoned the Russian ambassador on Friday"
+],
+[
+"kriz-finlandiya-fuze",
+"https://sana.sy/en/international/2371612/",
+"VAR",
+"likely a Russian Kh-101 cruise missile"
+],
+[
+"kriz-finlandiya-fuze",
+"https://sana.sy/en/international/2371612/",
+"VAR",
+"NATO Secretary General Mark Rutte described the incident"
+],
+[
+"kriz-hurmuz-basra-tanker",
+"https://report.az/en/other-countries/two-oil-tankers-explode-after-hitting-naval-mines-in-strait-of-hormuz",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
 "kriz-hurmuz-basra-tanker",
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-deniz-mayinina-carparak-patladi/4170718",
 "YOK",
@@ -91,18 +115,6 @@
 "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-deniz-mayinina-carparak-patladi/4170718",
 "VAR",
 "Hürmüz Boğazı'nın doğusu ile Umman'a ait Ganem Adası'nın"
-],
-[
-"kriz-hurmuz-basra-tanker",
-"https://report.az/en/other-countries/two-oil-tankers-explode-after-hitting-naval-mines-in-strait-of-hormuz",
-"VAR",
-"two oil tankers have exploded and caught fire"
-],
-[
-"kriz-hurmuz-basra-tanker",
-"https://report.az/en/other-countries/two-oil-tankers-explode-after-hitting-naval-mines-in-strait-of-hormuz",
-"VAR",
-"east of the Strait of Hormuz"
 ],
 [
 "kriz-hurmuz-basra-tanker",
@@ -147,6 +159,24 @@
 "mehr als 2800 Latrinen beschädigt oder liefen über"
 ],
 [
+"kriz-kinshasa-sel",
+"https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+"VAR",
+"killed at least 115 people in the capital"
+],
+[
+"kriz-kinshasa-sel",
+"https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+"VAR",
+"At least 5,600 households have been affected"
+],
+[
+"kriz-kinshasa-sel",
+"https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+"VAR",
+"with 12 people reported missing"
+],
+[
 "kriz-kuba-abd",
 "https://www.zdfheute.de/politik/ausland/trump-kuba-militaer-einsatz-entscheidung-100.html",
 "VAR",
@@ -163,6 +193,24 @@
 "https://www.zdfheute.de/politik/ausland/trump-kuba-militaer-einsatz-entscheidung-100.html",
 "VAR",
 "USS Hershel 'Woody' Williams"
+],
+[
+"kriz-kuba-abd",
+"https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+"VAR",
+"prepared to face a potential U.S. military operation"
+],
+[
+"kriz-kuba-abd",
+"https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+"VAR",
+"No one in Cuba is thinking to surrender"
+],
+[
+"kriz-kuba-abd",
+"https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+"VAR",
+"speaking to Cuba a lot"
 ],
 [
 "hayat-asgari-ucret-2027",
@@ -241,18 +289,6 @@
 "https://www.haberturk.com/ekonomi/ikinci-el-otomobil-satisinda-6-ay-6-bin-kilometre-sarti-degisti-3937673",
 "VAR",
 "1 Temmuz 2027'ye kadar yürürlükte kalacak"
-],
-[
-"hayat-ikinci-el-oto",
-"https://www.diken.com.tr/ikinci-el-arac-satisinda-6-bin-kilometre-sarti-kalkti/",
-"VAR",
-"ilk tescil tarihinden itibaren dört ay geçmedikçe"
-],
-[
-"hayat-ikinci-el-oto",
-"https://www.diken.com.tr/ikinci-el-arac-satisinda-6-bin-kilometre-sarti-kalkti/",
-"VAR",
-"Uygulama 1 Temmuz 2027'ye kadar sürecek"
 ],
 [
 "hayat-bddk-kredi-karti",
@@ -419,8 +455,20 @@
 [
 "de-nl-grenzkontrollen",
 "https://www.dnhk.org/de/news/2026/neue-grenzkontrollen-strategie-hoffnung-auf-weniger-staus-an-der-deutsch-niederlaendischen-grenze",
-"ACILAMADI",
-"HTTP Error 503: Service Unavailable"
+"VAR",
+"Verlängerung der deutschen Grenzkontrollen bis März 2027"
+],
+[
+"de-nl-grenzkontrollen",
+"https://www.dnhk.org/de/news/2026/neue-grenzkontrollen-strategie-hoffnung-auf-weniger-staus-an-der-deutsch-niederlaendischen-grenze",
+"VAR",
+"auf der A3 beim Grenzübergang Elten"
+],
+[
+"de-nl-grenzkontrollen",
+"https://www.dnhk.org/de/news/2026/neue-grenzkontrollen-strategie-hoffnung-auf-weniger-staus-an-der-deutsch-niederlaendischen-grenze",
+"VAR",
+"A30 bei Bad Bentheim bleibt die stationäre Kontrolle"
 ],
 [
 "de-berlin-silvester-oeffnung",
@@ -851,20 +899,8 @@
 [
 "ai-nvidia-nemotron-4",
 "https://mlq.ai/news/huang-says-nvidia-will-push-its-nemotron-models-to-the-language-frontier/",
-"VAR",
-"Nemotron 4 \"is going to put us very close to the frontier"
-],
-[
-"ai-nvidia-nemotron-4",
-"https://mlq.ai/news/huang-says-nvidia-will-push-its-nemotron-models-to-the-language-frontier/",
-"VAR",
-"built on a foundation of Nemotron 4"
-],
-[
-"ai-nvidia-nemotron-4",
-"https://mlq.ai/news/huang-says-nvidia-will-push-its-nemotron-models-to-the-language-frontier/",
-"VAR",
-"99% of the cybersecurity work"
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "ai-oss-scanner",
@@ -958,6 +994,12 @@
 ],
 [
 "tech-iss-uzay-yuruyusu",
+"https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+"ACILAMADI",
+"HTTP Error 429: Too Many Requests"
+],
+[
+"tech-iss-uzay-yuruyusu",
 "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
 "VAR",
 "failed 780-pound pump for removal"
@@ -973,12 +1015,6 @@
 "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
 "VAR",
 "delayed the next outing to Sunday"
-],
-[
-"tech-iss-uzay-yuruyusu",
-"https://www.nasa.gov/live/",
-"VAR",
-"Coverage of U.S. spacewalk 103 at the International Space Station"
 ],
 [
 "tech-coinbase-hirsizlik",
@@ -1066,21 +1102,69 @@
 ],
 [
 "radar-us-china-truce",
-"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+"https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941",
 "VAR",
-"extend a trade truce for another six months"
+"prolong a trade truce by six months"
 ],
 [
 "radar-us-china-truce",
-"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+"https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941",
 "VAR",
-"extended until 10 July 2027"
+"freezing tariff levels through Jul 10"
 ],
 [
 "radar-us-china-truce",
-"https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+"https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941",
 "VAR",
 "avoids unnecessary disruption to the economy"
+],
+[
+"radar-el-nino-guney-amerika",
+"https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+"VAR",
+"risen to at least 54 as of Wednesday, with 60 people missing"
+],
+[
+"radar-el-nino-guney-amerika",
+"https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+"VAR",
+"left 34 gold miners trapped underground"
+],
+[
+"radar-el-nino-guney-amerika",
+"https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+"VAR",
+"more than 200,000 people have been forced from their homes"
+],
+[
+"radar-tokyo-enflasyon",
+"https://www.ekonomim.com/kuresel-ekonomi/tokyo-enflasyonu-aralikta-18-ayin-zirvesine-cikti-haberi-939774",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"avrupa-papa-leo",
+"https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+"VAR",
+"Pope Leo XIV has denounced ongoing wars"
+],
+[
+"avrupa-papa-leo",
+"https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+"VAR",
+"estimated 25,000 people in the square below"
+],
+[
+"avrupa-papa-leo",
+"https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+"VAR",
+"dangers of artificial intelligence (AI)"
+],
+[
+"avrupa-papa-leo",
+"",
+"SAYI",
+"14"
 ],
 [
 "hafta-kaan-p1",
@@ -1126,57 +1210,57 @@
 ],
 [
 "hafta-starlink-ukraine",
-"https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-"YOK",
-"speed limits on Ukraine's access to Starlink"
+"https://www.channelnewsasia.com/business/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use-6734581",
+"VAR",
+"imposed speed limits on Ukraine's use of its Starlink"
 ],
 [
 "hafta-starlink-ukraine",
-"https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+"https://www.channelnewsasia.com/business/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use-6734581",
 "VAR",
-"80mph (128 kilometres per hour)"
+"setting the default at 80 mph (129 kph)"
 ],
 [
 "hafta-starlink-ukraine",
-"https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+"https://www.channelnewsasia.com/business/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use-6734581",
 "VAR",
-"Russian-controlled Ukraine to prevent offensive drone operations"
+"remains in Russian-controlled Ukraine to prevent offensive drone operations"
 ],
 [
 "ay-afd-sachsen-anhalt",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+"https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html",
 "VAR",
-"head a German state for the first time since the second world war"
+"den Auftrag zur Kündigung der Medienstaatsverträge"
 ],
 [
 "ay-afd-sachsen-anhalt",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+"https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html",
 "VAR",
-"39 out of 83 seats"
+"ein eigenes Gesetz für Rechtssicherheit sorgen"
 ],
 [
 "ay-afd-sachsen-anhalt",
-"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+"https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html",
 "VAR",
-"five defectors from other parties"
+"mit den Stimmen von AfD und BSW"
 ],
 [
 "ay-ford-koeln",
-"https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+"https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html",
 "VAR",
-"closing the Cologne Niehl plant altogether in mid-2028"
+"Fahrzeugproduktion in Köln Mitte 2028"
 ],
 [
 "ay-ford-koeln",
-"https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+"https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html",
 "VAR",
-"loss of 2,300 jobs"
+"Rund 2.300 Arbeitsplätze sind betroffen"
 ],
 [
 "ay-ford-koeln",
-"https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+"https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html",
 "VAR",
-"charges of up to $2.2bn"
+"für rund 40 Millionen Euro modernisiert"
 ],
 [
 "ay-eu-india-fta",
@@ -1217,20 +1301,8 @@
 [
 "ay-israil-eisenkot",
 "https://www.ajc.org/news/israels-2026-election-what-to-know-about-gadi-eisenkots-new-government",
-"VAR",
-"On December 10, the Knesset approved Eisenkot's government"
-],
-[
-"ay-israil-eisenkot",
-"https://www.ajc.org/news/israels-2026-election-what-to-know-about-gadi-eisenkots-new-government",
-"VAR",
-"sworn in as Israel's 15th prime minister"
-],
-[
-"ay-israil-eisenkot",
-"https://www.ajc.org/news/israels-2026-election-what-to-know-about-gadi-eisenkots-new-government",
-"VAR",
-"58–50 confidence vote"
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "takvim-sirbistan-secim",
@@ -1270,39 +1342,27 @@
 ],
 [
 "takvim-vierschanzentournee",
-"https://www.vierschanzentournee.com/",
+"https://www.vierschanzentournee.com/news/mammutprogramm-und-rekordpreisgeld/",
 "VAR",
-"Vom 28. Dezember bis zum 06. Januar"
+"am 28. und 31. Dezember in Oberstdorf"
 ],
 [
 "takvim-vierschanzentournee",
-"https://www.vierschanzentournee.com/",
+"https://www.vierschanzentournee.com/news/mammutprogramm-und-rekordpreisgeld/",
 "VAR",
-"mit Premiere der Damen"
+"Rekordsumme von 697.200 Euro"
 ],
 [
 "takvim-vierschanzentournee",
-"https://www.vierschanzentournee.com/",
+"https://www.vierschanzentournee.com/news/mammutprogramm-und-rekordpreisgeld/",
 "VAR",
-"Rekordpreisgeld in Höhe von fast 700.000 Euro"
+"Premiere für die Damen bei der Vierschanzentournee"
 ],
 [
 "takvim-artemis-iii-rollout",
 "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-"VAR",
-"6 a.m. EST Monday, Dec. 28"
-],
-[
-"takvim-artemis-iii-rollout",
-"https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-"VAR",
-"4-mile trek of its SLS short stack"
-],
-[
-"takvim-artemis-iii-rollout",
-"https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-"VAR",
-"Wednesday, Jan. 6"
+"ACILAMADI",
+"HTTP Error 429: Too Many Requests"
 ],
 [
 "takvim-galata-yuruyusu",
@@ -1438,15 +1498,15 @@
 ],
 [
 "kisa-tr-yrp-istifa",
-"https://www.diken.com.tr/yeniden-refah-partisinde-suat-kilic-da-istifa-etti/",
+"https://t24.com.tr/gundem/darp-iddialarinin-ardindan-yeniden-refah-partili-suat-kilic-istifa-etti,1365968",
 "VAR",
-"Suat Kılıç da istifa etti"
+"Siyasi İşler Başkanlığı görevinden ve parti üyeliğinden ayrıldığını"
 ],
 [
 "kisa-tr-yrp-istifa",
-"https://www.diken.com.tr/yeniden-refah-partisinde-suat-kilic-da-istifa-etti/",
+"https://t24.com.tr/gundem/darp-iddialarinin-ardindan-yeniden-refah-partili-suat-kilic-istifa-etti,1365968",
 "VAR",
-"dün (23 Aralık) sosyal medyadan partiden istifa"
+"Konya Milletvekili Ali Yüksel'in ardından"
 ],
 [
 "kisa-tr-justwatch-engel",
@@ -1473,46 +1533,16 @@
 "Kurtarma 8, Kurtarma 12, Kurtarma 16 ve Nazım Tur"
 ],
 [
-"kisa-saudi-jubail-tanker",
-"https://www.aa.com.tr/tr/dunya/ukmto-suudi-arabistan-aciklarinda-bir-tankere-muhimmat-isabet-etti/4171193",
+"kisa-tr-bilal-putin",
+"https://www.haberturk.com/dunya/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu-3937714",
 "VAR",
-"Cubeyl kentinin 66 deniz mili kuzeydoğusunda"
+"Rusya Devlet Başkanı Vladimir Putin ile bir araya geldi"
 ],
 [
-"kisa-saudi-jubail-tanker",
-"https://www.aa.com.tr/tr/dunya/ukmto-suudi-arabistan-aciklarinda-bir-tankere-muhimmat-isabet-etti/4171193",
+"kisa-tr-bilal-putin",
+"https://www.haberturk.com/dunya/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu-3937714",
 "VAR",
-"mürettebatın güvende olduğu"
-],
-[
-"kisa-yemen-ras-isa",
-"https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistanin-ras-isa-limanina-duzenledigi-saldirida-2-kisi-oldu/4171097",
-"VAR",
-"Ras İsa Limanı'na saldırı düzenlediği"
-],
-[
-"kisa-yemen-ras-isa",
-"https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistanin-ras-isa-limanina-duzenledigi-saldirida-2-kisi-oldu/4171097",
-"VAR",
-"2 kişinin yaşamını yitirdiği, 10 kişinin yaralandığı"
-],
-[
-"kisa-tr-milli-irade",
-"https://www.sozcu.com.tr/sgk-vergi-ve-gss-de-31-aralik-son-basvurmayan-80-bin-tl-fazla-oduyor-p393717",
-"VAR",
-"kamu hastanelerinden yararlanma hakkı 31 Aralık 2027'ye kadar uzatıldı"
-],
-[
-"kisa-tr-milli-irade",
-"https://www.sozcu.com.tr/sgk-vergi-ve-gss-de-31-aralik-son-basvurmayan-80-bin-tl-fazla-oduyor-p393717",
-"VAR",
-"prim borçlarının silinmesini veya yapılandırılmasını öngörmüyor"
-],
-[
-"kisa-de-koeln-dnhk",
-"https://www.dnhk.org/de/news/2026/neue-grenzkontrollen-strategie-hoffnung-auf-weniger-staus-an-der-deutsch-niederlaendischen-grenze",
-"ACILAMADI",
-"HTTP Error 503: Service Unavailable"
+"Etnospor Kültür Festivali'nin 2027'de Rusya'da düzenlenmesine"
 ]
 ]
 }
