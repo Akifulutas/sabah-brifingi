@@ -72,8 +72,8 @@
         "12"
       ],
       "tr": [
-        "İran ordusu son iki günde Hürmüz Boğazı doğusunda en az 14 geminin deniz mayınlarına çarptığını öne sürdü; ABD Hazine Bakanı Scott Bessent bu iddiayı yalanladı.",
-        "İngiltere Deniz Ticaret Operasyonları (UKMTO), 24 Aralık'ta Umman'ın Hasab açıklarında üçüncü saldırı uyarısını yayımladı; Hindistan ise Şinas yakınlarında vurulan bir tankerde 3 mürettebatının yaralandığını, 2'sinin kayıp olduğunu bildirdi. İran donanmasının 12 yanan gemi iddiası bağımsız doğrulanmadı; Irak da drone saldırılarının 700 milyon dolardan fazla zarara yol açtığını açıkladı. Bölgede gemi trafiği normalin %11'inde, Brent petrol varili 90,80 dolar civarında."
+        "İran ordusu, Hürmüz Boğazı doğusunda iki günde en az 14 geminin mayına çarptığını öne sürdü; ABD Hazine Bakanı Scott Bessent iddiayı reddetti.",
+        "UKMTO, 24 Aralık'ta Umman'ın Hasab açıklarında üçüncü saldırı uyarısını geçti; Hindistan, Şinas yakınında 3 yaralı ve 2 kayıp bildirdi. İran'ın 12 yanan gemi iddiası doğrulanmadı; Irak 700 milyon doları aşan hasar açıkladı. Trafik normalin %11'inde, Brent 90,80 dolar civarında."
       ],
       "de": [
         "Irans Armee behauptet, in den letzten zwei Tagen seien mindestens 14 Schiffe östlich der Straße von Hormus auf Seeminen gelaufen; US-Finanzminister Scott Bessent wies dies als Lüge zurück.",
@@ -147,8 +147,8 @@
       "rozet": "aipolitika",
       "mix": "en",
       "tr": [
-        "ABD Başkanı Donald Trump, Çin'in gelişmiş yapay zekâ çiplerine erişimini sınırlayan yasa tasarısını veto etmeyeceğini ve imzalayacağını açıkladı.",
-        "Senato'da oybirliğiyle, Temsilciler Meclisi'nde 331'e 0 oyla kabul edilen 2026 İhracat Kontrolleri Modernizasyon Yasası, Nvidia Blackwell çiplerine yönelik yasağı en az 18 ay koruyor ve çip takip şartı getiriyor. Çin'in Washington Büyükelçiliği kararlı karşı önlemler uyarısı yaparken AB Komisyonu sözcüsü Olof Gill tüm seçeneklerin masada olduğunu söyledi. Trump aynı telefon görüşmesinde Küba'ya olası askerî müdahaleye birkaç hafta içinde karar vereceğini belirtti."
+        "ABD Başkanı Donald Trump, Çin'e yapay zekâ çipi ihracatını sınırlayan tasarıyı veto etmeyip imzalayacağını açıkladı.",
+        "Senato'dan oybirliğiyle, Temsilciler Meclisi'nden 331'e 0 geçen yasa, Nvidia Blackwell yasağını en az 18 ay koruyup takip şartı ekliyor. Çin karşı önlem uyarısı yaparken AB Komisyonu tüm seçenekleri açık tuttu; Trump, Küba kararını birkaç haftada açıklayacağını söyledi."
       ],
       "de": [
         "US-Präsident Donald Trump kündigte an, das Gesetz zur Verschärfung der Exportkontrollen für KI-Chips nach China zu unterzeichnen und kein Veto einzulegen.",
@@ -901,7 +901,7 @@
         "Birlik genel müdürü Sven Rebehn, yargı ve savcılık atamalarının partizanca yönlendirilebileceği uyarısında bulundu ve federal hükümetten bağımsız yargıyı koruyacak yasal güvence talep etti. Eski Başbakanlık Müsteşarı Rainer Robra (CDU) da bu görev için anayasal sadakat şartının yüksek olduğunu vurguladı."
       ],
       "de": [
-        "Der Deutsche Richterbund kritisiert die Berufung eines verurteilten Straftäters zum Büroleiter des neuen Justizministers von Sachsen-Anhalt, Bennet Brämer (AfD).",
+        "Der Deutsche Richterbund verlangt von Sachsen-Anhalts neuem AfD-Justizminister Bennet Brämer Aufklärung, weil er einen vorbestraften Mitarbeiter zum Leiter seines Ministerbüros machte.",
         "Geschäftsführer Sven Rebehn forderte Aufklärung über die Einhaltung der Bestenauslese und verlangte vom Bund besseren Schutz der unabhängigen Justiz vor Extremisten. Auch der frühere CDU-Staatskanzleichef Rainer Robra betonte, gerade für Büroleiter mit Zugriff auf alle Abteilungen gälten strenge Maßstäbe an die Verfassungstreue."
       ],
       "en": [
@@ -1400,9 +1400,9 @@
           },
           {
             "ad": [
-              "Çar–Per ölü",
-              "Mi–Do Tote",
-              "Wed–Thu dead"
+              "Çarşamba ve perşembe",
+              "Mi. und Do.",
+              "Wed and Thu"
             ],
             "deger": 81
           },
@@ -1705,8 +1705,8 @@
         "Laut eigenen Angaben erreicht es 82,2 % im MMLU-Pro gegenüber 84,1 % beim 19,5-GB-Original und übertrifft das 682 GB große Mistral-Large-3 (80,9 %). Auf einem lüfterlosen 16-GB-MacBook Air soll es über 100 Token pro Sekunde schaffen; unabhängige Tests stehen aus."
       ],
       "en": [
-        "Fermion Research released Neutrino-2 on December 24, compressing a 26.4-billion-parameter looped reasoning model down to 4.8 GB on disk.",
-        "In the developer's own benchmarks, it scores 82.2% on MMLU-Pro versus 84.1% for the 19.5 GB official release, topping 682 GB Mistral-Large-3 (80.9%). It is reported to exceed 100 tokens per second on a fanless 16 GB MacBook Air; independent verification is pending."
+        "Fermion Research published Neutrino-2 on December 24, fitting a 26.4-billion-parameter reasoning model into a 4.8 GB file.",
+        "Developer tests report 82.2% on MMLU-Pro against 84.1% for the 19.5 GB baseline and 80.9% for 682 GB Mistral-Large-3. Fermion cites over 100 tokens per second on a passive 16 GB MacBook Air; third-party testing is still awaited."
       ],
       "kaynak": [
         [
@@ -2045,6 +2045,106 @@
       ]
     },
     {
+      "id": "radar-shellvetica",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "bilim",
+      "mix": "en",
+      "tr": [
+        "Bir geliştirici, JavaScript kullanmadan tamamen TrueType yazı tipi biçimlendirme motoru içinde çalışan Unix benzeri bir işletim sistemi olan Shellvetica'yı yayımladı.",
+        "cut, grep ve ed gibi temel araçları destekleyen sistem, yazı tipini kurup bir metin düzenleyicide seçerek çalıştırılabiliyor. Satır sonu için Enter yerine boşluk ve ters eğik çizgi gerekiyor; 20 satırı aşan uzun oturumlarda bellek dolabiliyor."
+      ],
+      "de": [
+        "Ein Entwickler veröffentlichte Shellvetica, ein Unix-ähnliches Betriebssystem, das ganz ohne JavaScript allein durch TrueType-Shaping in einer Schriftdatei läuft.",
+        "Es unterstützt Werkzeuge wie cut, grep und ed und lässt sich direkt in Texteditoren nutzen. Befehle werden mit Leerzeichen und Backslash bestätigt; nach mehr als 20 Zeilen können manche Editoren an Speichergrenzen stoßen."
+      ],
+      "en": [
+        "A developer released Shellvetica, a portable Unix-like environment executing entirely inside a TrueType font without JavaScript.",
+        "Users install the font, pick it in a text editor, and run utilities like cut, grep, and ed. Pressing space then backslash submits commands, though sessions past 20 lines can exhaust editor memory."
+      ],
+      "kaynak": [
+        [
+          "eieio.games",
+          "https://eieio.games/shellvetica/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-egzersiz-af",
+      "bolum": "radar",
+      "yer": "avrupa",
+      "rozet": "saglik",
+      "mix": "en",
+      "tr": [
+        "Leeds Üniversitesi araştırmasına göre yoğun egzersiz, erkeklerde atriyal fibrilasyon (AF) riskini artırmıyor; ancak ritim bozukluğunu fark etme olasılığını yükseltiyor.",
+        "Cilt altına yerleştirilen monitörlerle üç yıl izlenen 858 erkekte her dört katılımcıdan birinde AF saptandı. Hastalık geliştiren sporcuların yarısı belirti hissederken sporcu olmayanlarda bu oran 20 kişide 1'de kaldı; araştırmacılar kadın dayanıklılık sporcularında ek çalışma gerektiğini vurguladı."
+      ],
+      "de": [
+        "Laut einer Studie der Universität Leeds löst intensiver Sport bei Männern kein Vorhofflimmern (AF) aus, führt aber dazu, dass Betroffene Symptome eher bemerken.",
+        "Über drei Jahre trugen 858 Männer implantierte EKG-Monitore; bei jedem vierten trat AF auf. Die Hälfte der betroffenen Sportler spürte Beschwerden, gegenüber nur einem von 20 Nichtsportlern; für Frauen laufen weitere Untersuchungen."
+      ],
+      "en": [
+        "A University of Leeds study suggests intense exercise does not trigger atrial fibrillation (AF) in men, but makes affected athletes far more likely to notice symptoms.",
+        "Researchers tracked 858 men over three years with implanted rhythm monitors and recorded AF in one quarter of participants. Half of athletes with AF felt symptoms versus just one in 20 non-athletes; studies in female athletes continue."
+      ],
+      "kaynak": [
+        [
+          "The Hippocratic Post",
+          "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-arm-hackintosh",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "platform",
+      "mix": "en",
+      "tr": [
+        "Donanım yazarı Jeff Geerling, 128 çekirdekli Ampere Altra Max işlemcili System76 Thelio Astra iş istasyonunda macOS 27'yi Apple Silicon olmadan yerel olarak çalıştırdı.",
+        "Apple'ın sabit 64 çekirdek sınırını çekirdek yamasıyla aşarak 126 çekirdek ve 1,6 teraflop FP64 hızına ulaşan sistem, harici AMD RDNA3 kartları için özel Windfall Metal sürücüsünü kullanıyor. Apple desteği olmayan denemede SIP kapatılması gerekiyor ve bazı medya uygulamaları çalışmıyor."
+      ],
+      "de": [
+        "Technikautor Jeff Geerling brachte macOS 27 nativ auf einer System76-Thelio-Astra-Workstation mit 128-Kern-Ampere-Altra-Max-CPU ganz ohne Apple Silicon zum Laufen.",
+        "Nach Aufhebung von Apples festem 64-Kern-Limit liefen 126 Kerne mit 1,6 Teraflops FP64 samt selbst entwickeltem Windfall-Metal-Treiber für AMD-RDNA3-Karten. Der experimentelle Aufbau benötigt deaktiviertes SIP und bietet keinen Apple-Support."
+      ],
+      "en": [
+        "Hardware engineer Jeff Geerling booted macOS 27 natively on a System76 Thelio Astra workstation powered by a 128-core Ampere Altra Max chip without Apple Silicon.",
+        "Kernel tweaks bypassed Apple's 64-core ceiling to reach 126 active cores and 1.6 FP64 teraflops, paired with a custom Windfall Metal driver for AMD RDNA3 GPUs. The unsupported setup disables SIP and lacks apps such as Apple TV and Messages."
+      ],
+      "kaynak": [
+        [
+          "Jeff Geerling",
+          "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+        ]
+      ]
+    },
+    {
+      "id": "radar-tesla-cybercab",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "otomotiv",
+      "mix": "tr",
+      "tr": [
+        "Tesla, direksiyonu ve pedalları olmayan tamamen otonom Cybercab aracını ilk kez şirket dışından bir müşteriye Austin'de teslim etti; otomobil sahibinin evine kendi kendine ulaştı.",
+        "Vergi ve harçlar dahil 32.299 dolar ödeyen ilk alıcı Matt Holm'un sözleşmesine göre ilk ay sonrası aylık 299 dolar abonelik şartı var. Teslimat, federal güvenlik soruşturması sürerken yapıldı ve şirketten takip aracı olup olmadığı açıklanmadı."
+      ],
+      "de": [
+        "Tesla lieferte in Austin erstmals ein fahrerloses Cybercab ohne Lenkrad und Pedale an einen Privatkunden aus; der Wagen fuhr selbstständig bis vor das Haus.",
+        "Käufer Matt Holm zahlte inklusive Steuern 32.299 Dollar, ab dem zweiten Monat wird laut Vertrag ein Abo über 299 Dollar fällig. Die Übergabe erfolgte trotz laufender US-Sicherheitsprüfung; Angaben zu Begleitfahrzeugen blieben aus."
+      ],
+      "en": [
+        "Tesla completed its first Cybercab delivery to an outside customer in Austin, sending the steering-wheel-free, pedal-free vehicle directly to the buyer's home.",
+        "Buyer Matt Holm paid $32,299 including taxes and fees, with a $299 monthly subscription required after the first free month. Delivery proceeded amid an ongoing US federal safety probe, without clarifying whether remote operators assisted."
+      ],
+      "kaynak": [
+        [
+          "Ekonomim",
+          "https://www.ekonomim.com/sektorler/otomotiv/direksiyonu-ve-pedali-yok-teslanin-surucusuz-cybercabi-sahibine-kendi-kendine-gitti-haberi-939715"
+        ]
+      ]
+    },
+    {
       "id": "hafta-abd-cin-ticaret-ateskesi",
       "bolum": "hafta",
       "tarih": "2026-12-23",
@@ -2214,7 +2314,7 @@
       ],
       "en": [
         "The European Union and India signed a landmark free trade agreement at their December 16 Brussels summit covering roughly two billion people.",
-        "The pact opens trade for over 96% of EU exports to India and over 99% of Indian exports to the EU, alongside Horizon Europe association and a €500 million decarbonization package."
+        "It lowers duties covering more than 96% of European goods entering India and above 99% of Indian shipments to the bloc, paired with Horizon Europe access and €500 million for decarbonization."
       ],
       "kaynak": [
         [
@@ -3092,6 +3192,30 @@
       "tr": "Amazon Web Services, Anthropic'in Claude Fable 5.2 ve Claude Mythos 5.2 modellerini Amazon Bedrock üzerinde AB bölgeleri arası çıkarım desteğiyle kullanıma açtı. İstekler yalnızca AB veri merkezlerinde yönlendiriliyor.",
       "de": "AWS schaltete Anthropics Claude Fable 5.2 und Mythos 5.2 in Amazon Bedrock für die regionübergreifende Verarbeitung innerhalb der EU frei. Anfragen an EU-Profile bleiben vollständig in europäischen Regionen.",
       "en": "AWS made Anthropic's Claude Fable 5.2 and Mythos 5.2 available on Amazon Bedrock with EU cross-region inference. Requests sent to EU profiles are routed solely within European AWS Regions."
+    },
+    {
+      "url": "https://openai.com/index/animating-worlds",
+      "tr": "OpenAI, sanatçıların GPT-Ada ile kod yazıp profesyonel 3B araçlarda tamamen düzenlenebilir animasyon sahneleri üretmesini sağlayan Voyager ön izlemesini paylaştı. Demolarda 9 milyon hücreli akış ve 12 milyonun üzerinde ışık yolu simüle edildi.",
+      "de": "OpenAI gab mit Voyager eine Vorschau, wie Künstler mithilfe von GPT-Ada per Code und 3D-Werkzeugen editierbare Animationen erstellen. Beispiele simulierten Strömungen über 9 Millionen Gitterzellen und über 12 Millionen Lichtpfade.",
+      "en": "OpenAI previewed how artists in its Voyager program use GPT-Ada to write code and drive 3D tools for editable animation scenes. Demos simulated currents across 9 million grid cells and over 12 million light paths."
+    },
+    {
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "tr": "Anthropic ve matematikçi David Jordan, kuantum topolojiyi Lean dilinde biçimlendiren araç setini tanıttı. Depo 356.248 dosyada 24.957 tanım, 385 temel teorem ve yaklaşık 77 milyon satır Lean kodu içeriyor.",
+      "de": "Anthropic und der Mathematiker David Jordan stellten ein Werkzeugset vor, das Quantentopologie in Lean formalisiert. Die Sammlung umfasst 24.957 Definitionen in 356.248 Dateien, 385 Schlüsseltheoreme und rund 77 Millionen Lean-Zeilen.",
+      "en": "Anthropic and mathematician David Jordan released tooling that formalizes quantum topology in Lean at scale. The repository stores 24,957 definitions across 356,248 files, 385 landmark theorems, and roughly 77 million Lean lines."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "tr": "Google DeepMind Başkan Yardımcısı Melvin Johnson, 100.000'den fazla mühendisin ajan odaklı iş akışına geçtiğini ve Gemini Neon'un yetersiz hizmeti %43 azalttığını aktardı. Yeni Helium modelinin %40'tan fazla daha az çıktı tokenı kullandığı belirtildi.",
+      "de": "Google-DeepMind-Vizepräsident Melvin Johnson erklärte, dass über 100.000 Google-Entwickler mit Agenten arbeiten und Gemini Neon Unterleistung um 43 % senkte. Gemini Helium benötige über 40 % weniger Ausgabe-Tokens bei gleicher Spitze.",
+      "en": "Google DeepMind VP Melvin Johnson reported over 100,000 engineers now work agent-first, with Gemini Neon lowering under-service by 43%. Newer Gemini Helium matches Hydrogen top scores while spending over 40% fewer output tokens."
+    },
+    {
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "tr": "Meta, kullanıcıların kişisel Muse ajanlarını güvendikleri kişilerin ajanlarıyla şifreli kanalda bağlayan Muse Network'ü ve ortak Spaces alanlarını duyurdu. Özelliğin WhatsApp içinde de kullanıma sunulacağı belirtildi.",
+      "de": "Meta kündigte Muse Network und geteilte Spaces an, damit persönliche Muse-Agenten über verschlüsselte Kanäle Pläne mit Vertrauten abstimmen. Die Funktion soll künftig auch direkt in WhatsApp verfügbar sein.",
+      "en": "Meta introduced Muse Network and collaborative Spaces so personal Muse agents can coordinate plans with trusted contacts over encrypted channels. Meta said the network will also roll out directly inside WhatsApp."
     }
   ],
   "hn": [
@@ -3124,7 +3248,53 @@
       "en": "Rust 1.101.0 landed December 24, stabilizing per-function optimization attributes, Cargo trim-paths to sanitize build paths, default git CLI fetching, and the zero-cost SyncView wrapper."
     }
   ],
+  "manset": [
+    {
+      "url": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-telefonda-gorustu-3937593",
+      "yer": "turkiye",
+      "tr": "Cumhurbaşkanı Erdoğan ve Azerbaycan Cumhurbaşkanı Aliyev telefonda ikili ilişkileri, bölgesel iş birliğini ve Miami imzaları sonrası TRIPP girişimini ele aldı.",
+      "de": "Präsident Erdoğan und Aserbaidschans Staatschef Alijew berieten telefonisch über bilaterale Beziehungen, regionale Zusammenarbeit und die TRIPP-Initiative nach den Unterschriften in Miami.",
+      "en": "President Erdoğan and Azerbaijan's President Aliyev spoke by phone about bilateral ties, regional cooperation, and the TRIPP initiative following Miami signings."
+    },
+    {
+      "url": "https://www.diken.com.tr/44-ilde-yagis-bekleniyor-altisina-sari-kodlu-uyari/",
+      "yer": "turkiye",
+      "tr": "Meteoroloji 25 Aralık'ta 44 ilde yağış bekliyor; altı Ege ve Akdeniz iline sağanak, altı Karadeniz iline ise fırtına için sarı kod verildi.",
+      "de": "Der Wetterdienst erwartet am 25. Dezember Regen in 44 Provinzen; für sechs Provinzen gilt gelbe Starkregen-, für sechs Schwarzmeerprovinzen Sturmwarnung.",
+      "en": "Meteorologists forecast precipitation across 44 provinces on December 25, with yellow warnings for heavy rain in six provinces and storms in six northern ones."
+    },
+    {
+      "url": "https://www.dunya.com/ekonomi/tusiad-baskani-diren-reel-kesime-nefes-sanayiye-15-yillik-strateji-gerekiyor-haberi-852148",
+      "yer": "turkiye",
+      "tr": "TÜSİAD Başkanı Ozan Diren, ihracatçı 10 sektörün tamamında rekabet gücü kaybı ve hacimsel %5 daralmaya dikkat çekip en az 15 yıllık sanayi stratejisi istedi.",
+      "de": "TÜSİAD-Chef Ozan Diren warnte vor Wettbewerbsverlusten in allen zehn Exportsektoren bei real 5 % Rückgang und forderte eine 15-jährige Industriestrategie.",
+      "en": "TÜSİAD head Ozan Diren flagged competitiveness losses across all 10 export sectors alongside a 5% volume drop and called for a 15-year industrial strategy."
+    },
+    {
+      "url": "https://www.bloomberght.com/kuresel-piyasalarda-tatil-atmosferi-3798802",
+      "yer": "dunya",
+      "tr": "Noel nedeniyle ABD, Kanada ve Avrupa'nın çoğu piyasası bugün kapalı; dün S&P 500 %0,7 yükselirken spot altının onsu 3.639 dolara çıktı.",
+      "de": "Wegen Weihnachten bleiben die Börsen in den USA, Kanada und großen Teilen Europas heute geschlossen; der S&P 500 schloss 0,7 % höher, Gold bei 3.639 Dollar.",
+      "en": "US, Canadian, and most European markets are closed today for Christmas; the S&P 500 finished 0.7% higher Thursday while spot gold hit $3,639 an ounce."
+    }
+  ],
   "disarida": [
+    {
+      "olay": "Papst Leo XIV.: Friede soll sich in der Welt ausbreiten",
+      "neden": "Radar bölümündeki Papa Leo XIV Noel ayini maddesinde zaten işlendi."
+    },
+    {
+      "olay": "Voller Optimismus für 2027: Thomas Gottschalk blickt auf \"Jahr der Arzttermine\" zurück",
+      "neden": "Magazin içeriği olduğu için dışarıda bırakıldı."
+    },
+    {
+      "olay": "Feuerwehr Gummersbach rettet Pferd aus Matsch",
+      "neden": "Yerel itfaiye kurtarma haberi, geniş etkisi olmadığı için alınmadı."
+    },
+    {
+      "olay": "Fortuna Düsseldorf: Vertrag mit Langeneke verlängert / Handballer Häseler",
+      "neden": "Spor haberleri editoryal öncelik dışında bırakıldı."
+    },
     {
       "olay": "Mann wirft drei Monate alte Zwillinge der Ex-Partnerin aus drittem Stock – ein Mädchen tot",
       "neden": "Yerel adli vaka ve bireysel şiddet haberi olduğu için kapsam dışı bırakıldı."
