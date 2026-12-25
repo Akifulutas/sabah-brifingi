@@ -1,6 +1,6 @@
 {
-"imza": "05d62aaa43386d92",
-"zaman": "2026-12-25T07:25",
+"imza": "9a047197e4ed9d1c",
+"zaman": "2026-12-25T07:53",
 "sonuc": [
 [
 "hormuz-tanker-krizi",
@@ -13,18 +13,6 @@
 "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
 "VAR",
 "injuring three Indian nationals and leaving two others missing"
-],
-[
-"hormuz-tanker-krizi",
-"https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
-"YOK",
-"cost the country more than $700m, with Baghdad set to send"
-],
-[
-"hormuz-tanker-krizi",
-"https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
-"YOK",
-"We control the oil in Iran, we control the Hormuz Strait"
 ],
 [
 "hormuz-tanker-krizi",
@@ -250,6 +238,12 @@
 ],
 [
 "tr-asgari-ucret-resmi-gazete",
+"https://ayboga.av.tr/asgari-ucret-2027/",
+"ACILAMADI",
+"<urlopen error timed out>"
+],
+[
+"tr-asgari-ucret-resmi-gazete",
 "https://www.haberturk.com/ekonomi/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-3937676",
 "VAR",
 "brüt 42.966 lira, net 36.521,10 lira olarak belirlenmişti"
@@ -265,36 +259,6 @@
 "https://www.haberturk.com/ekonomi/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-3937676",
 "VAR",
 "Asgari ücret desteğinin 2027 yılında 2 bin 270 lira"
-],
-[
-"tr-asgari-ucret-resmi-gazete",
-"https://www.haberturk.com/ekonomi/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-3937676",
-"YOK",
-"net asgari 28.075,50 TL'den 36.521,10 TL'ye yükseltildi"
-],
-[
-"tr-asgari-ucret-resmi-gazete",
-"https://www.haberturk.com/ekonomi/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-3937676",
-"YOK",
-"Brüt asgari ücret ise 33.030 TL'den 42.966 TL'ye çıkartıldı"
-],
-[
-"tr-asgari-ucret-resmi-gazete",
-"",
-"SAYI",
-"280755"
-],
-[
-"tr-asgari-ucret-resmi-gazete",
-"",
-"SAYI",
-"2807550"
-],
-[
-"tr-asgari-ucret-resmi-gazete",
-"",
-"SAYI",
-"33030"
 ],
 [
 "tr-kart-puanlari-son-hafta",
@@ -454,63 +418,39 @@
 ],
 [
 "tr-ailem-guvende-tahliye",
-"https://bianet.org/haber/ailem-guvende-davasi-tum-tutuklular-tahliye-326610",
-"YOK",
-"Ankara 27. Asliye Ceza Mahkemesi'nde görüldü"
+"https://www.numedya24.tv/gazeteci-tekerek-ve-kaos-gl-yoneticileri-hakim-karsisinda/",
+"VAR",
+"17 kişinin ilk duruşması, Ankara 27. Asliye Ceza Mahkemesi'nde başladı."
 ],
 [
 "tr-ailem-guvende-tahliye",
-"https://bianet.org/haber/ailem-guvende-davasi-tum-tutuklular-tahliye-326610",
-"YOK",
-"Mahkeme tüm sanıkların tahliyesine karar verildi"
+"https://www.numedya24.tv/gazeteci-tekerek-ve-kaos-gl-yoneticileri-hakim-karsisinda/",
+"VAR",
+"Tutuklu tüm sanıklar tahliye edildi."
 ],
 [
 "tr-ailem-guvende-tahliye",
-"https://bianet.org/haber/ailem-guvende-davasi-tum-tutuklular-tahliye-326610",
-"YOK",
-"17 sanıklı davanın duruşmasına beşi tutuklu 14 sanık katıldı"
+"https://www.numedya24.tv/gazeteci-tekerek-ve-kaos-gl-yoneticileri-hakim-karsisinda/",
+"VAR",
+"En az 259 kişi gözaltına alındı."
 ],
 [
 "tr-ailem-guvende-tahliye",
-"https://bianet.org/haber/ailem-guvende-davasi-tum-tutuklular-tahliye-326610",
-"YOK",
-"En az 259 kişi gözaltına alındı. 102 kişi tutuklandı"
+"https://www.numedya24.tv/gazeteci-tekerek-ve-kaos-gl-yoneticileri-hakim-karsisinda/",
+"VAR",
+"102 kişi tutuklandı."
 ],
 [
 "tr-ailem-guvende-tahliye",
-"",
-"SAYI",
-"102"
+"https://www.numedya24.tv/gazeteci-tekerek-ve-kaos-gl-yoneticileri-hakim-karsisinda/",
+"VAR",
+"Altı LGBTİ+ derneği hakkında kapatma davası açıldı."
 ],
 [
 "tr-ailem-guvende-tahliye",
-"",
-"SAYI",
-"12"
-],
-[
-"tr-ailem-guvende-tahliye",
-"",
-"SAYI",
-"17"
-],
-[
-"tr-ailem-guvende-tahliye",
-"",
-"SAYI",
-"24"
-],
-[
-"tr-ailem-guvende-tahliye",
-"",
-"SAYI",
-"259"
-],
-[
-"tr-ailem-guvende-tahliye",
-"",
-"SAYI",
-"27"
+"https://www.numedya24.tv/gazeteci-tekerek-ve-kaos-gl-yoneticileri-hakim-karsisinda/",
+"VAR",
+"12 Eylül 2026'da"
 ],
 [
 "tr-mulki-idare-afad-atama",
@@ -661,12 +601,6 @@
 "https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html",
 "VAR",
 "village of Qambar Khel in Khyber Pakhtunkhwa province"
-],
-[
-"pakistan-cenaze-saldirisi",
-"https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html",
-"YOK",
-"Islamabad said the strikes targeted militants, killing 19"
 ],
 [
 "kongo-kinshasa-sel",
@@ -929,8 +863,8 @@
 [
 "ai-neutrino-2-yerel",
 "https://mlq.ai/news/fermion-research-neutrino-2-packs-26b-reasoning-into-48-gb-hits-100-toks/",
-"YOK",
-"Gemma 4 12B QAT (7.0 GB, 77.2%)"
+"VAR",
+"12B Gemma 4 QAT (7.0 GB, 77.2%)"
 ],
 [
 "ai-neutrino-2-yerel",
@@ -941,8 +875,20 @@
 [
 "ai-anthropic-leanslop-boykot",
 "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-"ACILAMADI",
-"<urlopen error timed out>"
+"VAR",
+"drawn 547 signatures so far"
+],
+[
+"ai-anthropic-leanslop-boykot",
+"https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+"VAR",
+"roughly 14.58 million lines of Lean code spread across 15 projects"
+],
+[
+"ai-anthropic-leanslop-boykot",
+"https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+"VAR",
+"burned through about $4 million worth of computing power"
 ],
 [
 "ai-singapur-megaspeed",
@@ -1085,8 +1031,8 @@
 [
 "tek-iss-uzay-yuruyusu",
 "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
-"YOK",
-"release a half-inch \"quick disconnect\" from the coolant pump module"
+"VAR",
+"from the coolant pump module"
 ],
 [
 "tek-iss-uzay-yuruyusu",
@@ -1222,45 +1168,27 @@
 ],
 [
 "hafta-starship-ucus-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"first time an entire orbital launch system was recovered"
+"https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157",
+"VAR",
+"first time that every major part of an orbital launch system"
 ],
 [
 "hafta-starship-ucus-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"Starship deployed 24 Starlink V3 satellites"
+"https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157",
+"VAR",
+"The spacecraft was launched to orbit on Dec. 21 to deploy 24"
 ],
 [
 "hafta-starship-ucus-16",
-"https://www.spacex.com/launches/starship-flight-16",
-"YOK",
-"returned the upper stage on Tuesday, December 22"
+"https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157",
+"VAR",
+"This was the 16th test flight of the 40-storey Starship"
 ],
 [
 "hafta-starship-ucus-16",
-"",
-"SAYI",
-"16"
-],
-[
-"hafta-starship-ucus-16",
-"",
-"SAYI",
-"21"
-],
-[
-"hafta-starship-ucus-16",
-"",
-"SAYI",
-"22"
-],
-[
-"hafta-starship-ucus-16",
-"",
-"SAYI",
-"24"
+"https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157",
+"VAR",
+"The dramatic grab came 22 hours after the first-stage booster"
 ],
 [
 "hafta-kenya-ebola-sonu",
@@ -1409,8 +1337,20 @@
 [
 "ay-almanya-dijital-ehliyet",
 "https://germanpedia.com/digital-driving-license-germany/",
-"ACILAMADI",
-"HTTP Error 403: Forbidden"
+"VAR",
+"launched on December 16, 2026, in the official i-Kfz app"
+],
+[
+"ay-almanya-dijital-ehliyet",
+"https://germanpedia.com/digital-driving-license-germany/",
+"VAR",
+"valid only inside Germany"
+],
+[
+"ay-almanya-dijital-ehliyet",
+"https://germanpedia.com/digital-driving-license-germany/",
+"VAR",
+"currently need a German Personalausweis with the online ID function"
 ],
 [
 "takvim-iss-eva-103",
@@ -1543,12 +1483,6 @@
 "https://www.justwatch.com/de/Film/you-can-see-everything",
 "VAR",
 "You Can See Everything"
-],
-[
-"film-you-can-see-everything",
-"",
-"SAYI",
-"34"
 ],
 [
 "film-dune-part-two",
