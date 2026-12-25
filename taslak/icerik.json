@@ -73,15 +73,15 @@
       ],
       "tr": [
         "İran ordusu, Hürmüz Boğazı doğusunda iki günde en az 14 geminin mayına çarptığını öne sürdü; ABD Hazine Bakanı Scott Bessent iddiayı reddetti.",
-        "UKMTO, 24 Aralık'ta Umman'ın Hasab açıklarında üçüncü saldırı uyarısını geçti; Hindistan, Şinas yakınında 3 yaralı ve 2 kayıp bildirdi. İran'ın 12 yanan gemi iddiası doğrulanmadı; Irak 700 milyon doları aşan hasar açıkladı. Trafik normalin %11'inde, Brent 90,80 dolar civarında."
+        "UKMTO, 24 Aralık'ta Umman'ın Hasab açıklarında üçüncü saldırı uyarısını geçti; Hindistan, Şinas yakınında 3 yaralı ve 2 kayıp bildirdi. İran'ın 12 yanan gemi iddiası bağımsız doğrulanmadı. Trafik normalin %11'inde, Brent petrol varili 90,80 dolar civarında."
       ],
       "de": [
         "Irans Armee behauptet, in den letzten zwei Tagen seien mindestens 14 Schiffe östlich der Straße von Hormus auf Seeminen gelaufen; US-Finanzminister Scott Bessent wies dies als Lüge zurück.",
-        "Die UKMTO meldete am 24. Dezember vor Khasab (Oman) die dritte Warnung; Indien berichtete nahe Shinas von drei verletzten und zwei vermissten Seeleuten. Irans Angabe zu zwölf brennenden Schiffen ist unbestätigt, Irak beziffert Schäden auf über 700 Millionen Dollar. Der Verkehr liegt bei 11 % des Üblichen, Brent bei rund 90,80 Dollar."
+        "Die UKMTO meldete am 24. Dezember vor Khasab (Oman) die dritte Warnung; Indien berichtete nahe Shinas von drei verletzten und zwei vermissten Seeleuten. Irans Angabe zu zwölf brennenden Schiffen blieb unbestätigt. Der Schiffsverkehr liegt bei 11 % des Üblichen, Brent bei rund 90,80 Dollar."
       ],
       "en": [
         "Iran's military claimed at least 14 vessels struck sea mines east of the Strait of Hormuz over two days, a figure US Treasury Secretary Scott Bessent rejected as false.",
-        "UKMTO issued a third alert off Khasab, Oman, on December 24, while India reported three injured and two missing after a tanker strike near Shinas. Iran's claim of 12 burning ships is unverified; Iraq reported over $700 million in drone losses. Traffic sits at 11% of normal, Brent near $90.80."
+        "UKMTO issued a third alert off Khasab, Oman, on December 24, while India reported three injured and two missing after a tanker strike near Shinas. Iran's claim of 12 burning ships remains unverified. Shipping traffic sits at 11% of normal, with Brent crude near $90.80."
       ],
       "kaynak": [
         [
@@ -561,6 +561,10 @@
         [
           "Habertürk",
           "https://www.haberturk.com/ekonomi/asgari-ucret-tespit-komisyonu-karari-resmi-gazete-de-3937676"
+        ],
+        [
+          "Ayboğa Hukuk",
+          "https://ayboga.av.tr/asgari-ucret-2027/"
         ]
       ],
       "gorsel": {
@@ -1049,8 +1053,8 @@
       ],
       "kaynak": [
         [
-          "Bianet",
-          "https://bianet.org/haber/ailem-guvende-davasi-tum-tutuklular-tahliye-326610"
+          "Nûmedya24",
+          "https://www.numedya24.tv/gazeteci-tekerek-ve-kaos-gl-yoneticileri-hakim-karsisinda/"
         ]
       ]
     },
@@ -2217,8 +2221,8 @@
       ],
       "kaynak": [
         [
-          "SpaceX",
-          "https://www.spacex.com/launches/starship-flight-16"
+          "CBC News",
+          "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157"
         ]
       ]
     },
@@ -2888,13 +2892,13 @@
       ],
       "puan": 8.6,
       "tr": [
-        "Hapse girmeden 34 gün önce Elizabeth Holmes, şüpheci bir film ekibini her anını kaydetmeye davet eder ve proje yıllara yayılan gerilimli bir portreye dönüşür."
+        "Hapse girmeden kısa süre önce Elizabeth Holmes, şüpheci bir film ekibini her anını kaydetmeye davet eder ve proje yıllara yayılan gerilimli bir portreye dönüşür."
       ],
       "de": [
         "Kurz vor ihrem Haftantritt lädt Elizabeth Holmes ein kritisches Filmteam ein, ihren Alltag festzuhalten, woraus eine jahrelange, angespannte Begleitung entsteht."
       ],
       "en": [
-        "Thirty-four days before entering prison, Elizabeth Holmes invites a skeptical film crew to record her every move, kicking off a tense multi-year portrait."
+        "Shortly before entering prison, Elizabeth Holmes invites a skeptical film crew to record her every move, kicking off a tense multi-year portrait."
       ],
       "kaynak": [
         [
