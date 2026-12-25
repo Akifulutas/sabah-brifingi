@@ -70,15 +70,15 @@
       "onem": 1,
       "tr": [
         "ABD arabuluculuğundaki ilk 48 saatlik Noel ateşkesi sürerken Ukrayna ve Rusya birbirini ihlalle suçladı; Ukrayna polisi Donetsk'te iki kişinin öldüğünü, altı kişinin yaralandığını bildirdi.",
-        "Herson'da bir konuta isabet eden dron iki kişiyi yaraladı, Rus tarafı 3.210 ihlal öne sürdü; yılbaşı ateşkesi 31 Aralık'ta, Ortodoks Noel ateşkesi 6 Ocak'ta başlayacak."
+        "Herson'da bir dron iki kişiyi yaralarken Rusya'nın Rostov bölgesinde bir kişinin öldüğü duyuruldu; sonraki ateşkesler 31 Aralık ve 6 Ocak'ta başlayacak."
       ],
       "de": [
-        "Während der erste von den USA vermittelte 48-stündige Weihnachtswaffenstillstand lief, warfen sich Ukraine und Russland Verstöße vor; in Donezk wurden laut Polizei zwei Menschen getötet und sechs verletzt.",
-        "In Cherson verletzte eine Drohne zwei Bewohner, Moskau meldete 3.210 Verstöße; weitere Feuerpausen folgen ab 31. Dezember und ab 6. Januar."
+        "Während der erste von den USA vermittelte 48-stündige Weihnachtswaffenstillstand lief, warfen sich Ukraine und Russland Verstöße vor; in Donezk starben laut Polizei zwei Menschen, sechs wurden verletzt.",
+        "In Cherson verletzte eine Drohne zwei Bewohner, in der russischen Region Rostow meldeten Behörden einen Toten; weitere Pausen folgen ab 31. Dezember und 6. Januar."
       ],
       "en": [
         "Ukraine and Russia traded violation claims during the first US-brokered 48-hour Christmas ceasefire, as Ukrainian police said attacks in Donetsk killed two people and wounded six.",
-        "A separate drone strike injured two residents in Kherson while Russia claimed 3,210 breaches; further pauses are set to start on Dec. 31 and Jan. 6."
+        "A drone hit injured two in Kherson while Russia's Rostov region reported one death; further pauses are set for Dec. 31 and Jan. 6."
       ],
       "kaynak": [
         [
@@ -86,8 +86,8 @@
           "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
         ],
         [
-          "Anadolu Ajansı",
-          "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4170864"
+          "PBS News",
+          "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
         ]
       ],
       "gorsel": {
@@ -156,6 +156,10 @@
         [
           "PBS News",
           "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile"
+        ],
+        [
+          "SANA",
+          "https://sana.sy/en/international/2371612/"
         ]
       ]
     },
@@ -263,6 +267,10 @@
         [
           "SRF",
           "https://www.srf.ch/news/international/ueberschwemmungen-mindestens-115-tote-nach-schwerem-regen-in-kongo-kinshasa"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households"
         ]
       ],
       "gorsel": {
@@ -333,6 +341,10 @@
         [
           "ZDFheute",
           "https://www.zdfheute.de/politik/ausland/trump-kuba-militaer-einsatz-entscheidung-100.html"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/"
         ]
       ]
     },
@@ -415,23 +427,24 @@
       "mix": "tr",
       "onem": 1,
       "tr": [
-        "SGK askerlik, doğum, yurtdışı ve Bağ-Kur ihya borçlanmalarında zam öncesi tarifeden yararlanmak için son başvuru tarihi 31 Aralık 2026 mesai bitimi; başvurular e-Devlet veya SGK müdürlüklerinden yapılıyor.",
-        "1 Ocak'ta 18 aylık askerlikte fark 80 bin TL'yi, çocuk başına doğumda 76 bin TL'yi, 5.400 günlük yurtdışında 804 bin TL'yi, üç yıllık ihyada 160 bin TL'yi buluyor."
+        "SGK askerlik, doğum, yurtdışı ve Bağ-Kur ihya borçlanmalarında eski tarife için son başvuru 31 Aralık 2026; borçlu Bağ-Kur ve GSS sigortalılarının devlet hastanelerine erişimi de borç silinmeden 31 Aralık 2027'ye dek sürüyor.",
+        "1 Ocak'ta fark 18 aylık askerlikte 80 bin TL'yi, doğumda 76 bin TL'yi, 5.400 günlük yurtdışında 804 bin TL'yi, üç yıllık ihyada 160 bin TL'yi buluyor."
       ],
       "de": [
-        "Für Nachzahlungen bei der türkischen Sozialversicherung SGK zum alten Tarif endet die Frist am 31. Dezember 2026 über e-Devlet oder SGK-Stellen.",
-        "Ab 1. Januar steigen die Kosten bei 18 Monaten Wehrdienst um über 80.000 Lira, pro Kind bei Geburt um 76.000 Lira, bei 5.400 Auslandstagen um 804.000 Lira und bei drei Jahren Bağ-Kur um 160.000 Lira."
+        "Für SGK-Nachzahlungen zum alten Tarif endet die Frist am 31. Dezember 2026; zugleich behalten Bağ-Kur- und GSS-Schuldner ohne Schuldenerlass bis Ende 2027 Zugang zu staatlichen Kliniken.",
+        "Ab 1. Januar steigt der Betrag bei 18 Monaten Wehrdienst um über 80.000 Lira, bei Geburt um 76.000, bei 5.400 Auslandstagen um 804.000 und bei Bağ-Kur um 160.000 Lira."
       ],
       "en": [
-        "The deadline to apply for pre-hike SGK service buybacks via e-Devlet or SGK offices is the end of business on Dec. 31, 2026.",
-        "Starting Jan. 1, extra costs surpass 80,000 TL for 18-month military service, 76,000 TL per childbirth, 804,000 TL for 5,400 days abroad, and 160,000 TL for three-year Bağ-Kur revival."
+        "Apply for pre-hike SGK buybacks by Dec. 31, 2026; separately, Bağ-Kur and GSS debtors retain state hospital access through Dec. 31, 2027, without debt cancellation.",
+        "From Jan. 1, costs rise over 80,000 TL for 18-month military service, 76,000 TL per birth, 804,000 TL for 5,400 days abroad, and 160,000 TL for Bağ-Kur."
       ],
       "hesap": [
         "80",
         "76",
         "804",
         "160",
-        "5400"
+        "5400",
+        "2027"
       ],
       "kaynak": [
         [
@@ -516,10 +529,6 @@
         [
           "Habertürk",
           "https://www.haberturk.com/ekonomi/ikinci-el-otomobil-satisinda-6-ay-6-bin-kilometre-sarti-degisti-3937673"
-        ],
-        [
-          "Diken",
-          "https://www.diken.com.tr/ikinci-el-arac-satisinda-6-bin-kilometre-sarti-kalkti/"
         ]
       ]
     },
@@ -1614,15 +1623,15 @@
       "onem": 1,
       "tr": [
         "Astronotlar Anil Menon ve Joshua Kutryk, arızalı 780 poundluk amonyak soğutma pompasını değiştirmek için Noel arifesinde ISS dışında altı saat 20 dakikalık yürüyüş yaptı.",
-        "Sıkışan yarım inçlik bağlantı levyeyle bile açılamadığı için söküm yarım kaldı; NASA'nın 103. ABD uzay yürüyüşü cumartesiden 27 Aralık pazar gününe ertelendi."
+        "Sıkışan yarım inçlik bağlantı levyeyle bile sökülemediği için işlem yarım kaldı; bir sonraki uzay yürüyüşü cumartesiden 27 Aralık pazar gününe ertelendi."
       ],
       "de": [
-        "Die Astronauten Anil Menon und Joshua Kutryk absolvierten an Heiligabend einen Außenbordeinsatz an der ISS, um eine defekte Ammoniak-Kühlpumpe vorzubereiten.",
+        "Die Astronauten Anil Menon und Joshua Kutryk absolvierten an Heiligabend einen sechs Stunden und 20 Minuten langen Außenbordeinsatz an der ISS für eine defekte Ammoniak-Kühlpumpe.",
         "Ein verklemmter Anschluss ließ sich selbst mit Brechstange nicht lösen; der nächste Einsatz wurde von Samstag auf Sonntag, den 27. Dezember, verschoben."
       ],
       "en": [
-        "Astronauts Anil Menon and Joshua Kutryk conducted a Christmas Eve spacewalk outside the ISS to prep a failed 780-pound ammonia coolant pump for replacement.",
-        "A jammed half-inch connector refused to release even with a crowbar, pushing the follow-up spacewalk from Saturday to Sunday, Dec. 27."
+        "Astronauts Anil Menon and Joshua Kutryk completed a 6-hour, 20-minute Christmas Eve spacewalk outside the ISS to prep a faulty 780-pound ammonia coolant pump.",
+        "A jammed half-inch connector would not disconnect even with a crowbar, pushing the follow-up outing from Saturday to Sunday, Dec. 27."
       ],
       "kaynak": [
         [
@@ -1630,8 +1639,8 @@
           "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
         ],
         [
-          "NASA Live",
-          "https://www.nasa.gov/live/"
+          "NASA",
+          "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
         ]
       ]
     },
@@ -1771,21 +1780,98 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "ABD ve Çin, gümrük vergilerini düşük tutup nadir toprak ihracat kısıtlamalarını gevşeten Busan ticaret ateşkesini altı ay daha uzatarak 10 Temmuz 2027'ye kadar geçerli kıldı.",
-        "ABD Hazine Bakanı Scott Bessent kararın gereksiz ekonomik sarsıntıyı önlediğini söylese de anlaşma yeni yapay zeka çip ihracat yasasını kapsamıyor."
+        "ABD, Çin ile gümrük vergilerini mevcut düzeyde donduran Busan ticaret ateşkesinin altı ay uzatılarak 10 Temmuz'a dek süreceğini açıkladı; Pekin'den henüz resmi yanıt gelmedi.",
+        "Hazine Bakanı Scott Bessent adımın gereksiz ekonomik aksaklığı önlediğini söylerken Trump, Kongre'nin geçirdiği çip ihracat kısıtlamalarını imzalayıp imzalamamayı değerlendiriyor."
       ],
       "de": [
-        "Die USA und China verlängerten ihre Handelsruhe von Busan um sechs Monate bis zum 10. Juli 2027 und halten Zölle niedrig sowie Rohstoffexporte offen.",
-        "Finanzminister Scott Bessent betonte die Stabilität für die Wirtschaft; das neue US-Gesetz zu KI-Chipexporten bleibt davon jedoch unberührt."
+        "Washington kündigte eine sechsmonatige Verlängerung des Busan-Handelsabkommens mit China an, womit Zölle bis zum 10. Juli eingefroren bleiben; Peking reagierte zunächst nicht offiziell.",
+        "Finanzminister Scott Bessent sieht wirtschaftliche Störungen vermieden, während Trump noch prüft, ob er schärfere Chip-Exportregeln des Kongresses unterzeichnet."
       ],
       "en": [
-        "The US and China extended the Busan trade truce by six months until July 10, 2027, keeping tariff rates low and easing rare-earth export restrictions.",
-        "Treasury Secretary Scott Bessent said the move avoids disruption, though the new US AI-chip export bill falls outside the truce."
+        "Washington said the US and China extended the Busan trade truce by six months, freezing tariffs until July 10, though Beijing gave no immediate official reply.",
+        "Treasury Secretary Scott Bessent said it avoids unnecessary economic disruption as Trump weighs whether to sign tighter chip export curbs."
       ],
       "kaynak": [
         [
-          "The Guardian",
-          "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+          "CNA",
+          "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941"
+        ]
+      ]
+    },
+    {
+      "id": "radar-el-nino-guney-amerika",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "afet",
+      "mix": "en",
+      "onem": 1,
+      "tr": [
+        "Güney Amerika'yı vuran El Niño kaynaklı yağışlar nedeniyle Peru'nun Puno bölgesindeki heyelanda ölü sayısı en az 54'e çıktı, 60 kişi kayıp; Bolivya'da ise 34 altın madencisi mahsur kaldı.",
+        "Paraguay'da 120 günlük iklim felaketi kararnamesi ilan edilirken nehir taşkınları nedeniyle ülke genelinde 200 binden fazla kişi evlerinden ayrılmak zorunda kaldı."
+      ],
+      "de": [
+        "Durch El-Niño-Starkregen stieg die Zahl der Toten nach einem Erdrutsch in Perus Region Puno auf mindestens 54 bei 60 Vermissten; in Bolivien sind 34 Goldminenarbeiter eingeschlossen.",
+        "Paraguay rief per Dekret eine 120-tägige Klimakatastrophe aus, nachdem Überschwemmungen landesweit mehr als 200.000 Menschen vertrieben."
+      ],
+      "en": [
+        "El Niño downpours drove the death toll from a landslide in Peru's Puno region to at least 54 with 60 missing, while 34 gold miners remain trapped in Bolivia.",
+        "Paraguay issued a 120-day climate catastrophe decree as flooding forced more than 200,000 people nationwide from their homes."
+      ],
+      "kaynak": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
+        ]
+      ]
+    },
+    {
+      "id": "radar-tokyo-enflasyon",
+      "bolum": "radar",
+      "yer": "dunya",
+      "rozet": "ekonomi",
+      "mix": "en",
+      "onem": 1,
+      "tr": [
+        "Tokyo'nun yıllık tüketici enflasyonu aralık ayında yüzde 3,1 düzeyine yükselerek 2025 ortasından beri görülen zirveye çıktı; çekirdek oran ise yüzde 2,6 olarak ölçüldü.",
+        "Veri, Japonya Merkez Bankası'nın 25 baz puanlık faiz artırımından bir hafta sonra geldi ve gıda ile yakıt maliyetlerinin baskıyı sürdürdüğünü gösterdi."
+      ],
+      "de": [
+        "In Tokio stieg die Jahresinflation im Dezember auf 3,1 Prozent und damit den höchsten Stand seit Juni 2025; die Kernrate ohne frische Lebensmittel und Energie kletterte auf 2,6 Prozent.",
+        "Die Zahlen folgten eine Woche nach der Zinserhöhung der Bank of Japan um 25 Basispunkte und spiegeln hohe Lebensmittel- und Energiekosten wider."
+      ],
+      "en": [
+        "Tokyo's annual CPI climbed to 3.1 percent in December, its highest since June 2025, while core inflation excluding fresh food and energy reached 2.6 percent.",
+        "Released one week after the Bank of Japan's 25-basis-point rate hike, the figures underscored persistent food and fuel cost pressures."
+      ],
+      "kaynak": [
+        [
+          "Ekonomim",
+          "https://www.ekonomim.com/kuresel-ekonomi/tokyo-enflasyonu-aralikta-18-ayin-zirvesine-cikti-haberi-939774"
+        ]
+      ]
+    },
+    {
+      "id": "avrupa-papa-leo",
+      "bolum": "avrupa",
+      "rozet": "siyaset",
+      "mix": "en",
+      "onem": 1,
+      "tr": [
+        "Papa 14. Leo, Aziz Petrus Meydanı'nda yaklaşık 25 bin kişiye seslendiği Noel konuşmasında Gazze, Sudan ve Ukrayna'daki çatışmaları kınayarak barış çağrısı yaptı.",
+        "Papa konuşmasında kâr hırsının yarattığı tahribata ve yapay zekanın taşıdığı tehlikelere de dikkat çekti."
+      ],
+      "de": [
+        "Papst Leo XIV. verurteilte in seinem Weihnachtssegen vor rund 25.000 Menschen auf dem Petersplatz die Kriege in Gaza, im Sudan und in der Ukraine.",
+        "Zudem warnte er vor Gewinnstreben auf Kosten der Schwachen und den Gefahren durch Künstliche Intelligenz."
+      ],
+      "en": [
+        "In his Christmas blessing before an estimated 25,000 people in St. Peter's Square, Pope Leo XIV condemned ongoing wars in Gaza, Sudan, and Ukraine.",
+        "He also warned against the thirst for profit and the dangers posed by artificial intelligence."
+      ],
+      "kaynak": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing"
         ]
       ]
     },
@@ -1805,8 +1891,8 @@
         "Der nächste Prototyp P2 soll Anfang 2027 starten, erste Lieferungen mit GE-F110-Triebwerken sind für Ende 2028 geplant."
       ],
       "en": [
-        "The P1 prototype of Türkiye's fifth-generation KAAN fighter jet, closer to production specs than P0, completed its maiden flight in Ankara on Dec. 24.",
-        "The P2 prototype is slated to fly in early 2027, with initial deliveries using GE F110 engines targeted for late 2028."
+        "Ankara hosted the maiden flight on Dec. 24 of KAAN's P1 prototype, built closer to final production specs than the earlier P0 aircraft.",
+        "The follow-on P2 jet is slated for early 2027 trials, and GE F110-powered deliveries are aimed at late 2028."
       ],
       "kaynak": [
         [
@@ -1849,21 +1935,21 @@
       "tarih": "2026-12-23",
       "onem": 1,
       "tr": [
-        "SpaceX, ekim ayında Ukrayna'da yetkisiz dron kullanımını önlemek amacıyla Starlink bağlantılarında 80 mil/saat (128 km/saat) hız sınırı uyguladığını ilk kez kabul etti.",
-        "Şirket Ukrayna kontrolündeki bölgelerde sınırı sonradan kaldırdığını, Rusya kontrolündeki alanlarda sürdürdüğünü belirtti; Kiev ihlal uyarısı almadığını savundu."
+        "SpaceX, ekim ayında Ukrayna'da yetkisiz dron kullanımını önlemek amacıyla Starlink bağlantılarında 80 mil/saat (129 km/saat) hız sınırı uyguladığını ilk kez kabul etti.",
+        "Şirket Ukrayna kontrolündeki bölgelerde sınırı sonradan kaldırdığını, Rusya kontrolündeki alanlarda sürdürdüğünü açıkladı; Demokrat Kongre üyeleri inceleme sinyali verdi."
       ],
       "de": [
-        "SpaceX räumte erstmals ein, im Oktober wegen mutmaßlich unerlaubter Drohnennutzung Starlink in der Ukraine auf 80 mph (128 km/h) gedrosselt zu haben.",
-        "In ukrainisch kontrollierten Gebieten sei das Limit später aufgehoben worden, in russisch besetzten bleibe es bestehen; Kiew wies den Vorwurf zurück."
+        "SpaceX räumte erstmals ein, im Oktober wegen mutmaßlich unerlaubter Drohnennutzung Starlink in der Ukraine auf 80 mph (129 km/h) gedrosselt zu haben.",
+        "In ukrainisch kontrollierten Gebieten wurde das Limit später aufgehoben, in russisch besetzten bleibt es bestehen; US-Demokraten signalisierten mögliche Untersuchungen."
       ],
       "en": [
-        "SpaceX acknowledged for the first time that it capped Starlink speeds in Ukraine at 80 mph (128 km/h) in October over suspected unauthorized drone use.",
-        "It said the cap was later lifted in Ukrainian-controlled areas while remaining in Russian-held territory; Kyiv said it received no prior misuse warning."
+        "SpaceX acknowledged for the first time that it capped Starlink speeds in Ukraine at 80 mph (129 kph) in October over suspected unauthorized drone use.",
+        "It said the cap was lifted in Ukrainian-held areas while remaining in Russian-controlled territory; Democratic lawmakers signaled possible probes."
       ],
       "kaynak": [
         [
-          "The Guardian",
-          "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+          "CNA",
+          "https://www.channelnewsasia.com/business/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use-6734581"
         ]
       ]
     },
@@ -1872,24 +1958,24 @@
       "bolum": "ay",
       "rozet": "siyaset",
       "mix": "de",
-      "tarih": "2026-12-08",
+      "tarih": "2026-12-22",
       "onem": 1,
       "tr": [
-        "AfD'li Ulrich Siegmund 8 Aralık'ta Saksonya-Anhalt eyalet başbakanı seçilerek 1945'ten bu yana Almanya'da bir eyalet hükümetinin başına geçen ilk aşırı sağcı siyasetçi oldu.",
-        "Eylül seçiminde 83 sandalyeden 39'unu alan AfD, ikinci turda başka partilerden beş fire oyuyla salt çoğunluğa ulaştı; Başbakan Friedrich Merz oylamayı derin bir dönüm noktası olarak niteledi."
+        "Saksonya-Anhalt'taki AfD eyalet hükümeti, kamu yayıncılığına ilişkin medya anlaşmalarının feshi sürecini başlattı; Başbakan Ulrich Siegmund 22 Aralık'ta ilgili görev talimatını imzaladı.",
+        "Eyalet meclisinde AfD ve BSW oylarıyla kabul edilen başvurunun ardından fesih öncesinde hukuki güvenlik için ocak ayında onay yasası taslağının sunulması bekleniyor."
       ],
       "de": [
-        "Ulrich Siegmund (AfD) wurde am 8. Dezember in Sachsen-Anhalt als erster Politiker der extremen Rechten seit 1945 zum Ministerpräsidenten gewählt.",
-        "Nach 39 von 83 Sitzen bei der Wahl erreichte er im zweiten Wahlgang mit fünf Stimmen aus anderen Lagern die Mehrheit; Kanzler Friedrich Merz sprach von einem tiefgreifenden Wendepunkt."
+        "Die AfD-Landesregierung in Sachsen-Anhalt brachte am 22. Dezember die Kündigung der Medienstaatsverträge für den öffentlich-rechtlichen Rundfunk auf den Weg; Ministerpräsident Ulrich Siegmund unterschrieb den Arbeitsauftrag.",
+        "Nach einem gemeinsamen Antrag von AfD und BSW soll im Januar zunächst ein Zustimmungsgesetz in den Landtag eingebracht werden."
       ],
       "en": [
-        "AfD politician Ulrich Siegmund was elected state premier of Saxony-Anhalt on Dec. 8, becoming the first far-right leader of a German state since 1945.",
-        "With the AfD holding 39 of 83 seats, five defectors from other parties gave him a second-round majority; Chancellor Friedrich Merz called it a profound turning point."
+        "Saxony-Anhalt's AfD state government initiated steps on Dec. 22 to terminate public broadcasting treaties, with Premier Ulrich Siegmund signing the cabinet work order.",
+        "Following a motion backed by AfD and BSW lawmakers, a consent law is expected to go to the state parliament in January for legal certainty."
       ],
       "kaynak": [
         [
-          "The Guardian",
-          "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+          "ZDFheute",
+          "https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html"
         ]
       ]
     },
@@ -1901,21 +1987,21 @@
       "tarih": "2026-12-01",
       "onem": 1,
       "tr": [
-        "Ford, 1931'de açılan Köln Niehl fabrikasını 2028 ortasında kapatarak Almanya'daki otomobil üretimine son vereceğini duyurdu; 2.300 iş yeri etkilenecek.",
-        "Kapanış 2,2 milyar dolara kadar tek seferlik maliyet yaratacak; şirket mühendislik ve parça merkezini Köln Merkenich kampüsünde sürdürecek."
+        "Ford, 1931'de açılan Köln Niehl fabrikasında otomobil üretimini 2028 ortasında bitireceğini açıkladı; karar yaklaşık 2.300 çalışanı etkiliyor.",
+        "AB pazar payı yüzde 2,2'ye gerileyen şirket, geliştirme ve parça merkezi olan Köln Merkenich tesisini yaklaşık 40 milyon euroyla yenileyecek."
       ],
       "de": [
-        "Ford beendet nach fast einem Jahrhundert die Autoproduktion in Deutschland und schließt Mitte 2028 das 1931 eröffnete Werk Köln-Niehl mit 2.300 Arbeitsplätzen.",
-        "Die Schließung kostet bis zu 2,2 Milliarden Dollar; Entwicklung und Teile sollen am Standort Merkenich bleiben."
+        "Ford beendet Mitte 2028 die Fahrzeugproduktion im 1931 eröffneten Werk Köln-Niehl; rund 2.300 Arbeitsplätze sind betroffen.",
+        "Bei einem EU-Marktanteil von nur noch 2,2 Prozent soll der Standort Merkenich für rund 40 Millionen Euro modernisiert werden."
       ],
       "en": [
-        "Ford announced it will end car manufacturing in Germany by closing its Cologne Niehl plant, opened in 1931, in mid-2028 with 2,300 job losses.",
-        "The shutdown triggers up to 2.2 billion dollars in one-off charges, while engineering and parts operations remain at Merkenich."
+        "Ford announced it will end vehicle production at its Cologne Niehl plant, opened in 1931, in mid-2028, affecting around 2,300 jobs.",
+        "With its EU market share down to 2.2 percent, Ford plans to invest around 40 million euros to modernize its Merkenich campus."
       ],
       "kaynak": [
         [
-          "The Guardian",
-          "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
+          "ZDFheute",
+          "https://www.zdfheute.de/wirtschaft/unternehmen/ford-koeln-produktion-100.html"
         ]
       ]
     },
@@ -2087,7 +2173,7 @@
       "kaynak": [
         [
           "Vierschanzentournee",
-          "https://www.vierschanzentournee.com/"
+          "https://www.vierschanzentournee.com/news/mammutprogramm-und-rekordpreisgeld/"
         ]
       ]
     },
@@ -2686,18 +2772,18 @@
       "yer": "turkiye",
       "mix": "tr",
       "tr": [
-        "Yeniden Refah Partisi'nde Konya Milletvekili Ali Yüksel'in 23 Aralık'taki ayrılığının ardından parti sözcüsü ve siyasi işler başkanı Suat Kılıç da 24 Aralık'ta istifa etti."
+        "Yeniden Refah Partisi'nde Konya Milletvekili Ali Yüksel'in ayrılığının ardından Siyasi İşler Başkanı Suat Kılıç da 24 Aralık'ta görevinden ve parti üyeliğinden istifa etti."
       ],
       "de": [
-        "In der türkischen Partei Yeniden Refah trat nach dem Abgeordneten Ali Yüksel am 23. Dezember nun auch Sprecher Suat Kılıç am 24. Dezember zurück."
+        "Nach dem Austritt des Abgeordneten Ali Yüksel verließ am 24. Dezember auch der politische Leiter Suat Kılıç die türkische Partei Yeniden Refah."
       ],
       "en": [
-        "In Türkiye's Yeniden Refah Party, spokesperson Suat Kılıç resigned on Dec. 24, a day after lawmaker Ali Yüksel left the party."
+        "After lawmaker Ali Yüksel departed Türkiye's Yeniden Refah Party, political affairs head Suat Kılıç resigned his post and membership on Dec. 24."
       ],
       "kaynak": [
         [
-          "Diken",
-          "https://www.diken.com.tr/yeniden-refah-partisinde-suat-kilic-da-istifa-etti/"
+          "T24",
+          "https://t24.com.tr/gundem/darp-iddialarinin-ardindan-yeniden-refah-partili-suat-kilic-istifa-etti,1365968"
         ]
       ]
     },
@@ -2728,7 +2814,7 @@
       "yer": "turkiye",
       "mix": "tr",
       "tr": [
-        "Karadeniz'de 14 Aralık'ta dron saldırısına uğrayan Palau bayraklı 'Barra' yük gemisinin geçişi sırasında İstanbul Boğazı trafiğe kapatıldı; gemiye dört römorkör eşlik etti."
+        "Karadeniz'de ay ortasında dron isabet eden Palau bayraklı Barra gemisi dört römorkör eşliğinde geçerken İstanbul Boğazı geçici olarak ulaşıma kapatıldı."
       ],
       "de": [
         "Während der Durchfahrt des am 14. Dezember im Schwarzen Meer angegriffenen Frachters Barra wurde der Bosporus unter Begleitung von vier Schleppern gesperrt."
@@ -2744,86 +2830,23 @@
       ]
     },
     {
-      "id": "kisa-saudi-jubail-tanker",
-      "bolum": "kisa",
-      "yer": "dunya",
-      "mix": "en",
-      "tr": [
-        "İngiltere Deniz Ticaret Örgütü UKMTO, Suudi Arabistan'ın Cubeyl kentinin 66 deniz mili kuzeydoğusunda bir tankere mühimmat isabet ettiğini, yangının söndüğünü ve mürettebatın güvende olduğunu bildirdi."
-      ],
-      "de": [
-        "Die britische Seebehörde UKMTO meldete einen Treffer an einem Tanker 66 Seemeilen nordöstlich von Jubail; das Feuer sei gelöscht und die Besatzung unverletzt."
-      ],
-      "en": [
-        "UKMTO reported a tanker struck by a projectile 66 nautical miles northeast of Jubail, Saudi Arabia, adding the fire was extinguished and the crew is safe."
-      ],
-      "kaynak": [
-        [
-          "Anadolu Ajansı",
-          "https://www.aa.com.tr/tr/dunya/ukmto-suudi-arabistan-aciklarinda-bir-tankere-muhimmat-isabet-etti/4171193"
-        ]
-      ]
-    },
-    {
-      "id": "kisa-yemen-ras-isa",
-      "bolum": "kisa",
-      "yer": "dunya",
-      "mix": "en",
-      "tr": [
-        "Yemen'deki Husiler, Suudi Arabistan'ın Kızıldeniz kıyısındaki Ras İsa Limanı'na düzenlediğini öne sürdükleri saldırıda iki kişinin öldüğünü, 10 kişinin yaralandığını iddia etti."
-      ],
-      "de": [
-        "Die Huthi im Jemen behaupteten, ein saudischer Angriff auf den Hafen Ras Isa am Roten Meer habe zwei Menschen getötet und zehn verletzt."
-      ],
-      "en": [
-        "Yemen's Houthis claimed a Saudi strike on the Red Sea port of Ras Isa killed two people and injured 10."
-      ],
-      "kaynak": [
-        [
-          "Anadolu Ajansı",
-          "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistanin-ras-isa-limanina-duzenledigi-saldirida-2-kisi-oldu/4171097"
-        ]
-      ]
-    },
-    {
-      "id": "kisa-tr-milli-irade",
+      "id": "kisa-tr-bilal-putin",
       "bolum": "kisa",
       "yer": "turkiye",
       "mix": "tr",
       "tr": [
-        "Resmi Gazete kararıyla Bağ-Kur ve GSS prim borcu olanların kamu hastanelerinden yararlanma hakkı 31 Aralık 2027'ye kadar uzatıldı; borç silinmesi öngörülmüyor."
+        "Dünya Etnospor Birliği Başkanı Bilal Erdoğan Rusya Devlet Başkanı Vladimir Putin ile görüştü; toplantıda 2027 Etnospor Kültür Festivali'nin Rusya'da düzenlenmesi ele alındı."
       ],
       "de": [
-        "Laut Amtsblatt behalten Bağ-Kur- und GSS-Beitragsschuldner bis zum 31. Dezember 2027 Zugang zu staatlichen Krankenhäusern; ein Schuldenerlass erfolgt nicht."
+        "Der Chef der Welt-Ethnosport-Vereinigung Bilal Erdoğan traf Präsident Wladimir Putin; besprochen wurde die Ausrichtung des Ethnosport-Festivals 2027 in Russland."
       ],
       "en": [
-        "A Turkish Official Gazette decree extended public-hospital access for Bağ-Kur and GSS premium debtors until Dec. 31, 2027, without forgiving existing debt."
+        "World Ethnosport Confederation President Bilal Erdoğan met Vladimir Putin, discussing hosting the 2027 Ethnosport Cultural Festival in Russia."
       ],
       "kaynak": [
         [
-          "Sözcü",
-          "https://www.sozcu.com.tr/sgk-vergi-ve-gss-de-31-aralik-son-basvurmayan-80-bin-tl-fazla-oduyor-p393717"
-        ]
-      ]
-    },
-    {
-      "id": "kisa-de-koeln-dnhk",
-      "bolum": "kisa",
-      "yer": "almanya",
-      "mix": "de",
-      "tr": [
-        "Federal Polis, Almanya ile Hollanda arasındaki A3 Elten geçişinde tek şeritli sabit kontrolün yarattığı uzun kuyrukların ardından mobil devriyelere geçti."
-      ],
-      "de": [
-        "Nach täglichen kilometerlangen Staus am Übergang A3 Elten setzt die Bundespolizei zwischen Deutschland und den Niederlanden nun auf mobile Streifen."
-      ],
-      "en": [
-        "After daily jams caused by a single-lane fixed post at A3 Elten, German police shifted to mobile patrols along the Dutch border."
-      ],
-      "kaynak": [
-        [
-          "DNHK",
-          "https://www.dnhk.org/de/news/2026/neue-grenzkontrollen-strategie-hoffnung-auf-weniger-staus-an-der-deutsch-niederlaendischen-grenze"
+          "Habertürk",
+          "https://www.haberturk.com/dunya/dunya-etnospor-birligi-baskani-necmeddin-bilal-erdogan-rusya-devlet-baskani-putin-ile-gorustu-3937714"
         ]
       ]
     }
@@ -2860,6 +2883,18 @@
       "tr": "Meta, kullanıcıların Muse yapay zeka ajanlarını şifreli kanalla eşleştirip ortak plan ve paylaşımlı alanlar kurmasını sağlayan Muse Network özelliğini tanıttı.",
       "de": "Meta stellte Muse Network vor, womit sich persönliche Muse-Agenten verschlüsselt vernetzen und Termine oder gemeinsame Bereiche koordinieren lassen.",
       "en": "Meta introduced Muse Network, letting personal Muse agents collaborate over encrypted channels and share interactive planning spaces with user approval controls."
+    },
+    {
+      "url": "https://openai.com/index/animating-worlds",
+      "tr": "OpenAI, sanatçıların Voyager üzerinden kod yazıp 3B araçları kullanabilen GPT-Ada modeliyle düzenlenebilir animasyonlar üretebileceğini gösterdi.",
+      "de": "OpenAI zeigte, wie Künstler mit GPT-Ada über Voyager voll editierbare 3D-Animationen mit professionellen Werkzeugen erstellen.",
+      "en": "OpenAI showcased how artists can create editable animations through OpenAI Voyager using GPT-Ada to write code and drive 3D tools."
+    },
+    {
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "tr": "Anthropic, matematiksel bilgiyi Lean dilinde biçimselleştiren 356 bin dosya ve 77 milyon satırlık açık araştırma projesini paylaştı.",
+      "de": "Anthropic stellte ein Forschungsprojekt vor, das 24.957 mathematische Definitionen in 356.248 Lean-Dateien mit rund 77 Millionen Zeilen bündelt.",
+      "en": "Anthropic published research tooling toward a formalized math library spanning 24,957 definitions across 356,248 Lean files and roughly 77 million lines."
     }
   ],
   "hn": [
@@ -2889,23 +2924,19 @@
   "disarida": [
     {
       "olay": "Gewalttat: Mann auf offener Straße bei Hannover erschossen",
-      "neden": "Yerel adli asayiş vakası olduğu ve zeit.de sayfası tarayıcıda açılamadığı için dışarıda bırakıldı."
+      "neden": "Yerel adli asayiş vakası olduğu için seçki dışında bırakıldı."
     },
     {
       "olay": "Zehn Verletzte nach Explosion in Wohnhaus in Sachsen",
-      "neden": "Yerel piroteknik kaynaklı olayda birincil kaynaklar (tagesschau.de) açılamadığı için dışarıda bırakıldı."
-    },
-    {
-      "olay": "Papst Leo XIV.: Friede soll sich in der Welt ausbreiten",
-      "neden": "Guardian alan adı sınırını aşmamak ve ZDF/DLF alternatifini henüz doğrulamamak adına kısa bırakıldı."
+      "neden": "Yerel olay olduğu ve uluslararası etkisi sınırlı kaldığı için seçki dışında bırakıldı."
     },
     {
       "olay": "Sydney records coldest Christmas in 14 years",
-      "neden": "dw.com tarayıcıda engellendi ve küresel etki sınırlı olduğu için dışarıda bırakıldı."
+      "neden": "Küresel etkisi sınırlı mevsimsel hava olayı olduğu için seçki dışında bırakıldı."
     },
     {
       "olay": "Cumhurbaşkanı Erdoğan'dan Guterres'e teşekkür!",
-      "neden": "Protokol teşekkür açıklaması olduğu için dışarıda bırakıldı."
+      "neden": "Protokol teşekkür mesajı olduğu için seçki dışında bırakıldı."
     },
     {
       "olay": "Yunan basını, KAAN'ın yeni prototipinin ilk uçuşunu ve hava gücü dengelerine etkisini değerlendirdi",
@@ -2913,7 +2944,7 @@
     },
     {
       "olay": "AfD-Regierung - Besonders kritisiertes Justizministerium in Sachsen-Anhalt verspricht: Kein politischer Druck auf Richte",
-      "neden": "Deutschlandfunk erişilemedi; konu almanya bölümündeki de-sachsen-anhalt-justiz maddesinde işlendi."
+      "neden": "Konu almanya bölümündeki de-sachsen-anhalt-justiz maddesinde işlendi."
     }
   ]
 }
