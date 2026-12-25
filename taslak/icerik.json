@@ -1037,7 +1037,7 @@
       "mix": "tr",
       "tr": [
         "Ankara 27. Asliye Ceza Mahkemesi, “Ailem Güvende” operasyonları kapsamındaki Kaos GL davasının 24 Aralık'taki ilk duruşmasında tüm tutuklu sanıkları tahliye etti.",
-        "Gazeteci Tuğba Tekerek ile dört yönetim kurulu üyesi üç ayı aşkın süredir tutukluydu; toplam 17 sanıklı dava sürüyor. İHD ve TİHV verilerine göre 12 Eylül'den bu yana operasyonlarda en az 259 kişi gözaltına alındı, 102 kişi tutuklandı ve altı dernek hakkında kapatma davası açıldı."
+        "Gazeteci Tuğba Tekerek ile dört yönetim kurulu üyesi üç ayı aşkın süredir tutukluydu; toplam 17 sanıklı dava sürüyor. İHD ve TİHV verilerine göre 12 Eylül'den bu yana operasyonlarda en az 259 gözaltı ile 102 tutuklama kaydedildi ve altı dernek hakkında kapatma davası açıldı."
       ],
       "de": [
         "Das 27. Strafgericht in Ankara entließ am 24. Dezember beim ersten Prozesstag im Kaos-GL-Verfahren alle fünf inhaftierten Angeklagten aus der Untersuchungshaft.",
@@ -2288,7 +2288,7 @@
       ],
       "en": [
         "Anthropic reported its free OSS Scanner sent 85,077 vulnerability findings across 594 enrolled open-source projects by December 15, with maintainers patching 21,337 issues.",
-        "Running the pipeline consumed $8.7 million in API capacity over two months, though Anthropic noted human maintainers still revise or rewrite most draft patches."
+        "Operating the tool used $8.7 million worth of API credits across two months, though Anthropic noted maintainers still revise or rewrite most proposed fixes."
       ],
       "kaynak": [
         [
@@ -3185,7 +3185,7 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "tr": "Mistral, temel bilimlerde açık ve yeniden üretilebilir yapay zekâ araçları geliştirecek bir düzine bilim insanından oluşan Mistral Discovery ekibini duyurdu. Şirket, Mistral 5 Flash ve Nano'nun CritPt ile RiemannBench testlerinde Claude Fable 5.1'i geçtiğini öne sürdü.",
       "de": "Mistral stellte Mistral Discovery vor, ein zunächst zwölfköpfiges Forschungsteam für offene Wissenschaftsmodelle mit Partnern wie CERN und CNRS. Laut eigenen Angaben liegen Mistral 5 Flash und Nano auf CritPt und RiemannBench vor Claude Fable 5.1.",
-      "en": "Mistral launched Mistral Discovery, a team of a dozen scientists building open AI tools for physics and math alongside partners like CNRS and CERN. Mistral reports Flash and Nano ahead of Claude Fable 5.1 on CritPt and RiemannBench."
+      "en": "Mistral launched Mistral Discovery, a team of a dozen scientists building open AI tools for physics and math alongside partners like CNRS and CERN. Mistral claims Flash and Nano outperformed Claude Fable 5.1 across CritPt and RiemannBench."
     },
     {
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
