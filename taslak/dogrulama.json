@@ -1,6 +1,6 @@
 {
-"imza": "a56d8101381e6542",
-"zaman": "2026-12-26T07:14",
+"imza": "993446851ec51f80",
+"zaman": "2026-12-26T07:24",
 "sonuc": [
 [
 "kriz-ukrayna-ateskes",
@@ -299,14 +299,8 @@
 [
 "hay-deutschlandticket-2027",
 "https://www.bahn.de/faq/deutschlandticket-aenderungen",
-"VAR",
-"66,80 Euro"
-],
-[
-"hay-deutschlandticket-2027",
-"https://www.bahn.de/faq/deutschlandticket-aenderungen",
-"YOK",
-"Preisanpassungsklausel"
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "hay-basiszins-2027",
@@ -713,32 +707,8 @@
 [
 "av-kktc-hukumet",
 "https://www.dailysabah.com/politics/elections/trnc-moves-closer-to-new-government-as-ctp-backs-coalition",
-"VAR",
-"28 seats in the 50-member legislature"
-],
-[
-"av-kktc-hukumet",
-"https://www.dailysabah.com/politics/elections/trnc-moves-closer-to-new-government-as-ctp-backs-coalition",
-"VAR",
-"Dec. 29"
-],
-[
-"av-kktc-hukumet",
-"https://www.dailysabah.com/politics/elections/trnc-moves-closer-to-new-government-as-ctp-backs-coalition",
-"VAR",
-"Jan. 4, 2027"
-],
-[
-"av-kktc-hukumet",
-"https://www.dailysabah.com/politics/elections/trnc-moves-closer-to-new-government-as-ctp-backs-coalition",
-"VAR",
-"Jan. 9"
-],
-[
-"av-kktc-hukumet",
-"https://www.dailysabah.com/politics/elections/trnc-moves-closer-to-new-government-as-ctp-backs-coalition",
-"VAR",
-"Sıla Usar Incirli"
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
 ],
 [
 "av-charles-ai-noel",
@@ -1762,21 +1732,27 @@
 ],
 [
 "tak-vierschanzen",
-"https://www.vierschanzentournee.com/",
+"https://www.vierschanzentournee.com/oberstdorf/",
 "VAR",
-"75"
+"Auftaktspringen in Oberstdorf"
 ],
 [
 "tak-vierschanzen",
-"https://www.vierschanzentournee.com/",
+"https://www.vierschanzentournee.com/oberstdorf/",
 "VAR",
-"Oberstdorf"
+"28. Dezember 2026"
 ],
 [
 "tak-vierschanzen",
-"https://www.vierschanzentournee.com/",
+"https://www.vierschanzentournee.com/oberstdorf/",
 "VAR",
-"Garmisch"
+"29. Dezember 2026"
+],
+[
+"tak-vierschanzen",
+"https://www.vierschanzentournee.com/oberstdorf/",
+"VAR",
+"40.000 Zuschauer"
 ],
 [
 "tak-nothing-4c",
@@ -1963,6 +1939,162 @@
 "https://www.justwatch.com/de/Serie/lazarus",
 "VAR",
 "Nocturne"
+],
+[
+"de-afd-inceleme",
+"https://www.independent.co.uk/news/world/europe/germany-states-possible-afd-ban-b3105153.html",
+"ESKI",
+"2026-12-18"
+],
+[
+"de-afd-inceleme",
+"https://www.independent.co.uk/news/world/europe/germany-states-possible-afd-ban-b3105153.html",
+"VAR",
+"Ten of the country's 16 federal states"
+],
+[
+"de-afd-inceleme",
+"https://www.independent.co.uk/news/world/europe/germany-states-possible-afd-ban-b3105153.html",
+"VAR",
+"November 2027"
+],
+[
+"de-afd-inceleme",
+"https://www.independent.co.uk/news/world/europe/germany-states-possible-afd-ban-b3105153.html",
+"VAR",
+"Friedrich Merz"
+],
+[
+"de-afd-inceleme",
+"https://www.independent.co.uk/news/world/europe/germany-states-possible-afd-ban-b3105153.html",
+"VAR",
+"Hendrik Wüst"
+],
+[
+"de-tiktok-avrupa",
+"https://www.dailysabah.com/business/economy/germany-wants-tiktok-to-enter-european-ownership-talks",
+"ACILAMADI",
+"HTTP Error 403: Forbidden"
+],
+[
+"rad-imamoglu-yok-dava",
+"https://www.sozcu.com.tr/ekrem-imamoglu-ile-ilgili-bir-dava-daha-ertelendi-p393687",
+"VAR",
+"28 Mayıs 2027'ye ertelendi"
+],
+[
+"rad-imamoglu-yok-dava",
+"https://www.sozcu.com.tr/ekrem-imamoglu-ile-ilgili-bir-dava-daha-ertelendi-p393687",
+"VAR",
+"YÖK Denetleme Kurulu üyelerinin"
+],
+[
+"kisa-erdogan-guterres",
+"https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-dan-guterres-e-tesekkur-3937891",
+"VAR",
+"Antonio Guterres ile gerçekleştirdiği telefon görüşmesinde"
+],
+[
+"kisa-erdogan-guterres",
+"https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-dan-guterres-e-tesekkur-3937891",
+"VAR",
+"Gazze ve Sudan başta olmak üzere"
+],
+[
+"haf-iss-uzay-yuruyusu",
+"https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+"VAR",
+"6 hours and 20 minutes"
+],
+[
+"haf-iss-uzay-yuruyusu",
+"https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+"VAR",
+"Anil Menon"
+],
+[
+"haf-iss-uzay-yuruyusu",
+"https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+"VAR",
+"Joshua Kutryk"
+],
+[
+"haf-iss-uzay-yuruyusu",
+"https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+"VAR",
+"Saturday (Dec. 26)"
+],
+[
+"haf-us-cin-busan",
+"https://www.bloomberght.com/abd-ile-cin-busan-mutabakati-ni-6-ay-uzatti-3798687",
+"VAR",
+"10 Temmuz 2027'ye kadar yürürlükte tutma"
+],
+[
+"haf-us-cin-busan",
+"https://www.bloomberght.com/abd-ile-cin-busan-mutabakati-ni-6-ay-uzatti-3798687",
+"VAR",
+"Scott Bessent"
+],
+[
+"haf-us-cin-busan",
+"https://www.bloomberght.com/abd-ile-cin-busan-mutabakati-ni-6-ay-uzatti-3798687",
+"VAR",
+"6 ay uzatarak"
+],
+[
+"ay-ruanda-gocmen",
+"https://www.independent.co.uk/news/world/europe/rwanda-migrants-deal-greece-switzerland-b3105021.html",
+"YOK",
+"Austria, Denmark, Germany, Greece and the Netherlands"
+],
+[
+"ay-ruanda-gocmen",
+"https://www.independent.co.uk/news/world/europe/rwanda-migrants-deal-greece-switzerland-b3105021.html",
+"VAR",
+"middle of 2027"
+],
+[
+"ay-ruanda-gocmen",
+"https://www.independent.co.uk/news/world/europe/rwanda-migrants-deal-greece-switzerland-b3105021.html",
+"VAR",
+"Vincent Biruta"
+],
+[
+"ay-vw-hindistan-vergi",
+"https://www.independent.co.uk/news/business/volkswagen-sokda-india-tax-court-b3102324.html",
+"YOK",
+"Bombay High Court rejected Volkswagen's challenge"
+],
+[
+"ay-vw-hindistan-vergi",
+"https://www.independent.co.uk/news/business/volkswagen-sokda-india-tax-court-b3102324.html",
+"VAR",
+"$1.2 billion tax demand"
+],
+[
+"ay-vw-hindistan-vergi",
+"https://www.independent.co.uk/news/business/volkswagen-sokda-india-tax-court-b3102324.html",
+"VAR",
+"12 years"
+],
+[
+"ay-openai-safety-cases",
+"https://openai.com/index/openai-safety-cases-update",
+"VAR",
+"at least 41 pauses in model output"
+],
+[
+"ay-openai-safety-cases",
+"https://openai.com/index/openai-safety-cases-update",
+"VAR",
+"Control Room"
+],
+[
+"ay-openai-safety-cases",
+"https://openai.com/index/openai-safety-cases-update",
+"VAR",
+"accounted for 33 of them"
 ],
 [
 "hn:51050196",
