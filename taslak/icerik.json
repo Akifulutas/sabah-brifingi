@@ -1916,7 +1916,7 @@
         "Dünya Etnospor Birliği Başkanı Necmeddin Bilal Erdoğan Moskova'da Rusya Devlet Başkanı Vladimir Putin ile görüştü; 2027 Etnospor Kültür Festivali'nin Rusya'da yapılması planlanıyor."
       ],
       "de": [
-        "Welt-Ethnosportbund-Chef Necmeddin Bilal Erdoğan traf in Moskau Wladimir Putin; das Ethnosport-Kulturfestival 2027 soll in Russland stattfinden."
+        "Der Vorsitzende des Weltverbands für traditionelle Sportarten, Necmeddin Bilal Erdoğan, traf in Moskau Präsident Wladimir Putin; das nächste Festival soll 2027 in Russland ausgerichtet werden."
       ],
       "en": [
         "World Ethnosport Confederation head Necmeddin Bilal Erdoğan met Russian President Vladimir Putin in Moscow as plans advance to hold the 2027 Ethnosport Festival in Russia."
@@ -2253,27 +2253,27 @@
     {
       "id": "tak-vierschanzen",
       "bolum": "takvim",
-      "tarih": "2026-12-27",
-      "bitis": "2027-01-01",
+      "tarih": "2026-12-28",
+      "bitis": "2026-12-29",
       "rozet": "kultur",
       "mix": "tr",
       "onem": 1,
       "tr": [
-        "75. Vierschanzentournee 27–28 Aralık Oberstdorf ve 30 Aralık–1 Ocak Garmisch etaplarıyla başlıyor.",
-        "Turnuva 6 Ocak'a dek sürecek ve kamu kanallarında canlı yayınlanıyor."
+        "75. Vierschanzentournee açılış etabı Oberstdorf'ta 28 Aralık'ta kadınlar, 29 Aralık'ta erkekler yarışıyla başlıyor.",
+        "Etkinlik Garmisch, Innsbruck ve Bischofshofen ayaklarıyla 6 Ocak'a dek sürecek."
       ],
       "de": [
-        "Die 75. Vierschanzentournee startet am 27. Dezember in Oberstdorf, gefolgt von Garmisch bis zum 1. Januar.",
-        "Die Gesamttournee endet am 6. Januar in Österreich."
+        "Das Auftaktspringen der Vierschanzentournee in Oberstdorf findet am 28. Dezember für die Damen und am 29. Dezember für die Herren statt.",
+        "Über 40.000 Zuschauer verfolgen jährlich den Tournee-Auftakt an der Schattenbergschanze."
       ],
       "en": [
-        "The 75th Four Hills Tournament opens in Oberstdorf on December 27 and continues in Garmisch through January 1.",
-        "Austrian legs wrap up on January 6."
+        "The Four Hills Tournament opens in Oberstdorf with women's competition on December 28 and men's competition on December 29.",
+        "More than 40,000 spectators attend the annual Schattenbergschanze opener."
       ],
       "kaynak": [
         [
           "Vierschanzentournee",
-          "https://www.vierschanzentournee.com/"
+          "https://www.vierschanzentournee.com/oberstdorf/"
         ]
       ]
     },
@@ -2918,6 +2918,225 @@
           "https://www.justwatch.com/de/Serie/lazarus"
         ]
       ]
+    },
+    {
+      "id": "de-afd-inceleme",
+      "bolum": "almanya",
+      "rozet": "siyaset",
+      "mix": "de",
+      "tr": [
+        "Almanya'da 16 eyaletten 10'u, AfD hakkında olası yasak ve kamu finansmanının kesilmesi dahil hukuki seçenekleri inceleyecek ortak çalışma grubu kurulmasını destekliyor.",
+        "Çalışma grubunun raporunu Kasım 2027'ye dek sunması bekleniyor; Başbakan Friedrich Merz ise marttaki mahkeme duruşmasını beklemek istiyor. Yasak kararını yalnız Federal Anayasa Mahkemesi verebiliyor."
+      ],
+      "de": [
+        "Zehn der 16 Bundesländer unterstützen eine Arbeitsgruppe mit dem Bund zur Prüfung möglicher Rechtsmaßnahmen gegen die AfD samt Verbots- und Finanzierungsfrage.",
+        "Ergebnisse werden bis November 2027 erwartet; Kanzler Friedrich Merz will zunächst ein Gerichtsurteil ab März abwarten. Über ein Parteiverbot entscheidet allein das Bundesverfassungsgericht."
+      ],
+      "en": [
+        "Ten of Germany's 16 states back forming a joint working group with Berlin to assess legal options against the AfD, including a ban or funding cutoff.",
+        "The group would report by November 2027; Chancellor Friedrich Merz prefers waiting for court hearings starting in March. Only the Constitutional Court can ban a party."
+      ],
+      "kaynak": [
+        [
+          "The Independent",
+          "https://www.independent.co.uk/news/world/europe/germany-states-possible-afd-ban-b3105153.html"
+        ]
+      ]
+    },
+    {
+      "id": "de-tiktok-avrupa",
+      "bolum": "almanya",
+      "rozet": "hukuk",
+      "mix": "de",
+      "tr": [
+        "Almanya Medya Bakanı Wolfram Weimer, TikTok'a Avrupa operasyonlarında en az yüzde 51 Avrupalı ortaklık görüşmeleri için 2027 ilk çeyreğine kadar süre tanıdı.",
+        "ByteDance'in sahibi olduğu platform teklifi reddederek AB'de veri korumasına 12 milyar avro yatırdığını belirtti. Çağrı, AB'nin TikTok'a kestiği 1,91 milyar avroluk rekor cezanın hemen ardından geldi."
+      ],
+      "de": [
+        "Medienminister Wolfram Weimer gibt TikTok bis zum ersten Quartal 2027 Zeit, über eine europäische Mehrheitsbeteiligung von mindestens 51 Prozent zu verhandeln.",
+        "Die Plattform wies den Vorstoß zurück und verwies auf 12 Milliarden Euro für Datenschutz in Europa. Zuvor hatte die EU eine Rekordstrafe von 1,91 Milliarden Euro verhängt."
+      ],
+      "en": [
+        "German Media Minister Wolfram Weimer gave TikTok until the first quarter of 2027 to signal readiness for talks on at least 51 percent European ownership.",
+        "TikTok rejected the demand, pointing to 12 billion euros invested in European data protection. The ultimatum follows the EU's record 1.91 billion euro fine."
+      ],
+      "kaynak": [
+        [
+          "Daily Sabah",
+          "https://www.dailysabah.com/business/economy/germany-wants-tiktok-to-enter-european-ownership-talks"
+        ]
+      ]
+    },
+    {
+      "id": "rad-imamoglu-yok-dava",
+      "bolum": "radar",
+      "yer": "turkiye",
+      "rozet": "hukuk",
+      "mix": "tr",
+      "tr": [
+        "Ekrem İmamoğlu'nun YÖK Denetleme Kurulu üyelerinin isimlerini açıkladığı iddiasıyla kişisel verileri yayma suçlamasından yargılandığı davanın ilk duruşması 28 Mayıs 2027'ye ertelendi.",
+        "Mahkeme erteleme kararını dosyadaki eksik hususların giderilmesi gerekçesiyle verdi."
+      ],
+      "de": [
+        "Der erste Verhandlungstag gegen Ekrem İmamoğlu wegen des Vorwurfs der Weitergabe personenbezogener Daten von YÖK-Prüfern wurde auf den 28. Mai 2027 vertagt.",
+        "Das Gericht begründete die Verschiebung mit noch fehlenden Unterlagen."
+      ],
+      "en": [
+        "The opening hearing in Ekrem İmamoğlu's trial over allegedly sharing personal data of YÖK inspection-board members was adjourned to May 28, 2027.",
+        "The court cited incomplete case items to be resolved before the next session."
+      ],
+      "kaynak": [
+        [
+          "Sözcü",
+          "https://www.sozcu.com.tr/ekrem-imamoglu-ile-ilgili-bir-dava-daha-ertelendi-p393687"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-erdogan-guterres",
+      "bolum": "kisa",
+      "yer": "turkiye",
+      "mix": "tr",
+      "tr": [
+        "Cumhurbaşkanı Erdoğan, görev süresinin sonuna yaklaşan BM Genel Sekreteri Antonio Guterres ile telefon görüşmesinde Gazze ve Sudan krizlerini ele alıp uyumlu çalışması için teşekkür etti."
+      ],
+      "de": [
+        "Präsident Erdoğan sprach telefonisch mit dem scheidenden UN-Generalsekretär António Guterres über Gaza und Sudan und dankte ihm für die Zusammenarbeit."
+      ],
+      "en": [
+        "President Erdoğan spoke by phone with outgoing UN Secretary-General António Guterres about Gaza and Sudan and thanked him for cooperation during his term."
+      ],
+      "kaynak": [
+        [
+          "Habertürk",
+          "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-dan-guterres-e-tesekkur-3937891"
+        ]
+      ]
+    },
+    {
+      "id": "haf-iss-uzay-yuruyusu",
+      "bolum": "hafta",
+      "tarih": "2026-12-24",
+      "rozet": "uzay",
+      "mix": "en",
+      "tr": [
+        "NASA astronotları Anil Menon ve Kanada Uzay Ajansı'ndan Joshua Kutryk, 24 Aralık'ta 6 saat 20 dakikalık uzay yürüyüşüyle ISS soğutma pompasını değiştirmeye başladı ancak sıkışan sıvı hattını sökemedi.",
+        "Arızalanan B hattı pompası 21 Aralık'ta kapanmıştı; ikinci yürüyüşün 26 Aralık'ta yapılması planlanıyor."
+      ],
+      "de": [
+        "Anil Menon und Joshua Kutryk begannen am 24. Dezember bei einem 6 Stunden und 20 Minuten langen Außeneinsatz den Tausch einer ISS-Kühlpumpe, scheiterten aber an einer festsitzenden Leitung.",
+        "Der nächste Versuch zur Reparatur des am 21. Dezember ausgefallenen B-Kreislaufs ist für den 26. Dezember geplant."
+      ],
+      "en": [
+        "Astronauts Anil Menon and Joshua Kutryk spent 6 hours and 20 minutes outside the ISS on December 24 starting a coolant-pump swap, but a stuck fluid line stalled removal.",
+        "The B-side loop shut down on December 21; a follow-up spacewalk is scheduled for December 26."
+      ],
+      "kaynak": [
+        [
+          "Space.com",
+          "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+        ]
+      ]
+    },
+    {
+      "id": "haf-us-cin-busan",
+      "bolum": "hafta",
+      "tarih": "2026-12-23",
+      "rozet": "ekonomi",
+      "mix": "en",
+      "tr": [
+        "ABD ve Çin, ticari gerilimi sınırlayan Busan mutabakatını altı ay daha uzatarak 10 Temmuz 2027'ye kadar yürürlükte tutma konusunda anlaştı.",
+        "Ekim 2025'te kurulan ateşkes daha önce 10 Ocak 2027'ye kadar uzatılmıştı; yeni karar ek tarifelerdeki ertelemeyi sürdürüyor."
+      ],
+      "de": [
+        "Die USA und China verlängerten das Handelsabkommen von Busan um sechs Monate bis zum 10. Juli 2027.",
+        "Damit bleibt die Aussetzung zusätzlicher Zölle über den bisherigen Stichtag 10. Januar hinaus in Kraft."
+      ],
+      "en": [
+        "The US and China agreed to extend their Busan trade truce by six months through July 10, 2027.",
+        "The extension postpones scheduled tariff escalations past the previous January 10 deadline."
+      ],
+      "kaynak": [
+        [
+          "Bloomberg HT",
+          "https://www.bloomberght.com/abd-ile-cin-busan-mutabakati-ni-6-ay-uzatti-3798687"
+        ]
+      ]
+    },
+    {
+      "id": "ay-ruanda-gocmen",
+      "bolum": "ay",
+      "tarih": "2026-12-18",
+      "rozet": "siyaset",
+      "mix": "en",
+      "tr": [
+        "Ruanda, aralarında Almanya'nın da bulunduğu beş AB ülkesinin sınır dışı kararı verilen göçmenlerini kabul etmeye yönelik anlaşmayı ocakta imzalamayı hedefliyor.",
+        "Avusturya, Danimarka, Almanya, Yunanistan ve Hollanda'nın 16 Kasım'da duyurduğu plan kapsamında ilk gönderimler 2027 ortasında başlayabilir."
+      ],
+      "de": [
+        "Ruanda peilt für Januar ein Abkommen mit fünf EU-Staaten samt Deutschland über die Aufnahme abgelehnter Migranten an.",
+        "Erste Überstellungen aus Österreich, Dänemark, Deutschland, Griechenland und den Niederlanden könnten Mitte 2027 folgen."
+      ],
+      "en": [
+        "Rwanda aims to sign a January agreement accepting rejected migrants from five EU states including Germany.",
+        "Under the November 16 plan involving Austria, Denmark, Germany, Greece, and the Netherlands, initial transfers could start mid-2027."
+      ],
+      "kaynak": [
+        [
+          "The Independent",
+          "https://www.independent.co.uk/news/world/europe/rwanda-migrants-deal-greece-switzerland-b3105021.html"
+        ]
+      ]
+    },
+    {
+      "id": "ay-vw-hindistan-vergi",
+      "bolum": "ay",
+      "tarih": "2026-12-14",
+      "rozet": "otomotiv",
+      "mix": "en",
+      "tr": [
+        "Bombay Yüksek Mahkemesi, Hindistan vergi idaresinin Volkswagen'e yönelik 1,2 milyar dolarlık 12 yıllık ithalat vergisi incelemesini sürdürmesine 14 Aralık'ta izin verdi.",
+        "Karar uyuşmazlığın esasına girmedi; Volkswagen'in Yüksek Mahkeme'ye itiraz hakkı bulunuyor."
+      ],
+      "de": [
+        "Der Bombay High Court erlaubte den indischen Steuerbehörden am 14. Dezember, eine zwölfjährige Nachprüfung über 1,2 Milliarden Dollar gegen Volkswagen fortzusetzen.",
+        "Volkswagen kann gegen die Verfahrensentscheidung vor dem Obersten Gericht berufen."
+      ],
+      "en": [
+        "The Bombay High Court cleared Indian authorities on December 14 to pursue a 12-year, 1.2 billion dollar import-tax probe into Volkswagen.",
+        "The procedural ruling leaves merits undecided; Volkswagen can appeal to India's Supreme Court."
+      ],
+      "kaynak": [
+        [
+          "The Independent",
+          "https://www.independent.co.uk/news/business/volkswagen-sokda-india-tax-court-b3102324.html"
+        ]
+      ]
+    },
+    {
+      "id": "ay-openai-safety-cases",
+      "bolum": "ay",
+      "tarih": "2026-12-22",
+      "rozet": "aiguvenlik",
+      "mix": "en",
+      "tr": [
+        "OpenAI, tüm araştırma çıkarım işlerinde Control Room üzerinden onaylı güvenlik dosyası şartı getirdiğini ve eylül ile kasım arasında 41 kez model çıktısını durdurduğunu 22 Aralık'ta açıkladı.",
+        "Durdurmaların 33'ü izleme ve kontrol aksaklıklarından, 8'i model davranışı incelemelerinden kaynaklandı."
+      ],
+      "de": [
+        "OpenAI teilte am 22. Dezember mit, dass jeder Forschungsjob per Control Room ein genehmigtes Safety Case verlangt; zwischen September und November wurde die Ausgabe 41-mal gestoppt.",
+        "Davon betrafen 33 Fälle Überwachungsmängel und acht Untersuchungen zum Modellverhalten."
+      ],
+      "en": [
+        "OpenAI reported on December 22 that Control Room now enforces approved safety cases for every research inference job, logging 41 output pauses from September through November.",
+        "Monitoring or control failures accounted for 33 pauses, while behavior investigations triggered eight."
+      ],
+      "kaynak": [
+        [
+          "OpenAI",
+          "https://openai.com/index/openai-safety-cases-update"
+        ]
+      ]
     }
   ],
   "lab": [
@@ -2932,6 +3151,30 @@
       "tr": "Anthropic, biçimsel matematik kanıtlarını yapılandırmaya ve doğrulamaya yönelik araç çalışmasını 23 Aralık'ta yayımladı.",
       "de": "Anthropic veröffentlichte am 23. Dezember ein Forschungsprojekt über Werkzeuge zum Aufbau einer Bibliothek formaler Mathematikbeweise.",
       "en": "Anthropic published a December 23 research note outlining tools aimed at curating a verified library of formalized mathematics."
+    },
+    {
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "tr": "Meta, 21 Aralık'ta kişisel AI ajanlarını şifreli kanalla birbirine bağlayarak takvim ve plan koordine etmeyi sağlayan Muse Network ve paylaşımlı alanları duyurdu.",
+      "de": "Meta stellte am 21. Dezember das Muse Network vor, über das persönliche KI-Agenten verschlüsselt Pläne koordinieren und geteilte Räume nutzen können.",
+      "en": "Meta introduced Muse Network and shared spaces on December 21, letting personal AI agents coordinate plans over encrypted channels."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "tr": "Google DeepMind başkan yardımcısı Melvin Johnson, 100.000'den fazla Google mühendisinin ajan öncelikli akışa geçtiğini ve Gemini Helium'un Hydrogen'e göre yüzde 40'tan fazla daha az çıkış tokenı kullandığını açıkladı.",
+      "de": "Google-DeepMind-VP Melvin Johnson erklärte, über 100.000 Ingenieure arbeiteten agentenbasiert und Gemini Helium verbrauche über 40 Prozent weniger Output-Tokens als Hydrogen.",
+      "en": "Google DeepMind VP Melvin Johnson said over 100,000 Google engineers use agent-first workflows and Gemini Helium cuts output tokens by over 40 percent versus Hydrogen."
+    },
+    {
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "tr": "Berkeley fizikçisi Ben Safdi, aksiyon karanlık madde deneyinde Claude ile 130.000 satırdan fazla C++ ve 37.000 satır Python kodu yazıp deney maliyetini yarıya indirdiklerini paylaştı.",
+      "de": "Berkeley-Physiker Ben Safdi berichtete, mit Claude über 130.000 Zeilen C++ und 37.000 Zeilen Python für das CAL-Dunkle-Materie-Experiment entwickelt zu haben.",
+      "en": "UC Berkeley physicist Ben Safdi detailed using Claude to build over 130,000 lines of C++ and 37,000 lines of Python for axion dark-matter detector design."
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "tr": "Apple araştırmacıları, sorgu ve öğe tarafını birlikte eğiten CoGR arama çerçevesinin dahili testte F1 puanını yüzde 10,9, WANDS testinde yüzde 36,1 artırdığını yayımladı.",
+      "de": "Apple-Forscher stellten CoGR vor, ein Retrieval-Verfahren mit gemeinsamen LLM-Generatoren, das den F1-Wert intern um 10,9 und auf WANDS um 36,1 Prozent steigerte.",
+      "en": "Apple researchers published CoGR, a co-evolving generative retriever improving F1 by 10.9 percent internally and 36.1 percent on WANDS."
     }
   ],
   "hn": [
@@ -2973,6 +3216,78 @@
     {
       "olay": "Explosion in Jülich an Heiligabend: Vermisster wohl tot",
       "neden": "Yerel konut patlaması ve arama çalışması; geniş kamu güvenliği tehdidi içermiyor."
+    },
+    {
+      "olay": "Ekvador'da heyelan: 17 kişi hayatını kaybetti",
+      "neden": "dun-peru-ekvador-heyelan maddesinde Peru heyelanıyla birlikte işlendi."
+    },
+    {
+      "olay": "Başkentte \"sanal tetik\" operasyonu: 11 şüpheli gözaltına alındı",
+      "neden": "Gözaltı aşamasındaki yerel asayiş operasyonu; yeni bir düzenleme içermiyor."
+    },
+    {
+      "olay": "Vatikan - Papst Leo XIV. spendet Weihnachtssegen",
+      "neden": "Geleneksel Noel ayini mesajı; acil güvenlik kararı veya yeni politika içermiyor."
+    },
+    {
+      "olay": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "neden": "Vatikan Noel mesajının İngilizce tekrarı; ayrı bir karar içermiyor."
+    },
+    {
+      "olay": "Türkiye Kupası son 16 turu eşleşmeleri belli oldu",
+      "neden": "Spor kura çekimi; haber önceliğinde kriz, ekonomi ve yaşam başlıklarının gerisinde bırakıldı."
+    },
+    {
+      "olay": "Winter - Starke Schneefälle schneiden Orte in Tirol von Außenwelt ab",
+      "neden": "Bölgesel hava olayı; Almanya ve NRW'de doğrudan ulaşım uyarısı bildirmiyor."
+    },
+    {
+      "olay": "Altında son durum: Gram ve çeyrek altın kaç TL oldu? Altın fiyatları ne kadar? (26 Aralık 2026)",
+      "neden": "Gün içi altın fiyatları otomatik piyasa tablosunda zaten sunuluyor."
+    },
+    {
+      "olay": "Unwetter: Nach heftigen Stürmen – 115.000 US-Haushalte zu Weihnachten ohne Strom",
+      "neden": "dun-abd-firtina maddesinde daha güncel 200.000 kesinti verisiyle işlendi."
+    },
+    {
+      "olay": "Ins Gleisbett geraten – Regionalbahn schleift Auto fast 100 Meter weit mit",
+      "neden": "Yerel demiryolu kazası; geniş kamu güvenliği veya ulaşım politikası etkisi yok."
+    },
+    {
+      "olay": "Eren Bülbül'e ve annesine hakaret eden şüpheli tutuklandı",
+      "neden": "Bireysel adli vaka; ülke çapında politika değişikliği içermiyor."
+    },
+    {
+      "olay": "Die neue „Harry Potter“-Serie verzaubert mit viel Herz",
+      "neden": "Dizi incelemesi ve magazin içeriği; haber önceliğinde dışarıda bırakıldı."
+    },
+    {
+      "olay": "Außergerichtliche Einigung: Jens Spahn zieht Strafantrag gegen Ski Aggu zurück",
+      "neden": "Bireysel uzlaşma ve magazin gündemi; kamu politikası etkisi yok."
+    },
+    {
+      "olay": "İstanbul Boğazı'nda gemi trafiği açıldı",
+      "neden": "Kısa süreli deniz trafiği aksaması sona erdi; kalıcı bir değişiklik içermiyor."
+    },
+    {
+      "olay": "NFL: Amon-Ra St. Brown plant Einsatz mit gebrochener Rippe",
+      "neden": "Bireysel spor sakatlık haberi; genel haber önceliğinin dışında bırakıldı."
+    },
+    {
+      "olay": "\"Diploma neyin karşılığında verildi\"",
+      "neden": "Siyasi polemik açıklaması; somut bir mahkeme kararı veya düzenleme içermiyor."
+    },
+    {
+      "olay": "DSDS: Judith Lefeber mit nur 45 Jahren gestorben",
+      "neden": "Bireysel magazin ölümü; genel haber önceliğinin dışında bırakıldı."
+    },
+    {
+      "olay": "Polizei nimmt zwei Insassen fest: Geiselnahme in niederländischer Klinik beendet",
+      "neden": "Yerel klinik olayı polis müdahalesiyle sona erdi; geniş etki taşımıyor."
+    },
+    {
+      "olay": "Mkit 52 Jahren: Hilary Swank zum dritten Mal Mutter geworden",
+      "neden": "Magazin haberi; haber önceliğinin dışında bırakıldı."
     }
   ]
 }
