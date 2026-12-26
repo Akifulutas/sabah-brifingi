@@ -1,0 +1,1398 @@
+# olaylar.txt icinde olmayan tekil basliklar; sinir asilirsa kalani adaylar.tsv dosyasinda
+## AI Anthropic
+1 23.12 21:39 tools for a golden library (tarih = son degisiklik, sayfadan dogrula)
+2 23.12 21:12 oss scanner dec 2026 (tarih = son degisiklik, sayfadan dogrula)
+## AI ClaudeCode-Surum
+3 24.12 04:55 v2.1.358
+## AI Codex-Surum
+4 25.12 05:38 0.181.0-alpha.22
+5 25.12 02:50 0.181.0-alpha.21
+6 25.12 01:00 0.181.0-alpha.20
+7 24.12 23:25 0.181.0-alpha.19
+8 24.12 19:17 0.181.0-alpha.18
+9 24.12 17:38 0.181.0-alpha.17
+10 24.12 15:59 0.181.0-alpha.16
+11 24.12 04:38 0.181.0-alpha.15
+12 24.12 02:44 0.181.0-alpha.14
+13 24.12 00:48 0.181.0-alpha.13
+14 23.12 22:22 0.181.0-alpha.12
+15 23.12 20:37 0.181.0-alpha.11
+16 23.12 17:25 0.181.0-alpha.10
+17 23.12 14:08 0.181.0-alpha.9
+18 23.12 12:16 0.181.0-alpha.8
+## AI HF-Makaleler
+19 23.12 20:00 [79 oy] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations
+20 23.12 20:00 [31 oy] RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
+21 23.12 20:00 [24 oy] PixRenderer: VAE-Free Streaming Generative Reference Rendering
+22 23.12 20:00 [110 oy] RSIBench: Can AI Agents Improve Their Own Harnesses?
+23 23.12 20:00 [136 oy] 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements
+24 22.12 20:00 [47 oy] Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate
+25 22.12 20:00 [32 oy] LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence
+26 22.12 20:00 [36 oy] WorldVerse: Any Views To Compose, One World To Traverse
+27 22.12 20:00 [22 oy] Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training
+## AI SimonWillison
+28 26.12 06:10 Quoting Sholto Douglas, Anthropic
+29 25.12 16:45 Pelican brass band Christmas carols
+30 25.12 12:31 How I build and release Datasette plugins (Datasette Advent Day 25)
+31 24.12 23:58 Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)
+32 24.12 00:55 Datasette Edit (Datasette Advent Day 23)
+## AI TheDecoder
+34 25.12 20:35 FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use
+35 25.12 19:45 Nvidia's open-source nano-code2video agent turns code into editable 3D scenes
+37 25.12 15:32 OpenAI explains how your personal data shapes what ChatGPT finds on the web
+38 25.12 11:15 AI agents still struggle to turn meeting videos into finished file edits, study shows
+39 25.12 10:20 New text models aim to fool AI detectors into thinking a human wrote the text
+40 25.12 09:00 Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds
+42 24.12 12:46 Gemini Helium for cyber is Google's latest AI model for cyber defense
+43 24.12 12:23 Anthropic requires Claude grant applicants to waive claims over similar independent research
+## BILIM ESA
+44 23.12 14:56 Hera’s asteroids spotlit in sunlight
+## BILIM IEEE
+45 24.12 20:00 IEEE Commemorates 150 Years of the Telephone
+46 24.12 15:00 Humanoid Robots Take a Step Back From Legs
+47 23.12 15:00 Guarding the Planet from Solar Storms
+48 23.12 13:17 Can Microfluidics Solve the Biggest Data Center Cooling Challenges?
+## BILIM NASA
+49 26.12 06:05 APOD: 2026 December 26 – Starry Night by Jean-François Millet
+50 25.12 06:05 APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
+52 24.12 06:05 APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
+53 23.12 23:42 Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars
+54 23.12 18:00 NASA’s MoonFall Lunar Drones Taking Shape at JPL
+56 23.12 16:53 Christmas in Low Earth Orbit
+## BILIM PhysOrg
+57 25.12 21:20 Fossils reveal a tiny hoofed mammal that roamed India millions of years ago
+58 25.12 18:20 Ancient bones suggest Neanderthals may not have been the cannibals we thought they were
+59 25.12 17:00 New mouse brain map offers a clearer picture of how mammalian brains are wired
+60 25.12 15:30 Two intensely star-forming galaxies confirmed in the universe's first billion years
+61 25.12 13:00 Which molecular properties allow us to detect smells? It depends on the smell
+62 25.12 12:40 Expert study says Venezuela's twin quakes may have killed almost 35,000
+65 24.12 21:20 JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core
+66 24.12 20:00 Custom protein scaffolds guide crystal growth with atomic precision
+67 24.12 19:00 Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu
+68 24.12 19:00 How a parasite rewrites the rules of protein production
+70 24.12 18:20 Changing laser color redirects electrons from a single molecule without moving the beam
+72 24.12 18:00 Molecular shape helps sensor tell similar gas molecules apart
+73 24.12 17:40 Wider pay gaps within unions can weaken their ability to collectively bargain
+74 24.12 17:20 Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet
+75 24.12 17:20 Model screens CO₂ storage scenarios faster than full-physics simulations
+76 24.12 17:00 Bacteria can share defenses against viruses, a potential hurdle for phage therapy
+77 24.12 17:00 Mosquitoes that don't bite humans reveal a smaller hearing gap between males and females
+79 24.12 16:40 Researchers calculate how flying-focus laser pulses can increase gamma-ray yield
+... +12
+## BILIM Spektrum
+92 26.12 10:15 Eine Höhle voller tödlichen Viren - und liebe Grüße vom Rotkehlchen
+93 26.12 08:14 Gehirnwäsche im Tiefschlaf: Schutz vor Alzheimer? | Verena Dzialas (Sc
+94 26.12 08:00 Wie groß ist der Umkreisradius?
+95 26.12 08:00 Wissenschaftlicher Jahresrückblick: Die eindrucksvollste Forschung aus 2026
+96 26.12 07:15 Outtakes 2026 • Urknall Weltall und das Leben | UWudL-Team
+97 26.12 07:14 Die tragische Geschichte von Beagle 2
+98 26.12 07:13 Der nerdige Jahresrückblick 2026
+99 25.12 15:00 Leser fragen – Experten antworten: Wie entstehen Absorptionslinien?
+100 25.12 12:00 Die fabelhafte Welt der Mathematik: Die Mathematik hat kein Ende – diese Kolumne leider schon
+101 25.12 11:00 Eine Prise Chemie: Warum Riesling immer öfter nach Sprit schmeckt
+102 25.12 10:00 Hyperlokale Windvorhersage: Wie der Wind vor der eigenen Haustür weht
+103 25.12 09:15 Rainer Goebel: High-Res fMRI in Clinical Application
+104 25.12 08:00 Gerontopsychologie: Ein Lautsprecher gegen die Einsamkeit?
+105 25.12 08:00 Wie wird hier ein spiegelsymmetrisches Muster gebildet?
+106 25.12 07:13 Hinter den Kulissen der Wissenschaftspodcasts
+107 25.12 07:13 Frohe Weihnachten!
+108 24.12 16:00 Arcade-Spiele für die Cybersicherheit: Tetris, Pong und Co. erschweren Hackerangriffe
+109 24.12 14:00 Weihnachten: Wie das Christkind ins Wohnzimmer kam
+## BILIM idw
+110 23.12 17:08 Bonn Researchers Visualize an Early Step in the Inflammatory Response
+111 23.12 17:08 Bonner Forschende machen einen frühen Schritt der Entzündungsreaktion sichtbar
+112 23.12 16:03 New center for light-based artificial intelligence
+113 23.12 16:03 Neues Zentrum für lichtbasierte künstliche Intelligenz
+114 23.12 15:02 Stammzelltransplantation: Neues Immunsystem trifft auf altes in der Haut
+115 23.12 13:32 Projekt UPLIFT: Tiefe Geothermie effizienter machen
+## DE Bundestag-hib
+117 23.12 15:44 Auskünfte der Bundesregierung zu den Nord-Stream-Leitungen
+118 23.12 15:44 Unterhaltsvorschuss in den Jahren 2020 bis 2026
+119 23.12 15:44 Kostentreiber beim Wohnungsbau
+120 23.12 15:44 Transmänner" und "Transfrauen" in Kriminalstatisktik
+121 23.12 15:44 Organ- und Gewebespenden in Deutschland
+122 23.12 15:44 Umsetzung des deutsch-italienischen Aktionsplans
+123 23.12 15:44 Phosphorversorgung und -rückgewinnung in Deutschland
+124 23.12 15:44 Juristische Expertise in Bundesministerien
+125 23.12 15:44 Finanzierungsmöglichkeiten für Startups und Scaleups
+126 23.12 15:44 Zahlungen an die Vereinten Nationen thematisiert
+127 23.12 15:44 Folgen der Ausschreibungen in der Hilfsmittelversorgung
+128 23.12 15:44 Investitionsfonds für Wohnungsbau wird aufgelegt
+129 23.12 15:20 AfD fragt nach Ausgaben zum Schutz von IT-Systemen
+131 23.12 15:20 AfD fragt zu Ausgaben aus Infrastruktur-Sondervermögen
+## DE DLF
+133 26.12 11:00 Anhänger von Netanjahu - Wieder Proteste von Regierungsgegnern in Tel Aviv angekündigt
+134 26.12 11:00 Medienrecherche - Zügiger Beginn von Krebsbehandlungen: Fast alle Krankenhausträger in England verfehlen laut "Guardian" die geste
+135 26.12 11:00 Internationale Sicherheit - "Gefährlich" und "inakzeptabel": Reaktionen nach Abschuss von Marschflugkörper über Finnland
+137 26.12 11:00 Nach Parlamentswahl - Nicht anerkannte Türkische Republik Nordzypern vor Regierungswechsel
+138 26.12 11:00 "Verstoß gegen Völkerrecht" - Kuwait macht irakische Milizen für Luftangriffe verantwortlich
+140 26.12 11:00 Damaskus - Ehemaliger syrischer Vize-Verteidigungsminister des Assad-Regimes festgenommen
+143 26.12 11:00 El Niño - 73 bestätigte Todesopfer nach Erdrutsch im Südosten Perus
+146 26.12 11:00 Christentum - Griechisch-orthodoxer Metropolit Augoustinos erinnert zu Weihnachten an Leid in der Welt
+147 26.12 11:00 Australien - Niedrige Temperaturen und Stromausfall statt Hitze an Weihnachten
+148 26.12 11:00 Historie - Ein Imperium tritt ab: 35 Jahre Ende der Sowjetunion
+151 26.12 11:00 Antisemitismus - Direktorin des Jüdischen Museums in Frankfurt kritisiert fehlenden Einsatz der Zivilgesellschaft
+155 26.12 11:00 Nationaler Sicherheitsrat - Von Notz: Regierung nutzt Gremium nicht ausreichend
+156 26.12 11:00 Deutscher Wetterdienst - 2026 wohl weniger Tornados als im Durchschnitt
+158 26.12 11:00 Filmfestival - Berlinale: Keine Erhöhung der Ticketpreise geplant
+... +32
+## DE FAZ
+205 26.12 10:49 Uhr von Patek Philippe: Eine geht noch
+206 26.12 10:45 Was kommt 2027?: Die Elphi wird zehn Jahre alt
+207 26.12 10:38 Rhein-Main-Liveblog: Frankfurt: Streifenwagen mit Pyrotechnik beschossen
+208 26.12 10:38 Kika und Kultur: Was Mario Voigt in Thüringen für den ÖRR bündeln will
+209 26.12 10:34 Pisco Sour in Peru: Mit dem Kopf in den Wolken
+210 26.12 10:30 Das Depot startet: Die besten Angebote für die Altersvorsorge
+211 26.12 10:29 Hofgeismar: Nachbarn retten 88 Jahre alten Mann aus brennendem Haus
+212 26.12 10:20 Klassiker im Segeln: Die Promi-Maxi erfüllt ihr Versprechen bei Sydney-Hobart
+213 26.12 10:04 Muse, Dots und Co.: Wie gut funktioniert ein persönlicher KI-Assistent?
+214 26.12 10:00 Aromatische Ringe: Wie ein Bakterium Schadstoffe abbaut
+216 26.12 09:39 Soziale Medien: „Die Dauer allein definiert keine Sucht“
+217 26.12 09:26 Boxing Day: „Hürzeler hat seinen Weihnachtsfluch überwunden“
+218 26.12 09:11 Miniaturhäuser: Da baut sich was zusammen
+219 26.12 09:04 Soziologie: Was die Spendenbereitschaft verrät
+... +47
+## DE LTO
+290 26.12 10:20 EGMR Sollte man kennen: Die wichtigsten EGMR-Entscheidungen 2026
+291 25.12 09:15 BVerfG Sollte man kennen: Die wichtigsten BVerfG-Entscheidungen 2026
+292 24.12 11:58 Verurteilten Straftäter zum Büroleiter gemacht: Richterbund fordert Erklärung von AfD-Justizminister
+## DE Netzpolitik
+293 26.12 10:37 KW 52: Die Woche, in der uns Optimismus angesteckt hat
+294 26.12 07:13 Widerstand gegen Überwachung: Zwei Leben für Grundrechte
+295 25.12 09:58 Interview mit Michel Küppers: „Hinter der Forderung nach Bürokratieabbau stehen Verteilungskonflikte“
+296 25.12 08:08 Im Livestream oder vor Ort: 17 spannende Vorträge auf dem Chaos Communication Congress
+## DE SZ
+300 25.12 15:04 Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen
+## DE Spiegel
+304 26.12 09:19 Lebensmittel retten: Wie Foodsharing gegen die Verschwendung im Einzelhandel hilft
+305 26.12 09:14 Eine rätselhafte Patientin: Woher kommen die Lähmungen?
+306 26.12 09:13 Neue Routinen entwickeln: Wie wir Gewohnheiten wirklich verändern können
+308 26.12 08:55 News beim SPIEGEL: Diese Eilmeldungen haben Sie 2026 am meisten interessiert
+311 26.12 08:08 Österreich: Wie der frühere Parlamentschef die Wähler gegen sich aufbringt
+315 26.12 07:08 Psychologie: Heilkraft des Schweigens – Was Stille unserer Psyche bringt
+316 26.12 06:42 Afghanistan: Tagebuch der Entrechtung einer jungen Frau – Podcast
+317 26.12 06:29 Antarktis: Jüngste Südpol-Soloexpedition – Einsamkeit und Extremerfahrungen
+318 26.12 06:26 Anke Engelke in »Eine halbe Stunde ist viel Zeit«: Slapstick als Kunstform
+319 26.12 06:14 Familie und Einzelkinder: Warum ich kein zweites Kind will
+320 26.12 05:30 Eltern nach der Trennung: Welches Betreuungsmodell passt zu Ihrer Familie?
+324 25.12 21:51 Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland
+325 25.12 21:25 Ozempic verändert Ernährungsgewohnheiten - mit wirtschaftlichen und sozialen Folgen
+327 25.12 20:05 Rutger Bregman: »Wir sollten moralisch gierig sein. Und dabei wie Banker und Berater vorgehen«
+... +29
+## DE Tagesschau
+370 26.12 09:47 Sydney Hobart Yacht Race, Gedenken an Tsunami, Gebet in Varanasi
+371 26.12 09:45 tagesschau in 100 Sekunden
+374 26.12 09:10 Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten
+378 26.12 05:02 tagesschau in 100 Sekunden
+379 26.12 03:51 Chile schließt Kupfermine wegen Umweltzerstörung
+381 26.12 03:06 tagesschau in 100 Sekunden
+382 25.12 23:36 tagesschau
+385 25.12 21:15 tagesschau mit Gebärdensprache
+387 25.12 20:28 tagesschau 20:00 Uhr
+388 25.12 20:27 tagesschau
+389 25.12 20:24 tagesschau in 100 Sekunden
+390 25.12 20:24 Bilanz der Weihnachtsmärkte
+391 25.12 20:21 EU: Sorgenvoller Blick auf viele Wahlen
+396 25.12 19:41 Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren
+... +6
+## DE Volksverpetzer
+416 23.12 17:00 5 Fakten gegen rechte Sprüche: So überlebst du Weihnachten
+## DE Welt
+420 26.12 10:30 Premiere, Favoriten – und ein Rekord-Preisgeld
+421 26.12 10:21 „Werden mit Verzögerung ein blaues Wunder erleben“ – Pop warnt vor Heizkosten-Schock
+423 26.12 10:09 Finanzierung für wichtige Autobahnverbindung steht
+424 26.12 09:58 Eine Million SpaceX Satelliten – „Die Sicht auf den Sternenhimmel ist dann irgendwann verdeckt“
+425 26.12 09:55 „Objektiv ein Unternehmensschreck“ – CDU-Chef Evers sieht bereits negative Folgen von Rot-Grün-Rot
+426 26.12 09:36 „Unser Ziel ist es, das Rennen zu gewinnen“
+427 26.12 09:24 Merz lehnt Arbeitsgruppe zu AfD-Verbot ab – und erntet Kritik aus den eigenen Reihen
+428 26.12 09:19 „Schwer in Worte zu fassen“ – als sein Sohn das Spielfeld betritt, ist LeBron James gerührt
+429 26.12 09:17 „Das ist ein weiteres Warnsignal für die schwarz-rote Koalition“
+431 26.12 09:00 „Putin will den Menschen in Kiew das Leben unerträglich machen“
+433 26.12 08:40 Die Pflege als Verbrechen an alten, sparsamen Menschen
+434 26.12 08:37 Staatsanwaltschaft fordert mehr als 377 Jahre Haft für İmamoğlu
+436 26.12 08:33 „Da gehen bei mir die Alarmglocken an“
+437 26.12 08:27 „Zeit verfliegt im Alter, weil sich unser Gedächtnis verändert“
+... +31
+## DE ZDFheute
+488 26.12 11:01 Entdecken Sie das ZDF-Nachrichtenstudio
+489 26.12 11:01 Aktuelle Pressemitteilungen des ZDF
+490 26.12 10:48 Schlagzeilen
+491 26.12 10:48 Aktuelles zum Krieg in der Ukraine
+492 26.12 10:05 Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog
+493 26.12 10:03 Das sind die Favoriten der Vierschanzentournee 26/27
+494 26.12 10:01 Hier sehen Sie die Vierschanzentournee 2026/27
+495 26.12 09:09 Wie die Berliner Feuerwehr für Respekt wirbt und aufklärt
+497 26.12 08:39 Russland greift Kiew nach Weihnachtswaffenruhe an
+500 26.12 07:03 Wer den Bayern jetzt noch gefährlich werden kann
+501 26.12 06:08 Vögel richtig füttern - mit Fettfutter, Meisenknödel und Co.
+503 26.12 05:00 Jede Spur zählt
+506 25.12 21:56 Crowdfunding soll ältestes Industrieunternehmen retten
+508 25.12 17:46 Besinnlich bis heiter: Weihnachtsimpressionen aus aller Welt
+... +7
+## DE Zeit
+519 26.12 09:52 Zu schnell?: Auto von 18-Jährigem prallt in Kiel gegen ein Haus
+520 26.12 09:49 Trübes Wetter: Immer wieder mal Regen und zweistellige Temperaturen
+523 26.12 09:45 Unfall in Winzer: Betrunkener Traktorfahrer stürzt in Graben
+524 26.12 09:41 Forschung: Krebsmedikament «Made in Thüringen»? - Das ist die Idee
+526 26.12 09:34 Schokolade: Und ab wann verzichten Sie auf Schokolade?
+527 26.12 09:34 Agnes Callard: »Ein Leben in 15-Minuten-Blöcken kann nicht funktionieren«
+529 26.12 09:20 Industrie: Industrieverband warnt vor Abwanderung von Produktion
+531 26.12 09:14 Krieg gegen die Ukraine: Russland attackiert ukrainische Energie-Infrastruktur
+534 26.12 05:38 Kriminalität: Zigarettenautomat mit Pyrotechnik aufgesprengt
+535 26.12 05:00 Bücherpodcast: Feministische Tradwives, Fitnessmänner und Nazis in der Familie
+536 26.12 05:00 Britische Monarchie: Deutsche auf dem britischen Thron: Sophie von Hannover
+537 26.12 05:00 Winter in der Natur: Brauchen Thüringens Wildtiere Unterstützung im Winter?
+538 26.12 05:00 Nachbarschaftsstreit: Der falsche Verdacht und das Gartenhaus auf Sand
+539 26.12 05:00 Entwicklung: Wie eine Naturkatastrophe ungeborene Kinder prägen kann
+... +31
+## DE ntv
+599 26.12 10:14 Liverpools Problemkind Elliott: Englands U21-Superstar geht im Leih-Desaster unter
+600 26.12 09:48 Überfall auf Trenton 1776: Mit einem Angriff an Weihnachten rettete George Washington seine Armee
+601 26.12 09:47 Wege aus der Nachtleben-Krise: "20 bis 30 Prozent der Clubs stehen ganz kurz vor dem Aus"
+606 26.12 08:55 "Wärmster Tag jemals": Tel Aviv erlebt Hitzerekord an Weihnachten
+607 26.12 08:38 Haus wird abgetragen: Landrat hat wenig Hoffnung für verschüttete Person in Jülich
+608 26.12 08:27 Meinungsforschung in der Ukraine: "65 Prozent der Ukrainer schätzen sich als glücklich ein"
+609 26.12 08:24 Jahrhundertspiel in Mexiko: Als Thomas Tuchel und England die Bestie bezwangen
+611 26.12 07:55 Krimi wie ein gutes Mischbrot: Beim Kölner "Tatort" ist diesmal richtig was gebacken
+612 26.12 07:54 Anleihen, Bitcoin und Gold: Was Anleger 2027 erwartet
+615 26.12 06:31 Bears und Bills triumphieren: Allmachtsfantasien, Rache, Mega-Patzer: So kapert die NFL Weihnachten
+616 26.12 06:30 Wieduwilts Woche: Was gegen die AfD hilft: Probier's mal mit Gmögigkeit
+620 26.12 02:48 Über Harry sagt er nichts: König Charles warnt in Weihnachtsansprache vor Risiken neuer Technik
+621 26.12 02:04 "Katastrophales Szenario": Melnyk: AfD würde Putins Truppen in Berlin mit Blumen empfangen
+622 26.12 02:01 Fußfessel schlug an: Islamistin soll sich Berliner Weihnachtsmarkt genähert haben
+... +27
+## DE taz
+663 26.12 09:28 Mythos Elternschaft: Kein Land von Kinderhassern
+664 26.12 09:18 Jahresrückblick auf taz-Recherchen: Was wurde aus …?
+665 25.12 18:50 Neuer Mann zu Weihnachten: Angelika und der Spezialist
+666 25.12 18:43 Richtungswechsel in den USA: Steht das Ende der Trump-Ära an?
+667 25.12 18:39 NS-Geschichte erforschen: Kostenlose Suche in der NSDAP-Mitgliederkartei
+668 25.12 18:35 Ricarda Langs Rückkehr in die Kirche: Glaube schützt vor Faschismus nicht
+669 25.12 18:16 Biologe über Entleerung der Tierwelt: „Wir Menschen denken, wir seien etwas ganz Besonderes“
+670 25.12 18:09 Kinderbuch über Obdachlosigkeit: Am Rande der Gesellschaft
+671 25.12 18:06 Zusammenleben: Kinder finden alle schützenswert. Doch wehe, sie werden groß
+672 25.12 17:55 Stadtgespräch aus Härnösand: „Gott ist nicht an Gebäude gebunden“
+673 25.12 17:17 Protest gegen Apartheid: Solidarität aus 10.000 Kilometern Entfernung
+674 25.12 16:55 Unser Sportjahr 2026: „Ach ja, einen Pokal gab es auch“
+675 25.12 14:54 Weihnachten in Sucre: Wenn der Grinch dir auf dem Weg zur Toilette begegnet
+677 25.12 14:01 +++ Nachrichten im Ukrainekrieg +++: Weihnachtswaffenruhe laut US-Militär weitgehend stabil
+... +2
+## DUNYA AlJazeera
+681 26.12 10:35 US warship seen near Cuba after Trump’s latest threat: What we know so far
+686 26.12 08:22 Hezbollah supporters clash with security forces in Beirut after Christmas
+687 26.12 08:06 What the Middle East needs in 2027
+689 26.12 08:00 Humiliation is a pillar of Zionism
+691 26.12 07:26 War and inflation define uncertain future prospects for Iranians
+693 26.12 07:09 Government versus Hezbollah: Can Lebanon’s political system change?
+697 26.12 06:01 Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse
+698 26.12 05:53 Eisenkot to restore regular briefings for opposition head Netanyahu
+699 26.12 05:19 New Zealand wildfire destroys 16 homes, forces hundreds to evacuate
+700 26.12 04:54 MahamaCares: After US aid cuts, Ghana looks within
+701 26.12 04:39 How Ron DeSantis is using Florida law to target Muslim civil rights groups
+703 26.12 04:30 Fire engulfs commercial stores in the Philippines as fireworks explode
+705 26.12 03:48 Families in DR Congo grieve over Christmas after deadly floods
+708 26.12 02:08 Israeli military officer tells class to shoot four-year-old children
+... +26
+## DUNYA BBC
+752 26.12 04:50 Rescuers search for survivors after deadly Ecuador landslides
+753 26.12 03:46 Cockroaches, memes and cricket: What got India talking in 2026
+755 25.12 20:26 South African influencer Sbahle Mpisane, 33, found dead in Johannesburg
+756 25.12 18:42 Harry Potter fans and critics give their verdicts on new TV show
+758 25.12 15:55 Why are tensions high between the US and Cuba right now?
+759 25.12 15:01 China warns of global economic chaos over US chip law
+760 25.12 14:03 Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
+## DUNYA DW
+763 26.12 08:40 Iran: Victims without justice one year after protests
+771 25.12 19:30 Saudi pop music is thriving — but for the right reasons?
+772 25.12 19:28 Falling birth rates: Russia's controversial anti-abortion drive
+774 25.12 16:42 Steinmeier: German democracy 'stronger than some believe'
+777 25.12 13:30 Pope Leo XIV marks Christmas with AI warning, hope for peace
+779 25.12 11:51 Georgia's surrogacy industry is booming, but at what cost?
+781 25.12 11:03 Ukraine: 48-hour Christmas ceasefire with Russia comes to an end
+## DUNYA EU-Komisyon
+782 25.12 12:29 Statement by President von der Leyen on the violation of the Finnish airspace
+784 23.12 11:35 Daily News 23 / 12 / 2026
+## DUNYA EUobserver
+785 26.12 10:00 Drunkenness and indifference: what a new Nazi memoir tells us about the ordinariness of evil
+## DUNYA Euractiv
+787 26.12 08:00 Spain’s next right-wing government faces Morocco test
+788 26.12 04:00 Holiday hazard: Is the EU really cleaning up online marketplaces?
+790 25.12 06:00 Weight-loss drugs challenge Christmas habits
+791 25.12 06:00 The risks of online bets on clinical trials
+792 24.12 16:17 Macron says he asked Iranian president to stop ‘hostile actions’ against France
+793 24.12 15:24 US mulls building warships in Turkey
+795 24.12 11:04 Germany explores new curbs on drug discounts amid EU dispute
+## DUNYA France24
+796 26.12 10:37 Peru mudslide death toll rises to 73
+798 26.12 10:34 Vucic's SNS boycotting presidential vote
+799 26.12 10:31 Suspected Russian plane near Porvoo
+804 25.12 21:29 French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch
+805 25.12 19:45 Peru's mudslide death toll rises to more than 70, with scores still missing
+808 25.12 15:50 Myanmar: Tense Christmas in Karen region
+809 25.12 15:42 Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace
+810 25.12 14:54 Ndjili River overflows banks, causing landslides
+811 25.12 13:50 From the ISS to Paris concert halls: Some of the women who made history in 2026
+812 25.12 13:18 Pope seeks end to humanity's darkness
+813 25.12 12:37 Santa visits war-torn Goma, DRC
+814 25.12 12:33 Kyiv, Moscow trade blame over ceasefire violations
+815 25.12 11:38 At least 115 people killed in DR Congo after days of flooding in Kinshasa
+## DUNYA GDACS
+818 26.12 10:18 Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.
+819 26.12 09:06 Green forest fire notification in South Sudan
+820 26.12 09:03 Green forest fire notification in South Sudan
+821 26.12 09:01 Green forest fire notification in South Sudan, Central African Republic
+822 26.12 09:00 Green forest fire notification in Australia
+823 26.12 09:00 Green forest fire notification in Australia
+824 26.12 09:00 Green forest fire notification in Australia
+825 26.12 08:04 Green flood alert in Italy
+826 26.12 08:01 Green flood alert in Bolivia
+827 25.12 23:06 Green earthquake (Magnitude 5.5M, Depth:35km) in Indonesia 25/12/2026 21:52 UTC, 260 thousand in MMI IV.
+828 25.12 21:16 Green forest fire notification in South Sudan
+829 25.12 21:08 Green forest fire notification in Central African Republic
+830 25.12 21:03 Green forest fire notification in Nigeria
+831 25.12 21:02 Green forest fire notification in Australia
+832 25.12 21:00 Green forest fire notification in Central African Republic
+833 25.12 21:00 Green forest fire notification in Brazil
+834 25.12 17:06 Green forest fire notification in Nigeria
+835 25.12 17:02 Green forest fire notification in Central African Republic, Chad
+836 25.12 17:01 Green forest fire notification in Central African Republic
+837 25.12 17:00 Green forest fire notification in Central African Republic, South Sudan
+838 25.12 13:04 Green forest fire notification in Central African Republic
+839 25.12 13:00 Green forest fire notification in South Sudan
+840 25.12 13:00 Green forest fire notification in Central African Republic
+841 25.12 05:01 Green forest fire notification in Côte d'Ivoire
+842 25.12 05:01 Green forest fire notification in Senegal
+843 25.12 01:01 Green forest fire notification in Chad
+844 25.12 01:00 Green forest fire notification in South Sudan
+845 24.12 21:12 Green forest fire notification in Central African Republic
+846 24.12 21:12 Green forest fire notification in Nigeria
+847 24.12 17:05 Green forest fire notification in Côte d'Ivoire
+848 24.12 17:01 Green forest fire notification in Central African Republic, Chad
+849 24.12 13:02 Green forest fire notification in Ethiopia
+850 24.12 13:01 Green forest fire notification in Central African Republic, Chad
+## DUNYA Guardian
+852 26.12 09:16 ‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge
+853 26.12 09:08 The great Italian wine heist: who stole 30,000 bottles from high-end winery?
+854 26.12 09:08 Western public opinion towards AI defined by distrust, survey finds
+855 26.12 09:00 ‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa
+858 26.12 08:00 Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed
+861 26.12 06:00 Labour MPs fear ministers running out of time to ban trail hunting
+862 26.12 05:12 More wild weather on way for Australia’s south-east as Queensland braces for cyclone
+863 26.12 03:14 Iran designates Australian Navy as terrorist organisation in political retaliation
+867 25.12 20:15 ‘Kept in the dark’: family of woman shot dead by Oregon police demand answers
+868 25.12 19:06 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target
+869 25.12 17:49 Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role
+870 25.12 16:30 Wham!’s Last Christmas becomes UK Christmas No 1 for third time
+872 25.12 16:00 Potent US Christmas storm knocks out power and disrupts travel
+874 25.12 15:00 Italian town votes on granting rights to bees as sentient beings in European first
+... +3
+## DUNYA JapanTimes
+879 26.12 07:18 Average winter bonus at major Japanese firms hits record ¥1.04 million
+880 26.12 05:49 Japan to require developers to protect rare species
+884 26.12 02:36 The quest to achieve affordability in an age of shocks is a treacherous one
+885 26.12 02:35 The sweeping optimism of ‘Africa rising’ is dangerous
+886 26.12 01:34 States must act ‘right now’ to protect ICC from U.S. sanctions, top court official says
+889 26.12 00:40 Takaichi instructs government to shift to postquantum cryptography
+890 26.12 00:39 Japan agrees to 57% spending hike for hosting U.S. troops
+891 26.12 00:38 Takaichi hints at possible removal of embattled education minister
+892 26.12 00:38 Experts avoid opinion on controlling number of foreign residents
+893 26.12 00:37 Health ministry orders Mounjaro package insert update
+894 26.12 --:-- Step-by-step rural revival on Ibaraki’s new ‘Long Trail’
+## DUNYA KyivIndependent
+895 26.12 09:40 General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022
+897 25.12 17:06 Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say
+898 25.12 16:13 Russia reopens, then closes Crimean Bridge to car traffic within hours
+900 25.12 13:52 Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery
+901 25.12 12:36 A lot of Ukrainian books were translated in 2026. Here are 10 you should read
+902 25.12 12:15 Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve
+903 25.12 11:18 For a Ukrainian family that lost their home in December, the holiday spirit feels out of reach
+## DUNYA NPR
+906 25.12 11:56 Trump says he will sign a bill curbing China's access to advanced U.S. computing chips
+## DUNYA NYT
+907 26.12 09:11 London’s Biggest Christmas Tradition Is Turning Everything Off
+908 26.12 09:04 Photos: Christmas Celebrations Around the World
+909 26.12 06:01 Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?
+910 26.12 03:52 Russia Hammers Kyiv Minutes After Cease-Fire Ends
+911 26.12 01:15 Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85
+913 25.12 23:30 In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding
+916 25.12 16:50 Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’
+917 25.12 14:23 What Nepal’s Flood Survivors Need to Rebuild
+## DUNYA SCMP
+918 26.12 11:00 Chinese finger-dancer draws national fame as young fans rally behind viral act
+919 26.12 11:00 Chinese robot lab raises hope of faster cancer drug tests using patients’ own tumour cells
+920 26.12 10:30 Hong Kong woman, 20, loses HK$130,000 worth of valuables in suspected burglary
+921 26.12 09:04 Hong Kong issues frost warning on higher ground, inland New Territories on Sunday
+922 26.12 09:00 Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?
+923 26.12 08:58 Force-pitality: mainland Chinese tourist loses valuables, spends night at police station
+924 26.12 08:40 How a ground robot helps Ukraine evacuate civilians from frontline village
+925 26.12 08:00 Xi urges China’s Politburo to resist ‘corrosive influence’ at year-end meeting
+926 26.12 08:00 Malaysia’s Sarawak now offers free university education, but can it stem the brain drain?
+927 26.12 07:25 Japan lawmakers visit execution chamber amid lack of debate on death penalty
+928 26.12 07:03 Consider firms’ capacity to handle heightened cybersecurity measures, lawmakers urge
+929 26.12 07:00 Pope Leo urges awakening of the world’s conscience in Christmas message
+931 26.12 06:00 Global competition for share of China’s GLP-1 market set to heat up in 2027, report says
+932 26.12 05:40 Over 331,000 visitors to Hong Kong in first 2 days of Christmas holiday, an 18% increase
+... +23
+## DUNYA UN-News
+963 25.12 13:00 Yemen: Women forced into roadside births amid funding cuts
+964 25.12 13:00 Christmas in Gaza: Wishes of peace and justice for all
+965 24.12 13:00 War-torn Sudan launches polio vaccine drive in 12 states
+966 24.12 13:00 UN urges ratification of cybercrime treaty as threat grows
+968 24.12 13:00 Making Christmas miracles possible in Ukraine’s frontline communities
+969 24.12 13:00 WHO supports national emergency medical teams in conflict-ravaged Yemen
+970 23.12 13:00 World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler 
+971 23.12 13:00 UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General
+972 23.12 13:00 UN chief: ‘Choose peace’ as millions face war this holiday season
+973 23.12 13:00 Iran: Repression intensifies a year after protest crackdown
+974 23.12 13:00 Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs
+975 23.12 13:00 WHO congratulates Kenya on ending Ebola, but upholds need for vigilance
+## EKO BaFin
+976 23.12 14:55 nor-lim(.)com: Bafin warnt vor Website und weist auf Identitätsdiebstahl hin
+977 23.12 13:57 Moonfaredepot(.)com: Bafin warnt vor Website und weist auf Identitätsmissbrauch hin
+978 23.12 13:55 zins-sparer(.)de: Bafin warnt vor Website
+979 23.12 13:52 grenke-bankag(.)de: Bafin warnt vor Website und weist auf Identitätsmissbrauch hin
+980 23.12 13:26 Schneller durch die Zuverlässigkeitsprüfung: Neue Ausfüllhilfen der Bafin
+## EKO Bloomberg
+981 26.12 09:46 EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels
+982 26.12 05:13 China Plans Controls for Solar, Battery Output Capacity in 2027
+983 26.12 04:42 Key Malaysian Coalition Partner Backs Anwar for His Full Term
+985 26.12 01:01 Cash-Strapped Britons Turn to Boxing Day Sales for Essentials
+986 25.12 23:13 Compounding and the Long Game: Masters in Business with Charley Ellis
+987 25.12 23:01 Charley Ellis on the Power of Compounding
+988 25.12 12:10 Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool
+989 25.12 12:06 China’s Central Bank Flags Bond-Market Risks After Yields Slide
+990 25.12 11:41 Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World
+991 25.12 11:26 Danny Meyer on How Shake Shack Saved Eleven Madison Park
+992 25.12 11:20 Danny Meyer on How Shake Shack Saved Eleven Madison Park
+## EKO ECB
+993 24.12 08:00 Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung
+## EKO FT
+995 26.12 06:00 China on course for $300bn tax record after crackdown on wealthy
+996 26.12 06:00 Stop checking your phone and embrace Twixtmas
+997 26.12 06:00 German winemakers go teetotal as drinkers shy away from alcohol
+998 26.12 06:00 Saab: the Swedish defence champion riding Europe’s rearmament wave
+999 26.12 06:00 Amazon falls further behind Starlink in satellite internet race
+1000 26.12 06:00 Luxury yachts prove no safe harbour from cyber attack
+1001 26.12 03:00 The wild year in the world’s hottest stock market
+1003 25.12 19:18 US chip controls would cause ‘massive shocks’ to supply chains, warns China
+1004 25.12 15:00 Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks
+1005 25.12 12:00 Amazon opens door to AI shopping assistants despite ad revenue threat
+## EKO Handelsblatt
+1007 26.12 10:01 Versicherung: Zu knapp kalkuliert – Cyberversicherer müssen Preise erhöhen
+1008 26.12 09:01 Interview: Metzler-Chef Gerhard Wiesheu: „Wir brauchen noch härtere Rentenreformen“
+1009 26.12 08:47 Morning Briefing Plus: Geschichten, die noch niemand erzählt hat – eine Bilanz in Storys
+1011 26.12 03:00 Forschungssicherheit: Bundesregierung sieht Sicherheitsrisiko bei chinesischen Gastforschern
+1012 25.12 16:00 Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?
+1013 25.12 15:56 Künftige Wahlen: Fordert dieser ukrainische Kriegsheld Präsident Selenskyj heraus?
+1014 25.12 14:57 Bundeswehr: Bis zu 1000 Verwundete am Tag – Wettstreit um neuen Lazarettzug
+1015 25.12 14:00 Politiker des Jahres: „Ein Mann, der das Spiel drehen will“ – Europas bester Mann ist ein Kanadier
+1016 25.12 13:25 „Reese’s“: Oranger US-Klassiker im deutschen Süßwarenregal: Hershey’s erobert deutschen Markt
+1017 25.12 13:17 Die Welt in Bildern: Blickfang
+1018 25.12 11:57 Wohnungsbau: Diese vier Projekte muss die Bauministerin 2027 angehen
+1019 25.12 11:03 M&A-Markt: Das Jahr der Übernahmen – Was Experten 2027 für Deutschland erwarten
+## EKO Tagesschau-Wirtschaft
+1020 26.12 08:31 Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren
+## EKO WiWo
+1021 26.12 09:58 Freie Tage: So gelingt Erholung zwischen den Jahren
+1022 26.12 08:50 UhrenWoche: Der Besuch im besten Uhrenmuseum der Welt lohnt sich 2027 ganz besonders
+1023 26.12 08:50 Wolfgang Grupp: „Jensen Huang ist ein toller Unternehmer, muss aber sein Privatleben im Griff haben!“
+1025 26.12 08:25 Dax-Aktien im Check II: Kaufkandidaten für den nächsten Aufschwung
+1026 26.12 04:24 Wolfgang Grupp: „Jensen Huang ist ein toller Unternehmer, muss aber sein Privatleben im Griff haben!“
+1029 25.12 16:24 Neuer Blitzdienst: So schafft es Amazon, Eis und Pizza in nur zwei Stunden zu liefern
+1030 25.12 16:11 CDU: Drei Stärken und drei Schwächen, an denen sich Wüsts NRW-Bilanz misst
+1031 25.12 14:50 Rückruf wegen Brandgefahr: Warum manchen BMW-Fahrern im Januar die Stilllegung ihres Wagens droht
+1032 25.12 14:49 Adler Group: Die Adler-Ruinen verschandeln Deutschlands Metropolen
+1033 25.12 14:46 Wirtschaft von oben: 38-Millionen-Palast oder Texas-Hütte – so wohnen die KI-Milliardäre
+1034 25.12 14:42 Transformation: „Wir im Theater können etwas, das auch im Business-Kontext hilfreich ist“
+1035 25.12 13:45 Raus aus dem Job: Zwei Mercedes-Aussteigerinnen, zwei Nischen und die Zeit nach der Abfindung
+1036 25.12 13:43 Prämie für Elektroautos: Ein Jahr E-Auto-Prämie – und vor allem Rentner und Chinesen profitieren
+1037 25.12 13:42 Vorauszahlung: Dank dieser Strategie können Gutverdiener mit der Krankenversicherung Steuern sparen
+1038 25.12 13:41 Erbschaft & Schenkung: Melden Banken eine Geldübertragung in der Familie ans Finanzamt?
+1039 25.12 13:39 Dax-Aktien im Check I: Diese zwölf Dax-Aktien eignen sich als Basis-Investment
+1040 25.12 13:39 RWE oder LEAG: Křetínský gegen Krebber – wer ist der beste Energiemanager?
+1041 25.12 13:36 Führungskompetenz: Diese Fehler sollten Chefs sich endlich abgewöhnen
+... +6
+## FILM Filmstarts
+1049 26.12 10:00 Einen der besten Filme 2026 gibt es jetzt endlich im Streaming-Abo: Ein filmgewordener Albtraum!
+1050 26.12 09:50 So verneigt sich die "Harry Potter"-Serie vor den Filmen – und es ist perfekt!
+1051 26.12 09:00 Legendäre Stephen-King-Verfilmung kehrt zurück ins Kino: Hier ist der Trailer zur Wiederaufführung des Horror-Klassikers "Carrie –
+1052 26.12 08:00 Heute ohne Werbung im TV: Will Smith als Superheld – einer seiner erfolgreichsten Filme!
+1053 26.12 07:00 "Da geht jemand, von dem wir nie wieder hören werden": Patrick Stewart (†86) war sich nach diesem Sci-Fi-Flop sicher, dass Tom Har
+1054 26.12 06:00 Streaming-Tipp: Eines der größten Fantasy-Meisterwerke – wunderschön von einem vierfachen (!) Oscar-Gewinner inszeniert
+1055 26.12 05:00 160-Minuten-Fantasy-Epos heute erstmals im TV – über 700 Millionen Dollar an den Kinokassen & ganze 10 Oscarnominierungen!
+1056 25.12 21:00 "Er kam zum richtigen Zeitpunkt": Vor 32 Jahren verhalf Clint Eastwood (†96) einem der größten Kultfilme der Geschichte zum Welter
+1058 25.12 20:00 Er verschlang 125 Millionen Dollar: Dieser Sci-Fi-Film mit einem der größten Marvel-Stars ging im Kino komplett unter
+1059 25.12 19:00 Herausragender Zeitreise-Thriller heute streamen: Ein Muss für Fans von Christopher Nolan!
+1060 25.12 18:00 Nahezu in Vergessenheit geratener Kultfilm kommt ins Heimkino: Quentin Tarantino liebt diesen gewagten Geheimtipp
+1061 25.12 17:00 "Avengers: Doomsday" ist der endgültige Beweis: Marvel nimmt seinen Zuschauern das Recht auf echte Emotionen
+1062 25.12 16:00 Meine Meinung nach "Dune 3": Brauchen wir jetzt "Dune 4" – oder sollte es bei Denis Villeneuves Trilogie bleiben?
+1063 25.12 15:00 Fantasy-Highlight heute Abend im TV: Dieser bildgewaltige Klassiker ist einfach unfassbar schön
+1064 25.12 14:00 Schuld & Verrat: "Homeland"- & "Star Wars"-Helden im deutschen Trailer zum Psycho-Thriller "The Spot" – von A24!
+1065 25.12 13:00 "Harry Potter und der Stein der Weisen": Auf Folge 3 müsst ihr länger als eine Woche warten – das ist der Zeitplan!
+1066 25.12 12:00 Heute im TV: Die Rückkehr des größten Blockbuster-Abenteurers der Kino-Geschichte – einer der teuersten Filme aller Zeiten!
+1067 25.12 11:00 "Niemand will mich einstellen, außer Steven Spielberg, George Lucas, Kevin Feige": Oscar-Gewinner (55) wird emotional, als er von 
+... +18
+## FILM epd-Film
+1086 25.12 12:30 Gohan – Drei Leben auf vier Pfoten
+1087 24.12 18:00 Coward
+1088 23.12 12:30 Eurotrash
+1089 23.12 10:13 Clint Eastwood: Ein amerikanischer Erzähler
+1090 22.12 12:30 The Fence
+1091 22.12 11:54 Tom, Dick & Harriet
+## GIT GitHub-Trending
+1092 26.12 11:02 ccch1mneyyy/dsh-Go [Dart] +2,375 yildiz bugun
+1093 26.12 11:02 google-gemini/demolab [JavaScript] +870 yildiz bugun
+1094 26.12 11:02 alibaba/open-code-review [Go] +469 yildiz bugun
+1095 26.12 11:02 mlflow/mlflow [Python] +69 yildiz bugun
+1096 26.12 11:02 nextlevelbuilder/ui-ux-pro-max-skill [Python] +1,962 yildiz bugun
+1097 26.12 11:02 kalil0321/reverse-api-engineer [Python] +1,504 yildiz bugun
+1098 26.12 11:02 Gamer92000/echo-dot-assist [C] +281 yildiz bugun
+1099 26.12 11:02 ccch1mneyyy/dsh-TUI [TypeScript] +83 yildiz bugun
+1100 26.12 11:02 pydantic/monty [Rust] +294 yildiz bugun
+1101 26.12 11:02 armanlife/arman-vpn-client [Go] +340 yildiz bugun
+1102 26.12 11:02 thesysdev/openui [TypeScript] +354 yildiz bugun
+1103 26.12 11:02 BerriAI/litellm [Python] +271 yildiz bugun
+1104 26.12 11:02 0x0funky/agent-sprite-forge [Python] +142 yildiz bugun
+1105 26.12 11:02 pingdotgg/t3code [TypeScript] +1,281 yildiz bugun
+## GIT HF-Modeller
+1106 26.12 11:02 meta-models/Muse-Glimmer-1.5-30B (1956 begeni)
+1107 26.12 11:02 mistralai/NemoChonk-Nano-95B-A7B-Preview (2793 begeni)
+1108 26.12 11:02 zai-org/GLM-5.4 (883 begeni)
+1109 26.12 11:02 deepseek-ai/DeepSeek-V4.1-Flash-1214 (5126 begeni)
+1110 26.12 11:02 Qwen/Qwen4-35B-A3B (11756 begeni)
+1111 26.12 11:02 nvidia/Nemotron-Labs-Cascade-3-30B-A3B (1103 begeni)
+1112 26.12 11:02 unsloth/Muse-Glimmer-1.5-30B-GGUF (975 begeni)
+1113 26.12 11:02 AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF (1122 begeni)
+1114 26.12 11:02 FermionResearch/Neutrino-2 (461 begeni)
+1115 26.12 11:02 Lightricks/LTX-2.5 (17316 begeni)
+1116 26.12 11:02 apple/FLiTo (1035 begeni)
+1117 26.12 11:02 ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF (480 begeni)
+1118 26.12 11:02 tencent/Hy4.1-flash (367 begeni)
+1119 26.12 11:02 LoyalAI/loyal-6gb (1036 begeni)
+1120 26.12 11:02 nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF (343 begeni)
+## GUV BleepingComputer
+1122 24.12 21:35 Singapore healthcare data breach impacts 1.1 million people
+1123 24.12 15:00 KFC Japan warns of data breach affecting up to 17.45 million customers
+1124 24.12 14:02 PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+## GUV CISA-KEV
+1126 23.12 --:-- CVE-2026-156442 Quantum CatDV: aktif istismar
+1127 23.12 --:-- CVE-2026-156441 Quantum CatDV: aktif istismar
+1128 23.12 --:-- CVE-2026-125615 Six Apart Movable Type: aktif istismar
+1129 23.12 --:-- CVE-2026-144980 Six Apart Movable Type: aktif istismar
+## GUV heise-Security
+1130 26.12 01:39 Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll
+1131 25.12 17:06 Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen
+1132 25.12 14:38 Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen
+1133 24.12 17:15 Frohe Weihnachten: Wir wünschen von Herzen erholsame und besinnliche Feiertage!
+1134 24.12 15:36 Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht
+1135 24.12 12:01 Jetzt handeln! Angriffe auf Starface-Telefonanlagen
+## HAK Caschys-Blog
+1136 26.12 11:00 HBO Max: Das sind die Highlights im Januar 2027
+1137 26.12 10:55 HelloFresh: Unbekannte sind mit KI-Methoden an Kundendaten gekommen
+1138 26.12 10:00 Deutsche Umwelthilfe: Parken ist in vielen Städten günstiger als Bus und Bahn
+1139 26.12 09:00 Bad Boys 5: Drehbuchautor hat sich beim Skript von KI helfen lassen
+1140 26.12 08:00 Die EU produzierte 2025 rund 10,4 Millionen Fahrräder
+1141 26.12 07:00 ifo-Studie: KI kostet in Deutschland bislang keine Jobs, junge Berufseinsteiger trifft es trotzdem
+1142 26.12 06:00 Microsoft Copilot ab sofort mit Claude Opus 5.6 und Sonnet 5.6
+1143 25.12 22:00 Gmail im Januar 2027: Änderungen in Bezug auf Gmailify und POP3-Abruf stehen an
+1144 25.12 21:00 Creality Falcon T1: Das UV- und das MOPA-Modul ausprobiert
+1145 25.12 20:00 Philips Hue: Details zu Backup, Lampengruppen und mehr
+1146 25.12 19:00 PaperCraft: Notiz-App bekommt endlosen Canvas und besseren Stift-Support unter Android
+1147 25.12 18:15 BMW: HERE liefert die Karten für die neue Fahrzeuggeneration
+1148 25.12 17:30 FreshRSS 1.31.1: Selbst gehosteter Feedreader überwacht jetzt auch Textdateien
+1149 25.12 16:45 Plexamp 5.0: Riesiges Update bringt Skins, gemeinsames Hören und einen Modus für alte Winamp-Skins
+1150 25.12 16:00 Grok Bot zieht in iMessage ein
+1151 25.12 15:00 Digitaler Steuerbescheid 2027: Das ändert sich im nächsten Jahr für euch
+1152 25.12 14:00 Turtle Beach Stealth Ultra II: Premium-Controller für PC und Xbox im Test
+1153 25.12 13:00 Nothing Phone (4c): Neues Einsteigermodell kommt am 28. Dezember
+... +1
+## HAK Lebensmittelwarnung
+1156 23.12 13:57 MORE Führleine Lissabon/Pisa pink
+## HAK Produktwarnung
+1157 25.12 15:00 Neu bei Produktwarnung.eu: KW 52/2026
+1158 25.12 15:00 Neu bei Produktwarnung.eu: KW 51/2026
+1160 23.12 18:32 Erstickungsgefahr durch Kleinteile – Tactic Games Oy ruft Holzspielzeug von Hero Toys zurück
+1161 23.12 17:45 Rückruf wegen Fremdkörpern – Hersteller ruft ja! BACKFISCH STÄBCHEN via REWE zurück
+## HAK Stiftung-Warentest
+1162 26.12 01:15 Kiwis: Reinbeißen statt auslöffeln – echt jetzt?
+1163 25.12 08:00 Nasennebenhöhlenentzündung: So wird der Kopf wieder frei
+1164 24.12 01:55 Account-Sharing: Netflixzugang an zwei Orten nutzen – ist das erlaubt?
+1165 23.12 17:03 Schule: Material zur Verbraucherbildung im Unterricht
+1166 23.12 15:16 Altersvorsorge für Kinder: Die Frühstartrente startet – 10 Euro pro Monat für jedes Kind
+1167 23.12 13:49 Kochmesser im Test: Messerscharfe Testsieger
+1168 23.12 13:12 Festgeld-Vergleich: Hier bringt Ihr Spargeld die beste Rendite – und ist sicher
+1169 23.12 12:37 Tagesgeld-Vergleich: Hier finden Sie die besten Zinsen
+1170 23.12 12:08 Strom- und Gasversorger: Energieanbieter Fuxx behält jahrelang Guthaben ein
+1171 23.12 11:56 Kündigungsgelder im Vergleich: Bei Kündigung Zinsen
+## HAK vzbv
+1172 23.12 13:00 Allgemeine Netzentgeltsystematik: Netzentgelte fair gestalten
+## ILGI GNews-DE
+1178 26.12 08:59 Finnland wohl mit russischer Rakete beschossen: „Putins Krieg gefährdet ganz Europa“ - Tagesspiegel
+1182 26.12 08:32 Barça steuert auf ter Stegen-Problem zu - Fussball Transfers
+1183 26.12 08:26 Vitamin D - wichtige Fakten zum Sonnenhormon - BR
+1184 26.12 08:25 Jackie Stewart: Das sind für ihn die zwei besten Rennfahrer aller Zeiten - Motorsport-Total.com
+1185 26.12 08:23 Pink und Carey Hart feiern Weihnachten trotz Scheidung - BILD
+1188 26.12 08:05 FC Bayern: Olise und ein prominenter Kumpel tauchen in New York auf - SPORT1
+1189 26.12 07:31 „O’Leary verkennt das“ – Der überraschende Strategiewechsel des Eurowings-Chefs - WELT
+1191 26.12 07:06 Therapieoption: Neue Hoffnung bei Multipler Sklerose durch CAR-T-Zellen - https://mt-portal.de/
+1192 26.12 06:26 Den Bäckern gehen die Chefs aus: Was das für die ganze Wirtschaft bedeutet - T-Online
+1193 26.12 06:11 Yeti-Icon in WhatsApp löschen: Was Nutzer jetzt tun können - CHIP
+1198 25.12 19:48 Jülich: Nach Hausexplosion an Heiligabend schwindet Hoffnung auf Rettung des vermissten Sohnes - Merkur.de
+1200 25.12 17:00 Was das Rekordteleskop James Webb in fünf Jahren enthüllt hat - derStandard.de
+## ILGI GNews-TR
+1204 26.12 10:09 Apollo 8'in 58 yıllık fotoğrafındaki sır: Çin'in nükleer denemesinin uzaydan çekilen ilk görüntüsü - Gazete Oksijen
+1205 26.12 10:03 Balkanlar'dan gelen soğuk hava vuracak: Birçok ilde sağanak ve fırtına bekleniyor! AKOM'dan İstanbul için yılbaşı uyarısı - Hürriy
+1209 26.12 08:09 Müge Anlı’da Sansürlenen Sahneler Yapay Zeka ile İfşa Edildi - Onedio
+1211 26.12 07:36 Kadınlara testosteron tuzağı - Odatv
+1212 26.12 07:23 Kimsenin bilmediği sır ortaya çıkabilir! 200 yıllık büyük gizem - Milliyet
+1214 26.12 06:50 Kızılcık Şerbeti 153. bölüm fragmanı izle: ''İzlerken sinir krizi geçirdim'' - Mynet
+1215 26.12 06:28 Ve süre alamayınca "Buraya kadar" dedi! Galatasaray'da ilk ayrılık, yeni takımı da Süper Lig'den - NTVSpor
+1217 26.12 05:44 Noel ateşkesi bitti! Rusya 1 saat sonra füze yağdırdı - Haber 7
+1221 26.12 05:07 Trump planı uygulanmalı - Sabah
+1226 25.12 17:43 'Menekşe'den yeni tanıtım - Habertürk
+1228 25.12 13:50 ekonomim.com açıklıyor: Seçilemeyen Yönetim Kurulu üyeleri TOBB seçimlerini öne çekti - Ekonomim
+1229 25.12 13:23 Avrupa'da Covid-19 alarmı! Hastanelerde yoğunluk arttı - Hürriyet
+## ILGI GNews-US
+1233 26.12 09:15 Seahawks 20-13 Rams (Dec 25, 2026) Game Recap - ESPN
+1234 26.12 07:50 Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint - Deadline
+1236 26.12 05:19 Updated playoff picture: Lions clinch, Seahawks close in on WC spot - Pride Of Detroit
+1237 26.12 05:15 Mega Millions Christmas drawing: Did anyone win $90M? - USA Today
+1238 26.12 04:59 Northern California storm impacts: More rain and snow expected to impact travel Saturday - KCRA
+1239 26.12 04:27 LeBron and Bronny James share court, add to NBA history with Christmas Day matchup - The Athletic - The New York Times
+1240 26.12 03:49 Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak - AP News
+1242 26.12 03:30 Fear among doctors after AI found to abandon medical advice as patients push back - The Guardian
+1243 26.12 02:46 Christmas Day temperatures drop into the 40s and 50s across South Florida - WPBF
+1244 26.12 01:27 Werwulf (2026) [+!FULLMOVIE!+] Available Now Online Streamings - Steady
+1245 26.12 00:52 “Disgusting” – Martina Navratilova Reacts To President Donald Trump’s Long Christmas Message - Yahoo Sports
+1246 26.12 00:47 Which Windows Laptop Is The Equivalent To The M6 MacBook Pro? - BGR
+1247 26.12 00:17 Trinidad and Tobago recalls its diplomats from Cuba - CBS News
+1248 25.12 23:45 ‘RHOBH’ star Bozoma Saint John shares major health update after terrifying hotel fall - Page Six
+1249 25.12 23:35 Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: "They can't break us" - CBS News
+1250 25.12 23:18 J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’ - Variety
+1252 25.12 22:47 New York family killed in car crash while driving wrongly accused son home from jail - NBC News
+1256 25.12 18:29 El Nino Rains Push Paraguay River To Record High As Storm Deaths Mount - Barron's
+1257 25.12 18:04 Micron: Don't Believe The Pricing Projections (NASDAQ:MU) - Seeking Alpha
+1259 25.12 17:00 SnakeLinkSonic's Top 10 Games of 2026 - Giant Bomb
+1260 25.12 12:31 Apple Stock: 2027 Will Be a Product-Heavy Year - Barron's
+## ILGI HackerNews
+1261 26.12 00:17 Evil Attractor States in LLMs
+1262 25.12 22:29 End of an Era
+1263 25.12 21:26 Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows
+1264 25.12 20:58 Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails
+1265 25.12 20:53 Ask HN: What fiction books have you been reading in 2026?
+1267 25.12 19:26 Challenging projects every programmer should try (2019)
+1268 25.12 16:49 Inference Cooperative
+1269 25.12 16:34 Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?
+1270 25.12 15:59 Found a backdoor on my NixOS laptop
+1271 25.12 14:35 The Grug Brained Developer (2022)
+1273 25.12 05:38 A proposal for a new KDE design system
+## ILGI Lobsters
+1274 26.12 10:41 C3 0.8.7 Released
+1275 26.12 05:51 Handwritten Digit Recognition
+1276 26.12 05:50 Comparing parallel functional array languages: Programming and performance
+1277 26.12 05:30 Freenet 1.0
+1278 25.12 19:02 Dev Mystery Hunt
+1279 25.12 18:32 What makes a Quantum Programming Language?
+1280 25.12 17:41 What are you doing this weekend?
+1281 25.12 16:10 The Grug Brained AI-Developer: An LLM appendix
+1282 25.12 16:02 Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage
+1285 25.12 09:41 My vibe-coded Go WiFi supplicant gets me online
+1286 25.12 08:32 ZeroTier data security incident
+1287 25.12 06:03 IRC docs and links
+1288 25.12 05:55 Writing an ASan Runtime in Zig #0
+1289 25.12 04:20 Scheme Index (R7RS large + SRFIs)
+1291 25.12 00:17 Roc is sans-io
+1292 24.12 23:47 I Got an E-Ink Keychain Thing
+1293 24.12 23:39 What if I told you Matrix can be 100% metadata private?
+## ILGI Reuters-Basliklari
+1294 26.12 10:26 Indonesia denies planning to buy S-400 air defence from Turkey - Reuters
+1297 26.12 09:54 LeBron wins the game, Bronny wins a moment in Christmas family feud - Reuters
+1298 26.12 09:49 Congo Ebola death toll surpasses 7,000, government data shows - Reuters
+1300 26.12 09:42 South Africa win toss at start of second test against England - Reuters
+1301 26.12 08:59 Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory - Reuters
+1302 26.12 08:52 New Zealand strike early as Australia take shelter in rain-hit Melbourne test - Reuters
+1303 26.12 08:46 From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters
+1304 26.12 08:25 China's lab-grown diamond boom, fading demand squeeze global industry - Reuters
+1305 26.12 06:54 Applied Materials, Inc. (AMAT.F) | Stock Price & Latest News - Reuters
+1306 26.12 06:25 Shai Gilgeous-Alexander (38), Thunder keep rolling vs. Wolves - Reuters
+1307 26.12 06:15 Jaxon Smith-Njigba, Seahawks emerge with key victory over Rams - Reuters
+1312 26.12 05:59 EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia - Reuters
+1317 26.12 05:17 Enbridge Inc (ENBMF.PK) | Stock Price & Latest News - Reuters
+1318 26.12 05:09 Viking Mines Ltd (VKALF.PK) | Stock Price & Latest News - Reuters
+1319 26.12 04:52 Synlogic Inc (SYBX.PK) | Stock Price & Latest News - Reuters
+1321 26.12 04:01 Nuveen US Infrastructure ETF (NUIF.OQ) | Stock Price & Latest News - Reuters
+1322 26.12 03:21 GMO Power Infrastructure ETF (KWH.N) | Stock Price & Latest News - Reuters
+1323 26.12 03:04 Myanmar's military-backed leader to visit China ahead of peace conference - Reuters
+1324 26.12 02:44 Defiance China Robotics ETF (CROB.OQ) | Stock Price & Latest News - Reuters
+1325 26.12 02:23 NNLZZ.AX - | Stock Price & Latest News - Reuters
+1326 26.12 02:13 21shares Polkadot Staking ETF (TDOT.OQ) | Stock Price & Latest News - Reuters
+1328 26.12 01:46 Shoei Co Ltd (3483.T) | Stock Price & Latest News - Reuters
+1329 26.12 01:46 : Berhalter appointed U.S. men's national team coach - Reuters
+1330 26.12 01:34 Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters
+1331 26.12 01:10 ATEss.BO%5EH20 - | Stock Price & Latest News - Reuters
+1332 26.12 00:47 Bears RB Kyle Monangai hurt, Packers LB Zaire Franklin denies 'dirty' play - Reuters
+1333 26.12 00:27 208A.JSFx - | Stock Price & Latest News - Reuters
+1334 26.12 00:09 IL0010878242.TRE%5EG21 - | Stock Price & Latest News - Reuters
+1335 26.12 00:08 8110y.BE - | Stock Price & Latest News - Reuters
+1336 25.12 23:38 7792.JNU - | Stock Price & Latest News - Reuters
+1337 25.12 23:15 Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia - Reuters
+1338 25.12 22:46 US artist puts Mary in keffiyeh on Bethlehem barrier for Christmas - Reuters
+1339 25.12 22:42 Sdiptech AB (publ) (SDTHF.PK) | Stock Price & Latest News - Reuters
+1340 25.12 22:23 Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters
+1342 25.12 22:18 Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters
+1343 25.12 21:49 Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters
+1344 25.12 21:32 Alki Consolidated Income ETF (IINC.N) | Stock Price & Latest News - Reuters
+1345 25.12 21:23 ICE COFFEE c1 (KCc1) | Stock Price & Latest News - Reuters
+1346 25.12 21:18 Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters
+1347 25.12 21:11 8RJ.DE - | Stock Price & Latest News - Reuters
+... +38
+## ILGI TrendsDE
+1390 26.12 10:40 the lowdown [10000+ arama]
+1391 26.12 10:40 weihnachtsvideo schröder [200+ arama]
+1392 26.12 10:30 adam back [500+ arama]
+1393 26.12 10:20 prosumer aufschlag pv [1000+ arama]
+1394 26.12 10:20 romelu lukaku [500+ arama]
+1395 26.12 10:20 top agrar [100+ arama]
+1396 26.12 10:10 cristiano ronaldo [2000+ arama]
+1397 26.12 10:10 energiekosten [500+ arama]
+1398 26.12 10:10 kalte progression [5000+ arama]
+1399 26.12 10:10 marc-andré ter stegen [500+ arama]
+## ILGI TrendsTR
+1400 26.12 10:40 telesiyej [500+ arama]
+1401 26.12 10:30 milot rashica [100+ arama]
+1402 26.12 10:30 bakan [200+ arama]
+1403 26.12 10:20 sebze [500+ arama]
+1404 26.12 10:20 fuat tosyalı [100+ arama]
+1405 26.12 10:10 yeni şafak [200+ arama]
+1406 26.12 10:10 bir başkadır [100+ arama]
+1407 26.12 10:00 uğur kaan yıldız [200+ arama]
+1408 26.12 09:50 refah [2000+ arama]
+1409 26.12 09:50 fatma betül sayan kaya [200+ arama]
+## ILGI TrendsUS
+1410 26.12 10:40 nor easter bomb cyclone [2000+ arama]
+1411 26.12 10:30 kate beckinsale [100+ arama]
+1412 26.12 09:30 clavicular [200+ arama]
+1413 26.12 09:10 artificial intelligence [100+ arama]
+1414 26.12 09:00 x-men [200+ arama]
+1415 26.12 08:40 sa vs eng [2000+ arama]
+1416 26.12 08:30 noah jupe [200+ arama]
+1417 26.12 08:30 the rookie [200+ arama]
+1418 26.12 08:20 911 [200+ arama]
+1419 26.12 08:20 seattle mariners [200+ arama]
+## MIM ArchDaily
+1420 25.12 20:00 ZuF Building / ALVMTR + Beltrán Miceli Arquitectos
+1421 25.12 18:00 Tupin House / BLOCO Arquitetos
+1422 25.12 16:00 129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes
+1423 25.12 14:00 House in Galamares / atelier RUA
+1424 25.12 13:00 Forest Edge House / Marc Thorpe Design
+1425 25.12 11:00 Farmhouse Transformation / Wenink Holtkamp Architecten
+1426 25.12 08:30 Tegucigalpa’s Modernist Revolution: Metroplan and the Shift in the Urban Identity of 1970s Honduras
+1427 25.12 08:00 Vidhyashram Global School / Shanmugam Associates
+1428 25.12 07:30 "Artisans of the Reiwa Era" Documentary Showcases Traditional Japanese Wood Construction and Craftsmanship
+1429 25.12 07:00 Snam Headquarters / Piuarch
+1430 25.12 06:30 Shamballa Research Site Explores Self-Sufficient Living and Large Scale 3D Printing in Italy
+1431 25.12 05:00 Shaping Collectivity: A Note on the European Courtyard Block
+1432 25.12 04:00 Omahdesa House / Hikmatyar Aziz Architects
+1433 25.12 03:00 Phu Quoc House / NH Village Architects
+1434 25.12 01:00 Black Bridge Cabins / Wiki World
+1435 24.12 20:00 Aflora Tulum - Bamboo Reception / Arquitectura Mixta
+1436 24.12 18:00 Amadora Public Library / Saraiva + Associados
+1437 24.12 16:00 IBSP II House / Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia
+... +1
+## MIM Arkitera
+1439 24.12 07:47 Yıkanlara Savaş Açtık!
+1440 24.12 07:39 Proje Yönetiminin Teknoloji Ekseninde Şekillenen Geleceği
+1441 24.12 07:09 Buca Eski Cezaevi Alanının Kamusal Yeniden İşlevlendirilmesine Yönelik Öğrenci Fikir Projesi Yarışması
+1442 23.12 11:30 Gamak Depo-Paketleme Binası ve Giriş Alan Düzenlemesi
+## MIM Dezeen
+1443 26.12 11:00 The best hotels of 2026
+1444 26.12 07:00 Scott Brownrigg transforms Singapore cinema into "library-plex"
+1445 25.12 07:00 Merry Christmas from Dezeen!
+1446 24.12 19:00 Dado Castello Branco creates "shared center for everyday life" in São Paulo house
+1447 24.12 12:00 MVRDV "pushes the boundaries of what we see as normal" with photovoltaic-covered building in Taiwan
+## MUH CNX-Software
+1448 26.12 05:00 VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread
+1449 24.12 14:00 Avalue RIPAC-1039 – An Intel N150 mini POS terminal with dual display, built-in thermal printer
+1450 24.12 11:13 BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver
+1451 24.12 08:50 Creality Falcon T1C review – A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system
+1452 24.12 04:39 CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance
+1453 23.12 15:15 LILYGO T-Deck Max – A BlackBerry-like handheld with ESP32-S3, LoRa, e-paper touchscreen, and 4G LTE support
+1454 23.12 11:14 Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker
+## MUH EETimes
+1456 24.12 13:05 Spain’s Tech Investment Chief Outlines a Photonics Strategy
+1457 24.12 10:00 Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia
+1458 24.12 --:-- Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal
+1459 23.12 16:13 Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios
+1460 23.12 14:00 Canada’s FABrIC Funding Pushes Projects from Prototype to Production
+## MUH Hackaday
+1462 26.12 07:00 Sunset Vibes with a Camper Van Night Light
+1463 26.12 04:00 WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need
+1464 26.12 01:00 ESP8266 DNS Blocker Makes a Hash of Ads
+1465 25.12 22:00 It’s a Christmas E-ink Bauble Miracle!
+1467 25.12 16:00 Egg Boy Color Was Designed to Crack a Smile No Matter the Size
+1468 25.12 13:00 MASS-ively Skeumorphic Interface Makes Digital Music Fun Again
+1469 25.12 10:00 Experimental Demonstration of Electron–Photon Entanglement
+1470 25.12 07:00 Clamshell iBook G3 Gets Display Upgrade
+1471 25.12 04:00 Extracting Time From Broadcast TV
+1473 24.12 22:00 One of the Last CRT Televisions, Modded with European SCART Flair
+1474 24.12 20:30 3D Printer Music Just in Time for the Holidays
+1475 24.12 17:30 First STEM Project: Two Coils, One Transistor, No Soldering
+1476 24.12 16:00 This Week In Security: Holiday Family Security, LiteLLM, OctoPrint, Signal Proofs
+1477 24.12 13:00 The Voyager 1 Spacecraft Returns Science Data Again
+## MUH KiCad
+1478 16.12 01:00 KiCad Version 11.0.0 Release Candidate 1 Available
+## MUH RISC-V
+1479 22.12 11:48 From RISC-V Advocate to RISC-V Ambassador: Guodong Xu Looks Back on 2026
+## MUH SemiEngineering
+1480 23.12 17:04 ADEPT FV in the AI Era: Who Checks the Proof Statement?
+## MUH pv-magazine
+1481 25.12 17:27 Kleinsterzeugungsanlagen: 10 Kilowatt als Steckersolar?
+1482 25.12 16:24 Jahresrückblick 2026: 54 neue Netzanschlüsse im ersten Reifegradverfahren der Übertragungsnetzbetreiber vergeben – davon 35 für gr
+1483 25.12 15:26 Jahresrückblick 2026: Solarpower Europe geht nun doch für 2026 von Photovoltaik-Rekordzubau von 69,2 Gigawatt in EU aus
+1484 25.12 13:08 Jahresrückblick 2026: MiSpeL-Festlegung ist beschlossen – die Umsetzung dauert noch
+1485 25.12 11:04 Jahresrückblick 2026: Max Glas, was kann KI dem Solarteur von Angebot bis Netzanmeldung abnehmen? – pv magazine Podcast
+1486 25.12 10:44 Jahresrückblick 2026: Netzanschlüsse für Batteriespeicher: 574 Gigawatt angefragt, 54 Gigawatt zugesagt
+1487 25.12 09:37 Jahresrückblick 2026: Ausfall des Umspannwerks von Amprion verursacht Preisspitzen
+1488 25.12 08:01 Jahresrückblick 2026: Photovoltaik-Anlagen in Deutschland haben längere Lebensdauer als erwartet
+1489 24.12 16:29 Jahresrückblick 2026: BGH: Wohnungsgenossenschaft darf Mieter nicht zur Demontage einer Photovoltaik-Balkonanlage zwingen
+1490 24.12 14:41 Jahresrückblick 2026: Total Energies übernimmt Enerparc
+1491 24.12 13:12 Jahresrückblick 2026: Ein Prozent der weltweiten Agrarfläche bietet Platz für 32,8 Terawatt Agri-Photovoltaik
+1492 24.12 12:34 Jahresrückblick 2026: Leag Clean Power und Sungrow realisieren 4000 Megawattstunden-Speicher in Boxberg
+1493 24.12 11:06 Jahresrückblick 2026: SMA eröffnet 80 Millionen Euro teure Gigawatt Factory in Deutschland
+## NRW Aachener-Zeitung
+1498 26.12 10:30 Die aktuelle Verkehrslage für Pendler in der Region
+1500 26.12 10:06 Mehr als 150.000 Euro für Opfer der Sturzflut in Nepal
+1501 26.12 09:00 GW Karken liefert gute Ergebnisse trotz des großen Verletzungspechs
+1502 26.12 09:00 Niersquelle Kuckum hat den Umbruch gemeistert
+1503 26.12 09:00 Mehr als 70 Chöre: Lange Chornacht beschließt Aachener Chorbiennale – Anmeldungen noch möglich
+1504 26.12 09:00 Catarina dos Santos: Vom „Fliegerlied“ zur Überfliegerin
+1505 26.12 09:00 Herzogenrath 2026: Die Stadt muss dringend sparen, Kohlscheid erhält Millionen, und das Hallenbad öffnet endlich
+1506 26.12 08:33 Drei Kreise, ein neuer Geschäftsführer: Julian Grundhöfer leitet die Vereinigte Kreishandwerkerschaft
+1507 26.12 08:25 NFL: Titelverteidiger Seattle festigt Playoff-Platz
+1509 26.12 07:04 Wärmepumpe im Altbau: Jetzt noch schnell den Umstieg wagen?
+1512 26.12 06:00 Glücksschweinchen aus Blätterteig fürs Silvesterbuffet
+1513 26.12 06:00 Waldfeucht steht finanziell mit dem Rücken zur Wand
+1514 26.12 06:00 Michael Thiel (56) ist der Obstmann vor Porta mit dem „Spenderherz“
+1515 26.12 06:00 Eva Istas erfuhr erst als Erwachsene, dass sie Autistin ist und ADHS hat
+... +22
+## NRW General-Anzeiger
+1562 26.12 10:44 [GA+] Neue Führung: Was sich unter dem Dach des Bonner Münsters verbirgt
+1563 26.12 10:33 [GA+] Selbstversuch: Wie gut kommt man jetzt vom Bonner Hauptbahnhof zum Flughafen Köln/Bonn?
+1564 26.12 09:20 [GA+] Ungewisse Zukunft : Neuer Vorschlag für den Amerikanischen Club
+1565 26.12 08:54 Brand in der Altstadt von Remagen: Feuerwehr rettet zwei Bewohner per Drehleiter aus Dachgeschoss
+1566 26.12 08:00 [GA+] Siebenmonatige Vollsperrung: Siegtalstrecke bleibt bei Hennef und Windeck einspurig
+1567 26.12 05:00 [GA+] Das war 2026: Künstliche Intelligenz wirbelt die Wirtschaftswelt durcheinander
+1569 25.12 22:15 [GA+] Rund 40 Kräfte im Einsatz: Brand an Fachwerkhaus in Lohmar – Hauptstraße gesperrt
+1571 25.12 19:17 [GA+] Neuer DRK-Blutspenderaum: „Bekämen wir kein Geld, wäre nach drei Wochen Schluss“
+1573 25.12 18:00 [GA+] Immobilienunternehmer Asbeck: „Bis zu meinem 40. Lebensjahr waren meine Fingernägel grundsätzlich abgekaut“
+1576 25.12 15:00 MGV Rheinbach löst sich nach 180 Jahren auf: „Es ist traurig, dass es nun aus ist“
+1577 25.12 12:00 [GA+] „Starlight Express“-Figur zum Leben erweckt : Die Deutsche Meisterin im „Cosplay“ kommt aus Bonn
+## NRW KSTA
+1582 25.12 23:00 Kein Strom in Sicht: Netzengpass bremst das Rheinische Revier
+1583 25.12 22:36 Wildschweine kommen jede Nacht: Lohmar: Rotte verwüstet Garten – Jagd im Wald lässt auf sich warten
+1584 25.12 22:00 TuS Wiehl: 200 Eisläufer suchen in Wiehl den guten Stern
+1585 25.12 21:36 Showdown in Niederkassel: Haushalt 2027: Kleine Parteien scheitern im Niederkasseler Rat
+1586 25.12 21:00 Handballlegende: Heiner Brand ist Ehrenbürger von Gummersbach
+1587 25.12 20:00 Landesministerin Ina Scharrenbach: Fast eine Million Euro fürs Von-Mering-Heim in Kreuzberg
+1588 25.12 19:00 Mietrecht und Kündigungsschutz: Wo der Wohnort über die Kündigung entscheidet
+1589 25.12 18:36 Zwischen den Jahren: Was in Siegburg geöffnet bleibt und was nicht
+1591 25.12 18:00 Hürther Jahrbuch: Von Bildhauer Hillebrand bis Schulzahnpflege
+1592 25.12 17:36 Erste Hallen fallen: Rat will mindestens 400 Mieter bis Ende 2030
+1593 25.12 17:00 „Kirche für Oberberg“: Die Schwalbe-Arena in Gummersbach wird zum Chor
+1594 25.12 16:59 Einsatz bei Neuss: Auto steht auf A46 komplett in Flammen
+1595 25.12 16:57 Pferd im Schlamm: Kein Happy-End für Tierrettung an Heiligabend in Gummersbach
+1596 25.12 16:00 MS-Kontaktkreis: In Waldbröler Kita ein neues Zuhause gefunden
+## NRW RP
+1599 26.12 10:45 Weihnachten in Meerbusch: Feuerwehr löscht Küchenbrand an Heiligabend
+1600 26.12 10:16 Aktuelle Wetter-Prognose NRW: Regen und starke Böen lösen das milde Wetter ab
+1601 26.12 10:00 Kulturjahr 2026 in Emmerich: Gute Zahlen trotz Sanierung
+1602 26.12 10:00 Digitale Infrastruktur bei Bayer 04: Telekom modernisiert WLAN in der Leverkusener BayArena
+1603 26.12 10:00 Vater und Sohn in der sportlichen Leitung: Was Dirk und Mats Wolf beim TV Korschenbroich planen
+1604 26.12 10:00 Mallorca-Fußballer Danny Förster bis 2. Januar in Neuss: „Bei 20 Grad Glühwein trinken, ist jetzt nicht so meins“
+1605 26.12 09:41 „Bellomania“ in Heerdt: Hunde-Resort mit Chauffeur-Service in Düsseldorf eröffnet
+1606 26.12 09:31 Hinrundenzeugnis, Teil drei – die Mittelfeldspieler: Fortuna-Juwel hängt Routiniers ab – ansonsten viel Licht und Schatten
+1607 26.12 09:06 51 Sekunden, die alles veränderten: „Der Grund, warum ich noch da bin, sind meine Kinder“
+1608 26.12 09:00 Bilder des Jahres aus Neuss: Merkel-Besuch, Schützen-Freude und ganz viel Laga
+1609 26.12 09:00 Trauerbegleiterin der Hospizbewegung Hilden: „Das, was wir tun, ist immer aufs Ende fokussiert“
+1610 26.12 09:00 Engagement aus Bracht: Wo Weihnachtsmänner weinen lernen
+1611 26.12 08:59 Einst ein bürgerliches Massenprodukt: Porzellanhunde senden geheime Botschaften
+1613 26.12 08:13 Happy End im Tierheim Hilden: Mit 14 Jahren doch noch angekommen – Wie „Hundeopi“ Rudi ein neues Zuhause fand
+... +36
+## NRW Tagesschau-NRW
+1653 26.12 10:57 Gladbachs Gewinner und Verlierer: Mohya begeistert, Itakura enttäuscht
+1656 26.12 10:00 120 Jahre Margarethenhöhe Essen: Idylle im Mietpreis inbegriffen
+1657 26.12 09:15 12-Jähriger schwer an der Hand verletzt
+1659 26.12 08:41 Bäckereien sind zu: Wo es an Weihnachten noch Brot und Brötchen gibt
+1660 26.12 07:49 Bei Mönchengladbach: Auto bleibt auf Gleis stehen und kollidiert mit Zug
+1661 26.12 06:55 Guten Morgen, NRW: Der Nachrichtenüberblick
+1664 25.12 20:02 Jerome baut Wuppertal als Computerspiel nach
+1665 25.12 18:54 Wenn es im Schnee plötzlich "Wumm" macht
+1666 25.12 17:47 Mit geöffnetem Kofferraum: Unbekannter Mann winkt 14-Jährige zu sich
+1667 25.12 17:06 Komplett zerstört: Wohnmobil in Witten explodiert auf Parkplatz
+1669 25.12 16:15 Weihnachten auf dem Rastplatz: Bescherung für Trucker im Münsterland
+1670 25.12 15:39 Aber wo gibt's denn nun Brötchen?
+1671 25.12 14:40 Packstation aufgebrochen: Wer in Lippstadt ist ohne Weihnachtsgeschenke?
+1672 25.12 13:32 Das kostet uns Zeit: Baustellen bei der Deutschen Bahn im Ruhrgebiet
+## NRW WDR
+1674 26.12 10:57 Borussia Mönchengladbach: Gewinner und Verlierer
+1675 26.12 10:57 Explosion an Heiligabend: Große Spendenbereitschaft
+1677 26.12 10:20 Die Margarethenhöhe begeistert Jung und Alt
+1679 26.12 09:24 Explodierender Böller verletzt Jungen in Bielefeld
+1680 26.12 09:00 Mönchengladbach: Zug kollidiert mit Auto
+1682 26.12 08:33 Was nach Weihnachten mit den Retouren passiert
+1683 26.12 06:32 Ersatzverkehr zwischen Oberhausen und Wanne-Eickel
+1684 25.12 22:02 Schneechaos in den Alpen: Warnung vor Lawinen
+1685 25.12 21:20 Am ersten Tag schuf er die B7: Wuppertal als KI-Spiel
+1686 25.12 21:08 Wohnmobil in Witten wegen Gas explodiert
+1687 25.12 18:34 Gelsenkirchen: Unbekannter winkt 14-Jährige zu sich
+1688 25.12 18:09 2027: Extreme Bahn-Einschränkungen im Ruhrgebiet
+1689 25.12 16:50 Verein verteilt Weihnachtsgeschenke an Lkw-Fahrer
+1690 25.12 16:20 Böse Bescherung in Lippstadt: Packstation aufgebrochen
+... +5
+## NRW WDR-Landespolitik
+1700 25.12 13:34 NRW-Jahresrückblick 2026: Was das Land bewegt hat
+1701 24.12 20:45 NRW-Wirtschaftsministerium: Machtmissbrauchs-Vorwürfe
+1702 24.12 19:31 Aktuelle Stunde
+## NRW WDR-Rheinland
+1704 26.12 08:41 Öffnungszeiten der Bäckereien am 2. Weihnachtstag 2026
+1705 26.12 06:44 Weihnachtspredigt im Kölner Dom und in Münster
+1706 25.12 13:12 Weihnachtsgeschenke für Lkw-Fahrer
+1707 25.12 12:38 Ü60-Ballett-Kurs: mit 83 nicht zu alt
+## TEK 404media
+1708 25.12 18:24 Christmas Open Thread: What Is Your Family Using AI For?
+1709 24.12 15:01 The Dead Internet Is Worse Than We Could Have Ever Imagined
+1710 24.12 15:00 Meta Has Created a Circular Dead Internet of AI Advertising Hell
+## TEK 9to5Mac
+1711 26.12 04:14 What the App Store reveals about how people spent Christmas Day
+1712 25.12 23:28 Walmart’s Apple Pay rollout is back on track for online shoppers
+1713 25.12 15:29 What’s new with the Carv digital ski coach and how it’s making me better
+## TEK AppleDeveloper
+1714 23.12 18:00 Age assurance frameworks and updates
+## TEK Ars
+1715 25.12 12:00 My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to
+## TEK CNET
+1716 26.12 --:-- ‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford
+1717 25.12 15:00 Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe
+1718 25.12 14:00 A Foolproof Formula for Air Frying Almost Anything
+## TEK Electrek
+1719 25.12 14:58 Wheel-E Podcast: Biggest electric bike-related stories of 2026
+## TEK Engadget
+1720 25.12 22:00 Your next set of power tools may include Bluetooth — here's why
+1721 25.12 18:45 Here's how much AppleCare cost in 2020 vs. 2026
+1722 25.12 16:45 Common reasons your iPhone battery can drain while charging
+1723 25.12 14:15 5 ways Apple's accessibility features have updated with iOS 27
+1724 25.12 12:02 X's free users can now post long-form articles
+## TEK GitHubChangelog
+1725 24.12 20:35 Automations cron trigger and more in Copilot for JetBrains
+## TEK Golem
+1726 26.12 10:54 Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird
+1727 26.12 10:39 Speichermedien: Neuer Windows-Treiber soll SSDs schneller machen
+1728 26.12 10:00 (g+) WebGPU und Datenschutz: Wie die Grafikkarte zum Fingerabdruck wird
+1729 26.12 07:30 70 Jahre Metaluna IV antwortet nicht: Ein großes Gehirn und zwei ziemlich unpraktische Klauen
+1730 25.12 18:05 US-Cyberstrategie: Pentagon holt Privatfirmen in den Cyberkrieg
+1731 25.12 18:00 (g+) Milliardengeschäfte mit KI-Chips: Warum Elon Musk und Jensen Huang nicht ohne einander können
+1732 25.12 17:35 Meta Hyperion: Für Meta-Stromleitung sollen Grundstücke enteignet werden
+1733 25.12 17:04 Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben
+1734 25.12 16:34 Oft ungeplant: Supercomputer Jupiter fiel 2026 für Wochen aus
+1735 25.12 15:29 Samsung und SK Hynix: KI-Firmen wollen Speicher für sieben Jahre bunkern
+1736 25.12 14:58 Exportkontrollen: China erschwert Ukraine den Kauf von Triebwerken für Drohnen
+1737 25.12 14:27 Öffentlicher Nahverkehr: Verkehrsverbund Berlin-Brandenburg hält Papierticket für überholt
+1738 25.12 13:55 Gericht: Verkauf von Metas Smart Glasses in Niederlanden verboten
+1739 25.12 13:24 Open-Weight: Lokale KI-Modelle liegen elf Monate hinter der Cloud zurück
+1740 25.12 12:57 World Liberty Financial: Neue Hinweise auf verdeckte Kryptozahlungen an Trump
+## TEK MIT-TechReview
+1741 25.12 11:00 Tiny trackers are unlocking the lives of insects
+## TEK MacRumors
+1742 26.12 10:00 How to Collect Christmas Photos From iPhone and Android Users
+1744 25.12 22:00 Got a New iPhone? How to Get Free Temporary iCloud Storage
+1745 25.12 16:00 Unwrapped New AirPods? Try These 5 Tips First
+1746 25.12 12:00 Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50
+## TEK Phoronix
+1747 26.12 02:38 Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs
+1748 25.12 21:45 Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus
+1749 25.12 19:35 AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5
+1750 25.12 16:28 OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks
+1752 25.12 14:45 Happy Holidays 2026
+1753 25.12 14:29 Linux 7.5 Adapts To Intel TDX Modules Growing Too Large
+1754 25.12 14:08 Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support
+1755 25.12 08:00 SVT-AV2 v0.1 Tagged As First Official Release
+1757 25.12 01:27 LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns
+1760 24.12 21:35 Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards
+1761 24.12 19:41 New ARM/ARM64 CRC Optimizations Merged For Linux 7.5
+1762 24.12 16:18 CachyOS Ending 2026 With Some Performance Improvements, Some Regressions
+1763 24.12 15:25 Rust 1.101 Released With Per-Function Configurable Optimizations
+1764 24.12 15:11 AMD Explores Upstreaming HIPIFY Into LLVM
+1765 24.12 14:50 Linux 7.5 Lands Improvement For File Deduplication Tools
+1766 24.12 14:03 Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel
+1767 24.12 12:12 Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic
+1768 24.12 11:59 Mold 3.1 High Speed Linker Now Supports macOS & Windows With Very Fast Results
+... +1
+## TEK TechCrunch
+1770 26.12 00:45 A look back at the European unicorns of 2026
+1771 26.12 00:25 2026 was the year AI pace-quitting became a thing
+## TEK Techmeme
+1772 26.12 08:30 A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Afric
+1773 26.12 07:55 Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hack
+1774 26.12 07:05 Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data fo
+1775 26.12 06:55 Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink
+1776 26.12 03:50 Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to wri
+1777 26.12 02:15 Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, an
+1778 25.12 23:40 A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, appar
+1779 25.12 22:05 New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the ri
+1781 25.12 18:25 China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have clos
+1782 25.12 16:35 Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospe
+1783 25.12 15:35 Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged 
+1784 25.12 15:20 China threatens "resolute countermeasures" if Trump signs the chip controls bill; Trump earlier played down risks, saying "China a
+1785 25.12 14:05 Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside cou
+1786 25.12 12:50 AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M u
+1788 25.12 11:55 Pope Leo XIV warns of AI risks in his Christmas sermon, decrying "the tendency to subjugate human life to economic interests and t
+## TEK TheNextWeb
+1789 25.12 21:27 Robots could assemble IKEA furniture within a year, Sergey Levine says
+1790 25.12 21:19 Open-source AI backers plan Washington push against ID checks for models
+1791 25.12 21:14 DAZN explores a sale and talks to Disney, Reuters reports
+1792 25.12 21:08 UK judge publishes AI prompts after chatbot-written claims slow tribunals
+1793 25.12 21:03 Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests
+1794 25.12 20:55 Plaud denies it has fully left China, days after revealing a $73M round
+1795 25.12 20:34 X now lets anyone publish Articles, but only subscribers can get paid
+1796 25.12 20:25 Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo
+1797 25.12 20:14 METR’s AI risk warning is about Anthropic, not the industry, Sacks says
+1798 25.12 19:59 France’s intelligence agency probes hack of interior ministry phone email
+1799 25.12 18:56 Japan picks Sakana AI to build self-improving AI for robots and drones
+1800 25.12 18:45 Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says
+1801 25.12 18:28 OpenAI plans its own retail spaces for its devices, job listings show
+1802 25.12 18:10 Anthropic’s AI sent developers 85,077 bug reports, and a quarter are fixed
+1803 25.12 17:54 Japan approves a ¥160tn chip, AI, and robot plan, mostly private money
+1804 25.12 17:27 ByteDance’s former AI chief leaves weeks after the CEO took over his lab
+1805 25.12 17:07 PaperCut says AI-built attacks are hitting print servers, with no fix yet
+1807 25.12 16:49 Cyberattacks force 34 Bangladeshi banks to cut online services
+... +25
+## TEK TheRegister
+1834 25.12 09:31 BOFH: O Christmas tree, O Christmas tree, how lethal are your branches
+1836 24.12 20:24 ARTEX agents posed as an Air Force colonel to self-register on a DoD platform
+1837 24.12 19:28 South Korean memory giant SK Hynix earmarks $10B for AI expansion
+1840 24.12 15:39 BSOD calls timeout on basketball machine
+1841 24.12 14:30 Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent
+1842 24.12 14:18 Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix
+1843 24.12 13:39 Solaris gets closer to a final sunset as Oracle ends support for all but one version
+1844 24.12 12:18 The rules of the internet are made by people who show up. You should show up
+1845 24.12 11:28 Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries
+1846 24.12 11:03 The AI-pilled are freaking out about recursive self-improvement, but you shouldn't
+## TEK TheVerge
+1847 25.12 14:00 I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good
+1848 25.12 13:00 Jensen Huang and the dark side of the founder myth
+1849 25.12 13:00 Volkswagen is the canary in China’s automotive coal mine
+## TEK TomsHardware
+1850 25.12 16:28 Homemade 1,640ft-range microwave drone defense system costs just $270 to make
+1851 25.12 16:00 TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot
+1852 25.12 15:30 Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory
+1853 25.12 15:00 Media maker Maxell cheers 47% boom in CD and DVD sales
+1854 25.12 14:29 Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash
+1855 25.12 14:00 AI lab crams an entire text-to-speech AI into a 2,795-byte QR code
+1856 25.12 13:37 Trump to sign sweeping AI chip and tool export bill despite economic warnings
+1857 25.12 13:30 World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges
+1858 25.12 13:00 Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads
+1860 25.12 12:30 Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator
+## TEK Webrazzi
+1861 25.12 15:30 Google, Antigravity kullanıcılarının Gemini kullanım limitlerini sıfırladı
+1862 25.12 14:00 SpaceX'in 2027'de Nvidia'dan 250 milyar dolarlık çip satın alması bekleniyor
+1863 25.12 12:30 WhatsApp, sohbetlerde kuantum sonrası şifreleme korumasını devreye alıyor
+1864 25.12 11:00 Trump, Çin'in yapay zeka çiplerine erişimini kısıtlayan yasa tasarısını imzalayacak
+1865 25.12 09:30 X, Articles özelliğini tüm kullanıcılara ücretsiz açtı
+1866 25.12 09:15 Yerli mobil oyun stüdyosu Garawell Games, Tencent liderliğinde yatırım aldı
+1867 25.12 08:00 Meta'nın akıllı gözlüklerinin Hollanda'da satışı yasaklandı
+1868 24.12 15:30 Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı
+1869 24.12 14:15 Mobilite girişimi Bounce, 27 milyon dolar yatırım aldı
+1870 24.12 13:00 Cloudflare'in siber saldırılara müdahale ekibine gelen talepler yüzde 3 bin arttı
+1871 24.12 12:00 Tüm detaylarıyla OpenAI ajanlarının düğünü
+1872 24.12 11:45 Derin teknoloji girişimi Elephantech, 68.6 milyon dolar yatırım aldı
+## TEK Wired
+1873 26.12 11:00 AT&T vs. T-Mobile: Unlimited Plans Compared
+1874 26.12 11:00 You’ll Need to Update Your Phone More Often Now
+1875 25.12 13:00 4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro
+1876 25.12 12:15 Element Roku TV Smart Projector Review: Simply Budget
+1877 25.12 12:00 Folding Phones Finally Broke Through in 2026
+1878 25.12 12:00 The Year Every Brand Promised to Solve Your Scrolling Problem
+1879 25.12 11:30 Everything to Look for When Buying a New Laptop Right Now
+## TEK heise
+1881 26.12 10:00 heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren
+1882 26.12 09:00 Skulpturen aus Holz, Licht und Rauch: Die Bilder der Woche 52
+1883 26.12 08:00 Virtual Reality läuft die Zeit davon
+1884 26.12 08:00 #FamilyAdminDay 2026 – Heute feiern wir die Technikhelfer mit Familiensinn
+1885 26.12 06:30 Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink
+1886 25.12 20:00 Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes
+1887 25.12 18:05 Pseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht
+1888 25.12 16:56 Rasterfahndung über den Atlantik: Kritik am EU-US-Datenpakt wächst
+1889 25.12 16:00 Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test
+## TR AA
+1891 26.12 10:56 Cumhurbaşkanlığı Savunma Sanayii Başkanlığından "KAAN kazanımları" paylaşımı
+1892 26.12 10:40 Kalemini milletinin mücadelesine adayan şair: Mehmet Akif Ersoy
+1893 26.12 10:32 Hava Kuvvetleri Komutanlığına ait uçaklar Romanya hava sahasında eğitim uçuşuna katıldı
+1894 26.12 10:26 "Dalgıçlı uyuşturucu sevkiyatı" sanıkları için 45 yıl hapis istemi
+1895 26.12 10:07 Firma bilgilerinin yapay zekaya kontrolsüz aktarımı ticari sırları riske atıyor
+1896 26.12 10:00 Dijitalleşme yayıncılıkta üretimden okurla buluşmaya kadar tüm süreçleri değiştiriyor
+1897 26.12 09:45 Anadolu'daki Saga çekirgelerinin geçmişi 20 milyon yıl öncesine uzanıyor
+1898 26.12 09:27 Yapay zeka kaynaklı siber güvenlik kaygıları kağıt ve mikrofilmi yeniden gündeme taşıdı
+1900 26.12 09:20 "1. Uluslararası Filistin Filmleri Festivali"nde ödüller sahiplerini buldu
+1901 26.12 09:13 Dünya genelinde 2026'daki arkeolojik bulgular insanlığın geçmişine dair yeni ipuçları sundu
+1903 26.12 09:12 2027 MKE'nin atılım yılı olacak
+1907 26.12 09:10 Robinho'dan Cicinho'ya 25 yıldızın terlettiği formalar Sivasspor'a destek için satışta
+1913 25.12 22:08 Piyanonun çocuk yetenekleri ilk kez katıldıkları uluslararası yarışmada başarıya ulaştı
+1914 25.12 22:07 Minik kayakla atlamacılar şampiyonluk yolunda yükseklik korkularını aşıyor
+... +11
+## TR AA-Dunya
+1948 26.12 09:37 İsrail, işgal altındaki Batı Şeria'da 31 dönümden fazla araziye el koyma kararı aldı
+1952 26.12 00:34 Lübnan'da Noel arasının ardından Hükümet Sarayı çevresinde yeniden olaylar çıktı
+1960 25.12 19:20 Filistin'den İsrail'i savunan Arjantin Devlet Başkanı Milei'ye tepki
+1963 25.12 17:14 Almanya'da AfD partisi, Saksonya-Anhalt'taki "aşırı sağcı" tanımını değiştirmek istiyor
+1964 25.12 17:01 Yemen ordusu: Taiz'deki çatışmalarda 325 Husi öldürüldü
+1966 25.12 16:46 UKMTO: Suudi Arabistan açıklarında bir tankere mühimmat isabet etti
+1968 25.12 15:08 BM: Sudan'ın Mavi Nil eyaletinde yerinden edilenlerin sayısı 378 bini aştı
+1973 25.12 13:39 İsrail polisinin, baygın halde fotoğrafını çekip alay ettiği Filistinli yaşlı kadın yaşadıklarını AA'ya anlattı
+1974 25.12 13:12 NATO ve AB'den hava sahası ihlali nedeniyle Finlandiya'ya dayanışma mesajı
+1975 25.12 13:06 İsrail, Filistin topraklarını gasbetmeyi 1047 yasa dışı konut planıyla genişletiyor
+1977 25.12 12:53 Rusya: Ermenistan'ın AB'ye katılması halinde ekonomik ilişkileri farklı şekilde kuracağız
+1982 25.12 11:53 Eisenkot, Trump ile yaptığı görüşmenin detayları hakkında Netanyahu'yu bilgilendirdi
+1984 25.12 11:45 Uluslararası Trablus Havaalanı'nda 12 yıl aradan sonra ilk ticari uçuş bugün gerçekleştirilecek
+## TR AA-Ekonomi
+1987 26.12 09:51 Doğa Koleji Cambridge'de eğitim AR-GE ofisi açmaya hazırlanıyor
+1988 26.12 09:38 Kuru yemiş alışverişinin vazgeçilmez üçlüsü çekirdek, leblebi ve fıstık oldu
+1991 26.12 09:23 Bitkisel üretim rekorunda "yüzde 100"ün üzerinde artış yaşanan meyveler öne çıktı
+1993 26.12 09:18 Küresel piyasalarda gelecek hafta ABD Merkez Bankasının toplantı tutanakları takip edilecek
+1994 26.12 09:18 Üretici birlikleri yeni çiğ süt sözleşmelerinden memnun
+1995 26.12 09:12 Enerji ve Tabii Kaynaklar Bakanlığı 63 yaşında
+1997 26.12 09:03 Petrol piyasasında yeni yılda fiyatlarda düşüş, yatırımda verimlilik öne çıkacak
+2004 25.12 16:58 Bu hafta yatırım araçlarının performansı
+2007 25.12 14:18 60 saniyede ekonomide bugün (25 Aralık 2026)
+2008 25.12 13:43 Bakan Kacır: Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız
+2009 25.12 13:22 İkinci el otomobil satışlarında yeni düzenlemeyle piyasada hareketliliğin artması bekleniyor
+2011 25.12 12:16 MAKFED Başkanı Karavelioğlu: 'Made in Europe'u yalnızca ticari bir adım olarak görenler doğru stratejiler geliştiremez
+## TR BBC-TR
+2015 26.12 09:11 Amazon Ormanları'nda izole bir kabile dışarıyla temas kurdu: Şimdi ne yapmalı?
+2016 26.12 09:09 Sadece Wi-Fi modemiyle duvarların arkasındakini görmeyi sağlayan teknoloji
+2018 26.12 02:33 Lordlar Kamarası: İngiltere hükümetinin kaldırmak istediği 700 yıllık kurumun kökenleri
+2020 26.12 01:05 Harry Potter'daki Felsefe Taşı'nın gerçek hikayesini anlatan altı şaşırtıcı bilgi
+2023 25.12 16:56 İki duruşmada hakim karşısına çıkan İmamoğlu savunmasında neler söyledi?
+2024 25.12 16:52 Çin: ABD'nin yeni çip yasası küresel ekonomide kaosa yol açabilir
+## TR BloombergHT
+2027 26.12 10:46 Türk şirketlerinin 2027 refinansman sınavı
+2031 26.12 06:46 7 başlıkla geçen hafta
+2032 26.12 06:20 Çin'de yapay zeka ile ilgili dikkat çeken hazırlık
+2033 25.12 22:29 Resmi Gazete'de bugün (26.12.2026)
+2035 25.12 21:18 Üç şirketin borçlanma araçlarında ödemeler gerçekleştirilemedi
+2039 25.12 16:30 Piyasa özeti: 25 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum
+2040 25.12 15:03 2026'da karbon emisyonlarında beklenmedik düşüş
+2044 25.12 13:07 Rusya, Starlink'in alternatifi Rassvet için çalışmaları hızlandırdı
+2046 25.12 12:34 Çin Merkez Bankası tahvil piyasasını yakından izleyecek
+## TR Cumhuriyet
+2051 26.12 10:59 Çağlar Cilara, enflasyonun sorumluluğunu yurttaşa attı: 'Aşırı tüketimi durdurun'
+2053 26.12 10:33 Yaban mersininin beyin sağlığına etkisi araştırıldı: Üç aylık tüketimde kan akışı yüzde 7 arttı
+2054 26.12 10:24 Bir ailenin yok olduğu facia: Mersin'de gazdan zehirlenerek hayatını kaybeden 4 kişi toprağa verildi
+2056 26.12 10:22 Kuzey Avrupa mutfağından sofralarınıza: Porkkanalaatikko Tarifi
+2058 26.12 10:14 Özenle toplanıp iki kez kasalanıyor: Hasadın ardından doğruca Savrun Çayı'na götürülüyor
+2059 26.12 10:13 Sabahları açlık hissini bıçak gibi kesen enerji iksiri: Bulletproof kahve
+2060 26.12 10:09 Kars'ta sıcaklık eksi 15 dereceye düştü: Sürücüler araçlarını battaniyelerle örttü
+2061 26.12 10:06 Antalya’da Interpol-Europol destekli operasyon: Rusya'nın aradığı Sergey Magin yakalandı
+2062 26.12 10:02 Palamut bitti, tezgah ona kaldı: 100 liralık fiyatı ile hamsiyi geride bıraktı
+2063 26.12 09:56 Amatörden Şampiyonlar Ligi'ne: Como bunu nasıl başardı?
+2065 26.12 09:53 40 dönümden 200 tonu aşkın ürün aldı! Yaz meyvesi aralık ayında tezgaha indi
+2067 26.12 09:41 YENİ Partili Cumhur Uzun'dan Murat Kurum'a 'Fethiye Körfezi' tepkisi: 'Kurdele kesmeye değil, hesap vermeye gelin!'
+2068 26.12 09:38 11 Eylül'de toprakla buluşturuldu, ilk hasadı başladı! Son 3 gündür gece nöbetindeler
+2069 26.12 09:35 Clint Eastwood'un ölümünün ardından oğlu Scott Eastwood'dan ilk paylaşım
+... +153
+## TR DW-TR
+2277 26.12 09:39 El Nino Ekvador'u vurdu: Sel ve heyelanda en az 17 ölü
+2279 26.12 08:21 Almanya'daki o Türk sokağı şimdi belgesel oldu
+2280 26.12 08:18 Alman ordusuna rekor bütçe: Savunma gücü nasıl değişecek?
+2281 25.12 14:52 Almanya Cumhurbaşkanı'ndan son Noel konuşmasında "çeşitlilik" övgüsü
+## TR Diken
+2283 26.12 10:59 Muradiyeliler yardım bekliyor: Biz ölünce mi geleceksiniz?
+2284 26.12 10:21 TAB Gıda, Simit Sarayı ve Tavuk Dünyası dahil 27 yemek şirketine soruşturma
+2285 26.12 09:56 Yeni varyant 'PJ.2.1' Türkiye'ye geldi mi?
+2286 26.12 09:28 Dolar, avro ve altında haftanın bilançosu
+2287 26.12 09:19 Borsada en çok kazandıran ve kaybettiren hisseler
+2290 26.12 07:50 Madeni para boyutunda helikopter geliştirildi: Arama-kurtarmada kullanılabilir
+2291 26.12 07:30 Cumhuriyet, fazilet ve Tayfun Kahraman'ın yaşadığı…
+2294 26.12 06:55 İltihap ruh sağlığını bozar mı?
+2295 26.12 06:48 İstanbul dahil 50 il için sağanak yağış uyarısı
+2296 26.12 06:34 Pınar Öğünç: Her zamankinden daha fazla tetikte olmalıyız
+2297 26.12 06:30 Michelin o kadar az müfettişle binlerce restoranı nasıl değerlendiriyor?
+2298 26.12 06:27 Ahmet Hakan: Mehmet Şimşek'in beş temel özelliği
+2299 26.12 06:27 Tuğçe Madayanti Şen: Clint Eastwood çıtayı gerçekten çok yükseğe koydu
+2300 26.12 06:22 Mahmut Aydoğmuş: Vergi sistemini sadeleştirmek artık ekonomik mecburiyettir
+... +22
+## TR Dunya-Gzt
+2337 26.12 10:17 YASED'den yatırım ve 'Made in Europe' mesajı: Türkiye'nin potansiyeli daha yüksek
+2338 26.12 10:16 Fed'in 2027 faiz senaryosu: Fitch'ten dikkat çeken tahmin
+2340 26.12 09:46 Piyasalarda yılın son haftası: Fed'in faiz artırma ihtimali yüzde 85'e çıktı
+2341 26.12 09:32 Türkiye'nin tarımsal üretiminde rekor: Kiraz dört, kayısı üç katına çıktı
+2342 26.12 09:28 Ünlü restoran ve kahve zincirlerine fiyat soruşturması: 27 teşebbüs tek tek açıklandı
+2347 26.12 08:39 Sadece 100 çalışanı var, 771 milyon dolar kâr ediyor: Nvidia'yı bile geride bıraktı
+2348 26.12 08:30 Kral Charles'tan Noel mesajında yapay zeka uyarısı
+2349 26.12 08:17 Yargıtay'dan e-postayla havale yapan bankaya şok
+2351 26.12 07:53 Kredi kartında yeni dönem: Limitler düşürülmeyecek, asgari ödemede üç kademe uygulanacak
+2352 26.12 07:38 Çin elmas piyasasının dengelerini değiştirdi: Yüzde 95 daha ucuza üretiliyor
+2353 26.12 07:30 Altın mı, gümüş mü? 2027'nin en çok kazandıracak metalleri belli oldu
+2357 26.12 06:33 Gümüşte "çift dip" sinyali: Yeni hedef belli oldu!
+2360 26.12 05:48 Dev bankalardan 2027 döviz kehaneti: Euro/Dolar'da dev makas, Dolar/TL'de yeni zirve!
+2361 26.12 05:29 Bitcoin iki haftanın zirvesinde: Kripto paralarda sert yükseliş
+... +24
+## TR Ekonomim
+2400 26.12 10:49 İçmimarlar Odası Bursa’dan 2027 için büyüme ve dayanışma hedefi
+2403 26.12 10:38 Putin yeni yılda zorunlu askerlik kotasını yukarı çekti
+2404 26.12 10:34 Milyarderlerin yeni gözdesi İrlanda şatoları: Zuckerberg 51 milyon Euro'ya kale satın aldı
+2405 26.12 10:28 Bursa UYAP, inşaat mühendisliği öğrencilerini sektörle buluşturdu
+2406 26.12 10:18 Prof. Dr. Mustafa Ergen değerlendirdi: Yapay zeka bize zarar verebilir mi?
+2410 26.12 09:49 Rusya ve Çin arasında yeni doğal gaz hattı açılıyor
+2411 26.12 09:45 ABD’den dron tehdidine karşı yeni yol haritası: Pentagon ortak el kitabı yayımladı
+2412 26.12 09:37 Diyet bozduran yılbaşı sofralarına dikkat! Uzmanı uyardı:
+2415 26.12 09:02 Tonguç Erbaş açıkladı: Altın 2027'de yeni bir rekor kıracak mı?
+2416 26.12 08:55 Uzmanı 2027 Borsa İstanbul endeks tahminini açıkladı: Hedef 16 bin 300
+2417 26.12 08:51 Goldman Sachs ve BlackRock yapay zekada kritik döneme işaret etti
+2418 26.12 08:50 Belçika F-16 filosunun tamamını Ukrayna’ya devretmeye hazırlanıyor
+2419 26.12 08:34 Bankacılık devi milyonluk alımla zirveye yerleşti
+2422 26.12 08:18 Rusya'dan gelen Kh-101 füzesi Finlandiya semalarında imha edildi
+... +41
+## TR Euronews-TR
+2493 26.12 09:50 Finlandiya, Rus askeri uçağının hava sahasını ihlal ettiğinden şüpheleniyor
+2494 26.12 08:43 Rusya, Noel ateşkesi biter birmez Kiev'i vurdu: En az 11 kişi yaralandı
+2495 26.12 08:00 Philadelphia Havalimanı'ndan yolculara sıra dışı yeni yıl uygulaması: 'Duygusal bagaj' teslim noktası
+2497 26.12 07:45 Avrupa yapay zeka yarışını kaybetti: Kuantum teknolojileri ikinci şans olabilir mi?
+2498 26.12 07:10 Portekiz'de yalnız yaşayanların sayısı artıyor, çocuklu haneler azalıyor
+2499 26.12 07:02 Avrupalılar 2026'da veri merkezi projelerine karşı harekete geçti
+2500 26.12 07:00 Avrupa'nın 2027 için en iyi yürüyüş rotalarından bazıları: Macera severler için öneriler
+2501 26.12 06:18 Euro, 'yapay zeka doları' karşısında zayıfladı: 2027'de parite tartışması
+2503 25.12 20:37 Berlin Seehunde buz yüzücüleri: 3,5°C Orankesee'de Noel geleneği
+2504 25.12 19:09 Fizikçiler dünyanın en küçük yılbaşı ağacını üretti: Kuantum fiziğiyle aydınlanıyor
+2505 25.12 18:32 Dünyada en fazla boş zamana sahip OECD ülkeleri: Türkiye 19. sırada
+2506 25.12 17:26 İspanyol havayolu şirketi Iberia'ya siber saldırı: Kişisel veriler açığa çıktı
+2507 25.12 17:13 Yapay zeka çağında üniversitelerin geleceği: 4 senaryo ortaya kondu
+2508 25.12 16:46 İspanya'da Noel günü kuryeler greve çıkıyor: Sipariş hizmetleri aksayacak
+... +11
+## TR Evrensel
+2522 26.12 10:37 Kangal’da dere yatağının değiştirileceği altın madeni projesine Valilikten onay
+2525 26.12 10:19 Çin'den ABD'ye Küba çağrısı: Abluka ve yaptırımlara son verin
+2527 26.12 10:09 Kadınlardan Aile Bakanlığının bütçesine tepki: “Hayatımızda karşılığı yok”
+2531 26.12 09:40 ABD'nin Küba'ya yönelik kuşatması derinleşiyor: Askeri müdahale tehdidi yeniden gündemde
+2534 26.12 09:19 Makine Mühendisleri Odası: Doğal gazda kademeli tarife değil, halkın cebine kurulmuş bir “fatura tuzağı” var
+2535 26.12 09:06 Van T Tipi Cezaevi'nde avukat görüşüne kısıtlama
+2538 26.12 08:55 Dinlenmekle karın doyurmak arasında seçim yapmak gönüllü mesai değildir
+2540 26.12 08:48 İki yıldır kullanmadığı çekme belgeli traktörüne HGS cezası geldi
+2541 26.12 08:44 İskender Bayhan 3 aydır maaşlarını alamayan Emek Elektrik işçilerini ziyaret etti: “120 milyon liralık alacakları ödensin”
+2543 26.12 07:59 EMO'dan "Sazan Sarmalı" uyarısı: İndirim diye imzalatılıyor, fatura yüzde 25 artıyor
+2544 26.12 07:11 Tahliyesi 8 kez engellenen mahpus tahliye edildi
+2550 26.12 05:00 Cemal Yeşil'in ailesi soruyor: Yüzde yüz kusurluysa neden ev hapsi verildi
+2552 25.12 23:25 Karasu’dan SİDEMİR ve Kangal Termik Santrali açıklaması: İşçilerin alacakları ne zaman ödenecek?
+2553 25.12 23:05 Malatya'da konteyner çarşıların elektriği kesildi, tepki gösteren bir esnaf direğe çıktı
+... +54
+## TR Haberturk
+2641 26.12 10:35 "2027'de herkesi zor günler bekliyor"
+2643 26.12 10:23 Bursa'da dijital uygulama ile akıllı şehircilik dönemi
+2647 26.12 10:10 "Bizi, Türk halkının desteği ayakta tutuyor"
+2648 26.12 09:57 "Çok üzgünüm, cahilliğime verin"
+2649 26.12 09:56 Şair kiracıdan trajik haber var
+2651 26.12 09:47 "Sincik" gelecek nesillere aktarılacak
+2654 26.12 09:39 Kuryeyi ezip kaçmıştı... Sıcak gelişme!
+2657 26.12 09:30 Muğla'da okul çevrelerinde bekleme yasaklandı
+2658 26.12 09:29 Kanada'dan Rusya'ya kınama
+2660 26.12 09:26 İstikrar abidesi Skriniar!
+2661 26.12 09:25 Antalya'nın 4 endemik bitkisi için koruma projesi
+2664 26.12 09:11 Şair kiracı konuştu! "Tavanlar kalmıştı"
+2665 26.12 09:08 “Oyy tombişim, hoş geldin!”
+2666 26.12 09:02 Teknik adam ayrılığında Süper Lig zirvede!
+... +99
+## TR Medyascope
+2814 26.12 11:01 Tanzimat’tan Meşrutiyet’e: Gazetecilerin rolü
+2815 26.12 10:33 İsmail Fatih Ceylan yazdı: Ah Sarıkamış
+2817 26.12 08:00 Yemek Arası (20) | Yılbaşı özel: Beef wellington nasıl yapılır?
+2818 25.12 22:30 Gözde Şeker yazdı: Dostuna kırılmak
+2819 25.12 22:25 Doğu Ergil yazdı: Bir rejim nasıl çürür? İktidarın ahlâkı, hukukun üstünlüğüdür
+2820 25.12 20:23 Bugün bilmeniz gerekenler (25 Aralık 2026)
+2821 25.12 19:13 2026’nın yargı bilançosu: Tutuklamalar, operasyonlar, kayyımlar ve erişim engelleri
+2823 25.12 19:00 İdris Baluken ile söyleşi: Kürt siyasi hareketi YENİ Parti ve CHP’ye nasıl bakıyor?
+2826 25.12 17:00 Açık Oturum (546) | Reha Ruhavioğlu: “Kürt sokağında Kılıçdaroğlu’na öfke, Özel’e sitem var”
+2828 25.12 16:33 Haftaya Bakış (346): “Mutabakat içinde rekabet”in anlamı | CHP ve YENİ Parti’nin Kürt sorunuyla sınavı
+2829 25.12 14:32 Ali Deniz Çakır ve Furkan Karabay Silivri’den aktardı: Ekrem İmamoğlu savunmasında ne dedi?
+2830 25.12 14:24 Recep Karagöz yazdı: İslamcılık kendi muhaliflerine hazır mıydı?
+2831 25.12 13:53 Ekrem İmamoğlu’na “KVKK” davası: “Bu düzeni değiştireceğiz, kurumlara yeniden liyakati getireceğiz”
+2832 25.12 13:04 NASA, uzaydaki “Noel ağacını” görüntüledi
+... +1
+## TR NTV
+2836 26.12 10:28 Türk teknolojileri Antarktika'da test edilecek
+2837 26.12 10:21 Kar bastırdı, araçlar yolda kaldı
+2838 26.12 09:46 Kuru temizlemecide yangın paniği
+2842 26.12 07:50 Ece Naz bu fotoğraftan dakikalar sonra ölmüş. Silah doğrultup fotoğrafını çekmişler
+2844 26.12 07:32 İstanbul'da Mahmutbey yolu gece yarısı kapanacak
+2845 26.12 06:09 BEDAŞ ilçe ilçe duyurdu: İstanbul'un 18 ilçesinde onlarca sokakta elektrik kesintisi
+2847 26.12 02:30 Çekici yolda otomobili düşürdü, farkına bile varmadı
+2850 25.12 22:37 Üç mahalleye acil uyarı. Barajda doluluk yüzde 90'a ulaştı, su salınımı başladı
+2856 25.12 18:31 On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 28 Ağustos 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numar
+2859 25.12 17:51 İstanbul'da sosyal medya tuzağı: Bir şişe içkiye 90 bin lira hesap çıkardılar
+2862 25.12 17:19 Kargo üzerinden kaçak sevkiyatta 12 kişi tutuklandı. 727 milyon lira işlem hacmi tespit edildi
+2865 25.12 14:12 İstanbullular dikkat: Mahmutbey yönü beş saat kapalı kalacak
+2866 25.12 14:11 Bakan Gürlek'ten Ekrem İmamoğlu'nun Belçika'dan aldığı diplomayla ilgili açıklama
+2867 25.12 14:09 Atamalar Resmi Gazete'de. Mülki idare kadroları ve AFAD yönetiminde değişiklik
+... +2
+## TR ResmiGazete
+2873 26.12 --:-- İzmir İlinde Yürütülecek Kentsel Dönüşüm Uygulamaları Kapsamında Yapım İçin Yardım Verilmesine İlişkin Karar (Karar Sayısı: 12170)
+2874 26.12 --:-- Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar: 2026/442)
+2875 26.12 --:-- 6831 Sayılı Orman Kanununun Ek 15 inci Maddesinin Uygulanmasına Dair Yönetmelik
+2876 26.12 --:-- Sayıştay Denetçi Yardımcılığı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik
+2877 26.12 --:-- Sayıştay Meslek Mensuplarının Yabancı Ülkelere Gönderilmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik
+2884 25.12 --:-- 4458 Sayılı Gümrük Kanununa Göre Tasfiye Edilecek Bazı Eşyaya Uygulanacak Ek Mali Yükümlülük Esaslarının Düzenlenmesi Hakkında Kar
+2885 25.12 --:-- Kamulaştırma Bilgileri ve Güzergâhları Gösterilen Enerji Nakil Hatlarının Yapımı Amacıyla Bazı Taşınmazların, Türkiye Elektrik Dağ
+2886 25.12 --:-- 154/33 kV Palandöken GİS Transformatör Merkezi Sahası Projesi Kapsamında Bazı Taşınmazların Türkiye Elektrik İletim Anonim Şirketi
+2887 25.12 --:-- İzmir İlinde Bulunan Bazı Yerlerde Arazi Toplulaştırması ve Tarla İçi Geliştirme Hizmetleri Yapılması Hakkında Karar (Karar Sayısı
+2888 25.12 --:-- İstanbul İli, Fatih İlçesi Sınırları İçerisinde Bulunan ve Ekli Kroki ile Listelerde Sınır, Koordinat ile Ada Numaraları Gösterile
+2889 25.12 --:-- Cumhurbaşkanlığı Tarafından Yapılan Atamalar Hakkında Kararlar (Karar: 2026/440, 441)
+2890 25.12 --:-- İşkolları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik
+2891 25.12 --:-- Binalarda Enerji Performansı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik
+2892 25.12 --:-- Gümrüksüz Satış Mağazaları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik
+2893 25.12 --:-- Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik
+2894 25.12 --:-- Elektrik ve Doğal Gaz İletim Sistemi Yatırımlarına İlişkin İş ve İşlemler ile İlgili 2026/16 Sayılı Cumhurbaşkanlığı Genelgesi
+2895 25.12 --:-- Yurt Dışı Tebligat ve İstinabe Taleplerinde Uyulması Gereken Usul ve Esaslara Dair Tebliğ
+2896 25.12 --:-- Asgari Ücret Tespit Komisyonu Kararı
+2897 25.12 --:-- Enerji Kimlik Belgesi Uzmanlarının Eğitim ve Denetimlerine Dair Tebliğde Değişiklik Yapılmasına Dair Tebliğ
+2905 25.12 --:-- Tehlikeli Maddeler İçin Yaptırılacak Zorunlu Sorumluluk Sigortalarına İlişkin Tarife ve Talimatta Değişiklik Yapılmasına Dair Tari
+## TR Sozcu
+2907 26.12 10:57 Doluluk oranı yüzde 90'ı buldu: 3 mahalle için ‘tedbir’ çağrısı yapıldı
+2911 26.12 10:50 Başhekim görevden alındı: Lokma dağıtıp kutlama yaptılar
+2912 26.12 10:20 Yemin töreninde sürpriz evlilik teklifi!
+2913 26.12 10:19 Salgının son mağduru İngiliz Kraliçesi: Doktorlar araya girdi, tüm etkinlikleri iptal etti
+2915 26.12 10:08 Evinin önündeki otomobil hayatını kâbusa çevirdi
+2916 26.12 09:52 Rusya'nın uluslararası arama kararı çıkardığı isim Antalya'da yakalandı
+2918 26.12 09:52 ATM'den bu saatte işlem yapanın parası içeride kalıyor: Hesaptan düşüyor ama nakit vermiyor
+2919 26.12 09:51 Trump saldırı için tarih vermişti: ABD yüzen üssünü hazırladı, uçakları havalandırdı
+2920 26.12 09:50 1.900 ton ağırlığındaki dev denizaltı testi geçti: Envantere girmek için gün sayıyor
+2922 26.12 09:40 Yılbaşı sofralarının vazgeçilmezi kuru yemişte fiyatlar belli oldu
+2924 26.12 09:35 Türk bilim kadını geliştirdi: Yutulabilir çip yeni dönem başlatacak!
+2925 26.12 09:34 Marketlerde meyve-sebze satışında bir devir kapanıyor: 1,5 kilo sınırı geliyor
+2927 26.12 09:28 Harvard araştırmasında şok sonuç: Yapay zekayı doktor olarak kullananlar, dikkat
+2929 26.12 09:03 ABD askerleri topraklarında kalsın diye milyarlarca dolar ödeyecekler
+... +68
+## TR TRT-Haber
+3035 26.12 10:53 Gazze'de katil İsrail saldırılarında hayatını kaybedenlerin sayısı 74 bin 982'ye yükseldi
+3037 26.12 10:31 TÜRKSAT'ın yerli dijital altyapısı, kamunun verilerini güvence altına aldı
+3041 26.12 10:00 MKE, mühimmat ham maddesinde dışa bağımlılığı bitirecek
+3044 26.12 09:40 Kiraz, kayısı ve şeftalide yüzde 100'ü aşan artış üreticiyi mutlu etti
+3046 26.12 09:10 Uluslararası seviyede aranan şahıs Antalya'da yakalandı
+3048 26.12 09:04 ABD'deki yapay zeka talebi veri merkezlerinin su ve enerji ihtiyacını artırıyor
+3050 26.12 08:16 Zehir ticaretinde 'hava yolu' denemesi polise takıldı
+3051 26.12 08:01 KAAN P1'in ilk uçuşunda HAVELSAN imzalı grafik kütüphanesi kullanıldı
+3052 26.12 07:48 Dünyanın mevsim takvimi sanılandan çok daha karmaşık çıktı
+3053 26.12 07:43 Üç ay boyunca her gün yaban mersini tüketmek beyindeki kan akışını artırdı
+3054 26.12 07:39 Ötegezegenden ilk kez doğrudan radyo sinyali saptandı
+3066 26.12 01:54 Kahramanmaraş'ta iki otomobil çarpıştı: 7 yaralı
+3073 25.12 22:32 Bakan Gürlek'ten diploma açıklaması: Bütün kamera kayıtlarını inceledik, böyle bir şey yok
+3083 25.12 20:04 Yemen, Husilerin Taiz kuşatmasının kaldırılması için acil uluslararası adım atılmasını istedi
+... +20
+## TR Teyit
+3136 26.12 10:00 Cımbızlama nedir?
+3137 25.12 15:20 Marmaray'da bir kadını tekmeleyen adamı gösteren video gerçek mi?
+3139 25.12 09:50 Chobani Cup, Leroy Sane şakası, ve GPT Astra 6.3: Haftanın yanlış bilgi quizi 🔍
+3140 24.12 15:02 Bir etkinlikte tanıtılan insansı robotu gösteren görüntüler gerçek mi?
+3141 24.12 13:10 ChatGPT Astra 6.3'ün yapabildikleri: Yeni modelin hünerleri abartılıyor mu?
+3142 24.12 10:00 Nieman Lab 2027 tahminleri: Gazeteciliğin geleceğini kurtarmak kimin elinde?
+3143 23.12 13:10 Erzincan'da Chobani Cup adlı bir futbol turnuvası düzenleneceği iddiası
+3144 23.12 12:10 Video insansı bir robotun kontrolden çıktığı anları mı gösteriyor?
+3145 23.12 12:00 Uçaktan inen yolcuların dezenfekte edildiğini gösteren görüntüler güncel mi?
+3146 23.12 11:55 Demirtaş'ın Diyarbakır ziyareti üzerine Kılıçdaroğlu'na hitaben mektup yazdığı iddiası

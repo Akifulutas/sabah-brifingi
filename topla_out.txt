@@ -1,0 +1,58 @@
+UFUK hafta_ay.txt: 646 olay, 327 gunluk kaydi 
+AKIS DURUMU (yalniz sorunlular)
+   DE DLF | KESIK: yalniz son 16 saat (28 kayit)
+   HAK Produktwarnung | ERISILEMEDI <urlopen error timed out>
+   DUNYA PoliticoEU | ERISILEMEDI HTTP Error 403: Forbidden
+   TEK TheRegister | ERISILEMEDI HTTP Error 403: Forbidden
+   AI TheDecoder | ERISILEMEDI <urlopen error timed out>
+   BILIM Nature | ERISILEMEDI HTTP Error 503: Backend is unhealthy
+   BILIM idw | ERISILEMEDI <urlopen error timed out>
+   ILGI TrendsDE | KESIK: yalniz son 1 saat (10 kayit)
+   ILGI TrendsTR | KESIK: yalniz son 1 saat (10 kayit)
+   ILGI TrendsUS | KESIK: yalniz son 3 saat (10 kayit)
+MASA | saglam akis | sorunlu | bagimsiz yayin grubu
+   DE | 17 | 1 | 15 
+   HAK | 4 | 1 | 5 
+   NRW | 8 | 0 | 5 
+   DUNYA | 15 | 1 | 15 
+   TR | 19 | 0 | 17 
+   EKO | 13 | 0 | 6 
+   TEK | 26 | 1 | 20 
+   AI | 11 | 1 | 5 
+   MUH | 7 | 0 | 7 
+   MIM | 3 | 0 | 3 
+   BILIM | 5 | 2 | 6 
+   GUV | 4 | 0 | 3 
+   FILM | 2 | 0 | 2 
+   GIT | 2 | 0 | 2 
+   ILGI | 6 | 3 | 5 
+TOPLAM 3146 aday, 296 coklu olay -> once olaylar.txt, sonra basliklar.txt, sonra hafta_ay.txt; URL ve ozet adaylar.tsv icinde
+AI LABLAR ai_lablar.txt: 18 lab, 0 yeni duyuru 
+HACKER NEWS hn.txt: 40 baslik, en cok 1462 puan
+GITHUB github.json: 14 depo
+EKRAN ekran.json: 16 film, 16 dizi
+PIYASA | tarih | saat (Berlin) | son | gun | hafta | ay | uyari
+MSCI_World | 2026-12-26 | 26.12 10:52 | 4,752.38 puan | -0.02% | +1.94% | +3.42%
+Nasdaq100 | 2026-12-24 | 24.12 20:15 | 28,003.51 USD | +0.50% | +2.18% | +6.83%
+DAX40 | 2026-12-23 | 23.12 18:00 | 26,305.62 EUR | +1.41% | +5.97% | +3.82%
+BIST100 | 2026-12-25 | 25.12 16:10 | 11,073.51 TRY | -0.19% | +0.58% | +3.92%
+USDTRY | 2026-12-26 | 26.12 05:31 | 51.6098 TRY | -0.01% | +0.40% | +1.84%
+EURTRY | 2026-12-25 | 25.12 23:28 | 55.2169 TRY | +0.22% | +0.05% | -0.59%
+EURUSD | 2026-12-25 | 25.12 23:29 | 1.0704 USD | +0.28% | -0.25% | -2.36%
+Altin_vadeli_oz | 2026-12-24 | 24.12 19:44 | 3,646.70 USD | +0.78% | -2.35% | +2.38%
+XAIX | 2026-12-23 | 23.12 17:35 | 210.40 EUR | +0.94% | +7.64% | +8.48% | hatali kapanis atildi: 2026-12-21
+AIAI | 2026-12-23 | 23.12 17:35 | 33.6000 EUR | +0.55% | +6.90% | +7.83%
+GOAI | 2026-12-23 | 23.12 17:36 | 145.44 EUR | +1.04% | +7.59% | +10.07%
+WTAI | 2026-12-23 | 23.12 17:36 | 94.3600 EUR | +0.58% | +6.83% | +7.23%
+BIST100_USD | 2026-12-24 | 25.12 16:10 | 214.94 USD | +1.07% | +1.15% | -0.82%
+Altin_vadeli_1g | 2026-12-24 | 24.12 19:44 | 109.83 EUR | +1.04% | -2.38% | +4.62%
+AI_UCITS_sepet_EUR | 2026-12-23 | kapanis | AuM 12,315 Mio EUR | +0.86% | +7.45% | +8.42% | AuM (justETF, Mio EUR): {'XAIX': 8119, 'AIAI': 1822, 'GOAI': 1228, 'WTAI': 1146}
+ECB_referans_EURTRY | 2026-12-24 | 16:00 fixing | 55.1905 TRY | +0.43% | +0.43% | -0.56%
+ECB_referans_EURUSD | 2026-12-24 | 16:00 fixing | 1.0695 USD | +0.16% | -0.15% | -2.44%
+goldpreis | VERI YOK | 'NoneType' object is not subscriptable
+Altin_spot_1g (gold-api) | 2026-12-26T10:03:13Z | 109.28 EUR
+VERI YOK HTTP Error 403: Forbidden
+CDS_TR | 2026-12-26 | 02:45 | 278.56 bp | +0.10% | -2.85% | +6.28%
+ifo_DE | 2026-12 | 90.7 | onceki ay 90.6 | bir yil once 87.5 | ifo
+TUFE_DE | 2026-11 | 2.6% | onceki ay 2.8 | bir yil once 2.3 | Destatis, Bundesbank
+TUFE_TR | 2026-11 | 30.1% | onceki ay 29.7 | bir yil once 31.1 | Eurostat

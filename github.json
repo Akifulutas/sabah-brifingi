@@ -1,0 +1,114 @@
+[
+{
+"repo": "ccch1mneyyy/dsh-Go",
+"dil": "Dart",
+"yildiz": 78816,
+"bugun": 2375,
+"konu": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+"url": "https://github.com/ccch1mneyyy/dsh-Go"
+},
+{
+"repo": "google-gemini/demolab",
+"dil": "JavaScript",
+"yildiz": 10449,
+"bugun": 870,
+"konu": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+"url": "https://github.com/google-gemini/demolab"
+},
+{
+"repo": "alibaba/open-code-review",
+"dil": "Go",
+"yildiz": 61443,
+"bugun": 469,
+"konu": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+"url": "https://github.com/alibaba/open-code-review"
+},
+{
+"repo": "mlflow/mlflow",
+"dil": "Python",
+"yildiz": 30445,
+"bugun": 69,
+"konu": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+"url": "https://github.com/mlflow/mlflow"
+},
+{
+"repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+"dil": "Python",
+"yildiz": 172219,
+"bugun": 1962,
+"konu": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+"url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+},
+{
+"repo": "kalil0321/reverse-api-engineer",
+"dil": "Python",
+"yildiz": 12039,
+"bugun": 1504,
+"konu": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+"url": "https://github.com/kalil0321/reverse-api-engineer"
+},
+{
+"repo": "Gamer92000/echo-dot-assist",
+"dil": "C",
+"yildiz": 3894,
+"bugun": 281,
+"konu": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+"url": "https://github.com/Gamer92000/echo-dot-assist"
+},
+{
+"repo": "ccch1mneyyy/dsh-TUI",
+"dil": "TypeScript",
+"yildiz": 9775,
+"bugun": 83,
+"konu": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+"url": "https://github.com/ccch1mneyyy/dsh-TUI"
+},
+{
+"repo": "pydantic/monty",
+"dil": "Rust",
+"yildiz": 10351,
+"bugun": 294,
+"konu": "A secure Python sandbox, written in Rust, for code written by AI.",
+"url": "https://github.com/pydantic/monty"
+},
+{
+"repo": "armanlife/arman-vpn-client",
+"dil": "Go",
+"yildiz": 2683,
+"bugun": 340,
+"konu": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+"url": "https://github.com/armanlife/arman-vpn-client"
+},
+{
+"repo": "thesysdev/openui",
+"dil": "TypeScript",
+"yildiz": 26337,
+"bugun": 354,
+"konu": "The Open Standard for Generative UI",
+"url": "https://github.com/thesysdev/openui"
+},
+{
+"repo": "BerriAI/litellm",
+"dil": "Python",
+"yildiz": 66145,
+"bugun": 271,
+"konu": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+"url": "https://github.com/BerriAI/litellm"
+},
+{
+"repo": "0x0funky/agent-sprite-forge",
+"dil": "Python",
+"yildiz": 7630,
+"bugun": 142,
+"konu": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+"url": "https://github.com/0x0funky/agent-sprite-forge"
+},
+{
+"repo": "pingdotgg/t3code",
+"dil": "TypeScript",
+"yildiz": 112721,
+"bugun": 1281,
+"konu": "The best way to control Claude Code, Codex and more from any computer or phone",
+"url": "https://github.com/pingdotgg/t3code"
+}
+]

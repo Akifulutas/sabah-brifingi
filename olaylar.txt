@@ -1,0 +1,321 @@
+# yayin = bagimsiz yayin grubu sayisi; ilgi = HN / Google News manseti; kurum = resmi kaynak
+[10 yayin, ilgi GNews-US+Reuters-Basliklari] 26.12 10:09 Russia hits Kyiv with missiles after Christmas truce ends
+    NPR:904, Reuters-Basliklari:1299, GNews-US:1232, DW:764, Euractiv:786, France24:802, Guardian:860, AlJazeera:704, SCMP:942
+[9 yayin, ilgi GNews-US+Reuters-Basliklari] 26.12 01:31 Finland reports new suspected Russian plane violation after protest over downed missile
+    Reuters-Basliklari:1313, JapanTimes:887, FT:1002, Guardian:864, GNews-US:1254, NYT:915, AlJazeera:732, KyivIndependent:899, DW:775
+[9 yayin] 26.12 07:03 Sivil havacılık genel müdürü görevden alındı
+    Diken:2293, Sozcu:2970, NTV:2848, TRT-Haber:3072, Haberturk:2696, AA:1911, Dunya-Gzt:2365, Cumhuriyet:2141, Ekonomim:2445
+[9 yayin] 25.12 23:54 11 ilde suç örgütü operasyonu: 24 tutuklama
+    Haberturk:2688, Sozcu:2973, TRT-Haber:3077, NTV:2853, Diken:2314, Evrensel:2564, Evrensel:2565, Ekonomim:2459, Cumhuriyet:2160
+[8 yayin, ilgi GNews-TR] 26.12 10:34 Ekvador’da heyelan: 17 kişi hayatını kaybetti
+    Evrensel:2523, Evrensel:2524, AA-Dunya:1946, Sozcu:2946, TRT-Haber:3061, GNews-TR:1224, AA-Dunya:1953, TRT-Haber:3070, NTV:2852
+[7 yayin, ilgi GNews-DE] 26.12 11:00 Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens eine Tote
+    DLF:150, Tagesschau:368, SZ:297, WiWo:1024, ntv:614, DLF:160, GNews-DE:1194, Welt:452, Aachener-Zeitung:1533
+[7 yayin] 26.12 10:41 Luftraumverletzung durch Russland – „Das ist eine klare Provokation“
+    Welt:418, Handelsblatt:1010, Tagesschau:380, Aachener-Zeitung:1526, ZDFheute:504, Zeit:547, Spiegel:322, Tagesschau:394
+[6 yayin] 26.12 11:00 Son dakika... Uludağ'da 72 kişi telesiyejde mahsur kaldı
+    Sozcu:2906, NTV:2835, Haberturk:2636, Cumhuriyet:2052, Ekonomim:2402, Dunya-Gzt:2336
+[6 yayin] 26.12 10:30 Extreme Schneefälle in Österreich – mehrere Skifahrer von Lawinen mitgerissen
+    Welt:419, Spiegel:303, Zeit:559, FAZ:242, Aachener-Zeitung:1535, General-Anzeiger:1570, Zeit:562
+[6 yayin] 26.12 07:00 Ankara’da silahlı sosyal medya paylaşımına operasyon: 11 çocuk gözaltına alındı
+    Evrensel:2545, Sozcu:2953, Ekonomim:2427, Cumhuriyet:2107, AA:1910, TRT-Haber:3062
+[6 yayin] 26.12 06:21 Endonezya'da 5,5 büyüklüğünde deprem
+    Evrensel:2547, Ekonomim:2432, Sozcu:2967, Haberturk:2686, TRT-Haber:3067, AA-Dunya:1951
+[6 yayin] 25.12 22:03 Ketaib Hizbullah, Kuveyt'te ABD üssünü vurdu
+    Evrensel:2561, Ekonomim:2456, Cumhuriyet:2153, Sozcu:2978, AA-Dunya:1957, TRT-Haber:3079
+[6 yayin] 25.12 17:58 Konya'da çöken binanın müteahhidi tutuklandı: Bina şans eseri ayakta duruyordu
+    NTV:2858, Diken:2320, Haberturk:2724, TRT-Haber:3100, Cumhuriyet:2183, AA:1933
+[5 yayin, ilgi GNews-DE] 26.12 11:00 Vatikan - Papst Leo XIV. spendet Weihnachtssegen
+    DLF:144, DLF:178, Tagesschau:410, GNews-DE:1201, Tagesschau:412, taz:676, FAZ:268, Spiegel:358, WDR:1698
+[5 yayin, ilgi GNews-TR] 26.12 10:47 Burger King ve Starbucks'a soruşturma
+    GNews-TR:1203, Haberturk:2637, Evrensel:2521, Cumhuriyet:2066, Sozcu:2926, Ekonomim:2413
+[5 yayin, ilgi Reuters-Basliklari] 26.12 10:45 Boko Haram attack kills 56 Chadian soldiers, army says
+    DW:761, AlJazeera:682, Reuters-Basliklari:1296, BBC:748, Guardian:857, France24:801
+[5 yayin, ilgi Reuters-Basliklari] 26.12 09:25 El Nino-linked landslides kill at least 17 in Ecuador
+    France24:800, Guardian:856, AlJazeera:692, Reuters-Basliklari:1315, SCMP:933, AlJazeera:702, DW:768
+[5 yayin, ilgi GNews-TR] 26.12 08:50 ABD savaş gemisinin Küba açıklarında seyrettiği iddia edildi
+    Evrensel:2539, TRT-Haber:3059, AA-Dunya:1950, Dunya-Gzt:2359, GNews-TR:1222, BBC-TR:2017
+[5 yayin, ilgi Reuters-Basliklari] 26.12 01:19 King Charles warns of technology’s potential for harm in Christmas message
+    Reuters-Basliklari:1311, AlJazeera:711, NYT:914, France24:806, SCMP:951, Guardian:871
+[5 yayin] 26.12 11:00 Naher Osten - Eisenkot kündigt regelmäßige Treffen mit Netanjahu an
+    DLF:139, ZDFheute:505, WiWo:1028, DLF:193, ntv:631, Aachener-Zeitung:1556
+[5 yayin] 26.12 10:50 Can kaybı artıyor: Peru'da toprak kayması sonucu ölenlerin sayısı 73'e yükseldi
+    Ekonomim:2399, Haberturk:2670, Evrensel:2546, TRT-Haber:3063, AA-Dunya:1955
+[5 yayin] 26.12 10:22 İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan 1 petrol tankerinde patlama meydana geldi
+    TRT-Haber:3039, Haberturk:2646, Evrensel:2529, AA-Dunya:1947, Sozcu:2965, TRT-Haber:3076, AA-Dunya:1958, TRT-Haber:3080
+[5 yayin] 26.12 09:46 Dutch court bans sales of Meta smart glasses amid growing privacy concerns
+    AlJazeera:683, TheDecoder:36, TheRegister:1835, TheNextWeb:1825, Euractiv:794
+[5 yayin] 26.12 09:18 Türkiye Kupası sahibini buluyor!
+    Haberturk:2662, Evrensel:2591, Haberturk:2762, Dunya-Gzt:2388, Diken:2331, Cumhuriyet:2246
+[5 yayin] 26.12 05:32 Rusya ile Ukrayna arasındaki geçici ateşkes sona erdi
+    Ekonomim:2431, TRT-Haber:3071, Evrensel:2557, AA-Dunya:1956, BBC-TR:2022, Evrensel:2608, AA-Dunya:1983
+[5 yayin] 26.12 00:05 Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet
+    Spiegel:321, DLF:195, FAZ:241, Tagesschau:384, Zeit:561, Tagesschau:395, Tagesschau:408, Tagesschau:409
+[5 yayin] 25.12 21:11 İBB soruşturması: 14 tutuklama, 12 adli kontrol
+    Ekonomim:2457, Haberturk:2701, Haberturk:2702, Medyascope:2822, Haberturk:2723, Evrensel:2580, Cumhuriyet:2187
+[5 yayin] 25.12 18:27 Cumhurbaşkanı Erdoğan'dan Guterres'e teşekkür!
+    Haberturk:2715, Dunya-Gzt:2376, NTV:2857, AA:1928, TRT-Haber:3096
+[5 yayin] 25.12 18:25 Explosion in Einfamilienhaus – Vermisster wahrscheinlich tot
+    Spiegel:336, Spiegel:337, KSTA:1590, Aachener-Zeitung:1539, Aachener-Zeitung:1540, General-Anzeiger:1574, Zeit:582, Zeit:584
+[5 yayin] 25.12 18:23 Zehn Verletzte nach Explosion in Wohnhaus in Sachsen
+    Tagesschau:398, ntv:644, Tagesschau:406, Zeit:587, Welt:472, FAZ:259
+[5 yayin] 25.12 15:16 MEB, 2. ortak sınavlara ilişkin kılavuz yayımladı
+    Cumhuriyet:2203, Evrensel:2584, Haberturk:2749, AA:1940, TRT-Haber:3113
+[5 yayin] 25.12 14:47 İran bu kez yapay zeka tesislerini hedef gösterdi
+    Dunya-Gzt:2382, TRT-Haber:3110, AA-Dunya:1972, BloombergHT:2041, Haberturk:2769
+[4 yayin, ilgi GNews-DE] 26.12 11:00 Winter - Starke Schneefälle schneiden Orte in Tirol von Außenwelt ab
+    DLF:136, Tagesschau:376, GNews-DE:1186, ntv:618, DLF:196, Welt:453
+[4 yayin, ilgi GNews-DE] 26.12 11:00 Tschad - Terror-Miliz Boko Haram greift Armee-Patrouille an - 56 getötete Soldaten
+    DLF:153, Tagesschau:372, FAZ:221, Spiegel:310, GNews-DE:1180
+[4 yayin, ilgi Reuters-Basliklari] 26.12 10:36 Ex PM Hasina to return to Bangladesh on Monday
+    France24:797, DW:765, Reuters-Basliklari:1308, Reuters-Basliklari:1309, France24:807, SCMP:952, Reuters-Basliklari:1365, DW:776, AlJazeera:744
+[4 yayin, ilgi GNews-DE] 26.12 10:31 Nach Zwillingen: Hilary Swank bekommt drittes Baby mit 52
+    ntv:598, FAZ:236, GNews-DE:1195, Spiegel:323, Welt:454
+[4 yayin, ilgi GNews-DE] 26.12 09:46 Wintersport in Nordkorea: Kim Jong Un und seine Tochter eröffnen Skiresort
+    ntv:602, GNews-DE:1177, Welt:430, Spiegel:309, Welt:435, Zeit:532
+[4 yayin, ilgi Reuters-Basliklari] 26.12 09:00 Fire at retirement home in Brazil leaves several dead
+    DW:762, AlJazeera:685, Guardian:859, BBC:750, Reuters-Basliklari:1314
+[4 yayin, ilgi GNews-DE] 26.12 05:34 Verbraucherzentralen: Auch 2027 wird ein teures Jahr
+    GNews-DE:1187, ZDFheute:502, WiWo:1027, Aachener-Zeitung:1527, Zeit:548
+[4 yayin, ilgi GNews-US] 25.12 17:09 Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
+    GNews-US:1241, BBC:757, Guardian:873, AlJazeera:734, NPR:905
+[4 yayin, ilgi GNews-TR] 25.12 15:53 Finlandiya Cumhurbaşkanı, 23 Aralık'ta düşürülen cismin Rus seyir füzesi olduğunu açıkladı
+    AA-Dunya:1967, TRT-Haber:3106, Evrensel:2590, GNews-TR:1231, BloombergHT:2048
+[4 yayin] 26.12 11:00 Provinz Esmeraldas - 17 Tote in Ecuador nach Erdrutschen
+    DLF:149, Tagesschau:369, Spiegel:313, Tagesschau:392, Tagesschau:405, Spiegel:362, taz:680
+[4 yayin] 26.12 11:00 Wirtschaft - BDI sieht Industrie weiterhin in schwieriger Lage
+    DLF:154, Handelsblatt:1006, FAZ:232, Aachener-Zeitung:1521
+[4 yayin] 26.12 10:44 Tarım sayımı sonuçlarının 29 Aralık'ta açıklanması bekleniyor
+    Haberturk:2640, Dunya-Gzt:2339, AA-Ekonomi:1989, TRT-Haber:3045
+[4 yayin] 26.12 09:54 Murat Bakan’dan Cemil Tugay’ın iddiaları üzerine sert yanıt: 'Kuyruklu yalan, ipliğiniz pazara çoktan çıktı'
+    Cumhuriyet:2064, Evrensel:2530, Haberturk:2711, Diken:2327, Haberturk:2753
+[4 yayin] 26.12 09:53 Was das neue Altersvorsorgedepot kann - ein Überblick
+    WDR:1678, RP:1612, Tagesschau-NRW:1662, KSTA:1578, Aachener-Zeitung:1519
+[4 yayin] 26.12 09:39 Meteoroloji saat verdi! Termometre düşüyor... 7 bölgede sağanak
+    Haberturk:2653, Evrensel:2548, Ekonomim:2430, Sozcu:2974, Haberturk:2776
+[4 yayin] 26.12 09:07 İran: Ateşkes konusunda ABD'den ciddi bir girişim yok
+    BloombergHT:2030, TRT-Haber:3047, Evrensel:2536, AA-Dunya:1949
+[4 yayin] 26.12 09:05 Brent petrolde düşüş beklentisi: Uzmanlar 2027 için rakam verdi
+    Dunya-Gzt:2345, Sozcu:2930, Cumhuriyet:2218, Dunya-Gzt:2387, BloombergHT:2042
+[4 yayin] 26.12 08:24 AKOM açıkladı: İstanbul'da yılbaşında kar yağacak mı?
+    Ekonomim:2420, Sozcu:2935, NTV:2841, Cumhuriyet:2100
+[4 yayin] 26.12 08:23 Husiler Suudi Arabistan uçaklarının Sana ve limanları vurduğunu açıkladı
+    Ekonomim:2421, TRT-Haber:3064, Evrensel:2549, AA-Dunya:1965, AA-Dunya:1969
+[4 yayin] 26.12 08:22 Niederländische Polizei beendet stundenlange Geiselnahme in Psychiatrie
+    Welt:439, ntv:619, Aachener-Zeitung:1528, Zeit:552
+[4 yayin] 26.12 07:42 Akıllı gözlüklere İngiltere'de tepki
+    Haberturk:2678, BloombergHT:2037, AA:1923, TRT-Haber:3090
+[4 yayin, kurum ResmiGazete] 26.12 07:36 Terör örgütleriyle bağlantılı 9 kişi ve 11 kuruluşun mal varlığı donduruldu
+    TRT-Haber:3056, Cumhuriyet:2098, Dunya-Gzt:2354, ResmiGazete:2882, ResmiGazete:2883, Ekonomim:2439
+[4 yayin] 26.12 07:25 67 yaşındaki kadın evde ölü bulundu: Soruşturma başlatıldı
+    Cumhuriyet:2096, Haberturk:2690, AA:1918, Diken:2315
+[4 yayin] 26.12 07:22 İzmir'de kentsel dönüşüme 1 milyon 750 bin liraya kadar destek
+    TRT-Haber:3060, Dunya-Gzt:2358, BloombergHT:2034, Ekonomim:2443
+[4 yayin] 26.12 01:50 İBB'de 'kripto para soruşturması' kapsamında 14 kişi tutuklandı
+    BBC-TR:2019, Evrensel:2581, NTV:2864, Cumhuriyet:2209
+[4 yayin] 26.12 01:23 Ins Gleisbett geraten – Regionalbahn schleift Auto fast 100 Meter weit mit
+    Welt:450, KSTA:1580, Aachener-Zeitung:1530, Zeit:557
+[4 yayin] 26.12 00:55 At Least 19 Killed During Christmas Day Stampede in Nigeria
+    NYT:912, SCMP:950, DW:770, AlJazeera:728
+[4 yayin] 25.12 22:00 T.C. BEYKOZ BELEDİYE BAŞKANLIĞI
+    Cumhuriyet:2143, Medyascope:2827, Ekonomim:2473, Cumhuriyet:2190, Evrensel:2635
+[4 yayin] 25.12 21:47 Eren Bülbül'e ve annesine hakaret eden şüpheli tutuklandı
+    Cumhuriyet:2152, NTV:2851, Haberturk:2713, Sozcu:2984
+[4 yayin] 25.12 20:03 Außergerichtliche Einigung: Jens Spahn zieht Strafantrag gegen Ski Aggu zurück
+    ntv:636, FAZ:247, Zeit:566, Aachener-Zeitung:1538, Zeit:575
+[4 yayin] 25.12 18:49 İstanbul Boğazı'nda gemi trafiği açıldı
+    TRT-Haber:3089, Diken:2318, Diken:2325, TRT-Haber:3109, AA:1945, Sozcu:3017
+[4 yayin] 25.12 17:36 Özgür Özel ve Mansur Yavaş YENİ Parti’de ilk kez bir araya geldi, Yavaş “Bağımsız devam edeceğim” dedi
+    Medyascope:2825, Diken:2326, BBC-TR:2025, Cumhuriyet:2248
+[4 yayin] 25.12 12:39 Güney Kore'nin gümrük sistemine siber saldırı: 860 bin kişinin verisi risk altında
+    Dunya-Gzt:2393, BloombergHT:2050, AA-Dunya:1985, TRT-Haber:3135
+[3 yayin, ilgi GNews-DE] 26.12 08:59 DSDS: Judith Lefeber mit nur 45 Jahren gestorben
+    GNews-DE:1176, WDR:1681, Tagesschau-NRW:1658, ntv:646, Welt:471
+[3 yayin, ilgi GNews-DE] 26.12 08:04 Andrij Melnyk nennt AfD »fünfte Kolonne« Putins in Deutschland
+    Spiegel:312, FAZ:231, GNews-DE:1196, Welt:451
+[3 yayin, ilgi Reuters-Basliklari] 26.12 06:32 North Korea’s leader attends opening of ski resort with daughter in tow
+    AlJazeera:695, JapanTimes:882, SCMP:945, Reuters-Basliklari:1327
+[3 yayin] 26.12 11:00 Stadt Calabar - Mindestens 19 Tote bei Gedränge in Nigeria wegen angeblicher Verteilung von kostenlosem Reis
+    DLF:142, DLF:199, Zeit:574, Spiegel:347, Spiegel:348
+[3 yayin] 26.12 11:00 Bericht der Funke Medien - DIHK warnt vor Vergesellschaftung von größeren Wohnungsbeständen
+    DLF:132, Welt:432, ntv:623
+[3 yayin] 26.12 11:00 Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 26 Aralık 2026
+    NTV:2834, Cumhuriyet:2103, Haberturk:2693, NTV:2860, NTV:2861
+[3 yayin] 26.12 10:56 Sorge vor US-Militärschlag: Kreuzfahrtpassagiere sichten Kriegsschiff vor Kuba
+    FAZ:204, Welt:417, ntv:613, FAZ:233
+[3 yayin] 26.12 10:54 Muğla'da uyuşturucu operasyonunda 7 tutuklama
+    Sozcu:2909, Sozcu:2964, TRT-Haber:3069, Haberturk:2699
+[3 yayin] 26.12 10:53 Lange Schlangen am Samstag: Gepäckchaos im Weihnachtsverkehr – Erhebliche Probleme am Düsseldorfer Flughafen
+    RP:1598, WDR-Rheinland:1703, Aachener-Zeitung:1497, Tagesschau-NRW:1655
+[3 yayin, kurum ResmiGazete] 26.12 10:50 Mahkemelerdeki gider avansı ve tanıklık ücretleri belli oldu
+    Sozcu:2910, Ekonomim:2401, TRT-Haber:3057, ResmiGazete:2879, ResmiGazete:2880
+[3 yayin] 26.12 10:47 Mutter und Tochter sollten nach Syrien zurückgebracht werden
+    Aachener-Zeitung:1495, Zeit:521, DLF:164
+[3 yayin] 26.12 10:45 Einbruchsversuch in Sparkasse in Rheinberg
+    WDR:1676, Spiegel:307, Tagesschau-NRW:1663, RP:1647
+[3 yayin] 26.12 10:45 Milli hızlı tren testleri geçti
+    Haberturk:2639, AA-Ekonomi:1990, Dunya-Gzt:2343
+[3 yayin] 26.12 10:43 Endonezya, Türkiye'den S-400 alacağı iddialarını bir kez daha yalanladı
+    Euronews-TR:2492, DW-TR:2278, Evrensel:2562
+[3 yayin] 26.12 10:37 Wer hilft im Katastrophenfall?: Sprecher: Feuerwehr drohen Engpässe bei Großlagen
+    ntv:597, Aachener-Zeitung:1510, Aachener-Zeitung:1511, Zeit:533
+[3 yayin] 26.12 10:35 Russia resumes strikes across Ukraine after ceasefire ends
+    BBC:747, FT:994, Guardian:865
+[3 yayin] 26.12 10:17 Gökyüzünün yeni gücü KAAN P1'in kokpitinde büyük sürpriz
+    Sozcu:2914, Ekonomim:2409, Haberturk:2650
+[3 yayin] 26.12 09:56 »Harry-Potter«-Serie: Der neue Hagrid will bezaubernder und fesselnder sein als der alte
+    Spiegel:302, ZDFheute:496, Filmstarts:1057
+[3 yayin] 26.12 09:52 Verletzte und eine Tote in der Ukraine: Russische Angriffe nach Weihnachtswaffenruhe
+    taz:662, FAZ:271, Tagesschau:414
+[3 yayin] 26.12 09:45 Unfall in Sachsen-Anhalt: Zwei Tote bei Pkw-Sturz in Geiseltalsee
+    ntv:603, Zeit:555, Spiegel:326
+[3 yayin] 26.12 08:31 Kamulaştırılmadan ağaçlandırılan araziye eş değer taşınmaz verilecek
+    TRT-Haber:3049, AA-Ekonomi:1998, Dunya-Gzt:2356
+[3 yayin] 26.12 07:58 15 yıllık sır perdesi aralanıyor mu? Sevda Ayhan dosyasında 4 tutuklama
+    Ekonomim:2423, Sozcu:2975, Cumhuriyet:2191
+[3 yayin] 26.12 07:54 Cumhurbaşkanı Erdoğan İzmir'de konuşacak: Gündeminde hangi projeler var?
+    NTV:2840, Haberturk:2681, Cumhuriyet:2276
+[3 yayin] 26.12 07:48 A101 26 Aralık-1 Ocak aktüel kataloğu: İndirimli ürünlerin fiyatları belli oldu
+    Sozcu:2939, Haberturk:2695, Ekonomim:2438, Ekonomim:2444
+[3 yayin] 26.12 07:38 Ford Otosan'da üst yönetim değişti
+    Haberturk:2679, BloombergHT:2036, Ekonomim:2467
+[3 yayin] 26.12 07:00 DENEYAP Kış Okulu başvuruları başladı! Son tarih 4 Ocak 2027: Başvurular nasıl yapılır?
+    Sozcu:2947, TRT-Haber:3082, AA:1922
+[3 yayin] 26.12 06:58 Türkiye'den İran'a tarihi iade: 18 eser evine döndü
+    Sozcu:2949, Euronews-TR:2516, Dunya-Gzt:2398
+[3 yayin] 26.12 01:29 Wohl selbstgebauter Böller: Zwölfjähriger schwer verletzt
+    Aachener-Zeitung:1529, General-Anzeiger:1568, Zeit:554
+[3 yayin] 25.12 23:42 AK Parti Milletvekili Nazım Elmas trafik kazası geçirdi
+    Ekonomim:2434, Sozcu:2972, Cumhuriyet:2139
+[3 yayin] 25.12 21:26 Bakan Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır
+    TRT-Haber:3078, Dunya-Gzt:2377, AA-Ekonomi:2002
+[3 yayin] 25.12 21:12 Bahçeşehir Koleji, Trabzonspor'u rahat geçti
+    Cumhuriyet:2156, Haberturk:2704, AA:1926
+[3 yayin] 25.12 20:19 Papst Leo XIV. hält seine Weihnachtsbotschaft und spendet den Segen "Urbi et Orbi"
+    Tagesschau:393, Welt:477, ZDFheute:515
+[3 yayin] 25.12 20:10 Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubun
+    Techmeme:1780, TheNextWeb:1806, BleepingComputer:1121
+[3 yayin] 25.12 19:57 „Lebenslanger Pranger“ – Grüne und Linke wollen Öffentlichkeitsfahndung für Kleinkriminelle stoppen
+    Welt:458, Zeit:578, Spiegel:360
+[3 yayin] 25.12 19:47 Okulda camdan düşen öğrenci hayatını kaybetti
+    NTV:2855, Haberturk:2706, Cumhuriyet:2171
+[3 yayin] 25.12 19:23 Hünfeld in Hessen: Unfall mit Flixtrain – Frau verliert beide Unterschenkel
+    Spiegel:330, Aachener-Zeitung:1537, General-Anzeiger:1572
+[3 yayin] 25.12 17:20 İstanbul’da trafik yoğunluğu yüzde 89’a ulaştı
+    Evrensel:2578, NTV:2863, Diken:2322
+[3 yayin] 25.12 16:49 Borsa günü düşüşle kapattı
+    Ekonomim:2469, AA-Ekonomi:2005, TRT-Haber:3108
+[3 yayin] 25.12 15:49 Krieg in der Ukraine: Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russischen Marschflugkörper
+    SZ:299, General-Anzeiger:1575, Aachener-Zeitung:1549
+[3 yayin] 25.12 15:48 Gewalttat: Mann auf offener Straße bei Hannover erschossen
+    Zeit:586, ntv:660, Welt:487
+[3 yayin] 25.12 15:28 Zihinsel engelli kardeş, ağabeyini öldürdüğü iddiasıyla gözaltına alındı
+    Cumhuriyet:2200, Sozcu:2999, Haberturk:2761
+[3 yayin] 25.12 15:19 Südafrikanischer Sprinter stirbt im Alter von 28 Jahren an Heiligabend
+    Welt:473, ntv:650, FAZ:262
+[3 yayin] 25.12 14:45 "Türkiye'yi dışlamanın bedeli 21 milyar euro"
+    Haberturk:2744, Dunya-Gzt:2386, BloombergHT:2047
+[3 yayin] 25.12 14:37 Yeni Partiyi ziyaret eden Mansur Yavaş’tan parti değişikliği açıklaması: “Siyaseti bırakırız ama parti değiştirmeyiz”
+    Evrensel:2585, Sozcu:3008, Ekonomim:2490, Evrensel:2607
+[3 yayin] 25.12 13:48 Nevşehir’de ihalede 3 sıfır hatası: 2,4 milyonluk daireye 2 milyar teklif verdi
+    Evrensel:2594, Sozcu:3031, Cumhuriyet:2272
+[3 yayin] 25.12 13:43 Acht Menschen gerettet: Bewohner stirbt bei Feuer in Paderborn
+    KSTA:1597, Aachener-Zeitung:1550, WDR:1696, Tagesschau-NRW:1673
+[3 yayin] 25.12 13:42 46 ilde 'sahte içki' operasyonu: 148 şüpheli hakkında adli işlem
+    Cumhuriyet:2227, NTV:2870, TRT-Haber:3130
+[3 yayin] 25.12 13:33 Rus turistlerin yurt dışı tercihinde Türkiye liderliğini korudu
+    Sozcu:3019, Haberturk:2763, AA-Ekonomi:2010
+[3 yayin] 25.12 13:10 İran'dan 'Çin diplomatik rol oynayabilir' mesajı
+    BloombergHT:2043, Evrensel:2606, AA-Dunya:1980
+[3 yayin, kurum ResmiGazete] 25.12 11:45 Tüketicinin korunmasına yönelik idari para cezaları artırıldı
+    TRT-Haber:3132, BloombergHT:2049, AA-Ekonomi:2012, ResmiGazete:2898, ResmiGazete:2899, ResmiGazete:2900, ResmiGazete:2901, ResmiGazete:2902, ResmiGazete:2903
+[2 yayin, ilgi GNews-DE] 26.12 10:15 Bad Saarow: Schüsse in Therme – Unbekannte flüchten in Bademänteln
+    GNews-DE:1174, Spiegel:301, Welt:422
+[2 yayin, ilgi GNews-TR] 26.12 09:55 Grip ve Kovid-19 vakaları hızla artıyor! işte kritik 4 kural
+    Ekonomim:2408, GNews-TR:1227, Diken:2324
+[2 yayin, ilgi GNews-DE] 26.12 08:19 NBA-Historie im Duell: LeBron James wird an Weihnachten vom Sohn gestoppt
+    GNews-DE:1181, ntv:610, Aachener-Zeitung:1508
+[2 yayin, ilgi GNews-US] 26.12 06:16 US warship spotted near Cuba as military tensions escalate
+    GNews-US:1235, AlJazeera:696, AlJazeera:706, JapanTimes:883
+[2 yayin, ilgi Reuters-Basliklari] 25.12 17:09 Suspected AI hack compromises data of 860,000 travellers to South Korea
+    Reuters-Basliklari:1310, AlJazeera:730, Techmeme:1787
+[2 yayin, ilgi GNews-TR] 26.12 05:19 Altında son durum: Gram ve çeyrek altın kaç TL oldu? Altın fiyatları ne kadar? (26 Aralık 2026)
+    Dunya-Gzt:2362, GNews-TR:1220, Ekonomim:2433
+[2 yayin, ilgi GNews-US] 25.12 22:15 US storms leave thousands without power and travel disrupted on Christmas Day
+    GNews-US:1253, BBC:754, AlJazeera:738
+[2 yayin, ilgi GNews-DE] 25.12 22:08 Schlaftabletten gegen die Angst: Krebskranker Johann Lafer träumt von seiner eigenen Beerdigung
+    ntv:629, GNews-DE:1199, Spiegel:338
+[2 yayin, ilgi Reuters-Basliklari] 25.12 18:52 Weihnachtsgottesdienst ohne Queen Camilla
+    ZDFheute:507, Reuters-Basliklari:1363, Guardian:878
+[2 yayin, ilgi GNews-TR] 25.12 18:18 Üç şirket daha temerrüde düştü
+    Ekonomim:2463, GNews-TR:1230, BloombergHT:2045
+[2 yayin] 26.12 11:00 Vereinigtes Königreich - König Charles warnt vor Folgen von künstliches Intelligenz auf Menschlichkeit
+    DLF:145, DLF:152, Tagesschau:377, DLF:200, DLF:203
+[2 yayin] 26.12 11:00 215 Tage im All - Chinesischer Raumfahrer stelle nationalen Rekord auf
+    DLF:157, ntv:596
+[2 yayin] 26.12 10:57 Esenyurt'ta silahlı saldırı: 26 yaşındaki Özcan hayatını kaybetti
+    Sozcu:2908, Cumhuriyet:2057
+[2 yayin] 26.12 10:56 Jülich: Explosion in Wohnhaus - eine Person vermisst
+    Tagesschau-NRW:1654, FAZ:248
+[2 yayin] 26.12 10:53 Staatsminister Rauhe: Was ihn am meisten überrascht hat
+    Aachener-Zeitung:1494, Zeit:518
+[2 yayin] 26.12 10:47 Greaves, Schindler, Littler: So geht die Darts-WM weiter
+    Aachener-Zeitung:1496, Zeit:522
+[2 yayin] 26.12 10:47 Süper Lig'in gol raporu!
+    Haberturk:2638, Cumhuriyet:2222
+[2 yayin] 26.12 10:40 Yiyecek ve içecek sektörüne rekabet soruşturması
+    BloombergHT:2028, AA-Ekonomi:1986
+[2 yayin] 26.12 10:36 İstanbul Havalimanı'nda yılda 110120 bin eşya unutuluyor
+    TRT-Haber:3036, AA:1908
+[2 yayin] 26.12 10:26 Enerji depolama yatırımları 2027'de hızlanacak
+    Haberturk:2642, AA-Ekonomi:1992
+[2 yayin] 26.12 10:26 KVKK'ya yapılan başvuruların yüzde 95'i sonuçlandırıldı
+    TRT-Haber:3038, AA:1906
+[2 yayin] 26.12 10:25 Mann durch Schüsse in Therme schwer verletzt
+    Aachener-Zeitung:1499, Tagesschau:373
+[2 yayin] 26.12 10:23 Fon vurgununda yeni iddia: 'Tera'nın 'VIP müşteriler' listesinde Kaya'nın danışmanı da var'
+    Cumhuriyet:2055, Evrensel:2528
+[2 yayin] 26.12 10:17 Erken başlayan grip dalgasına karşı el hijyeni, maske ve aşı uyarısı
+    TRT-Haber:3040, AA:1904
+[2 yayin] 26.12 10:17 YÖK duyurdu: 186 üniversitede mezunlar 6 ay dolmadan işe giriyor
+    Ekonomim:2407, Sozcu:2917
+[2 yayin] 26.12 10:14 14 katlı binada yangın: 6 kişi kurtarıldı
+    Haberturk:2645, Haberturk:2689, Sozcu:2980
+[2 yayin] 26.12 10:14 Selçuk Mızraklı: Demirtaş özgürleşmeden bu sürece güvenmiyoruz
+    Evrensel:2526, Medyascope:2824
+[2 yayin] 26.12 10:00 Investigating the Purpose of Vertical Pupils in Nocturnal Mammals
+    Hackaday:1461, PhysOrg:69
+[2 yayin] 26.12 09:55 Liveblog Ukrainekrieg: Klitschko: Kiew unter Raketenbeschuss
+    FAZ:215, SZ:298, FAZ:237
+[2 yayin] 26.12 09:50 Telefon ve bilgisayarlarınızı güncelleyin çağrısı yapıldı
+    Sozcu:2921, AA:1905
+[2 yayin] 26.12 09:49 Ankara'da bir yılda 76 milyon muayene gerçekleştirildi
+    TRT-Haber:3042, AA:1902
+[2 yayin] 26.12 09:44 Depremde hasar gören Şanlıurfa Ulu Camii yeniden ibadete hazırlanıyor
+    TRT-Haber:3043, AA:1899
+[2 yayin] 26.12 09:40 18 yaşındaki Sıla gözyaşına boğdu
+    Haberturk:2652, Sozcu:2968
+[2 yayin] 26.12 09:39 147 mağazasını kapatan 57 yıllık kozmetik markası iflasın eşiğinde
+    Sozcu:2923, Dunya-Gzt:2346
+[2 yayin] 26.12 09:38 Ölmeden önce son çığlık... "Abla beni kurtar"
+    Haberturk:2655, NTV:2868
+[2 yayin] 26.12 09:37 Papenburg: Fünf Verletzte bei Unfall am ersten Weihnachtsfeiertag
+    Zeit:525, FAZ:223, Zeit:543
+[2 yayin] 26.12 09:35 Erdemir Vakfı’nda fon kaybı iddiası: “Erdemir işçilerinin birikimi beş günde 190 milyon lira eridi”
+    Evrensel:2532, Cumhuriyet:2086
+[2 yayin] 26.12 09:33 2027'de toplam kaç gün resmi tatil var? 2027 Toplamda resmi tatil süresi kaç gün? 2027 resmi ve dini günler takvimi
+    Cumhuriyet:2071, Haberturk:2746
+[2 yayin] 26.12 09:31 Akran zorbalığına karşı 6,2 milyondan fazla öğrenciye ulaşıldı
+    Haberturk:2656, TRT-Haber:3123
+[2 yayin] 26.12 09:28 Bugün hangi maçlar var, saat kaçta, hangi kanalda? 26 Aralık Cumartesi günü maç programı...
+    Cumhuriyet:2073, Evrensel:2574
+[2 yayin] 26.12 09:28 Fed'in 2027'de de sıkı duruşunu sürdürmesi bekleniyor
+    Haberturk:2659, AA-Ekonomi:1996
+[2 yayin] 26.12 09:23 2026'nın en çarpıcı 15 fotoğrafı
+    BBC-TR:2014, Medyascope:2816, BBC-TR:2021
+[2 yayin] 26.12 09:23 Silvesterfeuerwerk: Polizeigewerkschaft fordert bundesweites Böllerverbot
+    Zeit:528, Aachener-Zeitung:1520
+[2 yayin] 26.12 09:22 Şahap Kavcıoğlu iddiası: “Talimatı kim verdi” listesini hazırladı
+    Evrensel:2533, Cumhuriyet:2125
+[2 yayin] 26.12 09:16 İsrail'den Hamas'a silahsızlanma baskısı için kritik tarih
+    Ekonomim:2414, AA-Dunya:1954

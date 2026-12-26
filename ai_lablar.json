@@ -1,0 +1,418 @@
+[
+{
+"lab": "OpenAI",
+"tarih": "2026-12-23",
+"baslik": "Animating worlds",
+"url": "https://openai.com/index/animating-worlds",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "OpenAI",
+"tarih": "2026-12-23",
+"baslik": "A Sonnet for Another Machine",
+"url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "OpenAI",
+"tarih": "2026-12-22",
+"baslik": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+"url": "https://openai.com/index/chatgpt-financial-services-updates",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "OpenAI",
+"tarih": "2026-12-22",
+"baslik": "An update on OpenAI’s approach to safety cases",
+"url": "https://openai.com/index/openai-safety-cases-update",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "OpenAI",
+"tarih": "2026-12-22",
+"baslik": "Opening an OpenAI Office in Canada",
+"url": "https://openai.com/index/opening-an-openai-office-in-canada",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "OpenAI",
+"tarih": "2026-12-21",
+"baslik": "Introducing OpenAI Voyager",
+"url": "https://openai.com/index/voyager",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "OpenAI",
+"tarih": "2026-12-21",
+"baslik": "GPT-Ada helps physicists make progress on decades-old problems",
+"url": "https://openai.com/index/gpt-ada-physics",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "OpenAI",
+"tarih": "2026-12-21",
+"baslik": "The next generation of game development",
+"url": "https://openai.com/index/next-generation-game-development",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Anthropic",
+"tarih": "2026-12-23",
+"baslik": "Tools for building a golden library for all of mathematics",
+"url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Anthropic",
+"tarih": "2026-12-22",
+"baslik": "OSS Scanner : Early results and updates",
+"url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Anthropic",
+"tarih": "2026-12-22",
+"baslik": "Will Claude discover dark matter? No, but it can help (a lot)",
+"url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Anthropic",
+"tarih": "2026-12-21",
+"baslik": "How AI is changing AI research",
+"url": "https://www.anthropic.com/research/ai-changing-ai-research",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Anthropic",
+"tarih": "2026-12-21",
+"baslik": "Piloting a speed limit on AI self-improvement",
+"url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Anthropic",
+"tarih": "2026-12-21",
+"baslik": "Updating Claude’s constitution",
+"url": "https://www.anthropic.com/news/updating-claudes-constitution",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Anthropic",
+"tarih": "2026-12-21",
+"baslik": "Sharing our current approach to aligning Claude",
+"url": "https://www.anthropic.com/research/aligning-claude",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Google",
+"tarih": "2026-12-22",
+"baslik": "How we got Gemini back to the frontier",
+"url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Google",
+"tarih": "2026-12-22",
+"baslik": "Bringing real-time security oversight to AI agents",
+"url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Google",
+"tarih": "2026-12-21",
+"baslik": "70 of our most helpful tips and prompts of 2026",
+"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Meta",
+"tarih": "2026-12-21",
+"baslik": "Muse Network: Connect Your Muses and Get More Done Together",
+"url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Meta",
+"tarih": "2026-12-18",
+"baslik": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+"url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Meta",
+"tarih": "2026-12-16",
+"baslik": "Tell Your Story With New Muse Image and Video Features",
+"url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "xAI",
+"tarih": "2026-12-14",
+"baslik": "API: Ramp limits",
+"url": "https://docs.x.ai/release-notes#ramp-limits",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "xAI",
+"tarih": "2026-11-19",
+"baslik": "API: grok-build-0.1 end of life",
+"url": "https://docs.x.ai/release-notes#grok-build-01-end-of-life",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "xAI",
+"tarih": "2026-11-02",
+"baslik": "API: grok-imagine-image-quality retired",
+"url": "https://docs.x.ai/release-notes#grok-imagine-image-quality-retired",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Mistral",
+"tarih": "2026-12-22",
+"baslik": "Mistral Discovery: Frontier AI in the hands of scientists",
+"url": "https://mistral.ai/news/mistral-discovery/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Mistral",
+"tarih": "2026-12-17",
+"baslik": "Mistral 5. Nano and Flash",
+"url": "https://mistral.ai/news/mistral-5/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Mistral",
+"tarih": "2026-12-16",
+"baslik": "Yeni model: NemoChonk-Nano-95B-A7B-Preview",
+"url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "DeepSeek",
+"tarih": "2026-12-25",
+"baslik": "Search API now supports image search",
+"url": "https://api-docs.deepseek.com/updates",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "DeepSeek",
+"tarih": "2026-12-14",
+"baslik": "DeepSeek-V4.1-Flash-1214 Update",
+"url": "https://api-docs.deepseek.com/updates",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "DeepSeek",
+"tarih": "2026-12-12",
+"baslik": "Yeni model: DeepSeek-V4.1-Flash-1214",
+"url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "Microsoft",
+"tarih": "2026-12-21",
+"baslik": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+"url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Microsoft",
+"tarih": "2026-12-08",
+"baslik": "AI safety can’t wait—We need bold action now to protect the public",
+"url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Microsoft",
+"tarih": "2026-11-18",
+"baslik": "Yeni model: Aion-1.0-Instruct-2.3B",
+"url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "NVIDIA",
+"tarih": "2026-12-18",
+"baslik": "Yeni model: Nemotron-Labs-Cascade-3-30B-A3B",
+"url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "NVIDIA",
+"tarih": "2026-12-17",
+"baslik": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+"url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "NVIDIA",
+"tarih": "2026-12-14",
+"baslik": "What Should Companies Invest in When AI Models Keep Getting Better?",
+"url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Amazon",
+"tarih": "2026-12-23",
+"baslik": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+"url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Amazon",
+"tarih": "2026-12-21",
+"baslik": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+"url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Amazon",
+"tarih": "2026-12-21",
+"baslik": "Extremely sparse supervision in LLM post-training",
+"url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Amazon",
+"tarih": "2026-12-21",
+"baslik": "Amazon Research Awards recipients announced",
+"url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Amazon",
+"tarih": "2026-12-21",
+"baslik": "Daybreak Red: GPT-6.2 Cyber from OpenAI is now available on Amazon Bedrock",
+"url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-cyber-6-2-amazon-bedrock/",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Apple",
+"tarih": "2026-12-22",
+"baslik": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+"url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Apple",
+"tarih": "2026-12-18",
+"baslik": "Scaling Laws for Speech-Only Language Models",
+"url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Apple",
+"tarih": "2026-12-17",
+"baslik": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+"url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+"tur": "duyuru",
+"yeni": false
+},
+{
+"lab": "Qwen",
+"tarih": "2026-12-03",
+"baslik": "Yeni model: Qwen4-35B-A3B",
+"url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "Kimi",
+"tarih": "2026-11-02",
+"baslik": "Yeni model: Kimi-K3.1-Pro",
+"url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "Z.ai",
+"tarih": "2026-12-01",
+"baslik": "Yeni model: GLM-5.4",
+"url": "https://huggingface.co/zai-org/GLM-5.4",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "MiniMax",
+"tarih": "2026-11-03",
+"baslik": "Yeni model: MiniMax-H3-Image",
+"url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "Tencent",
+"tarih": "2026-12-22",
+"baslik": "Yeni model: Hy4.1-flash",
+"url": "https://huggingface.co/tencent/Hy4.1-flash",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "ByteDance",
+"tarih": "2026-01-15",
+"baslik": "Yeni model: Stable-DiffCoder-8B-Instruct",
+"url": "https://huggingface.co/ByteDance-Seed/Stable-DiffCoder-8B-Instruct",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "Cohere",
+"tarih": "2026-12-04",
+"baslik": "Yeni model: cohere-transcribe-2.0-nano",
+"url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+"tur": "model",
+"yeni": false
+},
+{
+"lab": "Cohere",
+"tarih": "2026-12-04",
+"baslik": "Yeni model: cohere-transcribe-2.0",
+"url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+"tur": "model",
+"yeni": false
+}
+]
