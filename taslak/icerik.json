@@ -91,12 +91,15 @@
         ]
       ],
       "hesap": [
-        "23.01",
         "00.05",
-        "02.15",
-        "23:01",
+        "0005",
         "00:05",
+        "02.15",
+        "0215",
         "02:15",
+        "23.01",
+        "2301",
+        "23:01",
         "30",
         "5",
         "7"
@@ -110,7 +113,7 @@
       "mix": "en",
       "onem": 1,
       "tr": [
-        "Finlandiya Cumhurbaşkanı Alexander Stubb, 23 Aralık'ta düşürülen cismin büyük olasılıkla 450 kilogram savaş başlıklı Rus Kh-101 seyir füzesi olduğunu 25 Aralık'ta açıkladı.",
+        "Finlandiya Cumhurbaşkanı Alexander Stubb, 23 Aralık'ta düşürülen cismin büyük olasılıkla patlayıcı taşıyan Rus Kh-101 seyir füzesi olduğunu 25 Aralık'ta açıkladı.",
         "Cisim yaklaşık 35 dakika hava sahasında kaldıktan sonra Pihtipudas yakınlarında vuruldu. Stubb kasıt kanıtı bulunmadığını söylerken Rus büyükelçisi çağrıldı, NATO ve AB olayı kınadı. Aynı akşam Porvoo açıklarında yeni bir Rus uçağı ihlali şüphesi bildirildi."
       ],
       "de": [
@@ -130,6 +133,9 @@
           "The Japan Times",
           "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/"
         ]
+      ],
+      "hesap": [
+        "35"
       ]
     },
     {
@@ -164,6 +170,11 @@
           "Bloomberg HT",
           "https://www.bloomberght.com/cin-den-abd-nin-cip-kisitlamalarina-misilleme-uyarisi-3798974"
         ]
+      ],
+      "hesap": [
+        "21",
+        "24",
+        "25"
       ]
     },
     {
@@ -207,15 +218,15 @@
       "mix": "en",
       "tr": [
         "Google güvenlik araştırmacıları, Debian kaynaklı anacron paketinde Aralık 2025'ten bu yana gizlenen bir root arka kapısını (CVE-2026-159651) ortaya çıkardı.",
-        "Kod, belirli SHA256 özetine uyan 4 KB /tmp/anacron-XXXXXXX dosyasını root yetkisiyle çalıştırıyor. Ubuntu 26.10, Debian testing/unstable ve Kali Linux etkilendi; Debian 12/13 ile Ubuntu LTS sürümleri temiz. Debian 2.3-53.1 ve Ubuntu 2.3-50ubuntu1.1 yamalarını hemen kurun."
+        "Kod, belirli SHA256 özetine uyan 4 KB /tmp/anacron-XXXXXXX dosyasını root yetkisiyle çalıştırıyor. Ubuntu 26.10, Debian testing/unstable ve Kali Linux etkilendi; Debian 13 (2.3-43) temiz. Debian 2.3-53.1 yaması yayımlandı; etkilenen sistemleri hemen güncelleyin."
       ],
       "de": [
         "Google-Sicherheitsforscher entdeckten eine seit Dezember 2025 im Debian-Paket anacron versteckte Root-Hintertür (CVE-2026-159651).",
-        "Sie führt eine passende 4-KB-Datei unter /tmp/anacron-XXXXXXX als Root aus. Betroffen sind Ubuntu 26.10, Debian testing/unstable und Kali Linux, nicht jedoch Debian 12/13 oder Ubuntu LTS. Updates auf 2.3-53.1 und 2.3-50ubuntu1.1 sollten sofort erfolgen."
+        "Sie führt eine passende 4-KB-Datei unter /tmp/anacron-XXXXXXX als Root aus. Betroffen sind Ubuntu 26.10, Debian testing/unstable und Kali Linux, nicht jedoch Debian 13 (2.3-43). Das Update auf 2.3-53.1 sollte sofort eingespielt werden."
       ],
       "en": [
         "Google security researchers uncovered a root backdoor (CVE-2026-159651) hidden in Debian's anacron package since December 2025.",
-        "It executes a 4 KB /tmp/anacron-XXXXXXX file matching a hardcoded SHA256 hash as root. Ubuntu 26.10, Debian testing/unstable, and Kali Linux were affected; Debian 12/13 and Ubuntu LTS were spared. Update to 2.3-53.1 or 2.3-50ubuntu1.1 immediately."
+        "It executes a 4 KB /tmp/anacron-XXXXXXX file matching a hardcoded SHA256 hash as root. Ubuntu 26.10, Debian testing/unstable, and Kali Linux were affected; Debian 13 (2.3-43) was spared. Install patched version 2.3-53.1 immediately."
       ],
       "kaynak": [
         [
@@ -238,17 +249,9 @@
           {
             "tarih": "2025-12-18",
             "metin": [
-              "Debian anacron 2.3-46'ya eklendi",
-              "In Debian anacron 2.3-46 eingefügt",
-              "Added to Debian anacron 2.3-46"
-            ]
-          },
-          {
-            "tarih": "2026-10-15",
-            "metin": [
-              "Ubuntu 26.10 ile dağıtıldı",
-              "Mit Ubuntu 26.10 ausgeliefert",
-              "Shipped with Ubuntu 26.10"
+              "Anacron 2.3-46'ya kod eklendi",
+              "Code in Anacron 2.3-46 eingefügt",
+              "Code added to Anacron 2.3-46"
             ]
           },
           {
@@ -262,9 +265,9 @@
           {
             "tarih": "2026-12-24",
             "metin": [
-              "oss-security'de yayımlandı",
-              "Auf oss-security veröffentlicht",
-              "Published on oss-security"
+              "Debian 2.3-53.1 yaması yayımlandı",
+              "Debian 2.3-53.1 veröffentlicht",
+              "Debian 2.3-53.1 patch released"
             ]
           }
         ]
@@ -701,7 +704,12 @@
             "deger": 125000
           }
         ]
-      }
+      },
+      "hesap": [
+        "1,875,000",
+        "1.875.000",
+        "1875000"
+      ]
     },
     {
       "id": "tr-tepav-gida",
@@ -1275,7 +1283,10 @@
             "deger": 54
           }
         ]
-      }
+      },
+      "hesap": [
+        "61"
+      ]
     },
     {
       "id": "ai-gemini-helium",
@@ -1681,6 +1692,10 @@
           "ZeroTier",
           "https://status.zerotier.com/posts/details/PEAUZTB"
         ]
+      ],
+      "hesap": [
+        "18",
+        "22"
       ]
     },
     {
@@ -2144,6 +2159,9 @@
           "The Guardian",
           "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
         ]
+      ],
+      "hesap": [
+        "15"
       ]
     },
     {
@@ -2647,6 +2665,9 @@
           "JustWatch",
           "https://www.justwatch.com/de/Film/you-can-see-everything"
         ]
+      ],
+      "hesap": [
+        "34"
       ]
     },
     {
@@ -3137,6 +3158,48 @@
           "https://openai.com/index/openai-safety-cases-update"
         ]
       ]
+    },
+    {
+      "id": "kisa-nijerya-izdiham",
+      "bolum": "kisa",
+      "yer": "dunya",
+      "mix": "en",
+      "tr": [
+        "Nijerya'nın Calabar kentinde Noel günü gıda yardımı dağıtımı sırasında çıkan izdihamda en az 19 kişi öldü, 12 kişi yaralandı; olayın nedeni araştırılıyor."
+      ],
+      "de": [
+        "Bei einer Massenpanik während einer Weihnachtsessensverteilung im nigerianischen Calabar starben mindestens 19 Menschen, 12 wurden verletzt; die Ursache ist noch unklar."
+      ],
+      "en": [
+        "A stampede at a Christmas charity food event in Calabar, Nigeria, killed at least 19 people and injured 12, police said; the cause remains unclear."
+      ],
+      "kaynak": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/"
+        ]
+      ]
+    },
+    {
+      "id": "kisa-iran-eser-iade",
+      "bolum": "kisa",
+      "yer": "turkiye",
+      "mix": "tr",
+      "tr": [
+        "Kültür ve Turizm Bakanlığı, Selçuklu ve İlhanlı dönemlerine ait 18 tarihi eseri Anadolu Medeniyetleri Müzesi'nde düzenlenen törenle İran'ın Ankara Büyükelçiliğine teslim etti."
+      ],
+      "de": [
+        "Das türkische Kulturministerium übergab der iranischen Botschaft in Ankara 18 historische Artefakte aus seldschukischer und ilchanidischer Zeit."
+      ],
+      "en": [
+        "Turkey's Culture and Tourism Ministry returned 18 Seljuk- and Ilkhanate-era artifacts to Iran's embassy in Ankara at a museum ceremony."
+      ],
+      "kaynak": [
+        [
+          "Sözcü",
+          "https://www.sozcu.com.tr/turkiye-den-iran-a-tarihi-iade-18-eser-evine-dondu-p393772"
+        ]
+      ]
     }
   ],
   "lab": [
@@ -3183,7 +3246,11 @@
       "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
       "tr": "Bir NixOS kullanıcısı dizüstü bilgisayarında nix-update hizmeti kılığına giren garbled ligolo-ng arka kapısı bulduğunu paylaştı; vaka 139.180.189.72 adresli tekil bir olaya dayanıyor.",
       "de": "Ein NixOS-Nutzer berichtete über eine als nix-update getarnte ligolo-ng-Hintertür auf seinem Laptop; es handelt sich um einen einzelnen Vorfall.",
-      "en": "A NixOS user reported finding a disguised nix-update backdoor running obfuscated ligolo-ng on a laptop communicating with 139.180.189.72."
+      "en": "A NixOS user reported finding a disguised nix-update backdoor running obfuscated ligolo-ng on a laptop communicating with 139.180.189.72.",
+      "hesap": [
+        "139.180.189.72",
+        "13918018972"
+      ]
     },
     {
       "id": "51042083",
